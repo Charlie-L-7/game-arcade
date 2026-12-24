@@ -1,0 +1,119 @@
+{
+  "id": "koei",
+  "name": "光荣特库摩",
+  "country": "日本",
+  "desc": "光荣特库摩由光荣与特库摩于 2011 年合并而成，旗下拥有光荣、特库摩、东机三块品牌。它以《真·三国无双》与《三国志》系列奠定战国历史模拟霸主地位，靠《仁王》《浪人崛起》等高规格动作 RPG 重回一线，并凭《炼金工房》系列深耕 JRPG，是日本历史题材与和风动作的头号发行商。",
+  "totalGames": 12,
+  "totalSales": 1740,
+  "totalDownloads": 7680,
+  "items": [
+    {
+      "title": "真·三国无双8",
+      "titleEn": "Dynasty Warriors 8",
+      "category": "动作",
+      "sales": 320,
+      "downloads": 1200,
+      "rating": 8.6,
+      "note": "系列销量最高的正统续作，八百武将群像让它成为割草标杆"
+    },
+    {
+      "title": "仁王",
+      "titleEn": "Nioh",
+      "category": "动作",
+      "sales": 260,
+      "downloads": 900,
+      "rating": 9.0,
+      "note": "Team Ninja 重启后现象级作品，3A 动作 RPG 质感彻底翻新"
+    },
+    {
+      "title": "仁王2",
+      "titleEn": "Nioh 2",
+      "category": "角色扮演",
+      "sales": 320,
+      "downloads": 1100,
+      "rating": 9.1,
+      "note": "口碑销量双丰收，妖化题材与关卡设计更上一层楼"
+    },
+    {
+      "title": "浪人崛起",
+      "titleEn": "Rise of the Ronin",
+      "category": "动作",
+      "sales": 180,
+      "downloads": 700,
+      "rating": 8.7,
+      "note": "幕末开放世界新品，维新志士群像兼顾战斗与叙事"
+    },
+    {
+      "title": "卧龙：苍天陨落",
+      "titleEn": "Wo Long: Fallen Dynasty",
+      "category": "动作",
+      "sales": 150,
+      "downloads": 600,
+      "rating": 8.5,
+      "note": "中国三国背景动作 RPG，销量突破百万成为系列新支柱"
+    },
+    {
+      "title": "三国志14",
+      "titleEn": "Romance of the Three Kingdoms XIV",
+      "category": "策略",
+      "sales": 90,
+      "downloads": 400,
+      "rating": 8.4,
+      "note": "光荣最长寿策略系列，十四代把内政外交玩出花"
+    },
+    {
+      "title": "太阁立志传V",
+      "titleEn": "Taiko Risshiden V",
+      "category": "模拟经营",
+      "sales": 110,
+      "downloads": 450,
+      "rating": 8.9,
+      "note": "角色扮演与战国经营混合，自传体设计口碑极高"
+    },
+    {
+      "title": "优米雅的炼金工房 ～追忆之炼金术士与幻创之地～",
+      "titleEn": "Atelier Yumia",
+      "category": "角色扮演",
+      "sales": 80,
+      "downloads": 350,
+      "rating": 8.8,
+      "note": "炼金工房二十周年续作，官方中文同步首发备受好评"
+    },
+    {
+      "title": "零 ～濡鸦之巫女～",
+      "titleEn": "Fatal Frame: Maiden of Black Water",
+      "category": "恐怖生存",
+      "sales": 60,
+      "downloads": 250,
+      "rating": 8.2,
+      "note": "特库摩老牌惊悚系列重制，摄影机驱动的日式恐怖依旧"
+    },
+    {
+      "title": "怪物农场",
+      "titleEn": "Monster Rancher 1 & 2 DX",
+      "category": "沙盒创造",
+      "sales": 45,
+      "downloads": 200,
+      "rating": 8.6,
+      "note": "初代重制合集，育兽对战创意沙盒在掌机上重生"
+    },
+    {
+      "title": "大航海时代Online",
+      "titleEn": "Uncharted Waters Online",
+      "category": "MMORPG",
+      "sales": 25,
+      "downloads": 1500,
+      "rating": 7.8,
+      "note": "长线运营二十年，贸易与海战构成独一份的航海 MMORPG"
+    },
+    {
+      "title": "死或生6",
+      "titleEn": "Dead or Alive 6",
+      "category": "格斗",
+      "sales": 120,
+      "downloads": 480,
+      "rating": 8.0,
+      "note": "特库摩招牌格斗续作，Team Ninja 动作手感仍是卖点"
+    }
+  ]
+}

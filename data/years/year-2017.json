@@ -1,0 +1,198 @@
+{
+  "year": 2017,
+  "headline": "大逃杀元年独占鳌头，全球游戏产业格局被彻底重排",
+  "totalGames": 155,
+  "totalSales": 98800,
+  "topSales": [
+    {
+      "title": "绝地求生",
+      "titleEn": "PUBG: Battlegrounds",
+      "category": "射击",
+      "sales": 5000,
+      "downloads": 15000,
+      "rating": 9.2,
+      "note": "现象级百人同图生存产品，稳坐年度销量冠军"
+    },
+    {
+      "title": "马里奥赛车8 豪华版",
+      "titleEn": "Mario Kart 8 Deluxe",
+      "category": "体育竞速",
+      "sales": 3400,
+      "downloads": 5000,
+      "rating": 9.4,
+      "note": "Switch首发爆款，阖家欢竞速让主机玩家趋之若鹜"
+    },
+    {
+      "title": "塞尔达传说：旷野之息",
+      "titleEn": "The Legend of Zelda: Breath of the Wild",
+      "category": "冒险解谜",
+      "sales": 3200,
+      "downloads": 4500,
+      "rating": 9.6,
+      "note": "开放世界教科书，物理化学引擎让玩家脑洞大开"
+    },
+    {
+      "title": "堡垒之夜",
+      "titleEn": "Fortnite",
+      "category": "多人竞技",
+      "sales": 3200,
+      "downloads": 50000,
+      "rating": 8.5,
+      "note": "免费吃鸡加建造机制横扫全球，彻底改写行业"
+    },
+    {
+      "title": "极限竞速：地平线4",
+      "titleEn": "Forza Horizon 4",
+      "category": "体育竞速",
+      "sales": 2200,
+      "downloads": 4000,
+      "rating": 9.0,
+      "note": "开放地图四季轮转，竞速与摄影玩法高度融合"
+    },
+    {
+      "title": "生化危机7：生化危机",
+      "titleEn": "Resident Evil 7: Biohazard",
+      "category": "恐怖生存",
+      "sales": 1600,
+      "downloads": 3000,
+      "rating": 9.3,
+      "note": "回归恐怖本源并引入VR视角，重启系列口碑"
+    },
+    {
+      "title": "方舟：生存进化",
+      "titleEn": "ARK: Survival Evolved",
+      "category": "沙盒创造",
+      "sales": 1600,
+      "downloads": 3600,
+      "rating": 8.0,
+      "note": "生存沙盒叠加驯龙养成，生存党狂热的修罗场"
+    },
+    {
+      "title": "命运2",
+      "titleEn": "Destiny 2",
+      "category": "多人竞技",
+      "sales": 1600,
+      "downloads": 2400,
+      "rating": 8.4,
+      "note": "无缝公共区域加出色枪械手感，续作口碑翻身"
+    },
+    {
+      "title": "铁拳7",
+      "titleEn": "Tekken 7",
+      "category": "格斗",
+      "sales": 1500,
+      "downloads": 2900,
+      "rating": 9.0,
+      "note": "滚球与墙壁反弹回归，钢拳之王再临巅峰"
+    },
+    {
+      "title": "使命召唤：二战",
+      "titleEn": "Call of Duty: WWII",
+      "category": "射击",
+      "sales": 1400,
+      "downloads": 1900,
+      "rating": 7.3,
+      "note": "重回二战战场却丢失节奏，创新不足反噬口碑"
+    }
+  ],
+  "topDownloads": [
+    {
+      "title": "Free Fire",
+      "titleEn": "Free Fire",
+      "category": "射击",
+      "sales": 800,
+      "downloads": 60000,
+      "rating": 7.6,
+      "note": "轻量级手游吃鸡在东南亚爆红，下载量称霸"
+    },
+    {
+      "title": "堡垒之夜",
+      "titleEn": "Fortnite",
+      "category": "多人竞技",
+      "sales": 3200,
+      "downloads": 50000,
+      "rating": 8.5,
+      "note": "跨平台免费吃鸡，横跨主机与PC的年度赢家"
+    },
+    {
+      "title": "碧蓝航线",
+      "titleEn": "Azur Lane",
+      "category": "射击",
+      "sales": 400,
+      "downloads": 32000,
+      "rating": 8.2,
+      "note": "舰娘拟人养成手游，中国出海发行的爆款代表"
+    },
+    {
+      "title": "香肠派对",
+      "titleEn": "Sausage Man",
+      "category": "射击",
+      "sales": 800,
+      "downloads": 30000,
+      "rating": 7.6,
+      "note": "卡通外壳下的硬核战术射击，移动端热门之选"
+    },
+    {
+      "title": "绝地求生",
+      "titleEn": "PUBG: Battlegrounds",
+      "category": "射击",
+      "sales": 5000,
+      "downloads": 15000,
+      "rating": 9.2,
+      "note": "百人同图生存竞赛，靠吃鸡玩法横扫主机与PC"
+    },
+    {
+      "title": "荒野行动",
+      "titleEn": "Knives Out",
+      "category": "射击",
+      "sales": 800,
+      "downloads": 10000,
+      "rating": 7.4,
+      "note": "网易自研吃鸡手游，赛季更新留住大量玩家"
+    },
+    {
+      "title": "元气骑士",
+      "titleEn": "Soul Knight",
+      "category": "益智休闲",
+      "sales": 300,
+      "downloads": 8000,
+      "rating": 8.5,
+      "note": "随机地牢与随机装备，小体量单机向爆款"
+    },
+    {
+      "title": "马里奥赛车8 豪华版",
+      "titleEn": "Mario Kart 8 Deluxe",
+      "category": "体育竞速",
+      "sales": 3400,
+      "downloads": 5000,
+      "rating": 9.4,
+      "note": "Switch平台上最热卖的多人竞速游戏之一"
+    },
+    {
+      "title": "暗影格斗4",
+      "titleEn": "Shadow Fight 4",
+      "category": "格斗",
+      "sales": 15,
+      "downloads": 4000,
+      "rating": 8.0,
+      "note": "横版格斗手游续作，出色的动作手感依旧扎实"
+    },
+    {
+      "title": "火焰之纹章 英雄",
+      "titleEn": "Fire Emblem Heroes",
+      "category": "卡牌棋牌",
+      "sales": 350,
+      "downloads": 3200,
+      "rating": 8.3,
+      "note": "抽卡养成与战棋结合，经典IP的手游化改编"
+    }
+  ],
+  "notable": [
+    "吃鸡大战引爆全球，大逃杀成为年度关键词",
+    "《旷野之息》重写开放世界设计教科书",
+    "任天堂Switch全球销量突破千万台",
+    "独立佳作茶杯头与空洞骑士成功突围",
+    "《生化危机7》带领系列重返恐怖本源",
+    "手游市场首次出现千万级下载爆款"
+  ]
+}

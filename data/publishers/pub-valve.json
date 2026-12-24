@@ -1,0 +1,119 @@
+{
+  "id": "valve",
+  "name": "Valve",
+  "country": "美国",
+  "desc": "Valve 于 1996 年成立于西雅图，以自研 Source 引擎与《半条命》系列起家，是叙事与射击融合的标杆。它凭《反恐精英》主导全球电竞格局，靠《DOTA2》深耕长线运营，并以 Steam 数字商店确立全球发行霸权地位。",
+  "totalGames": 12,
+  "totalSales": 8400,
+  "totalDownloads": 57300,
+  "items": [
+    {
+      "title": "半条命2",
+      "titleEn": "Half-Life 2",
+      "category": "射击",
+      "sales": 1200,
+      "downloads": 5000,
+      "rating": 9.4,
+      "note": "场景叙事教科书，Steam 销量长期名列前茅"
+    },
+    {
+      "title": "半条命",
+      "titleEn": "Half-Life",
+      "category": "射击",
+      "sales": 1500,
+      "downloads": 2500,
+      "rating": 9.3,
+      "note": "FPS 沉浸式叙事先驱，奠定 Valve 声望"
+    },
+    {
+      "title": "反恐精英：全球攻势",
+      "titleEn": "Counter-Strike: Global Offensive",
+      "category": "射击",
+      "sales": 2500,
+      "downloads": 12000,
+      "rating": 9.2,
+      "note": "现象级电竞爆款，Major 赛事奖金水涨船高"
+    },
+    {
+      "title": "反恐精英2",
+      "titleEn": "Counter-Strike 2",
+      "category": "射击",
+      "sales": 500,
+      "downloads": 8000,
+      "rating": 9.0,
+      "note": "CS:GO 免费续作，源二引擎重制手感更稳"
+    },
+    {
+      "title": "DOTA2",
+      "titleEn": "Dota 2",
+      "category": "策略",
+      "sales": 200,
+      "downloads": 15000,
+      "rating": 9.3,
+      "note": "国际赛事奖金最高，Dota 2 赛事体系标杆"
+    },
+    {
+      "title": "军团要塞2",
+      "titleEn": "Team Fortress 2",
+      "category": "射击",
+      "sales": 200,
+      "downloads": 5000,
+      "rating": 9.1,
+      "note": "免费道具经济典范，九类职业各具风格"
+    },
+    {
+      "title": "传送门2",
+      "titleEn": "Portal 2",
+      "category": "益智休闲",
+      "sales": 400,
+      "downloads": 2000,
+      "rating": 9.5,
+      "note": "解谜机制巅峰之作，媒体评分高达九分半"
+    },
+    {
+      "title": "传送门",
+      "titleEn": "Portal",
+      "category": "益智休闲",
+      "sales": 300,
+      "downloads": 1500,
+      "rating": 9.2,
+      "note": "光圈工厂梗爆红，为续作铺平道路"
+    },
+    {
+      "title": "左4死2",
+      "titleEn": "Left 4 Dead 2",
+      "category": "恐怖生存",
+      "sales": 700,
+      "downloads": 2500,
+      "rating": 9.0,
+      "note": "MOD 与对战模式双丰收，长期高活跃"
+    },
+    {
+      "title": "左4死",
+      "titleEn": "Left 4 Dead",
+      "category": "恐怖生存",
+      "sales": 500,
+      "downloads": 1500,
+      "rating": 8.8,
+      "note": "四人抗尸潮开创之作，创意工坊生态惊人"
+    },
+    {
+      "title": "半衰期：爱莉克斯",
+      "titleEn": "Half-Life: Alyx",
+      "category": "冒险解谜",
+      "sales": 200,
+      "downloads": 1500,
+      "rating": 9.1,
+      "note": "重启 VR 热潮，获多项年度游戏大奖"
+    },
+    {
+      "title": "半条命2：第一章",
+      "titleEn": "Half-Life 2: Episode One",
+      "category": "射击",
+      "sales": 200,
+      "downloads": 800,
+      "rating": 8.7,
+      "note": "衔接前后作的关键篇章，叙事评价不俗"
+    }
+  ]
+}

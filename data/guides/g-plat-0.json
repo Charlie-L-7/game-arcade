@@ -1,0 +1,146 @@
+{
+  "kind": "plat",
+  "title": "PC平台入门路线",
+  "scope": "面向刚接触PC平台的新手，覆盖从经典移植到独占与3A巨作的四个阶段选单",
+  "desc": "PC是折扣最狠、独占最多的平台。这条路线按世代推进：先用经典移植与沙盒建立沉浸感与键鼠手感，再靠独占竞技和策略分头发掘系统深度，最后进入3A大作与国产3A，把预算花在耐玩的作品上。",
+  "stages": [
+    {
+      "stage": "第一阶段：经典移植打底",
+      "goal": "用高品质移植与沙盒建立沉浸感与键鼠手感",
+      "tips": "优先选原生支持键鼠的作品，先调好灵敏度与分辨率再开玩",
+      "picks": [
+        {
+          "title": "巫师3：狂猎",
+          "titleEn": "The Witcher 3: Wild Hunt",
+          "category": "冒险解谜",
+          "sales": 5000,
+          "downloads": 8200,
+          "rating": 9.2,
+          "note": "主线二十小时打底，移植与Mod生态是PC的招牌福利"
+        },
+        {
+          "title": "我的世界",
+          "titleEn": "Minecraft",
+          "category": "沙盒创造",
+          "sales": 3000,
+          "downloads": 9000,
+          "rating": 8.6,
+          "note": "自由度即生产力，服务器社区让沙盒玩到天荒地老"
+        },
+        {
+          "title": "极限竞速：地平线4",
+          "titleEn": "Forza Horizon 4",
+          "category": "体育竞速",
+          "sales": 2200,
+          "downloads": 4000,
+          "rating": 8.9,
+          "note": "主机大作成功移植PC的样板，跨平台存档体验顺滑"
+        }
+      ]
+    },
+    {
+      "stage": "第二阶段：独占与免费竞技",
+      "goal": "体验PC独占与免费竞技，读懂平台生态差异",
+      "tips": "免费作品先试手感，组队开黑前先加好友，别急着囤实体盘",
+      "picks": [
+        {
+          "title": "无畏契约",
+          "titleEn": "VALORANT",
+          "category": "多人竞技",
+          "sales": 1600,
+          "downloads": 2800,
+          "rating": 8.9,
+          "note": "纯PC独占射击，精准射击与技能组合门槛低又耐打"
+        },
+        {
+          "title": "文明VI",
+          "titleEn": "Sid Meier's Civilization VI",
+          "category": "策略",
+          "sales": 3300,
+          "downloads": 5200,
+          "rating": 8.6,
+          "note": "先在PC独占首发，回合制策略一局几小时零负担"
+        },
+        {
+          "title": "深岩银河",
+          "titleEn": "Deep Rock Galactic",
+          "category": "多人竞技",
+          "sales": 400,
+          "downloads": 700,
+          "rating": 8.8,
+          "note": "四人采矿射击，程序生成矿洞每次开挖都新鲜"
+        }
+      ]
+    },
+    {
+      "stage": "第三阶段：3A大作全面铺开",
+      "goal": "用高完成度3A与叙事RPG拔高体验上限",
+      "tips": "大作多在夏促冬促打折，先靠退款窗口试玩再决定入手",
+      "picks": [
+        {
+          "title": "艾尔登法环",
+          "titleEn": "Elden Ring",
+          "category": "动作",
+          "sales": 3000,
+          "downloads": 3500,
+          "rating": 9.5,
+          "note": "开放世界类魂标杆，难度曲线是它最硬的招牌"
+        },
+        {
+          "title": "博德之门3",
+          "titleEn": "Baldur's Gate 3",
+          "category": "角色扮演",
+          "sales": 1500,
+          "downloads": 3000,
+          "rating": 9.4,
+          "note": "回合制跑团在PC上活过来，MOD与同伴AI彻底自由"
+        },
+        {
+          "title": "生化危机4：重制版",
+          "titleEn": "Resident Evil 4 Remake",
+          "category": "射击",
+          "sales": 1400,
+          "downloads": 3200,
+          "rating": 9.2,
+          "note": "重制让老经典焕新，键鼠瞄准比手柄更跟手"
+        }
+      ]
+    },
+    {
+      "stage": "第四阶段：新一代热作补票",
+      "goal": "跟紧新世代热门作品，搭建可持续的游戏库",
+      "tips": "首发版本常带性能问题，等半年再入手往往更完整更便宜",
+      "picks": [
+        {
+          "title": "黑神话：悟空",
+          "titleEn": "Black Myth: Wukong",
+          "category": "动作",
+          "sales": 3000,
+          "downloads": 2000,
+          "rating": 9.0,
+          "note": "国产3A里程碑，也是PC独占性能与画质展示的大舞台"
+        },
+        {
+          "title": "光与影：33号远征队",
+          "titleEn": "Clair Obscur: Expedition 33",
+          "category": "冒险解谜",
+          "sales": 1500,
+          "downloads": 2600,
+          "rating": 9.0,
+          "note": "回合制加即时战斗，新派法式RPG手感独树一帜"
+        },
+        {
+          "title": "幻兽帕鲁",
+          "titleEn": "Palworld",
+          "category": "模拟经营",
+          "sales": 2500,
+          "downloads": 4000,
+          "rating": 8.4,
+          "note": "抓宠建造生存一条龙，朋友联机才是完整乐趣"
+        }
+      ]
+    }
+  ],
+  "budget": "首月预算300到500元，只买一款大作加一两款独立佳作，其余等Steam夏促冬促打折入手。",
+  "starter": "第一款从巫师3：狂猎开始，移植扎实剧情够长，适合新手练键鼠手感。"
+}

@@ -1,0 +1,600 @@
+[
+  {
+    "id": "slay-the-spire",
+    "title": "杀戮尖塔",
+    "titleEn": "Slay the Spire",
+    "category": "角色扮演",
+    "sub": "卡牌RPG",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "Nintendo Switch",
+      "移动端"
+    ],
+    "developer": "Mega Crit",
+    "publisher": "Annapurna Interactive",
+    "sales": 350,
+    "downloads": 900,
+    "rating": 9.0,
+    "reviews": 112000,
+    "price": 88,
+    "isFree": false,
+    "tags": [
+      "肉鸽卡组",
+      "构筑玩法",
+      "随机生成",
+      "Roguelike"
+    ],
+    "summary": "每局随机生成路线与卡组，靠不断取舍技能和遗物构筑流派，Roguelike卡牌战斗与爬塔探索结合，衍生出无数自走棋与卡牌游戏。",
+    "accent": "#e76f51"
+  },
+  {
+    "id": "hades",
+    "title": "哈迪斯",
+    "titleEn": "Hades",
+    "category": "角色扮演",
+    "sub": "动作RPG",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "移动端"
+    ],
+    "developer": "Supergiant Games",
+    "publisher": "Supergiant Games",
+    "sales": 150,
+    "downloads": 800,
+    "rating": 9.0,
+    "reviews": 132000,
+    "price": 118,
+    "isFree": false,
+    "tags": [
+      "肉鸽动作",
+      "神话题材",
+      "暗黑美学",
+      "配乐"
+    ],
+    "summary": "冥府四神的动作肉鸽，每死亡一次就与诸神对话解锁新武器与新剧情，全部台词配音，构筑路线与叙事同步推进。",
+    "accent": "#e63946"
+  },
+  {
+    "id": "omori",
+    "title": "奥米",
+    "titleEn": "OMORI",
+    "category": "角色扮演",
+    "sub": "叙事RPG",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "OMOCAT",
+    "publisher": "OMOCAT",
+    "sales": 40,
+    "downloads": 150,
+    "rating": 8.9,
+    "reviews": 21000,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "心理恐怖",
+      "像素画风",
+      "情感叙事",
+      "独立佳作"
+    ],
+    "summary": "封闭小镇少年在自我与恐惧之间抉择的像素叙事RPG，手绘配乐与MV式演出细腻动人，压抑又温柔的心理描写催泪。",
+    "accent": "#7b2cbf"
+  },
+  {
+    "id": "cris-tales",
+    "title": "克丽丝塔",
+    "titleEn": "Cris Tales",
+    "category": "角色扮演",
+    "sub": "像素RPG",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Bedroom Bits",
+    "publisher": "Eastasiasoft",
+    "sales": 45,
+    "downloads": 160,
+    "rating": 8.6,
+    "reviews": 8600,
+    "price": 72,
+    "isFree": false,
+    "tags": [
+      "手绘像素",
+      "回合战棋",
+      "时间叙事",
+      "童话风"
+    ],
+    "summary": "对话会实时改变画面背景的水彩像素RPG，讲述双生女主被迫分处善恶两侧的成长故事，独特的时间线叙事极具说服力。",
+    "accent": "#f4a261"
+  },
+  {
+    "id": "monster-sanctuary",
+    "title": "怪物圣所",
+    "titleEn": "Monster Sanctuary",
+    "category": "角色扮演",
+    "sub": "肉鸽RPG",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Bulletproof Games",
+    "publisher": "Thunderful",
+    "sales": 120,
+    "downloads": 320,
+    "rating": 8.7,
+    "reviews": 6200,
+    "price": 98,
+    "isFree": false,
+    "tags": [
+      "怪物收集",
+      "肉鸽探索",
+      "配装流派",
+      "地图挑战"
+    ],
+    "summary": "捕获并培养怪兽的肉鸽探索RPG，三位驯兽师各具技能，技能搭配与遗物构筑决定每一局路线，隐藏洞穴众多。",
+    "accent": "#2a9d8f"
+  },
+  {
+    "id": "sunless-skies",
+    "title": "无光之地",
+    "titleEn": "Sunless Skies",
+    "category": "角色扮演",
+    "sub": "文字RPG",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "移动端"
+    ],
+    "developer": "Failbetter Games",
+    "publisher": "Failbetter Games",
+    "sales": 50,
+    "downloads": 140,
+    "rating": 8.4,
+    "reviews": 5400,
+    "price": 78,
+    "isFree": false,
+    "tags": [
+      "文字冒险",
+      "蒸汽朋克",
+      "船员经营",
+      "诡异设定"
+    ],
+    "summary": "无垠之海上驾驶飞艇的叙事经营文字RPG，船员各有技能与过去，货物贸易与随机事件层层嵌套，气氛阴郁独特。",
+    "accent": "#3d405b"
+  },
+  {
+    "id": "citizen-sleeper",
+    "title": "公民沉睡者",
+    "titleEn": "Citizen Sleeper",
+    "category": "角色扮演",
+    "sub": "生存RPG",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Jump Over the Age",
+    "publisher": "Fellow Traveller",
+    "sales": 30,
+    "downloads": 110,
+    "rating": 8.5,
+    "reviews": 4300,
+    "price": 78,
+    "isFree": false,
+    "tags": [
+      "骰子分配",
+      "太空歌剧",
+      "身份扮演",
+      "模块叙事"
+    ],
+    "summary": "扮演逃出巨型企业控制的克隆体，在太空站靠掷骰分配技能维生，抛硬币定生死，身份与人际关系构成独特骰子叙事。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": "norco",
+    "title": "诺尔科",
+    "titleEn": "NORCO",
+    "category": "角色扮演",
+    "sub": "叙事RPG",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Geography of Robots",
+    "publisher": "Raw Fury",
+    "sales": 20,
+    "downloads": 90,
+    "rating": 8.8,
+    "reviews": 3800,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "超现实",
+      "赛博朋克",
+      "爬行界面",
+      "工业都市"
+    ],
+    "summary": "在衰败工业都市中追踪失踪母亲与神秘黑猫，小团队打造的超现实叙事RPG，爬行式界面与拼贴美术极具作者性。",
+    "accent": "#e5e5e5"
+  },
+  {
+    "id": "chicory-a-colorful-tale",
+    "title": "奇柯里：缤纷传说",
+    "titleEn": "Chicory: A Colorful Tale",
+    "category": "角色扮演",
+    "sub": "团队RPG",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Greg Lobanov & Co.",
+    "publisher": "Chicory Team",
+    "sales": 25,
+    "downloads": 95,
+    "rating": 8.4,
+    "reviews": 4100,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "烹饪RPG",
+      "团队冒险",
+      "手绘画面",
+      "轻松幽默"
+    ],
+    "summary": "与同伴组队收集食材烹饪出神级食物的彩色像素RPG，剧情围绕厨房危机展开，轻松幽默又藏着职场与创作焦虑。",
+    "accent": "#f72585"
+  },
+  {
+    "id": "eastward",
+    "title": "东行",
+    "titleEn": "Eastward",
+    "category": "角色扮演",
+    "sub": "冒险RPG",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "Nintendo Switch",
+      "移动端"
+    ],
+    "developer": "Pixpil",
+    "publisher": "Chucklefish",
+    "sales": 100,
+    "downloads": 300,
+    "rating": 8.5,
+    "reviews": 5600,
+    "price": 55,
+    "isFree": false,
+    "tags": [
+      "像素冒险",
+      "双角色",
+      "解谜道具",
+      "怀旧风格"
+    ],
+    "summary": "男孩操控鼠太太展开的像素冒险RPG，用物品气味与收音机寻找回家路线，大胆的复古配乐与慢热剧情温暖治愈。",
+    "accent": "#f9c74f"
+  },
+  {
+    "id": "tunic",
+    "title": "Tunic",
+    "titleEn": "Tunic",
+    "category": "角色扮演",
+    "sub": "开放世界",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Andrew Shouldice",
+    "publisher": "Finji",
+    "sales": 220,
+    "downloads": 560,
+    "rating": 8.7,
+    "reviews": 26000,
+    "price": 148,
+    "isFree": false,
+    "tags": [
+      "解谜探索",
+      "秘传手册",
+      "小狐狸",
+      "怀旧主机风"
+    ],
+    "summary": "小狐狸在虚构世界展开冒险，需解谜手册指引才能读懂地图，隐藏真结局与多语言谜题构成极高完成度的探索体验。",
+    "accent": "#90be6d"
+  },
+  {
+    "id": "moonlighter",
+    "title": "月光梦想",
+    "titleEn": "Moonlighter",
+    "category": "角色扮演",
+    "sub": "像素RPG",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "DigixArt",
+    "publisher": "11 bit studios",
+    "sales": 120,
+    "downloads": 340,
+    "rating": 8.0,
+    "reviews": 8400,
+    "price": 58,
+    "isFree": false,
+    "tags": [
+      "商店经营",
+      "地牢探索",
+      "像素画风",
+      "物品交易"
+    ],
+    "summary": "白天当冒险者下地牢，晚上开商店把战利品卖给村民的像素RPG，经营与刷装互相驱动，商品定价博弈乐趣十足。",
+    "accent": "#43aa8b"
+  },
+  {
+    "id": "crosscode",
+    "title": "交错代码",
+    "titleEn": "CrossCode",
+    "category": "角色扮演",
+    "sub": "动作RPG",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Radical Fish",
+    "publisher": "Dear Villagers",
+    "sales": 90,
+    "downloads": 280,
+    "rating": 8.9,
+    "reviews": 8100,
+    "price": 118,
+    "isFree": false,
+    "tags": [
+      "高速战斗",
+      "多流派技能",
+      "虚拟世界",
+      "经典致敬"
+    ],
+    "summary": "在虚拟世界Mu中自由切换多角色与多流派技能的高速动作RPG，迷宫探索与首领战深度兼具，致敬90年代日式作品。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": "battle-brothers",
+    "title": "战斗兄弟",
+    "titleEn": "Battle Brothers",
+    "category": "角色扮演",
+    "sub": "回合战术",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "Nintendo Switch"
+    ],
+    "developer": "Overhype",
+    "publisher": "Gray Intent Games",
+    "sales": 35,
+    "downloads": 130,
+    "rating": 8.6,
+    "reviews": 4600,
+    "price": 98,
+    "isFree": false,
+    "tags": [
+      "佣兵团",
+      "随机事件",
+      "回合策略",
+      "硬核"
+    ],
+    "summary": "招募佣兵团在欧洲中世纪讨伐退魔的回合战棋，招募、装备与消耗品管理残酷且硬核，随机事件让每场战役独一无二。",
+    "accent": "#6d597a"
+  },
+  {
+    "id": "songs-of-conquest",
+    "title": "征服之歌",
+    "titleEn": "Songs of Conquest",
+    "category": "角色扮演",
+    "sub": "战棋RPG",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Chimera Entertainment",
+    "publisher": "Thunderful",
+    "sales": 45,
+    "downloads": 150,
+    "rating": 8.5,
+    "reviews": 5200,
+    "price": 128,
+    "isFree": false,
+    "tags": [
+      "卡牌组兵",
+      "回合战棋",
+      "王国经营",
+      "像素"
+    ],
+    "summary": "抽卡组建军团在六角格地图上攻城略地的战棋RPG，卡牌组合决定战术流派与兵种解锁，王国经营与探索互相嵌套。",
+    "accent": "#c1121f"
+  },
+  {
+    "id": "tactical-breach-wizards",
+    "title": "战术突破巫师",
+    "titleEn": "Tactical Breach Wizards",
+    "category": "角色扮演",
+    "sub": "回合战术",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Nintendo Switch"
+    ],
+    "developer": "Suspicious Developments",
+    "publisher": "Sekoia",
+    "sales": 40,
+    "downloads": 140,
+    "rating": 8.7,
+    "reviews": 2600,
+    "price": 98,
+    "isFree": false,
+    "tags": [
+      "任务制战斗",
+      "时间回溯",
+      "法术连携",
+      "幽默对白"
+    ],
+    "summary": "以潜入与时间回溯为核心的回合制战术游戏，巫师们用位移与法术连锁制造越级斩杀的时机，任务设计极具巧思。",
+    "accent": "#8ecae6"
+  },
+  {
+    "id": "wildermyth",
+    "title": "荒野仙踪",
+    "titleEn": "Wildermyth",
+    "category": "角色扮演",
+    "sub": "策略RPG",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Worldwalker",
+    "publisher": "Versus Evil",
+    "sales": 60,
+    "downloads": 200,
+    "rating": 8.4,
+    "reviews": 3400,
+    "price": 88,
+    "isFree": false,
+    "tags": [
+      "随机事件",
+      "队伍成长",
+      "战棋",
+      "传承系统"
+    ],
+    "summary": "继承异族传说的编队制战棋RPG，角色的转变与传承会在战役之间延续，故事事件链让每一支队伍都独一无二。",
+    "accent": "#588157"
+  },
+  {
+    "id": "loop-hero",
+    "title": "循环英雄",
+    "titleEn": "Loop Hero",
+    "category": "角色扮演",
+    "sub": "肉鸽RPG",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "移动端"
+    ],
+    "developer": "Four Quarters",
+    "publisher": "Devolver Digital",
+    "sales": 80,
+    "downloads": 260,
+    "rating": 8.5,
+    "reviews": 8600,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "循环地图",
+      "卡牌建筑",
+      "放置挂机",
+      "俄式叙事"
+    ],
+    "summary": "英雄沿环形地图不断循环向前推进，卡牌在路面放置建筑与事件改变地形路线，战斗与放置经营形成独特节奏。独特节奏令人上瘾。",
+    "accent": "#d00000"
+  },
+  {
+    "id": "cassette-beasts",
+    "title": "磁带怪兽",
+    "titleEn": "Cassette Beasts",
+    "category": "角色扮演",
+    "sub": "收集RPG",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Bytten",
+    "publisher": "The Irregular Corporation",
+    "sales": 30,
+    "downloads": 120,
+    "rating": 8.2,
+    "reviews": 3600,
+    "price": 88,
+    "isFree": false,
+    "tags": [
+      "怪兽收集",
+      "属性相克",
+      "回合对战",
+      "复古像素"
+    ],
+    "summary": "用磁带捕捉怪兽并加以培养进化的回合对战RPG，八大属性相克与技能熟练度是核心，深夜电台风格音乐独特动听。",
+    "accent": "#ff70a6"
+  },
+  {
+    "id": "chained-echoes",
+    "title": "连锁回响",
+    "titleEn": "Chained Echoes",
+    "category": "角色扮演",
+    "sub": "日式RPG",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Matthias Linda",
+    "publisher": "Deck13 Spotlight",
+    "sales": 30,
+    "downloads": 140,
+    "rating": 7.9,
+    "reviews": 2400,
+    "price": 98,
+    "isFree": false,
+    "tags": [
+      "复古日式",
+      "回合战棋",
+      "世界地图",
+      "独立制作"
+    ],
+    "summary": "致敬90年代日式RPG的复古回合制作品，四个可选主角、多重结局与超强技能Build，世界地图推进充满探索乐趣。",
+    "accent": "#a68a64"
+  }
+]

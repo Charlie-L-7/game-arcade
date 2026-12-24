@@ -1,0 +1,144 @@
+{
+  "id": "pc",
+  "name": "PC 平台榜",
+  "desc": "PC 是全球体量最大的发行平台，硬件性能无上限加上创意工坊生态，让3A大作与独立佳作同台竞技，数字发行使经典持续热销。",
+  "totalGames": 150,
+  "totalSales": 44500,
+  "items": [
+    {
+      "title": "GTA5",
+      "titleEn": "Grand Theft Auto V",
+      "category": "动作",
+      "sales": 8000,
+      "downloads": 12000,
+      "rating": 9.2,
+      "note": "PC 端销量最高的作品之一，暴力美学与开放世界标杆。"
+    },
+    {
+      "title": "使命召唤：现代战争2",
+      "titleEn": "Call of Duty: Modern Warfare II",
+      "category": "射击",
+      "sales": 5000,
+      "downloads": 9000,
+      "rating": 8.6,
+      "note": "年货射击大作，多人模式与跨平台进度同步拉高下载量。"
+    },
+    {
+      "title": "绝地求生",
+      "titleEn": "PUBG: Battlegrounds",
+      "category": "射击",
+      "sales": 7000,
+      "downloads": 13000,
+      "rating": 8.8,
+      "note": "把大逃杀带进PC，后续续作让品类热度持续多年。"
+    },
+    {
+      "title": "巫师3：狂猎",
+      "titleEn": "The Witcher 3: Wild Hunt",
+      "category": "角色扮演",
+      "sales": 4000,
+      "downloads": 6000,
+      "rating": 9.4,
+      "note": "开放世界叙事RPG标杆，昆席柏与开发商口碑长线发酵。"
+    },
+    {
+      "title": "赛博朋克2077",
+      "titleEn": "Cyberpunk 2077",
+      "category": "角色扮演",
+      "sales": 2500,
+      "downloads": 4500,
+      "rating": 8.4,
+      "note": "开放世界角色扮演新高度，首发争议后靠更新翻盘销量。"
+    },
+    {
+      "title": "文明6",
+      "titleEn": "Sid Meier's Civilization VI",
+      "category": "策略",
+      "sales": 1200,
+      "downloads": 3000,
+      "rating": 9.0,
+      "note": "回合制策略长销冠军，赛季更新持续拉长生命周期。"
+    },
+    {
+      "title": "极限竞速：地平线4",
+      "titleEn": "Forza Horizon 4",
+      "category": "体育竞速",
+      "sales": 1000,
+      "downloads": 2000,
+      "rating": 8.7,
+      "note": "开放世界竞速代表作，PC 玩家是核心驾驶社区成员。"
+    },
+    {
+      "title": "传送门2",
+      "titleEn": "Portal 2",
+      "category": "益智休闲",
+      "sales": 900,
+      "downloads": 1500,
+      "rating": 9.5,
+      "note": " Valve 的智趣巅峰，PC 独占体验至今仍是必玩经典。"
+    },
+    {
+      "title": "控制",
+      "titleEn": "Control",
+      "category": "冒险解谜",
+      "sales": 300,
+      "downloads": 600,
+      "rating": 8.9,
+      "note": "超自然建筑解谜叙事，获多项年度奖项的独立大作。"
+    },
+    {
+      "title": "恐鬼症",
+      "titleEn": "Phasmophobia",
+      "category": "恐怖生存",
+      "sales": 400,
+      "downloads": 2500,
+      "rating": 8.3,
+      "note": "四人合作恐怖游戏，凭语音开黑成为PC顶流。"
+    },
+    {
+      "title": "街头霸王6",
+      "titleEn": "Street Fighter 6",
+      "category": "格斗",
+      "sales": 900,
+      "downloads": 1500,
+      "rating": 9.1,
+      "note": "格斗品类正统复兴之作，Rollback帧数系统获赞。"
+    },
+    {
+      "title": "炉石传说",
+      "titleEn": "Hearthstone",
+      "category": "卡牌棋牌",
+      "sales": 5000,
+      "downloads": 6000,
+      "rating": 8.5,
+      "note": "卡牌游戏国民级产品，PC 与移动端共用账号体系。"
+    },
+    {
+      "title": "我的世界",
+      "titleEn": "Minecraft",
+      "category": "沙盒创造",
+      "sales": 6000,
+      "downloads": 9000,
+      "rating": 9.0,
+      "note": "沙盒创造标杆，模组与教育版让生命周期常青。"
+    },
+    {
+      "title": "魔兽世界",
+      "titleEn": "World of Warcraft",
+      "category": "MMORPG",
+      "sales": 2000,
+      "downloads": 5000,
+      "rating": 8.8,
+      "note": "MMORPG品类定义者，资料片续作不断撑起订阅收入。"
+    },
+    {
+      "title": "空洞骑士",
+      "titleEn": "Hollow Knight",
+      "category": "独立佳作",
+      "sales": 300,
+      "downloads": 800,
+      "rating": 9.3,
+      "note": "手绘美术与高难度探索，让独立作品在PC上大放异彩。"
+    }
+  ]
+}

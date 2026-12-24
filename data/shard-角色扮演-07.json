@@ -1,0 +1,538 @@
+[
+  {
+    "id": "azur-lane",
+    "title": "碧蓝航线",
+    "titleEn": "Azur Lane",
+    "category": "角色扮演",
+    "sub": "卡牌养成",
+    "year": 2017,
+    "platforms": [
+      "移动端",
+      "PC"
+    ],
+    "developer": "蛮啾网络",
+    "publisher": "Yostar",
+    "sales": 800,
+    "downloads": 5000,
+    "rating": 8.2,
+    "reviews": 30000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "舰娘养成",
+      "回合制",
+      "抽卡"
+    ],
+    "summary": "以舰船拟人化收集与养成为核心的手机角色扮演游戏，玩家招募大量舰娘，通过装备、强化与技能搭配编成舰队，回合制自动战斗推进主线，二战与未来科幻两条叙事线交织展开。",
+    "accent": "#3a86ff"
+  },
+  {
+    "id": "girls-frontline",
+    "title": "少女前线",
+    "titleEn": "Girls' Frontline",
+    "category": "角色扮演",
+    "sub": "策略养成",
+    "year": 2016,
+    "platforms": [
+      "移动端",
+      "PC"
+    ],
+    "developer": "MICA Team",
+    "publisher": "散爆网络",
+    "sales": 1500,
+    "downloads": 6000,
+    "rating": 8.4,
+    "reviews": 45000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "战术人形",
+      "策略养成",
+      "枪械搭配"
+    ],
+    "summary": "战术人形少女养成与策略战斗手游，玩家担任指挥官依靠枪械、人形与装备搭配在关卡中布阵推进，夜间行动与养成经营双线并行，小体量剧情短篇让角色塑造格外鲜明。",
+    "accent": "#e63946"
+  },
+  {
+    "id": "afk-arena",
+    "title": "剑与远征",
+    "titleEn": "AFK Arena",
+    "category": "角色扮演",
+    "sub": "卡牌放置",
+    "year": 2019,
+    "platforms": [
+      "移动端",
+      "PC"
+    ],
+    "developer": "莉莉丝游戏",
+    "publisher": "莉莉丝游戏",
+    "sales": 1200,
+    "downloads": 8000,
+    "rating": 8.3,
+    "reviews": 40000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "放置挂机",
+      "卡牌养成",
+      "羁绊"
+    ],
+    "summary": "放置类卡牌角色扮演手游，主打轻松挂机与短时长养成，玩家招募英雄并编成队伍推关，跨阵营羁绊与阵营光环深度影响战斗节奏，编年史章节带来长线叙事推进。",
+    "accent": "#f4a261"
+  },
+  {
+    "id": "another-eden",
+    "title": "另一个伊甸",
+    "titleEn": "Another Eden",
+    "category": "角色扮演",
+    "sub": "回合制",
+    "year": 2019,
+    "platforms": [
+      "移动端",
+      "PC"
+    ],
+    "developer": "Wright Flyer Studios",
+    "publisher": "Wright Flyer Studios",
+    "sales": 200,
+    "downloads": 1500,
+    "rating": 8.8,
+    "reviews": 12000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "日式RPG",
+      "时空穿越",
+      "剧情向"
+    ],
+    "summary": "横跨异世界的日式回合制剧情 RPG，玩家扮演旅人穿越时空探索世界树，以角色与装备养成搭配构建队伍，历经万年叙事的多线剧情，移动端与 PC 存档完全互通。",
+    "accent": "#7209b7"
+  },
+  {
+    "id": "reverse-1999",
+    "title": "重返未来：1999",
+    "titleEn": "Reverse: 1999",
+    "category": "角色扮演",
+    "sub": "回合制",
+    "year": 2023,
+    "platforms": [
+      "移动端",
+      "PC"
+    ],
+    "developer": "Bluepoch",
+    "publisher": "Bluepoch",
+    "sales": 300,
+    "downloads": 2000,
+    "rating": 8.7,
+    "reviews": 15000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "年代错位",
+      "回合制",
+      "推理叙事"
+    ],
+    "summary": "复古年代风格的回合制剧情 RPG，玩家招募不同时代的角色组成队伍，透过推理式主线的年代错位设定展开冒险，精细立绘与配乐营造民国都市氛围，策略关卡与养成并行。",
+    "accent": "#c9ada7"
+  },
+  {
+    "id": "tower-of-fantasy",
+    "title": "幻塔",
+    "titleEn": "Tower of Fantasy",
+    "category": "角色扮演",
+    "sub": "开放世界",
+    "year": 2022,
+    "platforms": [
+      "移动端",
+      "PC",
+      "PlayStation"
+    ],
+    "developer": "Hotta Studio",
+    "publisher": "完美世界",
+    "sales": 200,
+    "downloads": 1500,
+    "rating": 7.2,
+    "reviews": 8000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "赛博朋克",
+      "开放世界",
+      "装备锻造"
+    ],
+    "summary": "赛博都市背景的开放世界角色扮演游戏，玩家驾驶载具在星球表面跑图攀爬，使用武器与元能核心构建战斗流派，装备锻造与捏脸外观系统提供深度养成，多端同步开放。",
+    "accent": "#00b4d8"
+  },
+  {
+    "id": "love-and-deepspace",
+    "title": "恋与深空",
+    "titleEn": "Love and Deepspace",
+    "category": "角色扮演",
+    "sub": "剧情养成",
+    "year": 2024,
+    "platforms": [
+      "移动端"
+    ],
+    "developer": "叠纸科技",
+    "publisher": "叠纸科技",
+    "sales": 500,
+    "downloads": 3000,
+    "rating": 8.9,
+    "reviews": 25000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "第一人称",
+      "3D渲染",
+      "捏人系统"
+    ],
+    "summary": "主打 3D 实时渲染与第一人称视角的现代都市恋爱向角色扮演游戏，玩家扮演深海领域研究员与男主共同探秘，精密捏脸、多套服装与卡牌式战斗构成核心体验。",
+    "accent": "#ff5d8f"
+  },
+  {
+    "id": "justice-mobile",
+    "title": "逆水寒手游",
+    "titleEn": "Justice Mobile",
+    "category": "角色扮演",
+    "sub": "武侠MMO",
+    "year": 2023,
+    "platforms": [
+      "移动端"
+    ],
+    "developer": "网易",
+    "publisher": "网易",
+    "sales": 1500,
+    "downloads": 10000,
+    "rating": 7.8,
+    "reviews": 60000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "开放世界",
+      "武侠",
+      "帮派"
+    ],
+    "summary": "网易旗下的开放武侠世界 MMORPG 手机版，玩家在超大无缝地图中探索门派秘境、挑战试炼与帮派战，战斗融合技能连招与自由轻功，主线剧情与竞技场 PvP 并重。",
+    "accent": "#2a9d8f"
+  },
+  {
+    "id": "moonlight-blade-mobile",
+    "title": "天涯明月刀手游",
+    "titleEn": "Moonlight Blade Mobile",
+    "category": "角色扮演",
+    "sub": "武侠MMO",
+    "year": 2022,
+    "platforms": [
+      "移动端"
+    ],
+    "developer": "腾讯游戏",
+    "publisher": "腾讯游戏",
+    "sales": 1200,
+    "downloads": 7000,
+    "rating": 7.5,
+    "reviews": 45000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "武侠",
+      "捏脸",
+      "开放地图"
+    ],
+    "summary": "腾讯出品的武侠开放世界 MMORPG 手游，玩家在燕云十六州之间跑图探索，用轻功与战斗连招挑战各门派武学，写实光照渲染与捏脸外观是主要卖点，社交玩法丰富。",
+    "accent": "#e76f51"
+  },
+  {
+    "id": "monster-hunter-now",
+    "title": "怪物猎人Now",
+    "titleEn": "Monster Hunter Now",
+    "category": "角色扮演",
+    "sub": "动作",
+    "year": 2023,
+    "platforms": [
+      "移动端"
+    ],
+    "developer": "Niantic",
+    "publisher": "Niantic",
+    "sales": 0,
+    "downloads": 5000,
+    "rating": 7.5,
+    "reviews": 60000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "AR",
+      "地理定位",
+      "狩猎"
+    ],
+    "summary": "把系列核心狩猎玩法与现实地理位置结合的移动端动作角色扮演游戏，玩家在真实街景中追踪足迹发动突袭，用陷阱与弹药削弱怪物再完成捕获，限时任务持续刷新社区热度。",
+    "accent": "#f28482"
+  },
+  {
+    "id": "fate-grand-order",
+    "title": "Fate/Grand Order",
+    "titleEn": "Fate/Grand Order",
+    "category": "角色扮演",
+    "sub": "回合制",
+    "year": 2015,
+    "platforms": [
+      "移动端"
+    ],
+    "developer": "Lasengle",
+    "publisher": "Aniplex",
+    "sales": 200,
+    "downloads": 3000,
+    "rating": 9.0,
+    "reviews": 40000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "指令卡",
+      "英灵收集",
+      "圣杯战争"
+    ],
+    "summary": "TYPE-MOON 授权的收集卡牌回合制手游，玩家召唤英灵组成最多五人队伍，以指令卡顺序构筑战术并借羁绊加成放大输出，跨越圣杯战争与异世界传说两大叙事篇章。",
+    "accent": "#d4a373"
+  },
+  {
+    "id": "blue-archive",
+    "title": "碧蓝档案",
+    "titleEn": "Blue Archive",
+    "category": "角色扮演",
+    "sub": "养成",
+    "year": 2021,
+    "platforms": [
+      "移动端",
+      "PC"
+    ],
+    "developer": "Nexon Games",
+    "publisher": "Yostar",
+    "sales": 600,
+    "downloads": 3000,
+    "rating": 8.6,
+    "reviews": 20000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "学园",
+      "学生养成",
+      "策略战斗"
+    ],
+    "summary": "千年学园背景的学生角色扮演手游，玩家扮演教师领袖经营社团与学生养成，靠技能连携与掩体破防推进关卡，剧情选择与好感度系统能铺开专属故事线。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": "dragalia-lost",
+    "title": "失落的龙约",
+    "titleEn": "Dragalia Lost",
+    "category": "角色扮演",
+    "sub": "动作",
+    "year": 2019,
+    "platforms": [
+      "移动端",
+      "Nintendo Switch"
+    ],
+    "developer": "Cygames",
+    "publisher": "任天堂",
+    "sales": 500,
+    "downloads": 4000,
+    "rating": 8.5,
+    "reviews": 12000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "连招",
+      "转职",
+      "龙族"
+    ],
+    "summary": "任天堂与 Cygames 合作的动作角色扮演手游，玩家化身龙裔骑士率领龙族军团远征，以真连携与必杀技打出华丽连招，武器技能树与转职养成兼顾，跨平台存档互通。",
+    "accent": "#4361ee"
+  },
+  {
+    "id": "fire-emblem-heroes",
+    "title": "火焰之纹章 英雄",
+    "titleEn": "Fire Emblem Heroes",
+    "category": "角色扮演",
+    "sub": "战棋",
+    "year": 2017,
+    "platforms": [
+      "移动端",
+      "Nintendo Switch"
+    ],
+    "developer": "Intelligent Systems",
+    "publisher": "任天堂",
+    "sales": 800,
+    "downloads": 3000,
+    "rating": 8.6,
+    "reviews": 15000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "战棋",
+      "网格地形",
+      "角色羁绊"
+    ],
+    "summary": "任天堂自家的战棋角色扮演手游，玩家编排旗下历代角色组成机动部队，在网格地图上靠地形与装备构成职业连锁，定期更新的活动篇章带来大量英雄与挑战关卡。",
+    "accent": "#e63946"
+  },
+  {
+    "id": "persona-5-strikers",
+    "title": "女神异闻录5 冰与火之剑",
+    "titleEn": "Persona 5 Strikers",
+    "category": "角色扮演",
+    "sub": "回合制",
+    "year": 2020,
+    "platforms": [
+      "移动端",
+      "PC",
+      "Nintendo Switch"
+    ],
+    "developer": "Atlus",
+    "publisher": "SEGA",
+    "sales": 50,
+    "downloads": 400,
+    "rating": 8.7,
+    "reviews": 3000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "日式RPG",
+      "地图探索",
+      "合击"
+    ],
+    "summary": "ATLUS 打造的日式回合制角色扮演游戏，延续怪盗团风格与东京舞台，地图探索与回合战斗无缝衔接，角色合击与属性克制构成战术核心，城市传说支线与音乐演出是亮点。",
+    "accent": "#d90429"
+  },
+  {
+    "id": "guardian-tales",
+    "title": "守护者传说",
+    "titleEn": "Guardian Tales",
+    "category": "角色扮演",
+    "sub": "动作",
+    "year": 2020,
+    "platforms": [
+      "移动端",
+      "PC"
+    ],
+    "developer": "NEXTON",
+    "publisher": "NEXTON",
+    "sales": 300,
+    "downloads": 2500,
+    "rating": 8.3,
+    "reviews": 9000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "像素风",
+      "竖版动作",
+      "羁绊剧情"
+    ],
+    "summary": "以竖版像素画面与轻快操作著称的跨平台动作角色扮演游戏，玩家收集世界各地的守护者组成队伍，在短平快关卡中释放必杀技与连携，世界地图探索与角色羁绊剧情交织推进。",
+    "accent": "#a8dadc"
+  },
+  {
+    "id": "nikke",
+    "title": "胜利女神：妮姬",
+    "titleEn": "NIKKE",
+    "category": "角色扮演",
+    "sub": "射击",
+    "year": 2022,
+    "platforms": [
+      "移动端",
+      "PC"
+    ],
+    "developer": "SHIFT UP",
+    "publisher": "SHIFT UP",
+    "sales": 1500,
+    "downloads": 7000,
+    "rating": 8.4,
+    "reviews": 35000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "射击RPG",
+      "二次元",
+      "弹匣养成"
+    ],
+    "summary": "以末世题材与二次元角色为核心的射击角色扮演游戏，玩家操控妮姬小队对抗矩阵化入侵者，弹匣配置与角色搭配深度决定输出策略，露营互动与剧情演出让养成更生活化。",
+    "accent": "#ff006e"
+  },
+  {
+    "id": "ff7-ever-crisis",
+    "title": "最终幻想VII Ever Crisis",
+    "titleEn": "Final Fantasy VII Ever Crisis",
+    "category": "角色扮演",
+    "sub": "动作",
+    "year": 2022,
+    "platforms": [
+      "移动端"
+    ],
+    "developer": "Square Enix",
+    "publisher": "Square Enix",
+    "sales": 300,
+    "downloads": 2500,
+    "rating": 7.4,
+    "reviews": 9000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "指令制战斗",
+      "FF7",
+      "装备强化"
+    ],
+    "summary": "Square Enix 出品的手机动作 RPG，回合指令与实时连摄相结合的独特战斗，以 FFVII 角色重构的全新剧情获好评，装备强化与卡牌搭配带来养成深度。",
+    "accent": "#00bbf9"
+  },
+  {
+    "id": "afk-journey",
+    "title": "剑与远征：启程",
+    "titleEn": "AFK Journey",
+    "category": "角色扮演",
+    "sub": "自走棋",
+    "year": 2024,
+    "platforms": [
+      "移动端",
+      "PC"
+    ],
+    "developer": "莉莉丝游戏",
+    "publisher": "莉莉丝游戏",
+    "sales": 400,
+    "downloads": 2000,
+    "rating": 7.9,
+    "reviews": 10000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "自走棋",
+      "阵营羁绊",
+      "随机招募"
+    ],
+    "summary": "莉莉丝推出的自走棋式卡牌角色扮演手游，棋盘布阵配合随机招募机制，玩家组合阵营与职业羁绊构建阵容，在自动战斗中争夺元素地形加成，画面延续前作幻想风格。",
+    "accent": "#f9c74f"
+  },
+  {
+    "id": "arknights-endfield",
+    "title": "明日方舟：终末地",
+    "titleEn": "Arknights: Endfield",
+    "category": "角色扮演",
+    "sub": "开放世界",
+    "year": 2025,
+    "platforms": [
+      "PC",
+      "移动端"
+    ],
+    "developer": "鹰角网络",
+    "publisher": "鹰角网络",
+    "sales": 200,
+    "downloads": 1000,
+    "rating": 7.6,
+    "reviews": 20000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "工业基地",
+      "自动化建造",
+      "开放世界"
+    ],
+    "summary": "鹰角网络推出的开放世界角色扮演与工业基地模拟作品，玩家带领队伍采集资源、驱动自动化流水线，同时探索塔拉星球地貌并展开即时战斗，跨端同步进度与轻度策略玩法结合。",
+    "accent": "#6c757d"
+  }
+]

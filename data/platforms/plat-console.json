@@ -1,0 +1,144 @@
+{
+  "id": "console",
+  "name": "主机平台榜",
+  "desc": "主机平台由独占大作主导，第一方作品是最大护城河；任天堂主打合家欢，索尼微软偏硬核3A与线上服务，跨平台精品亦站稳脚跟。",
+  "totalGames": 3200,
+  "totalSales": 31000,
+  "items": [
+    {
+      "title": "艾尔登法环",
+      "titleEn": "Elden Ring",
+      "category": "动作",
+      "sales": 2500,
+      "downloads": 3200,
+      "rating": 9.4,
+      "note": "开放世界类魂标杆，主机年度销量冠军与口碑标杆。"
+    },
+    {
+      "title": "荒野大镖客：救赎2",
+      "titleEn": "Red Dead Redemption 2",
+      "category": "动作",
+      "sales": 2400,
+      "downloads": 3000,
+      "rating": 9.5,
+      "note": "沉浸式叙事巅峰，主机独占撑起第一方工作室门面。"
+    },
+    {
+      "title": "塞尔达传说：旷野之息",
+      "titleEn": "The Legend of Zelda: Breath of the Wild",
+      "category": "冒险解谜",
+      "sales": 2700,
+      "downloads": 3200,
+      "rating": 9.3,
+      "note": "自由度重定义冒险玩法，任天堂主机销量的压舱石。"
+    },
+    {
+      "title": "使命召唤：现代战争II",
+      "titleEn": "Call of Duty: Modern Warfare II",
+      "category": "射击",
+      "sales": 2200,
+      "downloads": 2600,
+      "rating": 8.0,
+      "note": "年货式长线运营，让主机射击成为最大基本盘。"
+    },
+    {
+      "title": "怪物猎人：世界",
+      "titleEn": "Monster Hunter: World",
+      "category": "角色扮演",
+      "sales": 2300,
+      "downloads": 2900,
+      "rating": 9.1,
+      "note": "合作共斗把狩猎变社交，带动手柄世代主机销量。"
+    },
+    {
+      "title": "女神异闻录5：皇家版",
+      "titleEn": "Persona 5 Royal",
+      "category": "角色扮演",
+      "sales": 400,
+      "downloads": 700,
+      "rating": 9.4,
+      "note": "日式RPG设计教科书，PS平台独占的招牌作品。"
+    },
+    {
+      "title": "动物森友会",
+      "titleEn": "Animal Crossing: New Horizons",
+      "category": "模拟经营",
+      "sales": 4800,
+      "downloads": 5200,
+      "rating": 8.8,
+      "note": "疫情期主机爆款，生活模拟撑起任天堂软件利润。"
+    },
+    {
+      "title": "我的世界",
+      "titleEn": "Minecraft",
+      "category": "沙盒创造",
+      "sales": 3500,
+      "downloads": 4200,
+      "rating": 8.5,
+      "note": "跨世代沙盒常青树，跨平台策略的最早成功案例。"
+    },
+    {
+      "title": "超级马力欧赛车 8 豪华版",
+      "titleEn": "Mario Kart 8 Deluxe",
+      "category": "体育竞速",
+      "sales": 4500,
+      "downloads": 5000,
+      "rating": 9.0,
+      "note": "合家欢竞速招牌，带动Switch整体销量与会员订阅。"
+    },
+    {
+      "title": "堡垒之夜",
+      "titleEn": "Fortnite",
+      "category": "多人竞技",
+      "sales": 3000,
+      "downloads": 8000,
+      "rating": 7.5,
+      "note": "跨平台免费大厂，跨设备账号带来主机最高活跃。"
+    },
+    {
+      "title": "双人成行",
+      "titleEn": "It Takes Two",
+      "category": "冒险解谜",
+      "sales": 400,
+      "downloads": 900,
+      "rating": 9.2,
+      "note": "合作闯关玩法极致，让双人同屏成为主机新标杆。"
+    },
+    {
+      "title": "恐鬼症",
+      "titleEn": "Phasmophobia",
+      "category": "恐怖生存",
+      "sales": 500,
+      "downloads": 2600,
+      "rating": 8.3,
+      "note": "低价好友合作恐怖，靠直播传播逆风翻盘。"
+    },
+    {
+      "title": "街头霸王6",
+      "titleEn": "Street Fighter 6",
+      "category": "格斗",
+      "sales": 600,
+      "downloads": 900,
+      "rating": 9.2,
+      "note": "格斗品类重启之作，线上对战模式救回街机正统。"
+    },
+    {
+      "title": "文明VI",
+      "titleEn": "Sid Meier's Civilization VI",
+      "category": "策略",
+      "sales": 700,
+      "downloads": 1100,
+      "rating": 8.6,
+      "note": "回合制策略长线经营首选，靠持续资料片续命。"
+    },
+    {
+      "title": "星露谷物语",
+      "titleEn": "Stardew Valley",
+      "category": "独立佳作",
+      "sales": 500,
+      "downloads": 1000,
+      "rating": 9.0,
+      "note": "独立制作登陆主机，牧场经营成为独游新标杆。"
+    }
+  ]
+}

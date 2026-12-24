@@ -1,0 +1,119 @@
+{
+  "id": "netEase",
+  "name": "网易",
+  "country": "中国",
+  "desc": "网易1997年成立于广州，是国内自研自营规模领先的厂商。凭《梦幻西游》等端游奠定根基，又以《蛋仔派对》《第五人格》等手游连续出爆款，覆盖MMO、休闲竞技与沙盒多赛道，并推动自研作品出海。",
+  "totalGames": 12,
+  "totalSales": 18600,
+  "totalDownloads": 103000,
+  "items": [
+    {
+      "title": "梦幻西游",
+      "titleEn": "Fantasy Westward Journey",
+      "category": "MMORPG",
+      "sales": 1200,
+      "downloads": 8000,
+      "rating": 8.5,
+      "note": "网易端游长线招牌，经济系统玩法与赛事体系经久不衰"
+    },
+    {
+      "title": "和平精英",
+      "titleEn": "Game for Peace",
+      "category": "射击",
+      "sales": 5000,
+      "downloads": 30000,
+      "rating": 7.5,
+      "note": "国内手游下载量顶级产品，吃鸡玩法带动全民级流量"
+    },
+    {
+      "title": "第五人格",
+      "titleEn": "Identity V",
+      "category": "恐怖生存",
+      "sales": 800,
+      "downloads": 6000,
+      "rating": 8.5,
+      "note": "非对称对抗恐怖题材破圈，庄园玩法与联动长线运营"
+    },
+    {
+      "title": "蛋仔派对",
+      "titleEn": "Eggy Party",
+      "category": "益智休闲",
+      "sales": 1500,
+      "downloads": 12000,
+      "rating": 7.8,
+      "note": "低龄向派对游戏爆款，海量UGC地图撑起内容生态"
+    },
+    {
+      "title": "逆水寒",
+      "titleEn": "Justice Online",
+      "category": "MMORPG",
+      "sales": 600,
+      "downloads": 5000,
+      "rating": 8.7,
+      "note": "网易旗舰武侠MMO，画面与叙事水准拉高手游上限"
+    },
+    {
+      "title": "率土之滨",
+      "titleEn": "Rise of Kingdoms",
+      "category": "策略",
+      "sales": 900,
+      "downloads": 4000,
+      "rating": 8.0,
+      "note": "沙盘战略标杆产品，S3赛季重做后长线稳定运营"
+    },
+    {
+      "title": "我的世界",
+      "titleEn": "Minecraft",
+      "category": "沙盒创造",
+      "sales": 3000,
+      "downloads": 10000,
+      "rating": 9.0,
+      "note": "网易代理国服版本，与教育及开发者生态深度绑定"
+    },
+    {
+      "title": "永劫无间",
+      "titleEn": "Naraka: Bladepoint",
+      "category": "动作",
+      "sales": 1500,
+      "downloads": 8000,
+      "rating": 8.5,
+      "note": "武侠吃鸡原创IP，全球主机与PC市场表现突出"
+    },
+    {
+      "title": "炉石传说",
+      "titleEn": "Hearthstone",
+      "category": "卡牌棋牌",
+      "sales": 2000,
+      "downloads": 6000,
+      "rating": 9.0,
+      "note": "暴雪与网易合作的国服产品，卡牌标杆影响行业深远"
+    },
+    {
+      "title": "倩女幽魂",
+      "titleEn": "Ghost Soul",
+      "category": "MMORPG",
+      "sales": 700,
+      "downloads": 4000,
+      "rating": 8.0,
+      "note": "端游老牌IP，与《倩女幽魂手游》形成双端矩阵"
+    },
+    {
+      "title": "燕云十六声",
+      "titleEn": "Where Winds Meet",
+      "category": "动作",
+      "sales": 400,
+      "downloads": 3000,
+      "rating": 8.8,
+      "note": "开放世界武侠新品，上线即靠美术与武学口碑出圈"
+    },
+    {
+      "title": "光遇",
+      "titleEn": "Sky: Children of the Light",
+      "category": "冒险解谜",
+      "sales": 1000,
+      "downloads": 7000,
+      "rating": 8.7,
+      "note": "网易代理全球运营，社交治愈系体验带动持续出海"
+    }
+  ]
+}

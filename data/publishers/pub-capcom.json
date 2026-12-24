@@ -1,0 +1,119 @@
+{
+  "id": "capcom",
+  "name": "卡普空",
+  "country": "日本",
+  "desc": "卡普空1979年创立于大阪，从街机起家转型全球游戏巨头。产品线覆盖动作、恐怖生存、格斗与冒险，怪物猎人、生化危机、鬼泣、街头霸四大IP支撑其销量与口碑，常年位居日系发行商第一梯队。",
+  "totalGames": 12,
+  "totalSales": 10500,
+  "totalDownloads": 9470,
+  "items": [
+    {
+      "title": "怪物猎人：荒野",
+      "titleEn": "Monster Hunter Wilds",
+      "category": "动作",
+      "sales": 1000,
+      "downloads": 900,
+      "rating": 9.2,
+      "note": "系列正统续作首月销量破纪录，卡普空当下最赚钱的作品。"
+    },
+    {
+      "title": "怪物猎人：世界",
+      "titleEn": "Monster Hunter World",
+      "category": "动作",
+      "sales": 2500,
+      "downloads": 2200,
+      "rating": 9.0,
+      "note": "全球出货超两千万份，是系列出货最高的作品。"
+    },
+    {
+      "title": "生化危机2 重制版",
+      "titleEn": "Resident Evil 2 Remake",
+      "category": "恐怖生存",
+      "sales": 1400,
+      "downloads": 1300,
+      "rating": 9.3,
+      "note": "重塑经典恐怖体验，带动手柄同期首发引发话题。"
+    },
+    {
+      "title": "生化危机4 重制版",
+      "titleEn": "Resident Evil 4 Remake",
+      "category": "恐怖生存",
+      "sales": 1300,
+      "downloads": 1200,
+      "rating": 9.1,
+      "note": "生化系列销量最高的重制作品，口碑与销量双赢。"
+    },
+    {
+      "title": "鬼泣5",
+      "titleEn": "Devil May Cry 5",
+      "category": "动作",
+      "sales": 700,
+      "downloads": 650,
+      "rating": 9.0,
+      "note": "旗舰级动作割草体验，Steam同期销量破纪录。"
+    },
+    {
+      "title": "洛克人X",
+      "titleEn": "Mega Man X",
+      "category": "动作",
+      "sales": 1600,
+      "downloads": 1500,
+      "rating": 9.2,
+      "note": "系列口碑最高作，长期占据日式动作经典地位。"
+    },
+    {
+      "title": "恶魔城：月下夜想曲",
+      "titleEn": "Castlevania: Symphony of the Night",
+      "category": "动作",
+      "sales": 250,
+      "downloads": 200,
+      "rating": 9.5,
+      "note": "被封为动作游戏经典范本，影响后世无数作品。"
+    },
+    {
+      "title": "大神",
+      "titleEn": "Okami",
+      "category": "冒险解谜",
+      "sales": 200,
+      "downloads": 150,
+      "rating": 9.4,
+      "note": "水墨美术与神话题材的结合，欧美市场口碑极佳。"
+    },
+    {
+      "title": "街头霸王6",
+      "titleEn": "Street Fighter 6",
+      "category": "格斗",
+      "sales": 600,
+      "downloads": 550,
+      "rating": 9.1,
+      "note": "系列三十周年旗舰作，格斗品类重回高光。"
+    },
+    {
+      "title": "铁拳8",
+      "titleEn": "Tekken 8",
+      "category": "格斗",
+      "sales": 450,
+      "downloads": 400,
+      "rating": 8.9,
+      "note": "3D格斗长销招牌，线上对战热度维持高位。"
+    },
+    {
+      "title": "逆转裁判123 成步堂精选集",
+      "titleEn": "Ace Attorney Trilogy",
+      "category": "冒险解谜",
+      "sales": 350,
+      "downloads": 300,
+      "rating": 8.8,
+      "note": "法庭推理叙事代表作，全球累计销量突破五百万份。"
+    },
+    {
+      "title": "僵尸部队4：死亡地带",
+      "titleEn": "Zombie Army 4: Ragnarök",
+      "category": "射击",
+      "sales": 150,
+      "downloads": 120,
+      "rating": 8.3,
+      "note": "四部曲口碑最佳作，僵尸题材射击玩法的代表。"
+    }
+  ]
+}

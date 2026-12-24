@@ -1,0 +1,79 @@
+{
+  "developer": "Ninja Theory",
+  "country": "英国",
+  "founded": 1997,
+  "size": "约 150 人规模的独立一线研发团队",
+  "genre": "动作",
+  "desc": "Ninja Theory 1997 年成立于英国剑桥，最初做角色动画与表演捕捉外包，2000 年独立后转向自研。代表作《天使之剑》《奴役：西行漫记》《DmC》《地狱边境：塞娜的献祭》与《塞娜的Saga：地狱边境2》，擅长高强度近身刀剑动作、电影化演出与沉浸式叙事，自研 Helix 引擎支撑动态面部捕捉与实时配乐，是英国最具国际影响力的独立工作室。",
+  "timeline": [
+    {
+      "year": 1997,
+      "event": "Ninja Theory 于英国剑桥成立，早期专做角色动画与表演捕捉外包"
+    },
+    {
+      "year": 2000,
+      "event": "从母公司独立出来，获微软资金支持，开始自主研发完整游戏作品"
+    },
+    {
+      "year": 2007,
+      "event": "《天使之剑》PS3 发售，剑术动作加电影化叙事路线正式确立"
+    },
+    {
+      "year": 2017,
+      "event": "《地狱边境：塞娜的献祭》推出，凭面部捕捉演出横扫媒体与玩家"
+    },
+    {
+      "year": 2024,
+      "event": "《塞娜的Saga：地狱边境2》发售，全球销量破百万成为年度大作"
+    }
+  ],
+  "signature": [
+    {
+      "title": "地狱边境：塞娜的献祭",
+      "titleEn": "Hellblade: Senua's Sacrifice",
+      "category": "动作",
+      "sales": 110,
+      "downloads": 160,
+      "rating": 9.0,
+      "note": "实时面部捕捉加上 psychosis 音效，戴耳机才是正解"
+    },
+    {
+      "title": "塞娜的Saga：地狱边境2",
+      "titleEn": "Senua's Saga: Hellblade II",
+      "category": "动作",
+      "sales": 100,
+      "downloads": 220,
+      "rating": 9.0,
+      "note": "虚幻五画质跃升，美术与音效双双封顶尖水准"
+    },
+    {
+      "title": "天使之剑",
+      "titleEn": "Heavenly Sword",
+      "category": "动作",
+      "sales": 95,
+      "downloads": 210,
+      "rating": 8.6,
+      "note": "动作电影化叙事早期标杆，斩妖节奏干脆利落"
+    },
+    {
+      "title": "奴役：西行漫记",
+      "titleEn": "Enslaved: Odyssey to the West",
+      "category": "动作",
+      "sales": 30,
+      "downloads": 60,
+      "rating": 8.7,
+      "note": " Monkey 牵绳机制与东方废土美学至今仍被模仿"
+    },
+    {
+      "title": "鬼泣：但丁之怒",
+      "titleEn": "DmC: Devil May Cry",
+      "category": "动作",
+      "sales": 60,
+      "downloads": 120,
+      "rating": 7.6,
+      "note": "重启式改版口碑两极，连段设计仍是硬功夫"
+    }
+  ],
+  "totalSales": 395,
+  "notable": "以《塞娜的Saga：地狱边境2》斩获全球销量破百万，并凭动态面部捕捉与电影级演出把独立游戏送上 3A 舞台。"
+}

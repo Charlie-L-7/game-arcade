@@ -1,0 +1,713 @@
+[
+ {
+  "id": 12001,
+  "title": "人类资源机器",
+  "titleEn": "Human Resource Machine",
+  "category": "益智休闲",
+  "sub": "编程解谜",
+  "year": 2015,
+  "platforms": [
+   "PC",
+   "主机"
+  ],
+  "developer": "Tomorrow Corporation",
+  "publisher": "Tomorrow Corporation",
+  "sales": 100,
+  "downloads": 300,
+  "rating": 8.8,
+  "reviews": 3400,
+  "price": 68,
+  "isFree": false,
+  "tags": [
+   "编程",
+   "自动化",
+   "解谜",
+   "独立佳作"
+  ],
+  "summary": "在小巧的工厂里用方块指令编写程序指挥小人完成搬运与销毁流程，每关都有新机制刁难逻辑，编程与优化的乐趣非常纯粹。",
+  "accent": "#ff5c5c"
+ },
+ {
+  "id": 12002,
+  "title": "堆个雪人真难",
+  "titleEn": "A Good Snowman Is Hard To Build",
+  "category": "益智休闲",
+  "sub": "物理解谜",
+  "year": 2015,
+  "platforms": [
+   "PC",
+   "主机"
+  ],
+  "developer": "Alan Hazelden",
+  "publisher": "Draknek & Friends",
+  "sales": 12,
+  "downloads": 35,
+  "rating": 8.5,
+  "reviews": 900,
+  "price": 32,
+  "isFree": false,
+  "tags": [
+   "滚雪球",
+   "物理解谜",
+   "极简",
+   "独立"
+  ],
+  "summary": "把一颗颗雪球滚成雪人，每一步都要考虑坡度与障碍，雪球还会越滚越大无法回收，关卡设计精巧到每球都有唯一解法。",
+  "accent": "#ff9f43"
+ },
+ {
+  "id": 12003,
+  "title": "密室2",
+  "titleEn": "The Room Two",
+  "category": "益智休闲",
+  "sub": "机关密室",
+  "year": 2016,
+  "platforms": [
+   "PC",
+   "主机",
+   "移动"
+  ],
+  "developer": "Fireproof Games",
+  "publisher": "Fireproof Games",
+  "sales": 180,
+  "downloads": 520,
+  "rating": 8.6,
+  "reviews": 4200,
+  "price": 58,
+  "isFree": false,
+  "tags": [
+   "机关解谜",
+   "密室",
+   "科幻",
+   "经典"
+  ],
+  "summary": "延续第一作的木质机关美学，四道主题房间藏着齿轮、符文与毒液机关，机械咬合的反馈音效让每一次开启都很有仪式感。",
+  "accent": "#ffd166"
+ },
+ {
+  "id": 12004,
+  "title": "香肠滚落",
+  "titleEn": "Stephen's Sausage Roll",
+  "category": "益智休闲",
+  "sub": "物理解谜",
+  "year": 2016,
+  "platforms": [
+   "PC",
+   "主机"
+  ],
+  "developer": "increpare games",
+  "publisher": "increpare games",
+  "sales": 30,
+  "downloads": 90,
+  "rating": 8.6,
+  "reviews": 1400,
+  "price": 45,
+  "isFree": false,
+  "tags": [
+   "滚动解谜",
+   "幽默",
+   "独立",
+   "最小机制"
+  ],
+  "summary": "一根香肠在奇幻机关平台上翻滚，玩家只能改变坡度与翻转方向，用极少规则想出搬运香肠的巧妙路线，笑点藏在动画细节里。",
+  "accent": "#7bd389"
+ },
+ {
+  "id": 12005,
+  "title": "宇宙快线",
+  "titleEn": "Cosmic Express",
+  "category": "益智休闲",
+  "sub": "逻辑绘图",
+  "year": 2017,
+  "platforms": [
+   "PC",
+   "主机"
+  ],
+  "developer": "Cosmic Engineers",
+  "publisher": "Draknek & Friends",
+  "sales": 12,
+  "downloads": 35,
+  "rating": 8.8,
+  "reviews": 700,
+  "price": 42,
+  "isFree": false,
+  "tags": [
+   "绘图解谜",
+   "火车",
+   "逻辑",
+   "独立"
+  ],
+  "summary": "在空白星图上逐笔画出铁路，让火车驶向每个停靠的小行星，玩家的笔迹既是解法也是画面的一部分，创意令人叫绝。",
+  "accent": "#4cc9f0"
+ },
+ {
+  "id": 12006,
+  "title": "机械奇观",
+  "titleEn": "Opus Magnum",
+  "category": "益智休闲",
+  "sub": "工厂自动化",
+  "year": 2017,
+  "platforms": [
+   "PC",
+   "主机"
+  ],
+  "developer": "Zachtronics",
+  "publisher": "Zachtronics",
+  "sales": 45,
+  "downloads": 130,
+  "rating": 9.0,
+  "reviews": 5200,
+  "price": 80,
+  "isFree": false,
+  "tags": [
+   "自动化",
+   "工程",
+   "硬核",
+   "烧脑"
+  ],
+  "summary": "在炼金工坊里用机械臂与符文搭建自动化流水线，齿轮咬合的实时演算让每次调参都有实验感，是编程解谜的高峰之作。",
+  "accent": "#ff5c5c"
+ },
+ {
+  "id": 12007,
+  "title": "花园之间",
+  "titleEn": "The Gardens Between",
+  "category": "益智休闲",
+  "sub": "合作解谜",
+  "year": 2018,
+  "platforms": [
+   "PC",
+   "主机"
+  ],
+  "developer": "The Voxel Agents",
+  "publisher": "The Voxel Agents",
+  "sales": 20,
+  "downloads": 55,
+  "rating": 8.4,
+  "reviews": 1100,
+  "price": 55,
+  "isFree": false,
+  "tags": [
+   "双人合作",
+   "时空",
+   "唯美",
+   "解谜"
+  ],
+  "summary": "两名少年在不同时间的同一座花园中各自行动，必须靠错位时空让机关同时触发才能前进，风景与关卡完全由时间差拼合而成。",
+  "accent": "#ff9f43"
+ },
+ {
+  "id": 12008,
+  "title": "甜甜圈小镇",
+  "titleEn": "Donut County",
+  "category": "益智休闲",
+  "sub": "休闲模拟",
+  "year": 2018,
+  "platforms": [
+   "PC",
+   "主机",
+   "移动"
+  ],
+  "developer": "Ben Esposito",
+  "publisher": "Annapurna Interactive",
+  "sales": 35,
+  "downloads": 90,
+  "rating": 8.7,
+  "reviews": 1600,
+  "price": 65,
+  "isFree": false,
+  "tags": [
+   "轻松",
+   "破坏",
+   "叙事",
+   "独立"
+  ],
+  "summary": "小镇居民排队等甜甜圈，玩家开着推土机帮各色居民达成心愿，柔软画风配上略带辛酸的故事，笑看城市被自己拆个干净。",
+  "accent": "#ffd166"
+ },
+ {
+  "id": 12009,
+  "title": "威尔莫特的仓库",
+  "titleEn": "Wilmot's Warehouse",
+  "category": "益智休闲",
+  "sub": "整理归纳",
+  "year": 2019,
+  "platforms": [
+   "PC",
+   "主机",
+   "移动"
+  ],
+  "developer": "Hollow Ponds",
+  "publisher": "Finji",
+  "sales": 25,
+  "downloads": 70,
+  "rating": 8.8,
+  "reviews": 1500,
+  "price": 50,
+  "isFree": false,
+  "tags": [
+   "整理",
+   "物理",
+   "解压",
+   "像素"
+  ],
+  "summary": "把货架上的瓶瓶罐罐拖动旋转塞进有限空间，每件货物都有独特的重心与形状，纯粹的空间调度游戏玩起来意外地上瘾。",
+  "accent": "#7bd389"
+ },
+ {
+  "id": 12010,
+  "title": "缠绕之塔",
+  "titleEn": "Tangle Tower",
+  "category": "益智休闲",
+  "sub": "推理破案",
+  "year": 2019,
+  "platforms": [
+   "PC",
+   "主机",
+   "移动"
+  ],
+  "developer": "SFB Games",
+  "publisher": "SFB Games",
+  "sales": 60,
+  "downloads": 160,
+  "rating": 8.6,
+  "reviews": 2600,
+  "price": 68,
+  "isFree": false,
+  "tags": [
+   "推理",
+   "侦探",
+   "像素",
+   "对话"
+  ],
+  "summary": "翻新公寓时接连发生命案，玩家靠观察现场、翻查物品和盘问邻居逐步拼出真相，翻转推理的收尾让人直呼过瘾。",
+  "accent": "#4cc9f0"
+ },
+ {
+  "id": 12011,
+  "title": "怪兽远征",
+  "titleEn": "A Monster's Expedition",
+  "category": "益智休闲",
+  "sub": "物理解谜",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "主机",
+   "移动"
+  ],
+  "developer": "Draknek & Friends",
+  "publisher": "Draknek & Friends",
+  "sales": 8,
+  "downloads": 22,
+  "rating": 8.5,
+  "reviews": 600,
+  "price": 42,
+  "isFree": false,
+  "tags": [
+   "平台解谜",
+   "藤蔓",
+   "物理",
+   "独立"
+  ],
+  "summary": "操纵一只会伸出藤蔓的小怪兽攀爬山体，藤蔓长度既是工具也是限制，需要反复绕路才能跨过深谷，探索感极强。",
+  "accent": "#4895ef"
+ },
+ {
+  "id": 12012,
+  "title": "消逝的机关屋",
+  "titleEn": "Creaks",
+  "category": "益智休闲",
+  "sub": "机关谜题",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "主机",
+   "移动"
+  ],
+  "developer": "Amanita Design",
+  "publisher": "Amanita Design",
+  "sales": 30,
+  "downloads": 85,
+  "rating": 8.6,
+  "reviews": 1900,
+  "price": 88,
+  "isFree": false,
+  "tags": [
+   "机关",
+   "双人合作",
+   "童话",
+   "唯美"
+  ],
+  "summary": "一对老夫妇被困在循环往复的庄园机关中，需要一人操控一人配合才能让齿轮、水滴与镜子同时运作，画面充满手绘质感。",
+  "accent": "#9b5de5"
+ },
+ {
+  "id": 12013,
+  "title": "精巧的逃亡",
+  "titleEn": "The Artful Escape",
+  "category": "益智休闲",
+  "sub": "立体拼搭",
+  "year": 2021,
+  "platforms": [
+   "PC",
+   "主机"
+  ],
+  "developer": "Beethoven and Dinosaur",
+  "publisher": "Annapurna Interactive",
+  "sales": 25,
+  "downloads": 60,
+  "rating": 8.6,
+  "reviews": 1300,
+  "price": 75,
+  "isFree": false,
+  "tags": [
+   "折叠空间",
+   "拼图",
+   "唯美",
+   "创新"
+  ],
+  "summary": "通过折叠唱片封面般的舞台空间让角色穿梭其中，用景深与剪影把二维画面变成可解的立体谜题，想象力极其狂野。",
+  "accent": "#f15bb5"
+ },
+ {
+  "id": 12014,
+  "title": "卡牌坠落之处",
+  "titleEn": "Where Cards Fall",
+  "category": "益智休闲",
+  "sub": "空间解谜",
+  "year": 2021,
+  "platforms": [
+   "移动",
+   "PC"
+  ],
+  "developer": "The Game Band",
+  "publisher": "Snowman",
+  "sales": 18,
+  "downloads": 120,
+  "rating": 8.6,
+  "reviews": 900,
+  "price": 30,
+  "isFree": false,
+  "tags": [
+   "卡牌",
+   "推牌",
+   "极简",
+   "移动端"
+  ],
+  "summary": "手指轻推把场景中的纸牌层层推倒，每个按钮推动的连锁反应都需反复试验，简洁画面里藏着让人上瘾的连锁解法。",
+  "accent": "#00d9a3"
+ },
+ {
+  "id": 12015,
+  "title": "帕特里克的方盒",
+  "titleEn": "Patrick's Parabox",
+  "category": "益智休闲",
+  "sub": "空间解谜",
+  "year": 2022,
+  "platforms": [
+   "PC",
+   "主机"
+  ],
+  "developer": "Patrick Traynor",
+  "publisher": "Patrick Traynor",
+  "sales": 30,
+  "downloads": 80,
+  "rating": 8.8,
+  "reviews": 1400,
+  "price": 55,
+  "isFree": false,
+  "tags": [
+   "递归空间",
+   "独立",
+   "推箱",
+   "奇妙"
+  ],
+  "summary": "角色走进方盒后可以与自己的复制体同步移动，嵌套的自我制造出层层递进的谜题结构，古怪设定带来顶级解谜体验。",
+  "accent": "#ff6b6b"
+ },
+ {
+  "id": 12016,
+  "title": "往左一点",
+  "titleEn": "A Little to the Left",
+  "category": "益智休闲",
+  "sub": "整理归纳",
+  "year": 2022,
+  "platforms": [
+   "PC",
+   "主机",
+   "移动"
+  ],
+  "developer": "Max Inferno",
+  "publisher": "Secret Mode",
+  "sales": 28,
+  "downloads": 75,
+  "rating": 8.2,
+  "reviews": 900,
+  "price": 68,
+  "isFree": false,
+  "tags": [
+   "整理",
+   "生活模拟",
+   "幽默",
+   "解谜"
+  ],
+  "summary": "把照片、家具和杂物摆进强迫症级别的样板间，错位一件就扣分，轻压力整理玩法适合睡前放松，也让人重新爱上收纳。",
+  "accent": "#ff5c5c"
+ },
+ {
+  "id": 12017,
+  "title": "田园记",
+  "titleEn": "Dordogne",
+  "category": "益智休闲",
+  "sub": "叙事解谜",
+  "year": 2023,
+  "platforms": [
+   "PC",
+   "主机"
+  ],
+  "developer": "UN JE NE SAIS QUOI",
+  "publisher": "Focus Entertainment",
+  "sales": 30,
+  "downloads": 80,
+  "rating": 8.4,
+  "reviews": 1500,
+  "price": 78,
+  "isFree": false,
+  "tags": [
+   "叙事",
+   "回忆",
+   "手绘",
+   "解谜"
+  ],
+  "summary": "以拼贴画风重演法国乡村的往事，玩家通过点击组合场景触发回忆片段，温柔叙事与轻度谜题让时间缓缓流动。",
+  "accent": "#ff9f43"
+ },
+ {
+  "id": 12018,
+  "title": "高地之歌",
+  "titleEn": "A Highland Song",
+  "category": "益智休闲",
+  "sub": "叙事解谜",
+  "year": 2023,
+  "platforms": [
+   "PC",
+   "主机",
+   "移动"
+  ],
+  "developer": "inkle",
+  "publisher": "inkle",
+  "sales": 20,
+  "downloads": 55,
+  "rating": 8.5,
+  "reviews": 900,
+  "price": 68,
+  "isFree": false,
+  "tags": [
+   "文字叙事",
+   "苏格兰",
+   "诗歌",
+   "唯美"
+  ],
+  "summary": "以诗行排布的章节讲述高地少女的成长与别离，玩家靠滑动文字而非点击按钮推动故事，文字本身就是节奏与谜面。",
+  "accent": "#ffd166"
+ },
+ {
+  "id": 12019,
+  "title": "植物学庄园",
+  "titleEn": "Botany Manor",
+  "category": "益智休闲",
+  "sub": "观察解谜",
+  "year": 2024,
+  "platforms": [
+   "PC",
+   "主机",
+   "移动"
+  ],
+  "developer": "Balloon Studios",
+  "publisher": "Whitethorn Games",
+  "sales": 25,
+  "downloads": 70,
+  "rating": 8.5,
+  "reviews": 1100,
+  "price": 68,
+  "isFree": false,
+  "tags": [
+   "庄园",
+   "植物",
+   "观察",
+   "解谜"
+  ],
+  "summary": "在一座满是植物标本的庄园里解谜，玩家通过观察植物形态与花语线索拼出谜底，静谧环境音让探索格外沉浸。",
+  "accent": "#7bd389"
+ },
+ {
+  "id": 12020,
+  "title": "洛蕾莉与激光眼",
+  "titleEn": "Lorelei and the Laser Eyes",
+  "category": "益智休闲",
+  "sub": "立体拼图",
+  "year": 2024,
+  "platforms": [
+   "PC",
+   "主机"
+  ],
+  "developer": "Simogo",
+  "publisher": "Annapurna Interactive",
+  "sales": 40,
+  "downloads": 100,
+  "rating": 8.9,
+  "reviews": 1800,
+  "price": 118,
+  "isFree": false,
+  "tags": [
+   "空间拼图",
+   "手绘",
+   "光影",
+   "精品"
+  ],
+  "summary": "在异想世界的多层房间中旋转拼接方形插画，激光与镜子把画面切割重组，每关都是一幅会动的立体绘本。",
+  "accent": "#4cc9f0"
+ },
+ {
+  "id": 12021,
+  "title": "goo人2",
+  "titleEn": "World of Goo 2",
+  "category": "益智休闲",
+  "sub": "物理解谜",
+  "year": 2025,
+  "platforms": [
+   "PC",
+   "主机"
+  ],
+  "developer": "2D Boy",
+  "publisher": "Tomorrow Corporation",
+  "sales": 90,
+  "downloads": 220,
+  "rating": 8.6,
+  "reviews": 5200,
+  "price": 118,
+  "isFree": false,
+  "tags": [
+   "物理建造",
+   "续作",
+   "独立",
+   "结构"
+  ],
+  "summary": "初代goo人续作，圆形小球在地图上滚动堆积成奇特建筑，植物、火焰与风的机制层层叠加，结构玩法依旧令人着迷。",
+  "accent": "#4895ef"
+ },
+ {
+  "id": 12022,
+  "title": "梦之形",
+  "titleEn": "Shape of Dreams",
+  "category": "益智休闲",
+  "sub": "平台解谜",
+  "year": 2025,
+  "platforms": [
+   "PC",
+   "主机"
+  ],
+  "developer": "Lizard Smoothie",
+  "publisher": "NEOWIZ",
+  "sales": 45,
+  "downloads": 120,
+  "rating": 8.4,
+  "reviews": 1600,
+  "price": 78,
+  "isFree": false,
+  "tags": [
+   "肉鸽",
+   "平台",
+   "梦境",
+   "随机"
+  ],
+  "summary": "每晚梦境都不同，玩家在随机生成的关卡中跳跃闪避并收集宝石，昼夜交替的像素场景营造出迷离又上头的氛围。",
+  "accent": "#9b5de5"
+ },
+ {
+  "id": 12023,
+  "title": "鲁特里一家死了",
+  "titleEn": "The Roottrees are Dead",
+  "category": "益智休闲",
+  "sub": "推理破案",
+  "year": 2025,
+  "platforms": [
+   "PC",
+   "主机"
+  ],
+  "developer": "Evil Trout Inc.",
+  "publisher": "Evil Trout Inc.",
+  "sales": 45,
+  "downloads": 110,
+  "rating": 8.7,
+  "reviews": 1900,
+  "price": 85,
+  "isFree": false,
+  "tags": [
+   "推理",
+   "家族谜案",
+   "线索",
+   "调查"
+  ],
+  "summary": "画家离奇身亡，警方在故居里查到一桩跨越数十年的家族秘密，玩家翻阅档案、比对时间线逐步锁定真相，推理密度极高。",
+  "accent": "#f15bb5"
+ },
+ {
+  "id": 12024,
+  "title": "锈湖：湖之仆从",
+  "titleEn": "Servant of the Lake",
+  "category": "益智休闲",
+  "sub": "点击解谜",
+  "year": 2026,
+  "platforms": [
+   "PC",
+   "主机",
+   "移动"
+  ],
+  "developer": "Rusty Lake",
+  "publisher": "Rusty Lake",
+  "sales": 18,
+  "downloads": 45,
+  "rating": 8.7,
+  "reviews": 800,
+  "price": 78,
+  "isFree": false,
+  "tags": [
+   "点击解谜",
+   "诡异",
+   "系列作",
+   "静谧"
+  ],
+  "summary": "锈湖系列新作，围绕湖畔老宅展开的点击找物与道具组合谜题，扭曲静物画与阴郁音效让每一次发现都带寒意。",
+  "accent": "#00d9a3"
+ },
+ {
+  "id": 12025,
+  "title": "名词小镇",
+  "titleEn": "Noun Town",
+  "category": "益智休闲",
+  "sub": "文字益智",
+  "year": 2026,
+  "platforms": [
+   "VR",
+   "移动",
+   "PC"
+  ],
+  "developer": "SUPER HYPER MEGA",
+  "publisher": "SUPER HYPER MEGA",
+  "sales": 6,
+  "downloads": 800,
+  "rating": 8.6,
+  "reviews": 2500,
+  "price": null,
+  "isFree": true,
+  "tags": [
+   "学英语",
+   "VR",
+   "免费",
+   "词汇"
+  ],
+  "summary": "在小镇里通过与物件交谈来学习英语名词与发音，VR 版本把词卡变成可触摸的实物，寓教于乐的沉浸式单词练习。",
+  "accent": "#ff6b6b"
+ }
+]

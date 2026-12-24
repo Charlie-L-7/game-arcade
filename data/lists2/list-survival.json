@@ -1,0 +1,116 @@
+{
+  "id": "survival",
+  "name": "生存建造榜",
+  "criteria": "同时具备生存压力与自由建造玩法、以据点经营为核心循环的游戏，按销量与口碑综合排序。",
+  "desc": "本榜筛选生存压力与自由建造并存的作品。结论是：建造提供长线自由度，资源焦虑制造节奏，二者缺一不可，口碑销量双高的头部作品都把两者绑进同一款游戏。",
+  "items": [
+    {
+      "title": "我的世界",
+      "titleEn": "Minecraft",
+      "category": "沙盒创造",
+      "sales": 30000,
+      "downloads": 50000,
+      "rating": 9.0,
+      "note": "生存采集与方块建造的原型，把开放世界自由度推到了极致。"
+    },
+    {
+      "title": "无人深空",
+      "titleEn": "No Man's Sky",
+      "category": "沙盒创造",
+      "sales": 2500,
+      "downloads": 8000,
+      "rating": 8.5,
+      "note": "无限星系的采集建造循环，基地经营撑起了长线留存。"
+    },
+    {
+      "title": "泰拉瑞亚",
+      "titleEn": "Terraria",
+      "category": "沙盒创造",
+      "sales": 800,
+      "downloads": 3000,
+      "rating": 9.2,
+      "note": "地下城挖矿加自建城镇，被公认为最纯粹的生存建造范本。"
+    },
+    {
+      "title": "幻兽帕鲁",
+      "titleEn": "Palworld",
+      "category": "角色扮演",
+      "sales": 1500,
+      "downloads": 5000,
+      "rating": 8.6,
+      "note": "抓宠养宠与据点生产并行，把生存经营做成了养成循环。"
+    },
+    {
+      "title": "英灵神殿",
+      "titleEn": "Valheim",
+      "category": "角色扮演",
+      "sales": 400,
+      "downloads": 1500,
+      "rating": 8.7,
+      "note": "维京式据点建造配合硬核生存，多人协作体验尤其突出。"
+    },
+    {
+      "title": "星露谷物语",
+      "titleEn": "Stardew Valley",
+      "category": "模拟经营",
+      "sales": 900,
+      "downloads": 3500,
+      "rating": 9.3,
+      "note": "农场经营加矿洞探险，建造与生存压力平衡得最舒服。"
+    },
+    {
+      "title": "冰汽时代",
+      "titleEn": "Frostpunk",
+      "category": "策略",
+      "sales": 500,
+      "downloads": 1200,
+      "rating": 9.0,
+      "note": "以城市为巢的建造经营，零下寒潮让每一次施工都有代价。"
+    },
+    {
+      "title": "深海迷航",
+      "titleEn": "Subnautica",
+      "category": "冒险解谜",
+      "sales": 600,
+      "downloads": 2500,
+      "rating": 9.2,
+      "note": "海底基地逐层扩建，生存恐惧与建造安全感互相拉扯。"
+    },
+    {
+      "title": "漫漫长夜",
+      "titleEn": "The Long Dark",
+      "category": "恐怖生存",
+      "sales": 300,
+      "downloads": 800,
+      "rating": 9.0,
+      "note": "极寒荒野里的小屋经营，温度与饥饿的压迫感无人能出其右。"
+    },
+    {
+      "title": "森林",
+      "titleEn": "The Forest",
+      "category": "恐怖生存",
+      "sales": 500,
+      "downloads": 1200,
+      "rating": 8.6,
+      "note": "变异怪潮下的避难所搭建，建造防线成为对抗悬念的手段。"
+    },
+    {
+      "title": "七日杀",
+      "titleEn": "7 Days to Die",
+      "category": "恐怖生存",
+      "sales": 900,
+      "downloads": 3000,
+      "rating": 8.2,
+      "note": "七日重置的废土生存，基地防御与资源储备是通关关键。"
+    },
+    {
+      "title": "死亡搁浅",
+      "titleEn": "Death Stranding",
+      "category": "动作",
+      "sales": 700,
+      "downloads": 1800,
+      "rating": 8.5,
+      "note": "公路上重建基础设施，用造物改造地形撑起末日叙事。"
+    }
+  ]
+}

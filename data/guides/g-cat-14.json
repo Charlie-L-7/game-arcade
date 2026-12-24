@@ -1,0 +1,146 @@
+{
+  "kind": "cat",
+  "title": "独立佳作入门路线",
+  "scope": "适合刚接触独立游戏的新手玩家，从轻度小品到硬核神作的四阶段上手规划",
+  "desc": "这条路线把独立佳作拆成四段：第一周用轻松叙事与像素平台培养兴趣，第二个月上手风格化动作与经营，进阶挑战高难度关卡与文字叙事，长期投入开放世界与续作。每款都标出推荐理由与上手准备。",
+  "stages": [
+    {
+      "stage": "第一阶段 · 第一周",
+      "goal": "用轻松好上手的小品找到喜欢的类型",
+      "tips": "别上来就碰高难度作品，劝退一次可能就再也不玩了。",
+      "picks": [
+        {
+          "title": "传说之下",
+          "titleEn": "Undertale",
+          "category": "独立佳作",
+          "sales": 120,
+          "downloads": 320,
+          "rating": 9.0,
+          "note": "回合制对话也能战斗，零操作门槛理解独立叙事。"
+        },
+        {
+          "title": "铲子骑士",
+          "titleEn": "Shovel Knight",
+          "category": "独立佳作",
+          "sales": 100,
+          "downloads": 180,
+          "rating": 8.5,
+          "note": "八位骑士各带一绝活，像素关卡设计扎实耐玩。"
+        },
+        {
+          "title": "短途旅行",
+          "titleEn": "A Short Hike",
+          "category": "独立佳作",
+          "sales": 95,
+          "downloads": 260,
+          "rating": 8.7,
+          "note": "两三小时的山间漫步，无压力体验独立游戏氛围。"
+        }
+      ]
+    },
+    {
+      "stage": "第二阶段 · 第二个月",
+      "goal": "尝试风格化动作与轻经营，扩大口味范围",
+      "tips": "肉鸽类死亡不要气馁，记下失败原因再重开就好。",
+      "picks": [
+        {
+          "title": "茶杯头",
+          "titleEn": "Cuphead",
+          "category": "独立佳作",
+          "sales": 600,
+          "downloads": 800,
+          "rating": 8.6,
+          "note": "手绘动画跑酷难度偏高，但每一关都像在看电影。"
+        },
+        {
+          "title": "哈迪斯",
+          "titleEn": "Hades",
+          "category": "独立佳作",
+          "sales": 500,
+          "downloads": 1200,
+          "rating": 9.0,
+          "note": "把失败写进剧情的肉鸽，边死边推进故事最有味。"
+        },
+        {
+          "title": "灵魂旅人",
+          "titleEn": "Spiritfarer",
+          "category": "独立佳作",
+          "sales": 160,
+          "downloads": 430,
+          "rating": 8.7,
+          "note": "造船航行与陪伴亡魂，温柔治愈型独立作品代表。"
+        }
+      ]
+    },
+    {
+      "stage": "第三阶段 · 进阶",
+      "goal": "挑战高难度操作与重文本叙事的标杆",
+      "tips": "备好攻略和地图，硬核关卡卡住时先看路线提示。",
+      "picks": [
+        {
+          "title": "空洞骑士",
+          "titleEn": "Hollow Knight",
+          "category": "独立佳作",
+          "sales": 1500,
+          "downloads": 2600,
+          "rating": 9.0,
+          "note": "探索型银河恶魔城，手绘地图本身就是艺术品。"
+        },
+        {
+          "title": "蔚蓝",
+          "titleEn": "Celeste",
+          "category": "独立佳作",
+          "sales": 700,
+          "downloads": 1400,
+          "rating": 9.0,
+          "note": "硬核跳跃配自我成长叙事，失败反而更暖心。"
+        },
+        {
+          "title": "极乐迪斯科",
+          "titleEn": "Disco Elysium",
+          "category": "独立佳作",
+          "sales": 500,
+          "downloads": 1300,
+          "rating": 9.0,
+          "note": "纯对话破案，台词质量高到像在读小说。"
+        }
+      ]
+    },
+    {
+      "stage": "第四阶段 · 长期",
+      "goal": "投入大作与续作，形成长期游玩节奏",
+      "tips": "预留连续时间与磁盘空间，大作请提前等打折再入手。",
+      "picks": [
+        {
+          "title": "艾尔登法环",
+          "titleEn": "Elden Ring",
+          "category": "独立佳作",
+          "sales": 3000,
+          "downloads": 3800,
+          "rating": 9.2,
+          "note": "开放世界魂系标杆，探索与战斗都耐刷几十小时。"
+        },
+        {
+          "title": "深潜",
+          "titleEn": "Subnautica",
+          "category": "独立佳作",
+          "sales": 500,
+          "downloads": 700,
+          "rating": 9.0,
+          "note": "海底生存探索自由度高，剧情收尾同样惊艳。"
+        },
+        {
+          "title": "哈迪斯2",
+          "titleEn": "Hades II",
+          "category": "独立佳作",
+          "sales": 260,
+          "downloads": 720,
+          "rating": 9.0,
+          "note": "续作把法术与昼夜循环加入肉鸽，节奏更从容。"
+        }
+      ]
+    }
+  ],
+  "budget": "先买第一阶段三款尝鲜，花费控制在百元内；确认口味后再逐个补后续作品，善用打折季与捆绑包能省四成。",
+  "starter": "第一周从《传说之下》开坑，配《短途旅行》调剂。零操作门槛，剧情动人，最适合当第一作。"
+}

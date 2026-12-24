@@ -1,0 +1,701 @@
+[
+  {
+    "id": 4001,
+    "title": "永恒的柱石",
+    "titleEn": "Pillars of Eternity",
+    "category": "角色扮演",
+    "sub": "西方角色扮演",
+    "year": 2015,
+    "platforms": [
+      "PC"
+    ],
+    "developer": "黑曜石工作室",
+    "publisher": "黑曜石工作室",
+    "sales": 45.0,
+    "downloads": 70.0,
+    "rating": 8.0,
+    "reviews": 3500,
+    "price": 88,
+    "isFree": false,
+    "tags": [
+      "回合制",
+      "队伍构筑",
+      "剧情驱动",
+      "奇幻"
+    ],
+    "summary": "回到天赋异禀的世界末日，卡尔图斯等移民以灵魂法术与信仰对抗入侵者。回合制加点、随机地牢与阵营声望构成核心，可自由选择善恶路线。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 4002,
+    "title": "龙腾世纪2：夜幕降临",
+    "titleEn": "Dragon Age II",
+    "category": "角色扮演",
+    "sub": "西方角色扮演",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "BioWare",
+    "publisher": "艺电（EA）",
+    "sales": 120.0,
+    "downloads": 190.0,
+    "rating": 7.4,
+    "reviews": 6800,
+    "price": 148,
+    "isFree": false,
+    "tags": [
+      "回合制",
+      "同伴养成",
+      "城市经营",
+      "奇幻"
+    ],
+    "summary": "龙裔之王遇刺后，塞纳斯与伙伴踏上复仇之旅。昼夜交替的佣兵团经营、伴侣好感与剧情选择交织，昆西的阴谋在队伍构筑中逐层展开。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 4003,
+    "title": "战场女武神4",
+    "titleEn": "Valkyria Chronicles 4",
+    "category": "角色扮演",
+    "sub": "战棋角色扮演",
+    "year": 2016,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "SEGA",
+    "publisher": "SEGA",
+    "sales": 45.0,
+    "downloads": 70.0,
+    "rating": 8.4,
+    "reviews": 3200,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "战棋",
+      "回合制",
+      "军团编制",
+      "剧情向"
+    ],
+    "summary": "东泽大公国再战(Element)在雪原冰湖与都市巷战间铺开，兵种掩体射程与地形破坏决定胜负，指挥官履历与羁绊装备让每名战士都独一无二。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 4004,
+    "title": "东京纤魔录",
+    "titleEn": "Tokyo Xanadu",
+    "category": "角色扮演",
+    "sub": "日式角色扮演",
+    "year": 2016,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "日本Falcom",
+    "publisher": "日本Falcom",
+    "sales": 12.0,
+    "downloads": 20.0,
+    "rating": 8.2,
+    "reviews": 900,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "都市幻想",
+      "剧情向",
+      "日常与战斗",
+      "双角色"
+    ],
+    "summary": "东京第七区潜伏着异能者，高中生朝日堇在校园日常与异界袭击之间来回切换，伙伴成长、装备养成与神魔题材剧情构成轻快日式体验。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 4005,
+    "title": "时空之轮",
+    "titleEn": "Chrono Trigger (SNES Classic Edition)",
+    "category": "角色扮演",
+    "sub": "经典日式RPG",
+    "year": 2017,
+    "platforms": [
+      "主机",
+      "PC"
+    ],
+    "developer": "Square",
+    "publisher": "史克威尔艾尼克斯",
+    "sales": 35.0,
+    "downloads": 55.0,
+    "rating": 9.0,
+    "reviews": 4200,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "经典复刻",
+      "回合制",
+      "多结局",
+      "时间旅行"
+    ],
+    "summary": "经典RPG借SNES经典版重现，七名时空战士穿越各个时代改写命运，十三个结局由回合战斗、剧情分支与关键选择决定，迷宫探索同样完整保留。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 4006,
+    "title": "伊苏8：娜诺莎的足迹",
+    "titleEn": "Ys VIII: Lacrimosa of Dana",
+    "category": "角色扮演",
+    "sub": "日式角色扮演",
+    "year": 2017,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "日本Falcom",
+    "publisher": "日本Falcom",
+    "sales": 28.0,
+    "downloads": 45.0,
+    "rating": 8.7,
+    "reviews": 2600,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "日式RPG",
+      "真伪战斗",
+      "海岛探索",
+      "连携技"
+    ],
+    "summary": "金发冒险者与八位伙伴登上被诅咒的幽灵岛，以真与假的二元战斗系统破解连环危机，昼夜循环、岛屿探索与失落的记忆碎片让剧情层层推进。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 4007,
+    "title": "永恒的柱石2：死火",
+    "titleEn": "Pillars of Eternity II: Deadfire",
+    "category": "角色扮演",
+    "sub": "西方角色扮演",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "黑曜石工作室",
+    "publisher": "黑曜石工作室",
+    "sales": 18.0,
+    "downloads": 28.0,
+    "rating": 7.9,
+    "reviews": 1400,
+    "price": 88,
+    "isFree": false,
+    "tags": [
+      "回合制",
+      "舰队管理",
+      "开放世界航海",
+      "剧情驱动"
+    ],
+    "summary": "船员继承黑帆号驶向破碎群岛，帆船编队与海上遭遇战并行，岛屿自由探索与派系抉择影响结局，是系列中最富探索感的一作。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 4008,
+    "title": "交错核心",
+    "titleEn": "CrossCode",
+    "category": "角色扮演",
+    "sub": "像素日式RPG",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Radical Fish工作室",
+    "publisher": "Radical Fish工作室",
+    "sales": 20.0,
+    "downloads": 32.0,
+    "rating": 8.6,
+    "reviews": 1500,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "像素风",
+      "即时战斗",
+      "分支剧情",
+      "音游要素"
+    ],
+    "summary": "沙漠星球档案员穿越十六个像素世界，踩点即时战斗与菜单指令切换并行，剧情分支影响NPC命运，二次元音乐与高速解谜让复古RPG焕发新生。",
+    "accent": "#f15bb5"
+  },
+  {
+    "id": 4009,
+    "title": "雨中冒险",
+    "titleEn": "Risk of Rain",
+    "category": "角色扮演",
+    "sub": "Roguelike射击",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Hopoo Games",
+    "publisher": "Gearbox发行",
+    "sales": 90.0,
+    "downloads": 140.0,
+    "rating": 8.4,
+    "reviews": 5200,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "Roguelike",
+      "弹幕射击",
+      "角色搭配",
+      "刷装备"
+    ],
+    "summary": "Roguelike弹幕射击与角色养成结合，玩家招募幸存者组队挑战不断变强的异星怪物，三位可选英雄携带独有技能与道具，随机刷取的构筑深度藏在每局之中。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 4010,
+    "title": "星球大战：陨落的武士团",
+    "titleEn": "Star Wars Jedi: Fallen Order",
+    "category": "角色扮演",
+    "sub": "动作角色扮演",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Respawn娱乐工作室",
+    "publisher": "艺电（EA）",
+    "sales": 260.0,
+    "downloads": 400.0,
+    "rating": 8.6,
+    "reviews": 13000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "光剑",
+      "探索",
+      "原力技能",
+      "科幻"
+    ],
+    "summary": "绝地武士卡里乌斯与同伴在九界夹缝中展开探险，动态抓钩战斗与原力三项结合，光剑格挡与处决节奏强烈，叙事里藏着绝地情感与帝国阴谋。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": 4011,
+    "title": "天堂杀手",
+    "titleEn": "Paradise Killer",
+    "category": "角色扮演",
+    "sub": "独立角色扮演",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Kaizen Gameworks",
+    "publisher": "Fellow Traveller",
+    "sales": 15.0,
+    "downloads": 24.0,
+    "rating": 8.1,
+    "reviews": 900,
+    "price": 128,
+    "isFree": false,
+    "tags": [
+      "开放世界",
+      "推理",
+      "时间管理",
+      "像素风"
+    ],
+    "summary": "死后七日重回天堂小镇，扮演坠天使少女调查连环谋杀案。自由探索城镇、审问居民并挑选每场决斗的对手，时间管理与谎言博弈构成独特推理玩法。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 4012,
+    "title": "炼金工房：莱莎的炼金术",
+    "titleEn": "Atelier Ryza: Ever Darkness & the Secret Hideout",
+    "category": "角色扮演",
+    "sub": "日式角色扮演",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Gust",
+    "publisher": "Gust",
+    "sales": 40.0,
+    "downloads": 60.0,
+    "rating": 8.3,
+    "reviews": 2500,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "合成系统",
+      "回合制",
+      "群岛探索",
+      "炼金术"
+    ],
+    "summary": "莱莎与两位伙伴出海探索失落群岛，以回合制战斗配合炼金壶调配与素材采集推进剧情，捏合系统可自由组合部件，委托任务与岛屿攻略交叉展开。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 4013,
+    "title": "重返未来：1999",
+    "titleEn": "Reverse: 1999",
+    "category": "角色扮演",
+    "sub": "二次元策略",
+    "year": 2021,
+    "platforms": [
+      "移动",
+      "PC"
+    ],
+    "developer": "上海Bluepoch",
+    "publisher": "上海Bluepoch",
+    "sales": 45.0,
+    "downloads": 5400.0,
+    "rating": 8.6,
+    "reviews": 26000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "回合制",
+      "卡牌构筑",
+      "复古年代",
+      "剧情向"
+    ],
+    "summary": "以复古年代剧为舞台的策略回合手游，画师小队对战与牌组构筑并行，时代奇点带来的跨时代叙事配合复古拼贴美术，让每一段剧情都充满戏剧张力。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 4014,
+    "title": "真女神转生V",
+    "titleEn": "Shin Megami Tensei V",
+    "category": "角色扮演",
+    "sub": "日式角色扮演",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Atlus",
+    "publisher": "世嘉（SEGA）",
+    "sales": 110.0,
+    "downloads": 170.0,
+    "rating": 8.6,
+    "reviews": 9500,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "恶魔收集",
+      "回合制",
+      "仲魔合成",
+      "都市怪谈"
+    ],
+    "summary": "东京恶魔界再度躁动，玩家以神格融合转生并招募大批恶魔伙伴，Press Turn战斗与仲魔军团编成深度结合，暗黑朋克画面与主题曲极具冲击力。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 4015,
+    "title": "死亡之钥",
+    "titleEn": "Death's Door",
+    "category": "角色扮演",
+    "sub": "独立动作角色扮演",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Acid Nerve",
+    "publisher": "Team17",
+    "sales": 22.0,
+    "downloads": 35.0,
+    "rating": 8.5,
+    "reviews": 1400,
+    "price": 128,
+    "isFree": false,
+    "tags": [
+      "俯视角",
+      "时间回溯",
+      "遗忘",
+      "蒸汽朋克"
+    ],
+    "summary": "命运摆渡人接手死者的最后一个遗憾，以俯视角动作战斗穿行于门与房间之间，时间可回溯、记忆可拼合，蒸汽朋克式场景藏着关于遗忘与告别的哲思。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 4016,
+    "title": "连锁回声",
+    "titleEn": "Chained Echoes",
+    "category": "角色扮演",
+    "sub": "独立日式RPG",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Matthias Linda",
+    "publisher": "DEBUT PRODUCTION",
+    "sales": 16.0,
+    "downloads": 26.0,
+    "rating": 8.5,
+    "reviews": 1600,
+    "price": 98,
+    "isFree": false,
+    "tags": [
+      "回合制",
+      "像素风",
+      "跨世代致敬",
+      "世界地图"
+    ],
+    "summary": "来自不同时代的英雄被神秘回声卷入冒险，职业成长与武器强化构筑深度十足，地图据点推进剧情，节奏紧凑地串联起致敬经典JRPG的旅程。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 4017,
+    "title": "磁带兽",
+    "titleEn": "Cassette Beasts",
+    "category": "角色扮演",
+    "sub": "怪兽收集回合",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Bytten工作室",
+    "publisher": "Bytten工作室",
+    "sales": 35.0,
+    "downloads": 55.0,
+    "rating": 8.6,
+    "reviews": 2600,
+    "price": 98,
+    "isFree": false,
+    "tags": [
+      "怪兽收集",
+      "回合制",
+      "属性相克",
+      "像素风"
+    ],
+    "summary": "在怪兽卡带世界收集并融合异种宝可梦，卡带式技能与属性相克构成回合战斗核心，剧情连接扭曲的研究小镇与商店街，训练师挑战与道馆探索并行。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 4018,
+    "title": "勇者斗恶龙3 HD-2D重制版",
+    "titleEn": "Dragon Quest III HD-2D",
+    "category": "角色扮演",
+    "sub": "经典日式RPG",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Armor Quest工作室",
+    "publisher": "史克威尔艾尼克斯",
+    "sales": 120.0,
+    "downloads": 180.0,
+    "rating": 8.4,
+    "reviews": 8000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "HD-2D",
+      "回合制",
+      "职业转职",
+      "经典BGM"
+    ],
+    "summary": "经典DQ3以立体像素材重制，八位旅人献祭仪式与怪物招揽玩法回归，职业转职、迷宫结构与名曲一一还原，是重温日式RPG源头的情怀之作。",
+    "accent": "#f15bb5"
+  },
+  {
+    "id": 4019,
+    "title": "卧龙：苍天陨落",
+    "titleEn": "Wo Long: Fallen Dynasty",
+    "category": "角色扮演",
+    "sub": "动作角色扮演",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Team Ninja",
+    "publisher": "光荣特库摩",
+    "sales": 45.0,
+    "downloads": 70.0,
+    "rating": 8.3,
+    "reviews": 4200,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "三国",
+      "姿态技",
+      "气力条",
+      "处决"
+    ],
+    "summary": "三国末年的荆州，卧龙施展奇术与关羽张飞并肩而战，姿态技与气力条决定攻防节奏，识破破绽即可处决敌人，关卡融合历史战场与妖异幻境。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 4020,
+    "title": "女神异闻录3 Reload",
+    "titleEn": "Persona 3 Reload",
+    "category": "角色扮演",
+    "sub": "二次元日式RPG",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Atlus",
+    "publisher": "世嘉（SEGA）",
+    "sales": 100.0,
+    "downloads": 150.0,
+    "rating": 8.8,
+    "reviews": 7000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "日历系统",
+      "仲魔合成",
+      "全配音",
+      "校园"
+    ],
+    "summary": "夜晚绽放的堇花带来超越生死的反转青春怪谈，重制版重绘涩谷街道与战斗演出，日夜时段切换、仲魔合成与全语音配音让沉浸感大幅提升。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": 4021,
+    "title": "星球大战：亡命之徒",
+    "titleEn": "Star Wars Outlaws",
+    "category": "角色扮演",
+    "sub": "开放世界角色扮演",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Massive Entertainment",
+    "publisher": "育碧",
+    "sales": 160.0,
+    "downloads": 240.0,
+    "rating": 7.9,
+    "reviews": 12000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "太空歌剧",
+      "潜行",
+      "偷窃任务",
+      "开放世界"
+    ],
+    "summary": "玩家扮演走私团伙的新成员，在星际边缘星系执行偷窃任务，自由探索枢纽星球、伪装潜入并驾驶飞船走私，背叛与羁绊交织成原创太空冒险。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 4022,
+    "title": "Live A Live 复活版",
+    "titleEn": "Live A Live",
+    "category": "角色扮演",
+    "sub": "经典日式RPG",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Square Enix",
+    "publisher": "史克威尔艾尼克斯",
+    "sales": 30.0,
+    "downloads": 45.0,
+    "rating": 8.9,
+    "reviews": 2000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "多结局",
+      "分支叙事",
+      "复古",
+      "实验性"
+    ],
+    "summary": "九个截然不同的时代与人生被一台电视串联，从剑豪到火箭人各自面对终局抉择，实时指令战斗与分支叙事让每一次存档都通向不同结局。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 4023,
+    "title": "魔女之帽工坊",
+    "titleEn": "Witch Hat Atelier",
+    "category": "角色扮演",
+    "sub": "独立角色扮演",
+    "year": 2025,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Sunny Syrup Studio",
+    "publisher": "Sunny Syrup Studio",
+    "sales": 25.0,
+    "downloads": 40.0,
+    "rating": 8.6,
+    "reviews": 1800,
+    "price": 198,
+    "isFree": false,
+    "tags": [
+      "店铺经营",
+      "合成配方",
+      "轻奇幻",
+      "手绘"
+    ],
+    "summary": "一群无帽魔女在圆形都市开起店铺，缝制帽子、调配药剂并帮助居民解谜，昼夜节律驱动店铺经营与城镇故事，柔和画风包裹着轻奇幻悬疑。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 4024,
+    "title": "宝可梦传说Z-A",
+    "titleEn": "Pokemon Legends: Z-A",
+    "category": "角色扮演",
+    "sub": "收集养成RPG",
+    "year": 2025,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Game Freak",
+    "publisher": "宝可梦公司",
+    "sales": 500.0,
+    "downloads": 800.0,
+    "rating": 8.5,
+    "reviews": 25000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "收集养成",
+      "回合制",
+      "城市场景",
+      "Mega进化"
+    ],
+    "summary": "阿罗拉地区重塑为摩诺亚之港，玩家在高低错落的城市间穿行收集道馆徽章，开放区域探索与回合制对战结合，多世代宝可梦回归与新Mega进化并行。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 4025,
+    "title": "吸血鬼：避世血族2",
+    "titleEn": "Vampire: The Masquerade - Bloodlines 2",
+    "category": "角色扮演",
+    "sub": "都市角色扮演",
+    "year": 2026,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "The Chinese Room工作室",
+    "publisher": "帕拉索克斯互动",
+    "sales": 90.0,
+    "downloads": 140.0,
+    "rating": 7.8,
+    "reviews": 6000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "现代都市",
+      "对话选择",
+      "社交博弈",
+      "哥特"
+    ],
+    "summary": "洛杉矶暮色之城的新生吸血鬼在各方势力夹缝中求生，侦探式对话选择、社交博弈与城市探索交织，现代背景的哥特气质浓烈，主线叙事仍带不小争议。",
+    "accent": "#4cc9f0"
+  }
+]

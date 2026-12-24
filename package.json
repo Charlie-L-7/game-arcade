@@ -1,0 +1,12 @@
+{
+  "name": "game-arcade",
+  "version": "1.0.0",
+  "private": true,
+  "description": "年度游戏大全 — 逐年回望经典，用数据读懂每年的游戏江湖",
+  "scripts": {
+    "start": "bash build/serve.sh",
+    "build": "python3 -I build/merge2.py",
+    "integrate": "python3 -I build/integrate.py",
+    "dev": "python3 -I build/merge2.py && python3 -I build/integrate.py && bash build/serve.sh"
+  }
+}

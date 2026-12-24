@@ -1,0 +1,24 @@
+{
+  "studio": "id Software",
+  "country": "美国",
+  "founded": 1991,
+  "genre": "射击",
+  "desc": "id Software由Carmack兄弟等于1991年创立于美国得州，以自研引擎与第一人称射击闻名。《Wolfenstein 3D》开创3D射击先河，《Doom》催生联机对战，《Quake》全3D引擎成为标杆，是FPS类型奠基者。",
+  "milestones": [
+    "1991年，四名Softdisk员工离职创办id",
+    "1992年《Wolfenstein 3D》开创3D射击品类",
+    "1993年《Doom》发售，掀起联机对战热潮",
+    "1995年《Doom II》推出，确立引擎授权模式",
+    "1996年《Quake》发布，全3D引擎成标杆",
+    "2004年后转向续作开发与引擎授权运营业务"
+  ],
+  "signature": [
+    "Wolfenstein 3D",
+    "Doom",
+    "Doom II",
+    "Hexen",
+    "Quake"
+  ],
+  "totalSales": 10000000,
+  "whyMatters": "定义了第一人称射击类型，引擎授权模式催生Doom、Quake等后世杰作，深刻塑造FPS与独立游戏工业格局。"
+}

@@ -1,0 +1,116 @@
+{
+  "id": "aaa",
+  "name": "3A 大作商业榜",
+  "criteria": "全球累计销量在 1500 万份以上、开发与营销投入属高预算级别的知名作品。",
+  "desc": "这份榜单盘点全球累计销量破一千五百万份的高预算大作，覆盖动作、角色扮演、射击、沙盒等主流品类。结论是：大卖不只靠巨额宣发，更靠可延展的玩法循环与长线运营。",
+  "items": [
+    {
+      "title": "侠盗飞车5",
+      "titleEn": "Grand Theft Auto V",
+      "category": "动作",
+      "sales": 20000,
+      "downloads": 8200,
+      "rating": 9.5,
+      "note": "开放世界标杆之作，多平台发行与长尾版本让它稳坐销量王座"
+    },
+    {
+      "title": "艾尔登法环：黄金之树",
+      "titleEn": "Elden Ring",
+      "category": "动作",
+      "sales": 3000,
+      "downloads": 2600,
+      "rating": 9.4,
+      "note": "高预算魂系扛鼎作，靠难度与世界观口碑换来千万级销量"
+    },
+    {
+      "title": "黑神话：悟空",
+      "titleEn": "Black Myth: Wukong",
+      "category": "动作",
+      "sales": 2000,
+      "downloads": 2400,
+      "rating": 9.0,
+      "note": "国产 3A 里程碑，首周全球铺量后靠口碑长线持续销售"
+    },
+    {
+      "title": "荒野大镖客：救赎2",
+      "titleEn": "Red Dead Redemption 2",
+      "category": "冒险解谜",
+      "sales": 5000,
+      "downloads": 1700,
+      "rating": 9.4,
+      "note": "重金打磨的叙事巅峰，极低退货率支撑其高溢价长销"
+    },
+    {
+      "title": "塞尔达传说：旷野之息",
+      "titleEn": "The Legend of Zelda: Breath of the Wild",
+      "category": "冒险解谜",
+      "sales": 3000,
+      "downloads": 1500,
+      "rating": 9.3,
+      "note": "开放冒险范式重写者，首周千万级销量靠玩法自由度破圈"
+    },
+    {
+      "title": "巫师3：狂猎",
+      "titleEn": "The Witcher 3: Wild Hunt",
+      "category": "角色扮演",
+      "sales": 6000,
+      "downloads": 1600,
+      "rating": 9.4,
+      "note": "叙事型 RPG 天花板，多年低价促销把首发销量推高一倍"
+    },
+    {
+      "title": "绝地求生",
+      "titleEn": "PUBG: Battlegrounds",
+      "category": "射击",
+      "sales": 7500,
+      "downloads": 12000,
+      "rating": 8.3,
+      "note": "现象级大逃杀首作，吃鸡模式被全球反复模仿的母体"
+    },
+    {
+      "title": "堡垒之夜",
+      "titleEn": "Fortnite",
+      "category": "多人竞技",
+      "sales": 5000,
+      "downloads": 15000,
+      "rating": 8.2,
+      "note": "免费大逃杀头部，跨界联动与赛季皮肤把玩家量变成营收"
+    },
+    {
+      "title": "我的世界",
+      "titleEn": "Minecraft",
+      "category": "沙盒创造",
+      "sales": 30000,
+      "downloads": 20000,
+      "rating": 8.8,
+      "note": "跨世代沙盒常青树，全平台累计销量冠绝所有创作类作品"
+    },
+    {
+      "title": "动物森友会：新生活",
+      "titleEn": "Animal Crossing: New Horizons",
+      "category": "模拟经营",
+      "sales": 4500,
+      "downloads": 3200,
+      "rating": 9.0,
+      "note": "疫情期爆红的经营模拟，长期更新让销量热度持续延烧"
+    },
+    {
+      "title": "马里奥赛车8 豪华版",
+      "titleEn": "Mario Kart 8 Deluxe",
+      "category": "体育竞速",
+      "sales": 4500,
+      "downloads": 2100,
+      "rating": 9.1,
+      "note": "Switch 时代最成功的第一方作品，口碑与销量双丰收"
+    },
+    {
+      "title": "舞力全开",
+      "titleEn": "Just Dance",
+      "category": "音舞游戏",
+      "sales": 7000,
+      "downloads": 1400,
+      "rating": 8.1,
+      "note": "合家欢音舞招牌，跨平台长期运营沉淀下惊人累计销量"
+    }
+  ]
+}

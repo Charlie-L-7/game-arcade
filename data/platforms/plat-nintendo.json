@@ -1,0 +1,144 @@
+{
+  "id": "nintendo",
+  "name": "任天堂平台榜",
+  "desc": "任天堂靠独占第一方作品筑起生态壁垒，塞尔达与马力欧撑起核心销量，竞速与派对品类稳守基本盘，同时以云服务持续拉长用户留存。",
+  "totalGames": 8600,
+  "totalSales": 150000,
+  "items": [
+    {
+      "title": "塞尔达传说：旷野之息",
+      "titleEn": "The Legend of Zelda: Breath of the Wild",
+      "category": "冒险解谜",
+      "sales": 3200,
+      "downloads": 3400,
+      "rating": 9.5,
+      "note": "开放世界神作起点，重新定义沙盒解谜与攀爬的自由度。"
+    },
+    {
+      "title": "塞尔达传说：王国之泪",
+      "titleEn": "The Legend of Zelda: Tears of the Kingdom",
+      "category": "冒险解谜",
+      "sales": 2200,
+      "downloads": 2400,
+      "rating": 9.6,
+      "note": "究极手让玩法自由度再进化，续写塞尔达开放世界传奇。"
+    },
+    {
+      "title": "超级马力欧兄弟 U 豪华版",
+      "titleEn": "Super Mario Bros. U Deluxe",
+      "category": "动作",
+      "sales": 1500,
+      "downloads": 1700,
+      "rating": 9.2,
+      "note": "平台跳跃手感标杆，关卡设计精妙，二维与三维玩法混搭耐玩。"
+    },
+    {
+      "title": "马里奥赛车 8 豪华版",
+      "titleEn": "Mario Kart 8 Deluxe",
+      "category": "体育竞速",
+      "sales": 2100,
+      "downloads": 2700,
+      "rating": 9.3,
+      "note": "四键操作友好又硬核竞速，联机阵容撑起主机最大社交盘。"
+    },
+    {
+      "title": "动物森友会",
+      "titleEn": "Animal Crossing: New Horizons",
+      "category": "模拟经营",
+      "sales": 4800,
+      "downloads": 5000,
+      "rating": 8.9,
+      "note": "慢节奏经营与自我表达并存，长期在线留存成绩惊人。"
+    },
+    {
+      "title": "任天堂明星大乱斗 特别版",
+      "titleEn": "Super Smash Bros. Ultimate",
+      "category": "多人竞技",
+      "sales": 1300,
+      "downloads": 1500,
+      "rating": 9.4,
+      "note": "跨世代全角色格斗殿堂，跨平台对战巩固主机第一地位。"
+    },
+    {
+      "title": "健身环大冒险",
+      "titleEn": "Ring Fit Adventure",
+      "category": "益智休闲",
+      "sales": 400,
+      "downloads": 460,
+      "rating": 8.0,
+      "note": "体感跑酷把运动游戏化，靠压力反馈成为现象级爆款。"
+    },
+    {
+      "title": "异度神剑 3",
+      "titleEn": "Xenoblade Chronicles 3",
+      "category": "角色扮演",
+      "sales": 200,
+      "downloads": 230,
+      "rating": 9.1,
+      "note": "宏大叙事与战棋深度兼具，日式角色扮演旗舰级制作水准。"
+    },
+    {
+      "title": "火焰纹章 Engage",
+      "titleEn": "Fire Emblem Engage",
+      "category": "策略",
+      "sales": 150,
+      "downloads": 190,
+      "rating": 8.7,
+      "note": "战棋联机与新叙事角色登场并行，策略热度保持稳定。"
+    },
+    {
+      "title": "喷射战士 3",
+      "titleEn": "Splatoon 3",
+      "category": "射击",
+      "sales": 1200,
+      "downloads": 2000,
+      "rating": 8.5,
+      "note": "涂地即对抗的独特射击设计，线上赛季维持长期热度。"
+    },
+    {
+      "title": "舞力全开 2023 版",
+      "titleEn": "Just Dance 2023 Edition",
+      "category": "音舞游戏",
+      "sales": 500,
+      "downloads": 850,
+      "rating": 8.0,
+      "note": "体感舞蹈覆盖全年龄层级，聚会场景带动合家欢消费。"
+    },
+    {
+      "title": "星露谷物语",
+      "titleEn": "Stardew Valley",
+      "category": "沙盒创造",
+      "sales": 400,
+      "downloads": 440,
+      "rating": 9.0,
+      "note": "像素农场沙盒独立爆款，靠口碑与异步社交带来增量。"
+    },
+    {
+      "title": "死亡空间",
+      "titleEn": "Dead Space",
+      "category": "恐怖生存",
+      "sales": 55,
+      "downloads": 60,
+      "rating": 8.9,
+      "note": "重制版把科幻恐怖搬上掌机，压迫感与场景音效拉满。"
+    },
+    {
+      "title": "最终幻想十四",
+      "titleEn": "Final Fantasy XIV",
+      "category": "MMORPG",
+      "sales": 40,
+      "downloads": 48,
+      "rating": 8.6,
+      "note": "重制版触屏操作完美适配Switch，长线运营稳定聚拢玩家。"
+    },
+    {
+      "title": "星际拓荒",
+      "titleEn": "Outer Wilds",
+      "category": "独立佳作",
+      "sales": 40,
+      "downloads": 45,
+      "rating": 9.2,
+      "note": "太空探索解谜独立神作，靠口碑与主播传播持续发酵。"
+    }
+  ]
+}

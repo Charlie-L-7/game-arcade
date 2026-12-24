@@ -1,0 +1,737 @@
+[
+  {
+    "id": 48001,
+    "title": "星露谷物语",
+    "titleEn": "Stardew Valley",
+    "category": "模拟经营",
+    "sub": "农场经营",
+    "year": 2016,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "ConcernedApe",
+    "publisher": "ConcernedApe",
+    "sales": 3200,
+    "downloads": 5760,
+    "rating": 9.0,
+    "reviews": 380000,
+    "price": 98,
+    "isFree": false,
+    "tags": [
+      "像素风",
+      "种田",
+      "挖矿",
+      "恋爱",
+      "蒸汽"
+    ],
+    "summary": "接手废弃农庄后开垦土地、种植作物、饲养牲畜、经营工坊与酒馆，通过四季节庆、社区好感和矿洞探险，把小山坡经营成自己的理想家园。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 48002,
+    "title": "集合啦！动物森友会",
+    "titleEn": "Animal Crossing: New Horizons",
+    "category": "模拟经营",
+    "sub": "岛屿生活",
+    "year": 2020,
+    "platforms": [
+      "主机",
+      "移动"
+    ],
+    "developer": "任天堂",
+    "publisher": "任天堂",
+    "sales": 3400,
+    "downloads": 6120,
+    "rating": 9.0,
+    "reviews": 500000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "岛屿经营",
+      "收集",
+      "装修",
+      "社交",
+      "休闲"
+    ],
+    "summary": "登上无人海岛开荒拓土，砍伐木材改造家具、捕捉稀有昆虫、钓遍全鱼图鉴，并把住宅与庭院装扮成个性化居所，与好友串门互赠礼物。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 48003,
+    "title": "环世界",
+    "titleEn": "RimWorld",
+    "category": "模拟经营",
+    "sub": "科幻殖民",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "卢德恩工作室",
+    "publisher": "卢德恩工作室",
+    "sales": 500,
+    "downloads": 1250,
+    "rating": 9.0,
+    "reviews": 90000,
+    "price": 108,
+    "isFree": false,
+    "tags": [
+      "殖民",
+      "科技",
+      "角色心理",
+      "程序生成",
+      "硬核"
+    ],
+    "summary": "在程序生成的星球上安排小人岗位与作息，建造住房农场、研究科技并应对疾病与袭击，用角色情绪与关系网编织出独特的殖民史诗。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 48004,
+    "title": "异星工厂",
+    "titleEn": "Factorio",
+    "category": "模拟经营",
+    "sub": "自动化工厂",
+    "year": 2020,
+    "platforms": [
+      "PC"
+    ],
+    "developer": "Wube",
+    "publisher": "Wube",
+    "sales": 500,
+    "downloads": 1250,
+    "rating": 9.4,
+    "reviews": 60000,
+    "price": 90,
+    "isFree": false,
+    "tags": [
+      "自动化",
+      "工厂",
+      "编程",
+      "工程学",
+      "沙盒"
+    ],
+    "summary": "在异星地表铺设传送带与分流器，用电钻采矿、熔炉冶炼、组装机械并插入逻辑电路，最后发射卫星索取更多资源，效率优化永无止境。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 48005,
+    "title": "冰汽时代",
+    "titleEn": "Frostpunk",
+    "category": "模拟经营",
+    "sub": "末日城建",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "11 bit 工作室",
+    "publisher": "11 bit 工作室",
+    "sales": 300,
+    "downloads": 750,
+    "rating": 8.5,
+    "reviews": 40000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "蒸汽朋克",
+      "末日",
+      "抉择",
+      "供暖",
+      "资源管理"
+    ],
+    "summary": "人类被困在冰封伦敦，必须建起发电机与住房、分配供暖与食物，在希望与绝望之间做出残酷法令，带领城市熬过每一次寒潮降临。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 48006,
+    "title": "双点医院",
+    "titleEn": "Two Point Hospital",
+    "category": "模拟经营",
+    "sub": "医院经营",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "双点工作室",
+    "publisher": "世嘉",
+    "sales": 120,
+    "downloads": 300,
+    "rating": 8.0,
+    "reviews": 12000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "医院",
+      "模拟经营",
+      "幽默",
+      "单人",
+      "扩容"
+    ],
+    "summary": "设计科室与病房布局、培训员工并安排治疗流程，用一台台奇葩机器应对光头病人等疑难杂症，把小诊所扩建成高效运转的大医院。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 48007,
+    "title": "双点校园",
+    "titleEn": "Two Point Campus",
+    "category": "模拟经营",
+    "sub": "校园经营",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "双点工作室",
+    "publisher": "世嘉",
+    "sales": 60,
+    "downloads": 150,
+    "rating": 7.8,
+    "reviews": 6000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "校园",
+      "教育经营",
+      "幽默",
+      "建造",
+      "单人"
+    ],
+    "summary": "经营一所大学校园，修建教学楼与社团场馆、招聘各学科教师并安排课程，在提高升学率与学生幸福感之间寻找平衡的办学历程。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 48008,
+    "title": "缺氧",
+    "titleEn": "Oxygen Not Included",
+    "category": "模拟经营",
+    "sub": "太空生存",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "克莱娱乐",
+    "publisher": "克莱娱乐",
+    "sales": 220,
+    "downloads": 550,
+    "rating": 8.6,
+    "reviews": 25000,
+    "price": 90,
+    "isFree": false,
+    "tags": [
+      "太空",
+      "氧气管理",
+      "建造",
+      "克隆",
+      "蒸汽"
+    ],
+    "summary": "在小行星基地里铺设通风管道、净化二氧化碳与培育作物，安排小人岗位与轮班作息，抵御热浪、鼠患与随时爆发的设备故障。",
+    "accent": "#f15bb5"
+  },
+  {
+    "id": 48009,
+    "title": "饥荒联机版",
+    "titleEn": "Don't Starve Together",
+    "category": "模拟经营",
+    "sub": "合作生存",
+    "year": 2016,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "克莱娱乐",
+    "publisher": "克莱娱乐",
+    "sales": 900,
+    "downloads": 1620,
+    "rating": 8.4,
+    "reviews": 120000,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "生存",
+      "联机",
+      "合成",
+      "四季",
+      "哥特"
+    ],
+    "summary": "三五好友结伴流落荒野，采集木材搭建基地、烹饪食物驯养生物，在四季循环与巨boss压迫下互相分工，把荒地经营成能过冬的营地。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 48010,
+    "title": "模拟农场 19",
+    "titleEn": "Farming Simulator 19",
+    "category": "模拟经营",
+    "sub": "农机农场",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "巨人软件",
+    "publisher": "巨人软件",
+    "sales": 1500,
+    "downloads": 2700,
+    "rating": 8.0,
+    "reviews": 60000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "农机",
+      "收割",
+      "畜牧",
+      "多人联机",
+      "沙盒"
+    ],
+    "summary": "驾驶收割机与播种机打理成片田地，养殖牲畜、挤奶榨油并雇佣农工，跨作物季节规划耕种与出售节奏，享受慢节奏农场生活。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": 48011,
+    "title": "模拟农场 22",
+    "titleEn": "Farming Simulator 22",
+    "category": "模拟经营",
+    "sub": "农机农场",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "巨人软件",
+    "publisher": "巨人软件",
+    "sales": 1400,
+    "downloads": 2520,
+    "rating": 8.2,
+    "reviews": 55000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "农机",
+      "季节",
+      "畜牧",
+      "生产链",
+      "沙盒"
+    ],
+    "summary": "升级后的农场引入更真实的季节生产链，从播种到加工一条龙，独自或与好友协作经营土地、畜场与林地，把作物卖成源源不断的收入。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 48012,
+    "title": "十字军之王 III",
+    "titleEn": "Crusader Kings III",
+    "category": "模拟经营",
+    "sub": "策略王国",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "帕拉多克斯",
+    "publisher": "帕拉多克斯",
+    "sales": 220,
+    "downloads": 550,
+    "rating": 8.6,
+    "reviews": 35000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "中世纪",
+      "王室",
+      "权谋",
+      "策略",
+      "联机"
+    ],
+    "summary": "扮演中世纪君主经营领地与家系，通过联姻、暗杀与宗教经营扩张版图，把王朝的兴衰交给继承人与宫廷关系网决定。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 48013,
+    "title": "星球游乐园",
+    "titleEn": "Planet Coaster",
+    "category": "模拟经营",
+    "sub": "主题乐园",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "前沿工作室",
+    "publisher": "前沿工作室",
+    "sales": 140,
+    "downloads": 350,
+    "rating": 8.2,
+    "reviews": 18000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "游乐园",
+      "过山车",
+      "主题",
+      "建造",
+      "经营"
+    ],
+    "summary": "用模块化组件拼装过山车与游乐设施，规划园区动线与主题装饰，训练员工并不断翻新吸引客流，打造口碑最好的主题度假区。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 48014,
+    "title": "侏罗纪世界：进化",
+    "titleEn": "Jurassic World Evolution",
+    "category": "模拟经营",
+    "sub": "恐龙乐园",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "前沿工作室",
+    "publisher": "前沿工作室",
+    "sales": 300,
+    "downloads": 750,
+    "rating": 8.0,
+    "reviews": 35000,
+    "price": 198,
+    "isFree": false,
+    "tags": [
+      "恐龙",
+      "园区经营",
+      "建造",
+      "孵蛋",
+      "生态"
+    ],
+    "summary": "经营一座恐龙乐园，圈养喂食各类史前生物并建设围栏与观景设施，靠门票与周边盈利，再安排研究员杂交培育新物种稳住客流。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 48015,
+    "title": "史莱姆牧场",
+    "titleEn": "Slime Rancher",
+    "category": "模拟经营",
+    "sub": "牧场养成",
+    "year": 2017,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "莫诺米公园",
+    "publisher": "莫诺米公园",
+    "sales": 300,
+    "downloads": 750,
+    "rating": 8.4,
+    "reviews": 30000,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "史莱姆",
+      "收集",
+      "可爱",
+      "饲养",
+      "第一人称"
+    ],
+    "summary": "在草原上吸溜各种颜色的史莱姆，喂食特定食物改变其产出与属性，搭建管道设施与围墙围场扩建牧场，解锁稀有个体并卖货赚钱。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 48016,
+    "title": "幸福工厂",
+    "titleEn": "Satisfactory",
+    "category": "模拟经营",
+    "sub": "科幻工厂",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "咖啡渍工作室",
+    "publisher": "咖啡渍工作室",
+    "sales": 280,
+    "downloads": 700,
+    "rating": 9.0,
+    "reviews": 40000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "第一人称",
+      "工厂",
+      "自动化",
+      "开放世界",
+      "太空"
+    ],
+    "summary": "徒步踏上异星荒原建造巨型工厂，用传送带与管道串起冶炼装配全流程，配上无人机与喷气背包跨越地形，一步步把熔炉送上轨道。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 48017,
+    "title": "星界边境",
+    "titleEn": "Starbound",
+    "category": "模拟经营",
+    "sub": "太空探索",
+    "year": 2016,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "查克鱼游戏",
+    "publisher": "查克鱼游戏",
+    "sales": 320,
+    "downloads": 800,
+    "rating": 8.0,
+    "reviews": 35000,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "沙盒",
+      "太空",
+      "建造",
+      "挖矿",
+      "多星球"
+    ],
+    "summary": "驾驶飞船在数十颗星球间穿梭采矿伐木，搭建基地与自动化农场、驯服宠物伙伴，再把战利品卖回镇上换取下一段旅程的补给。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 48018,
+    "title": "波西亚时光",
+    "titleEn": "My Time at Portia",
+    "category": "模拟经营",
+    "sub": "废土经营",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "帕斯亚科技",
+    "publisher": "Team17",
+    "sales": 130,
+    "downloads": 325,
+    "rating": 8.3,
+    "reviews": 18000,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "废土",
+      "经营",
+      "自动化",
+      "恋爱",
+      "开放世界"
+    ],
+    "summary": "在旧世界遗迹的小镇开起工坊，采矿伐木打造机器、耕种农场经营店铺，还能配枪迎战夜潮怪兽与三位可攻略的伙伴，重建属于你的小镇。",
+    "accent": "#f15bb5"
+  },
+  {
+    "id": 48019,
+    "title": "动物餐厅",
+    "titleEn": "Animal Restaurant",
+    "category": "模拟经营",
+    "sub": "餐厅经营",
+    "year": 2019,
+    "platforms": [
+      "移动"
+    ],
+    "developer": "心动网络",
+    "publisher": "心动网络",
+    "sales": 70,
+    "downloads": 175,
+    "rating": 8.6,
+    "reviews": 8000,
+    "price": 18,
+    "isFree": false,
+    "tags": [
+      "治愈",
+      "餐厅",
+      "萌系",
+      "布置",
+      "合成"
+    ],
+    "summary": "经营一间温暖的小动物餐厅，研究菜谱、招待挑剔的客人并布置温馨陈设，看着小熊忙碌端盘，在轻松节奏里收获治愈感。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 48020,
+    "title": "中国式家长",
+    "titleEn": "Chinese Parents",
+    "category": "模拟经营",
+    "sub": "家庭养成",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "墨鱼玩游戏",
+    "publisher": "椰岛游戏",
+    "sales": 320,
+    "downloads": 800,
+    "rating": 8.0,
+    "reviews": 20000,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "养成",
+      "家庭",
+      "升学",
+      "幽默",
+      "中国元素"
+    ],
+    "summary": "从婴儿期陪伴孩子成长，安排补习兴趣与作息时间以提高属性和升学率，用诙谐的日常桥段调侃教育压力与代际观念。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": 48021,
+    "title": "太吾绘卷",
+    "titleEn": "The Scroll of Taiwu",
+    "category": "模拟经营",
+    "sub": "武侠经营",
+    "year": 2018,
+    "platforms": [
+      "PC"
+    ],
+    "developer": "螺舟工作室",
+    "publisher": "螺舟工作室",
+    "sales": 300,
+    "downloads": 750,
+    "rating": 8.5,
+    "reviews": 45000,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "武侠",
+      "门派",
+      "角色养成",
+      "策略",
+      "江湖"
+    ],
+    "summary": "经营门派接纳弟子、制定功法与内务安排，通过战斗与江湖事件积累声望，在恩怨交织的武林中把传承推向新的高度。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 48022,
+    "title": "开罗游戏发展物语",
+    "titleEn": "Game Dev Story",
+    "category": "模拟经营",
+    "sub": "像素经营",
+    "year": 2017,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "开罗游戏",
+    "publisher": "开罗游戏",
+    "sales": 80,
+    "downloads": 200,
+    "rating": 8.6,
+    "reviews": 8000,
+    "price": 38,
+    "isFree": false,
+    "tags": [
+      "像素",
+      "开发模拟",
+      "经营",
+      "独立游戏",
+      "创意"
+    ],
+    "summary": "组建三人小团队从街机点子起步，编程绘图接单开发游戏，把利润投进设备与人才，看着作品从粗糙原型成长为销量爆款。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 48023,
+    "title": "巨型商场物语",
+    "titleEn": "Mega Mall Story",
+    "category": "模拟经营",
+    "sub": "商场经营",
+    "year": 2016,
+    "platforms": [
+      "PC",
+      "移动"
+    ],
+    "developer": "开罗游戏",
+    "publisher": "开罗游戏",
+    "sales": 40,
+    "downloads": 100,
+    "rating": 8.4,
+    "reviews": 4000,
+    "price": 38,
+    "isFree": false,
+    "tags": [
+      "像素",
+      "商场",
+      "经营",
+      "连锁",
+      "单机"
+    ],
+    "summary": "从空荡楼层开始招商引店，按主题分区搭配餐饮与服饰业态，用广告与促销提升客流，把单间店铺扩建成覆盖全城的大型购物中心。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 48024,
+    "title": "游乐园建造者",
+    "titleEn": "Parkitect",
+    "category": "模拟经营",
+    "sub": "乐园建造",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "泰克塞尔工作室",
+    "publisher": "泰克塞尔工作室",
+    "sales": 60,
+    "downloads": 150,
+    "rating": 8.6,
+    "reviews": 6000,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "建造",
+      "过山车",
+      "物理",
+      "主题乐园",
+      "沙盒"
+    ],
+    "summary": "在网格地面上自由铺设轨道与设施，用真实物理调试过山车与碰碰车，划分主题区并培训员工，兼顾效率与游玩的乐趣。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 48025,
+    "title": "王国与城堡",
+    "titleEn": "Kingdoms and Castles",
+    "category": "模拟经营",
+    "sub": "城堡经营",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Evil Twin Artworks",
+    "publisher": "Evil Twin Artworks",
+    "sales": 30,
+    "downloads": 75,
+    "rating": 8.2,
+    "reviews": 3000,
+    "price": 98,
+    "isFree": false,
+    "tags": [
+      "中世纪",
+      "城堡",
+      "像素",
+      "策略",
+      "塔防"
+    ],
+    "summary": "在岛上筑起石墙高塔与农舍水渠，招募村民分工种田伐木并训练士兵，用经济与军事布局抵挡一波波来访的邻国军队。",
+    "accent": "#4cc9f0"
+  }
+]

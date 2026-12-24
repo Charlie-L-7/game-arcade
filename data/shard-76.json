@@ -1,0 +1,734 @@
+[
+  {
+    "id": 76001,
+    "title": "昆特牌",
+    "titleEn": "The Witcher 3: Gwent",
+    "category": "卡牌棋牌",
+    "sub": "策略卡牌",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "CD Projekt RED（波兰 CDPR）",
+    "publisher": "CD Projekt S.A.（CDPR）",
+    "sales": 40,
+    "downloads": 4500,
+    "rating": 8.6,
+    "reviews": 32000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "卡牌对战",
+      "策略",
+      "免费",
+      "昆特牌",
+      "收集"
+    ],
+    "summary": "以《巫师》世界观为背景的卡牌对战，牌组分近战、远程与天气系，排兵布阵讲究站位与天气加成，衍生出数列与埋伏等进阶流派。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 76002,
+    "title": "影之诗",
+    "titleEn": "Shadowverse",
+    "category": "卡牌棋牌",
+    "sub": "竞技卡牌",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "移动"
+    ],
+    "developer": "Cygames（赛狗工作室）",
+    "publisher": "Cygames（赛狗工作室）",
+    "sales": 30,
+    "downloads": 8000,
+    "rating": 8.4,
+    "reviews": 45000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "日式卡牌",
+      "竞技",
+      "免费",
+      "卡组构筑",
+      "动漫"
+    ],
+    "summary": "经典日式幻想卡牌对战，职业与卡牌稀有度体系庞大，主线剧情之外提供无限乱斗与指定任务，天梯对战节奏紧凑、上手门槛适中。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 76003,
+    "title": "皇室战争",
+    "titleEn": "Clash Royale",
+    "category": "卡牌棋牌",
+    "sub": "即时策略卡牌",
+    "year": 2016,
+    "platforms": [
+      "移动"
+    ],
+    "developer": "Supercell（超级细胞）",
+    "publisher": "Supercell（超级细胞）",
+    "sales": 60,
+    "downloads": 25000,
+    "rating": 8.2,
+    "reviews": 90000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "即时对战",
+      "卡牌",
+      "免费",
+      "塔防",
+      "竞技场"
+    ],
+    "summary": "八分钟一局的即时策略对决，双方在三条赛道部署兵种与法术，收集宝可梦式单位组成卡组，攻塔与防守节奏博弈极为上头。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 76004,
+    "title": "腾讯象棋",
+    "titleEn": "Chinese Chess",
+    "category": "卡牌棋牌",
+    "sub": "棋类对战",
+    "year": 2016,
+    "platforms": [
+      "移动",
+      "PC"
+    ],
+    "developer": "腾讯游戏",
+    "publisher": "腾讯游戏",
+    "sales": 20,
+    "downloads": 6000,
+    "rating": 7.6,
+    "reviews": 25000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "中国象棋",
+      "免费",
+      "对战",
+      "残局",
+      "新手友好"
+    ],
+    "summary": "国民级中国象棋手游，规则实现完整，支持人机对弈、赛事与残局闯关，可切换棋盘特效与语音，复盘悔棋功能适合新手练习。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 76005,
+    "title": "万智牌：竞技场",
+    "titleEn": "Magic: The Gathering Arena",
+    "category": "卡牌棋牌",
+    "sub": "集换式卡牌",
+    "year": 2017,
+    "platforms": [
+      "PC",
+      "移动"
+    ],
+    "developer": "威斯达研究所 Wizards of the Coast",
+    "publisher": "孩之宝 Hasbro",
+    "sales": 120,
+    "downloads": 3500,
+    "rating": 8.3,
+    "reviews": 30000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "集换式卡牌",
+      "免费",
+      "竞技",
+      "万智牌",
+      "策略"
+    ],
+    "summary": "集换式卡牌鼻祖的数字竞技场，构筑、竞技场与轮抽三大模式还原实体规则，海量卡牌与专业赛事让每一场对局都有战术深度。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 76006,
+    "title": "欢乐斗地主",
+    "titleEn": "Happy Dou Dizhu",
+    "category": "卡牌棋牌",
+    "sub": "棋牌对战",
+    "year": 2017,
+    "platforms": [
+      "移动",
+      "PC"
+    ],
+    "developer": "腾讯游戏",
+    "publisher": "腾讯游戏",
+    "sales": 150,
+    "downloads": 32000,
+    "rating": 7.8,
+    "reviews": 60000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "斗地主",
+      "免费",
+      "休闲",
+      "对战",
+      "国民棋牌"
+    ],
+    "summary": "国民级三人斗地主手游，经典与癞子模式覆盖各路牌桌，牌型提示与一键出牌降低门槛，段位联赛与好友房让对战随时开桌。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 76007,
+    "title": "Artifact",
+    "titleEn": "Artifact",
+    "category": "卡牌棋牌",
+    "sub": "策略卡牌",
+    "year": 2018,
+    "platforms": [
+      "PC"
+    ],
+    "developer": "Valve（阀门工作室）",
+    "publisher": "Valve（阀门工作室）",
+    "sales": 12,
+    "downloads": 40,
+    "rating": 6.2,
+    "reviews": 9000,
+    "price": 198,
+    "isFree": false,
+    "tags": [
+      "策略",
+      "3A",
+      "抽卡",
+      "Dota",
+      "运营停摆"
+    ],
+    "summary": "Valve 基于Dota宇宙打造的策略卡牌，玩家在棋盘上布阵并驱动单位攻塔，英雄与装备抽卡机制颇有新意，但后续运营乏善可陈逐渐式微。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 76008,
+    "title": "格瑞夫兰斯",
+    "titleEn": "Griftlands",
+    "category": "卡牌棋牌",
+    "sub": "肉鸽卡牌",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Klei Entertainment（克莱娱乐）",
+    "publisher": "Klei Entertainment（克莱娱乐）",
+    "sales": 60,
+    "downloads": 180,
+    "rating": 8.0,
+    "reviews": 6000,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "肉鸽",
+      "卡牌",
+      "谈判",
+      "剧情",
+      "独立佳作"
+    ],
+    "summary": "以谈判与抉择为核心的外星荒地卡牌冒险，用牌谈判换取资源与情报，卡牌战斗之外的选择分支带来极强的叙事重玩价值。",
+    "accent": "#f15bb5"
+  },
+  {
+    "id": 76009,
+    "title": "杀戮尖塔",
+    "titleEn": "Slay the Spire",
+    "category": "卡牌棋牌",
+    "sub": "肉鸽卡牌",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "Mega Crit（大批判工作室）",
+    "publisher": "Mega Crit（大批判工作室）",
+    "sales": 380,
+    "downloads": 900,
+    "rating": 9.1,
+    "reviews": 380000,
+    "price": 78,
+    "isFree": false,
+    "tags": [
+      "肉鸽",
+      "卡组构筑",
+      "独立神作",
+      "牌库",
+      "高口碑"
+    ],
+    "summary": "爬塔式肉鸽卡牌标杆，几十张卡牌与上千种组合搭配出流派路线，随机事件与遗物层层加成，每局三十分钟的高密度抉择令人欲罢不能。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 76010,
+    "title": "骰子地牢",
+    "titleEn": "Dicey Dungeons",
+    "category": "卡牌棋牌",
+    "sub": "肉鸽卡牌",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "Terry Cavanagh Games（特里·卡瓦纳）",
+    "publisher": "Digerati（迪杰拉蒂发行）",
+    "sales": 70,
+    "downloads": 220,
+    "rating": 8.4,
+    "reviews": 5000,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "肉鸽",
+      "骰子",
+      "卡牌",
+      "像素",
+      "独立佳作"
+    ],
+    "summary": "把骰子变成卡牌的肉鸽Roguelike，掷骰结果实时改写卡牌效果，升级时三选一形成流派，搭配消耗与防御机制让每回合都算数。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": 76011,
+    "title": "怪物列车",
+    "titleEn": "Monster Train",
+    "category": "卡牌棋牌",
+    "sub": "策略卡牌",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "Shiny Shoe（擦鞋工作室）",
+    "publisher": "Shiny Shoe（擦鞋工作室）",
+    "sales": 180,
+    "downloads": 520,
+    "rating": 8.7,
+    "reviews": 45000,
+    "price": 88,
+    "isFree": false,
+    "tags": [
+      "卡组构筑",
+      "塔防",
+      "回合制",
+      "高口碑",
+      "策略"
+    ],
+    "summary": "蒸汽朋克列车守护肉鸽卡牌，四条车厢对应单位与法术的部署位，楼层间持续加压，爬塔式关卡设计与多流派构筑深度十足。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 76012,
+    "title": "雀魂",
+    "titleEn": "Mahjong Soul",
+    "category": "卡牌棋牌",
+    "sub": "棋牌对战",
+    "year": 2020,
+    "platforms": [
+      "移动",
+      "PC"
+    ],
+    "developer": "Catfood Studio（猫粮工作室）",
+    "publisher": "猫粮工作室",
+    "sales": 40,
+    "downloads": 12000,
+    "rating": 8.1,
+    "reviews": 20000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "日式麻将",
+      "免费",
+      "二次元",
+      "对战",
+      "角色养成"
+    ],
+    "summary": "融合角色养成的日式麻将手游，牌效设计贴合血战与立直规则，角色成长与皮肤装饰并行，段位场中规中矩的牌局也让人津津有味。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 76013,
+    "title": "英雄联盟：符文大地传说",
+    "titleEn": "Legends of Runeterra",
+    "category": "卡牌棋牌",
+    "sub": "集换式卡牌",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "移动"
+    ],
+    "developer": "Riot Games（拳头游戏）",
+    "publisher": "Riot Games（拳头游戏）",
+    "sales": 60,
+    "downloads": 4500,
+    "rating": 8.0,
+    "reviews": 30000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "集换式卡牌",
+      "免费",
+      "英雄联盟",
+      "策略",
+      "自走棋"
+    ],
+    "summary": "拳头基于英雄联盟宇宙推出的集换卡牌，牌库共享机制让多套卡组自由切换，回合制战斗配齐六张即可开战，卡面彩蛋引发情怀潮。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 76014,
+    "title": "邪恶冥刻",
+    "titleEn": "Inscryption",
+    "category": "卡牌棋牌",
+    "sub": "卡牌RPG",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "Daniel Mullins Games（丹尼尔·穆林斯）",
+    "publisher": "Daniel Mullins Games（丹尼尔·穆林斯）",
+    "sales": 220,
+    "downloads": 650,
+    "rating": 9.0,
+    "reviews": 120000,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "卡牌RPG",
+      "剧情",
+      "恐怖",
+      "独立神作",
+      "解谜"
+    ],
+    "summary": "表面是像素卡牌对战、内里是心理惊悚叙事的独立神作，牌桌规则随章节推进不断变形，玩家与神秘鹿角人之间的博弈极具压迫感。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 76015,
+    "title": "循环英雄",
+    "titleEn": "Loop Hero",
+    "category": "卡牌棋牌",
+    "sub": "肉鸽卡牌",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "Four Quarters（四分之一工作室）",
+    "publisher": "Four Quarters（四分之一工作室）",
+    "sales": 150,
+    "downloads": 480,
+    "rating": 8.6,
+    "reviews": 40000,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "肉鸽",
+      "放置",
+      "卡牌",
+      "循环",
+      "构筑"
+    ],
+    "summary": "以地图回环为骨架的放置卡牌Roguelike，沿环路放置地标与事件不断改变每圈收益，圈层循环与卡组成长叠加出独特的自动化策略体验。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 76016,
+    "title": "漫威终极逆转",
+    "titleEn": "Marvel Snap",
+    "category": "卡牌棋牌",
+    "sub": "竞技卡牌",
+    "year": 2022,
+    "platforms": [
+      "移动"
+    ],
+    "developer": "Second Dinner（第二晚餐工作室）",
+    "publisher": "Nuverse（腾讯海外）",
+    "sales": 30,
+    "downloads": 9000,
+    "rating": 8.4,
+    "reviews": 35000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "卡牌对战",
+      "免费",
+      "漫威",
+      "赛季",
+      "收集"
+    ],
+    "summary": "漫威IP的快节奏卡牌对战，三回合六费定胜负，地点与连环机制制造翻盘空间，卡池扩充与赛季主题让每期都有新花样。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 76017,
+    "title": "数码宝贝卡牌游戏",
+    "titleEn": "Digimon Card Game",
+    "category": "卡牌棋牌",
+    "sub": "集换式卡牌",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "移动",
+      "主机"
+    ],
+    "developer": "万代南梦宫 Bandai Namco",
+    "publisher": "万代南梦宫 Bandai Namco",
+    "sales": 25,
+    "downloads": 1500,
+    "rating": 7.9,
+    "reviews": 12000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "集换式卡牌",
+      "免费",
+      "数码宝贝",
+      "养成",
+      "对战"
+    ],
+    "summary": "以数码宝贝进化为主题的实体集换卡牌数字化版本，育成与战斗并行，数码兽属性克制与进化路线构成策略深度，情怀玩家众多。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 76018,
+    "title": "游戏王：大师决斗",
+    "titleEn": "Yu-Gi-Oh! Master Duel",
+    "category": "卡牌棋牌",
+    "sub": "集换式卡牌",
+    "year": 2023,
+    "platforms": [
+      "移动",
+      "PC",
+      "主机"
+    ],
+    "developer": "科乐美 Konami",
+    "publisher": "科乐美 Konami",
+    "sales": 80,
+    "downloads": 20000,
+    "rating": 8.3,
+    "reviews": 70000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "集换式卡牌",
+      "免费",
+      "游戏王",
+      "召唤",
+      "竞技场"
+    ],
+    "summary": "官方正统的游戏王数字对战平台，召唤与连锁规则高度还原，卡池分赛季轮换与竞技场爬梯机制，让新手和老玩家都能找到对战乐趣。",
+    "accent": "#f15bb5"
+  },
+  {
+    "id": 76019,
+    "title": "宝可梦卡牌线上版",
+    "titleEn": "Pokémon TCG Live",
+    "category": "卡牌棋牌",
+    "sub": "集换式卡牌",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "移动"
+    ],
+    "developer": "宝可梦公司 The Pokémon Company（宝可梦公司）",
+    "publisher": "宝可梦公司 The Pokémon Company（宝可梦公司）",
+    "sales": 30,
+    "downloads": 2500,
+    "rating": 8.0,
+    "reviews": 15000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "集换式卡牌",
+      "免费",
+      "宝可梦",
+      "对战",
+      "IP"
+    ],
+    "summary": "宝可梦官方卡牌对战平台，收集图鉴与对战合二为一，卡牌插画与宝可梦设定联动，规则简化让新玩家也能快速上手竞技场。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 76020,
+    "title": "小丑牌",
+    "titleEn": "Balatro",
+    "category": "卡牌棋牌",
+    "sub": "肉鸽卡牌",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "LocalThunk（独立开发者）",
+    "publisher": "LocalThunk（独立开发者）",
+    "sales": 450,
+    "downloads": 1100,
+    "rating": 9.0,
+    "reviews": 250000,
+    "price": 45,
+    "isFree": false,
+    "tags": [
+      "肉鸽",
+      "扑克",
+      "牌型构筑",
+      "独立神作",
+      "现象级"
+    ],
+    "summary": "以扑克牌型为核心的肉鸽卡牌，筹码乘算与小丑牌加成层层叠乘，一局四十分钟越玩越上头，销量破千万的独立黑马之作。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": 76021,
+    "title": "宝可梦卡牌口袋",
+    "titleEn": "Pokémon TCG Pocket",
+    "category": "卡牌棋牌",
+    "sub": "集换式卡牌",
+    "year": 2024,
+    "platforms": [
+      "移动"
+    ],
+    "developer": "宝可梦公司 / Creatures / Game Freak",
+    "publisher": "宝可梦公司 The Pokémon Company（宝可梦公司）",
+    "sales": 20,
+    "downloads": 15000,
+    "rating": 8.2,
+    "reviews": 50000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "集换式卡牌",
+      "免费",
+      "宝可梦",
+      "轻量",
+      "手机"
+    ],
+    "summary": "为手机端量身打造的宝可梦卡牌对战，十五分钟一局轻松明快，卡面艺术精致且能与掌机互通，收集与对战节奏都相当舒适。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 76022,
+    "title": "怪物列车2",
+    "titleEn": "Monster Train 2",
+    "category": "卡牌棋牌",
+    "sub": "策略卡牌",
+    "year": 2025,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "Shiny Shoe（擦鞋工作室）",
+    "publisher": "Shiny Shoe（擦鞋工作室）",
+    "sales": 60,
+    "downloads": 200,
+    "rating": 8.6,
+    "reviews": 15000,
+    "price": 98,
+    "isFree": false,
+    "tags": [
+      "卡组构筑",
+      "塔防",
+      "续作",
+      "高口碑",
+      "策略"
+    ],
+    "summary": "蒸汽朋克列车构筑的续章，双倍地图与新英雄登场扩展了路线选择，卡组与遗物的联动更深，节奏更紧的爬塔体验依旧扎实。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 76023,
+    "title": "影之诗：世界之外",
+    "titleEn": "Shadowverse: Worlds Beyond",
+    "category": "卡牌棋牌",
+    "sub": "竞技卡牌",
+    "year": 2025,
+    "platforms": [
+      "PC",
+      "移动",
+      "主机"
+    ],
+    "developer": "Cygames（赛狗工作室）",
+    "publisher": "Cygames（赛狗工作室）",
+    "sales": 25,
+    "downloads": 3000,
+    "rating": 8.0,
+    "reviews": 12000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "日式卡牌",
+      "免费",
+      "竞技",
+      "续作",
+      "进化"
+    ],
+    "summary": "影之诗全新世代作品，主打超级进化与多职业卡组，战场上的连锁演出更具压迫感，天梯与乱斗模式并存维持着稳定的社区热度。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 76024,
+    "title": "杀戮尖塔2",
+    "titleEn": "Slay the Spire 2",
+    "category": "卡牌棋牌",
+    "sub": "肉鸽卡牌",
+    "year": 2026,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Mega Crit（大批判工作室）",
+    "publisher": "Mega Crit（大批判工作室）",
+    "sales": 150,
+    "downloads": 400,
+    "rating": 8.9,
+    "reviews": 80000,
+    "price": 98,
+    "isFree": false,
+    "tags": [
+      "肉鸽",
+      "卡组构筑",
+      "续作",
+      "高口碑",
+      "策略"
+    ],
+    "summary": "肉鸽卡牌标杆的全新续作，职业、事件与卡牌数量全面扩充，多路线分支与更强的构筑联动让每局爬塔都充满未知变数。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 76025,
+    "title": "幻兽帕鲁卡牌游戏",
+    "titleEn": "Palworld TCG",
+    "category": "卡牌棋牌",
+    "sub": "集换式卡牌",
+    "year": 2026,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Bushiroad（布希罗德）",
+    "publisher": "Bushiroad（布希罗德）",
+    "sales": 40,
+    "downloads": 150,
+    "rating": 7.8,
+    "reviews": 8000,
+    "price": 128,
+    "isFree": false,
+    "tags": [
+      "集换式卡牌",
+      "IP联动",
+      "幻兽帕鲁",
+      "双人",
+      "对战"
+    ],
+    "summary": "爆红IP幻兽帕鲁的官方集换式卡牌对战，帕鲁特性与训练场养成相互配合，双人对战之外还有赛事与收集要素待打磨。",
+    "accent": "#4cc9f0"
+  }
+]

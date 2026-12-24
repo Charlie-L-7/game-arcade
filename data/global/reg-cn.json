@@ -1,0 +1,81 @@
+{
+  "region": "中国大陆",
+  "primaryLang": "中文",
+  "desc": "中国大陆是全球规模最大、竞争最激烈的游戏市场：移动端以安卓与 iOS 为主体，玩家偏好免费加内购、随时开黑组队，竞技与轻度品类占据大盘；PC 与主机由核心圈层支撑。国风与二次元题材最易出圈，节假日是消费高峰，支付以微信、支付宝为主。",
+  "topPlatforms": [
+    { "name": "Android（华为、小米、OPPO、vivo、应用宝等）", "share": "下载量占绝对主导，约为大盘六成以上" },
+    { "name": "iOS（App Store 中国区）", "share": "占比约两三成，付费能力与客单价最高" },
+    { "name": "PC（WeGame、Steam 国区、Epic）", "share": "占比不大，但端游、竞技与买断制作品集中地" },
+    { "name": "主机（PlayStation、Xbox 及移植 PC 主机版）", "share": "体量很小，属高单价的小众圈层市场" }
+  ],
+  "topGenres": [
+    { "name": "多人竞技", "heat": "最热，MOBA 与战术竞技长期霸榜，组队开黑是核心玩法" },
+    { "name": "角色扮演", "heat": "热度极高，二次元与开放世界驱动，付费深度长尾" },
+    { "name": "动作", "heat": "稳定高位，手机动作与主机级国产 3A 都在此分流量" },
+    { "name": "益智休闲", "heat": "下载量巨大，社交派对与小游戏传播速度极快" },
+    { "name": "沙盒创造", "heat": "长青品类，低龄与 UGC 创作者生态撑起规模" }
+  ],
+  "milestones": [
+    { "year": 2015, "event": "《王者荣耀》上线掀起全民 MOBA 热潮，奠定国产手游竞技霸主的地位" },
+    { "year": 2018, "event": "游戏版号审批恢复发放，腾讯网易等厂商重回正轨，市场重回增长轨道" },
+    { "year": 2020, "event": "《原神》全球公测，国产开放世界走向海外，拉动整个二次元品类扩张" },
+    { "year": 2024, "event": "《黑神话：悟空》八月发售，国产单机品质与文化输出引发全网热议" }
+  ],
+  "flagship": [
+    {
+      "title": "王者荣耀",
+      "titleEn": "Honor of Kings",
+      "category": "动作",
+      "sales": 20000.0,
+      "downloads": 50000.0,
+      "rating": 8.6,
+      "note": "国民级 MOBA，赛事与社交链让它十年长青"
+    },
+    {
+      "title": "和平精英",
+      "titleEn": "Game for Peace",
+      "category": "多人竞技",
+      "sales": 3000.0,
+      "downloads": 30000.0,
+      "rating": 8.0,
+      "note": "战术竞技领头羊，版本节奏与联动频繁"
+    },
+    {
+      "title": "原神",
+      "titleEn": "Genshin Impact",
+      "category": "角色扮演",
+      "sales": 2000.0,
+      "downloads": 10000.0,
+      "rating": 8.5,
+      "note": "免费跨端开放世界，把国产手游推向全球"
+    },
+    {
+      "title": "蛋仔派对",
+      "titleEn": "Eggy Party",
+      "category": "益智休闲",
+      "sales": 3000.0,
+      "downloads": 40000.0,
+      "rating": 7.8,
+      "note": "低龄社交爆款，靠外观与UGC持续续命"
+    },
+    {
+      "title": "黑神话：悟空",
+      "titleEn": "Black Myth: Wukong",
+      "category": "动作",
+      "sales": 3000.0,
+      "downloads": 2000.0,
+      "rating": 9.0,
+      "note": "国产 3A 标杆，抬高单机天花板与口碑"
+    },
+    {
+      "title": "迷你世界",
+      "titleEn": "Mini World",
+      "category": "沙盒创造",
+      "sales": 800.0,
+      "downloads": 22000.0,
+      "rating": 7.6,
+      "note": "沙盒 UGC 生态繁荣，低龄玩家盘踞大半"
+    }
+  ],
+  "tips": "优先选有稳定版本更新与赛事生态的作品，跨端账号可同步进度；预算紧张可先玩免费大厂产品再补佳作。"
+}

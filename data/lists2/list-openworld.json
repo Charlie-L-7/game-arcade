@@ -1,0 +1,116 @@
+{
+  "id": "openworld",
+  "name": "开放世界代表作",
+  "criteria": "以可自由探索的无缝大地图为核心卖点，且在销量、口碑或玩法定义上具备标杆意义的开放世界作品。",
+  "desc": "这份榜单看开放世界玩法的标杆作品，标准是地图是否真正驱动玩法而非仅供跑图。结论是头部作品靠系统深度留人，原神代表规模化路线，巫3与法环凭内容质量占据口碑高地。",
+  "items": [
+    {
+      "title": "巫师3：狂猎",
+      "titleEn": "The Witcher 3: Wild Hunt",
+      "category": "冒险解谜",
+      "sales": 5000,
+      "downloads": 8200,
+      "rating": 9.2,
+      "note": "叙事与开放地图结合的标杆，用任务链撑起可自由探索的辽阔世界"
+    },
+    {
+      "title": "艾尔登法环",
+      "titleEn": "Elden Ring",
+      "category": "独立佳作",
+      "sales": 3000,
+      "downloads": 3800,
+      "rating": 9.2,
+      "note": "以系统设计定义开放世界范式，动态天气与物理引擎改变玩法逻辑"
+    },
+    {
+      "title": "荒野大镖客：救赎2",
+      "titleEn": "Red Dead Redemption 2",
+      "category": "动作",
+      "sales": 2800,
+      "downloads": 4200,
+      "rating": 9.3,
+      "note": "开放世界动作的天花板，战斗手感与场景交互都做到行业顶尖水平"
+    },
+    {
+      "title": "塞尔达传说：旷野之息",
+      "titleEn": "The Legend of Zelda: Breath of the Wild",
+      "category": "角色扮演",
+      "sales": 3200,
+      "downloads": 4500,
+      "rating": 9.6,
+      "note": "把攀爬解谜做成开放世界基础语法，重新定义了自由探索的上限"
+    },
+    {
+      "title": "塞尔达传说：王国之泪",
+      "titleEn": "The Legend of Zelda: Tears of the Kingdom",
+      "category": "角色扮演",
+      "sales": 2600,
+      "downloads": 3500,
+      "rating": 9.5,
+      "note": "续作引入究极手等造物系统，开放世界的可能性被再次拉高"
+    },
+    {
+      "title": "极限竞速：地平线5",
+      "titleEn": "Forza Horizon 5",
+      "category": "体育竞速",
+      "sales": 3200,
+      "downloads": 5400,
+      "rating": 8.8,
+      "note": "开放世界竞速的集大成者，把风景变成赛道畅快体验拉满"
+    },
+    {
+      "title": "原神",
+      "titleEn": "Genshin Impact",
+      "category": "角色扮演",
+      "sales": 900,
+      "downloads": 18000,
+      "rating": 8.8,
+      "note": "规模最大的开放世界抽卡手游，多平台同步运营稳居头部"
+    },
+    {
+      "title": "无人深空",
+      "titleEn": "No Man's Sky",
+      "category": "沙盒创造",
+      "sales": 2500,
+      "downloads": 5200,
+      "rating": 8.3,
+      "note": "程序生成宇宙的开创者，持续更新让小体量游戏迎来第二春"
+    },
+    {
+      "title": "黑色沙漠",
+      "titleEn": "Black Desert",
+      "category": "MMORPG",
+      "sales": 2200,
+      "downloads": 5000,
+      "rating": 8.8,
+      "note": "无缝大地图加自建经济系统，MMO开放世界的硬核沙盒范本"
+    },
+    {
+      "title": "孤岛惊魂5",
+      "titleEn": "Far Cry 5",
+      "category": "射击",
+      "sales": 2600,
+      "downloads": 6000,
+      "rating": 8.5,
+      "note": "把开放世界射击做成品牌招牌，自由度与破坏欲同时拉满"
+    },
+    {
+      "title": "赛博朋克2077",
+      "titleEn": "Cyberpunk 2077",
+      "category": "角色扮演",
+      "sales": 3500,
+      "downloads": 6000,
+      "rating": 8.5,
+      "note": "夜之城的沉浸标杆，任务叙事与赛博美学塑造类型天花板"
+    },
+    {
+      "title": "漫威蜘蛛侠2",
+      "titleEn": "Marvel's Spider-Man 2",
+      "category": "动作",
+      "sales": 1500,
+      "downloads": 2000,
+      "rating": 9.2,
+      "note": "把整座曼哈顿变成游乐场，城市跑酷与战斗系统高度统一"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "playstation",
+  "name": "PlayStation 平台榜",
+  "desc": "PlayStation 靠第一方独占与精品大作立住门面，动作、角色扮演统治榜单，独立佳作与跨平台大作共同撑起长尾阵容。",
+  "totalGames": 15,
+  "totalSales": 10850,
+  "items": [
+    {
+      "title": "荒野大镖客：救赎2",
+      "titleEn": "Red Dead Redemption 2",
+      "category": "动作",
+      "sales": 1500,
+      "downloads": 1800,
+      "rating": 9.5,
+      "note": "开放世界叙事巅峰，长期占据PS销量榜首位位置"
+    },
+    {
+      "title": "使命召唤：现代战争3",
+      "titleEn": "Call of Duty: Modern Warfare III",
+      "category": "射击",
+      "sales": 1200,
+      "downloads": 900,
+      "rating": 7.8,
+      "note": "年货级射击大作，跨平台同步仍是PS装机主力"
+    },
+    {
+      "title": "最后生还者 第二部",
+      "titleEn": "The Last of Us Part II",
+      "category": "冒险解谜",
+      "sales": 1200,
+      "downloads": 1500,
+      "rating": 9.3,
+      "note": "以极高完成度定义主机叙事，堪称PS剧作最高峰"
+    },
+    {
+      "title": "战神：诸神黄昏",
+      "titleEn": "God of War Ragnarök",
+      "category": "动作",
+      "sales": 1000,
+      "downloads": 1250,
+      "rating": 9.3,
+      "note": "父子叙事封神续作，破千万销量奠定第一方基本盘"
+    },
+    {
+      "title": "生化危机4：重制版",
+      "titleEn": "Resident Evil 4 Remake",
+      "category": "恐怖生存",
+      "sales": 950,
+      "downloads": 1100,
+      "rating": 9.4,
+      "note": "重制口碑封神，把恐怖生存品类带回PS主机"
+    },
+    {
+      "title": "血源诅咒",
+      "titleEn": "Bloodborne",
+      "category": "动作",
+      "sales": 850,
+      "downloads": 1200,
+      "rating": 9.2,
+      "note": "索尼独占类魂杰作，压抑美术与硬核战斗定口碑"
+    },
+    {
+      "title": "地平线：西之绝境",
+      "titleEn": "Horizon Forbidden West",
+      "category": "角色扮演",
+      "sales": 700,
+      "downloads": 900,
+      "rating": 8.7,
+      "note": "废土开放世界续作，承接前作口碑稳住角色扮演盘"
+    },
+    {
+      "title": "GT赛车7",
+      "titleEn": "Gran Turismo 7",
+      "category": "体育竞速",
+      "sales": 700,
+      "downloads": 600,
+      "rating": 9.0,
+      "note": "官方授权赛车模拟，长期稳居PS平台销量前列"
+    },
+    {
+      "title": "最终幻想14",
+      "titleEn": "Final Fantasy XIV",
+      "category": "MMORPG",
+      "sales": 600,
+      "downloads": 700,
+      "rating": 9.0,
+      "note": "长线运营的MMORPG标杆，持续更新留住老玩家"
+    },
+    {
+      "title": "街头霸王6",
+      "titleEn": "Street Fighter 6",
+      "category": "格斗",
+      "sales": 550,
+      "downloads": 450,
+      "rating": 9.0,
+      "note": "格斗品类复苏核心，长线运营与电竞赛事两手抓"
+    },
+    {
+      "title": "尼尔：机械纪元",
+      "titleEn": "NieR: Automata",
+      "category": "角色扮演",
+      "sales": 450,
+      "downloads": 550,
+      "rating": 9.0,
+      "note": "Square Enix主机独占，剧情与动作高度融合佳作"
+    },
+    {
+      "title": "文明6",
+      "titleEn": "Sid Meier's Civilization VI",
+      "category": "策略",
+      "sales": 400,
+      "downloads": 500,
+      "rating": 8.9,
+      "note": "回合制策略标杆，主机版让主机玩家补上系列缺口"
+    },
+    {
+      "title": "双人成行",
+      "titleEn": "It Takes Two",
+      "category": "益智休闲",
+      "sales": 320,
+      "downloads": 380,
+      "rating": 9.2,
+      "note": "双人合作佳作，艾比奖加持成为PS独占金招牌"
+    },
+    {
+      "title": "小丑牌",
+      "titleEn": "Balatro",
+      "category": "卡牌棋牌",
+      "sales": 250,
+      "downloads": 380,
+      "rating": 9.0,
+      "note": "独立卡牌神作，PS5版让小众玩法进入主机视野"
+    },
+    {
+      "title": "双点医院",
+      "titleEn": "Two Point Hospital",
+      "category": "模拟经营",
+      "sales": 180,
+      "downloads": 220,
+      "rating": 8.5,
+      "note": "轻松幽默的医院经营模拟，PS主机上的治愈小品"
+    }
+  ]
+}

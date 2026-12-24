@@ -1,0 +1,79 @@
+{
+  "developer": "Respawn Entertainment",
+  "country": "美国",
+  "founded": 2010,
+  "size": "约一千人规模的大型研发团队，隶属美国艺电（EA）旗下，总部位于洛杉矶",
+  "genre": "射击、动作、角色扮演",
+  "desc": "Respawn Entertainment 于 2010 年由前 Infinity Ward 的 Vince Zampella 与 Jason West 创立，是 EA 旗下最擅长高速机动射击的团队。《泰坦陨落》系列以贴墙奔跑与滑链索的机动性重塑 FPS 手感，《Apex 英雄》把英雄技能与大逃杀结合成免费长线运营产品，《星球大战绝地》系列则展示其动作与叙事功底。",
+  "timeline": [
+    {
+      "year": 2010,
+      "event": "前 Infinity Ward 核心成员 Zampella 与 West 在洛杉矶创立 Respawn"
+    },
+    {
+      "year": 2016,
+      "event": "《泰坦陨落 2》发售，机甲协同与跑酷射击口碑封神并拿下媒体年度大奖"
+    },
+    {
+      "year": 2019,
+      "event": "《Apex 英雄》免费上线，同年《星球大战绝地：陨落的武士团》发布"
+    },
+    {
+      "year": 2023,
+      "event": "《星球大战绝地：幸存者》发售，星战动作探索续作再度引发热议"
+    },
+    {
+      "year": 2024,
+      "event": "《Apex 英雄》赛季内容持续扩张，全球玩家规模突破稳定运营的长线周期"
+    }
+  ],
+  "signature": [
+    {
+      "title": "泰坦陨落 2",
+      "titleEn": "Titanfall 2",
+      "category": "射击",
+      "sales": 300,
+      "downloads": 600,
+      "rating": 9.0,
+      "note": "机甲协同与跑酷射击结合，被公认为最纯粹的 FPS 手感之作"
+    },
+    {
+      "title": "Apex 英雄",
+      "titleEn": "Apex Legends",
+      "category": "多人竞技",
+      "sales": 2500,
+      "downloads": 4000,
+      "rating": 8.4,
+      "note": "英雄技能大逃杀免费运营，跨平台赛季更新保持长线热度"
+    },
+    {
+      "title": "星球大战：绝地陨落",
+      "titleEn": "Star Wars Jedi: Fallen Order",
+      "category": "动作",
+      "sales": 400,
+      "downloads": 600,
+      "rating": 8.2,
+      "note": "光剑格斗与原力潜行结合，星战动作冒险路线的起点之作"
+    },
+    {
+      "title": "星球大战绝地：陨落的武士团",
+      "titleEn": "Star Wars Jedi: Survivor",
+      "category": "动作",
+      "sales": 330,
+      "downloads": 420,
+      "rating": 8.7,
+      "note": "开放星球生态与攀爬滑翔跑酷，让探索与战斗交织成节奏"
+    },
+    {
+      "title": "星球大战：前线 2",
+      "titleEn": "Star Wars Battlefront II",
+      "category": "射击",
+      "sales": 1200,
+      "downloads": 1800,
+      "rating": 8.0,
+      "note": "团队主导单人战役，冷兵器与爆能枪对撞的星战战场"
+    }
+  ],
+  "totalSales": 4730,
+  "notable": "《泰坦陨落 2》用贴墙奔跑与滑链索重写了 FPS 的机动性规范，成为 Respawn 乃至整个竞速射击品类的技术标杆。"
+}

@@ -1,0 +1,146 @@
+{
+  "kind": "cat",
+  "title": "沙盒创造入门路线",
+  "scope": "适用于喜欢自己盖东西、但没玩过任何沙盒游戏的新手，按周推进约三个月",
+  "desc": "沙盒创造的核心是拆掉规则、用素材重组世界。这条路线先从搭建与采集入手建立手感，再过渡到生存压力与程序生成，最后用创作工具和长期服务器把玩家变成作者，每一步都写清玩前该做的准备。",
+  "stages": [
+    {
+      "stage": "第一阶段：第一周",
+      "goal": "学会采集、合成与基础搭建，建立第一座自己的小窝",
+      "tips": "先查配方表再动手，前三小时只做挖矿和盖房，别急着开新地图，存档随手备份",
+      "picks": [
+        {
+          "title": "我的世界",
+          "titleEn": "Minecraft",
+          "category": "沙盒创造",
+          "sales": 3000,
+          "downloads": 9000,
+          "rating": 8.6,
+          "note": "方块建造的祖师爷，生存与创造双模式，最适合入门手感培养"
+        },
+        {
+          "title": "泰拉瑞亚",
+          "titleEn": "Terraria",
+          "category": "沙盒创造",
+          "sales": 3600,
+          "downloads": 5400,
+          "rating": 9.0,
+          "note": "2D素材配超深装备与Boss线，比我的世界更紧凑耐刷"
+        },
+        {
+          "title": "迷你世界",
+          "titleEn": "Mini World",
+          "category": "沙盒创造",
+          "sales": 800,
+          "downloads": 22000,
+          "rating": 7.6,
+          "note": "上手门槛最低的国产选择，编辑器直观，适合零基础试水"
+        }
+      ]
+    },
+    {
+      "stage": "第二阶段：第二个月",
+      "goal": "在生存压力下管理资源，体验探索与程序生成世界",
+      "tips": "开荒前先读生存指南，昼夜与饥饿机制别硬扛，服务器记得提前约队友",
+      "picks": [
+        {
+          "title": "无人深空",
+          "titleEn": "No Man's Sky",
+          "category": "沙盒创造",
+          "sales": 2500,
+          "downloads": 5200,
+          "rating": 8.3,
+          "note": "程序化宇宙探索加基地建造，最能体会自由落地的科幻感"
+        },
+        {
+          "title": "方舟：生存进化",
+          "titleEn": "ARK: Survival Evolved",
+          "category": "沙盒创造",
+          "sales": 1600,
+          "downloads": 3600,
+          "rating": 7.9,
+          "note": "驯龙与科技树拉满，内容量大，适合想长期开荒的玩家"
+        },
+        {
+          "title": "深潜者",
+          "titleEn": "Subnautica",
+          "category": "沙盒创造",
+          "sales": 560,
+          "downloads": 1400,
+          "rating": 8.7,
+          "note": "海洋生存加基地模块，叙事与建造结合得最漂亮的一款"
+        }
+      ]
+    },
+    {
+      "stage": "第三阶段：进阶",
+      "goal": "从玩沙盒转向创作沙盒，掌握关卡与工具型玩法",
+      "tips": "先看几期创作者实况再动手，素材版权与模组兼容要查清，存档单独开档练习",
+      "picks": [
+        {
+          "title": "超级马里奥制造 2",
+          "titleEn": "Super Mario Maker 2",
+          "category": "沙盒创造",
+          "sales": 700,
+          "downloads": 1400,
+          "rating": 8.7,
+          "note": "关卡编辑器教科书，能把创造力和平台跳跃手感彻底练熟"
+        },
+        {
+          "title": "拆解",
+          "titleEn": "Teardown",
+          "category": "沙盒创造",
+          "sales": 60,
+          "downloads": 200,
+          "rating": 8.7,
+          "note": "体素破坏加物理模拟，纯创意驱动，最能解放玩家的想象力"
+        },
+        {
+          "title": "坎巴拉太空计划",
+          "titleEn": "Kerbal Space Program",
+          "category": "沙盒创造",
+          "sales": 320,
+          "downloads": 700,
+          "rating": 8.5,
+          "note": "物理沙盒硬核代表，造火箭练工程思维，成就感极强"
+        }
+      ]
+    },
+    {
+      "stage": "第四阶段：长期",
+      "goal": "转向社区创作与长期经营，把沙盒玩成自己的事业线",
+      "tips": "找稳定的服务器或创作社群长期投入，作品发布前备份源文件，收益规则先看清",
+      "picks": [
+        {
+          "title": "罗布乐思",
+          "titleEn": "Roblox",
+          "category": "沙盒创造",
+          "sales": 1500,
+          "downloads": 40000,
+          "rating": 8.5,
+          "note": "UGC平台天花板，跟朋友组队经营游戏最容易赚到第一桶金"
+        },
+        {
+          "title": "小镇画家",
+          "titleEn": "Tiny Glade",
+          "category": "沙盒创造",
+          "sales": 150,
+          "downloads": 200,
+          "rating": 8.8,
+          "note": "纯审美驱动的建筑沙盒，零代码也能盖出好看的欧洲小镇"
+        },
+        {
+          "title": "传送门骑士",
+          "titleEn": "Portal Knights",
+          "category": "沙盒创造",
+          "sales": 210,
+          "downloads": 640,
+          "rating": 7.6,
+          "note": "刷装备加基地建造的循环扎实，适合当长期日常养老之作"
+        }
+      ]
+    }
+  ],
+  "budget": "首月只买泰拉瑞亚或试玩我的世界，两百元内足够试水；确认入坑再补购方舟与坎巴拉，春秋促销能省三分之一。",
+  "starter": "第一款玩泰拉瑞亚，素材精致、节奏紧凑，二三十小时就能走完采集、合成到打Boss的完整流程。"
+}

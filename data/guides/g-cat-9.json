@@ -1,0 +1,146 @@
+{
+  "kind": "cat",
+  "title": "格斗入门路线",
+  "scope": "适合零基础或刚接触格斗游戏、想在半年内建立基本功的玩家",
+  "desc": "格斗游戏靠招式表吃饭，新手最容易卡在操作与读招。这条四阶段路线先用派对格斗降低门槛，再进入街霸、拳皇等经典体系练连段与牵制，随后用铁拳打磨帧数理解，最后靠合集补历史。",
+  "stages": [
+    {
+      "stage": "第一阶段",
+      "goal": "第一周熟悉摇杆操作、跳跃与基础连段招式",
+      "tips": "先用训练模式熟悉手感，不要一上来就进排位",
+      "picks": [
+        {
+          "title": "硬派格斗",
+          "titleEn": "Gang Beasts",
+          "category": "格斗",
+          "sales": 300,
+          "downloads": 600,
+          "rating": 8.0,
+          "note": "物理抓摔互殴，没有复杂招式，最适合第一天上手"
+        },
+        {
+          "title": "忍者必须死3",
+          "titleEn": "Ninja Must Die 3",
+          "category": "格斗",
+          "sales": 200,
+          "downloads": 420,
+          "rating": 8.2,
+          "note": "单键跑酷加随机招式，趁机练反应与节奏感"
+        },
+        {
+          "title": "街头霸王：决斗",
+          "titleEn": "Street Fighter Duel",
+          "category": "格斗",
+          "sales": 0,
+          "downloads": 5200,
+          "rating": 7.6,
+          "note": "手游端把搓招简化，随时随地练连段与升龙"
+        }
+      ]
+    },
+    {
+      "stage": "第二阶段",
+      "goal": "第二个月掌握立回、牵制与一套通用连段",
+      "tips": "每款只练一个角色，先练熟再换人，别急着求胜",
+      "picks": [
+        {
+          "title": "街头霸王5",
+          "titleEn": "Street Fighter V",
+          "category": "格斗",
+          "sales": 700,
+          "downloads": 1200,
+          "rating": 9.1,
+          "note": "连段逻辑清晰，是最标准的新手教材"
+        },
+        {
+          "title": "拳皇15",
+          "titleEn": "The King of Fighters XV",
+          "category": "格斗",
+          "sales": 130,
+          "downloads": 280,
+          "rating": 8.4,
+          "note": "三人组队加援护，着重练配合与牵制意识"
+        },
+        {
+          "title": "真人快打11",
+          "titleEn": "Mortal Kombat 11",
+          "category": "格斗",
+          "sales": 1500,
+          "downloads": 3200,
+          "rating": 8.6,
+          "note": "连段惩罚偏宽松，硬拼也能打出爽快感"
+        }
+      ]
+    },
+    {
+      "stage": "第三阶段",
+      "goal": "进阶期学会看帧、确反与压制对手节奏",
+      "tips": "练好确反再谈上分，别只靠无脑连段一味硬拼",
+      "picks": [
+        {
+          "title": "铁拳8",
+          "titleEn": "Tekken 8",
+          "category": "格斗",
+          "sales": 420,
+          "downloads": 820,
+          "rating": 9.2,
+          "note": "防守变简单伤害翻倍，适合练立回博弈"
+        },
+        {
+          "title": "罪恶装备 -Strive-",
+          "titleEn": "Guilty Gear -Strive-",
+          "category": "格斗",
+          "sales": 200,
+          "downloads": 500,
+          "rating": 9.0,
+          "note": "帧数博弈硬核，奖励严谨的连段研究"
+        },
+        {
+          "title": "龙珠：Sparking！ZERO",
+          "titleEn": "Dragon Ball: Sparking! ZERO",
+          "category": "格斗",
+          "sales": 380,
+          "downloads": 700,
+          "rating": 8.6,
+          "note": "角色池庞大，靠相性搭配与连段取巧"
+        }
+      ]
+    },
+    {
+      "stage": "第四阶段",
+      "goal": "长期补全历代系统，形成自己的角色池",
+      "tips": "遇到看不懂的招式就去查帧数表，别死记硬背",
+      "picks": [
+        {
+          "title": "街头霸王30周年合集",
+          "titleEn": "Street Fighter 30th Anniversary Collection",
+          "category": "格斗",
+          "sales": 75,
+          "downloads": 120,
+          "rating": 8.5,
+          "note": "从街霸到街霸II，系统演变更直观"
+        },
+        {
+          "title": "SNK 40周年纪念合集",
+          "titleEn": "SNK 40th Anniversary Collection",
+          "category": "格斗",
+          "sales": 60,
+          "downloads": 95,
+          "rating": 8.3,
+          "note": "拳皇与侍魂历代作品齐聚，适合系统补课"
+        },
+        {
+          "title": "2XKO",
+          "titleEn": "2XKO",
+          "category": "格斗",
+          "sales": 20,
+          "downloads": 800,
+          "rating": 8.0,
+          "note": "卡普空新作，早点占坑熟悉版本与天梯生态"
+        }
+      ]
+    }
+  ],
+  "budget": "先买一款主流作品数字版，如铁拳8或街头霸王5，约两三百元；其余等折扣，别在入门期一次囤一整柜格斗盘。",
+  "starter": "第一周从《硬派格斗》起步学摔对手；随后买《街头霸王5》，跟训练模式练熟连段。"
+}

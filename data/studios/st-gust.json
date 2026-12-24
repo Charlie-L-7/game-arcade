@@ -1,0 +1,24 @@
+{
+  "studio": "Gust",
+  "country": "法国",
+  "founded": 1992,
+  "genre": "体育竞速",
+  "desc": "Gust 1990 年代创立于法国里昂近郊，早期做街机竞速外包，后以夸张涂鸦风格闯进主机市场。《FlatOut》系列与《Worms 4》系列分别立起街机竞速与回合制炮弹战场两块招牌，后者曾登顶欧美销量榜，是法国独立厂牌中少见的长线型选手。",
+  "milestones": [
+    "1992 年在法国里昂近郊成立，早期承接游戏外包",
+    "2004 年凭《FlatOut》街机竞速风靡欧美市场",
+    "2005 年与索尼合作开发《Worms 4》登陆主机",
+    "2008 年《Worms 4: Armageddon》登顶欧美榜",
+    "2009 年推出移动版《FlatOut: Head On》",
+    "2010 年拿下 Worms 品牌权益独立运作续作"
+  ],
+  "signature": [
+    "FlatOut",
+    "FlatOut: Head On",
+    "Worms 4",
+    "Worms 4: Armageddon",
+    "Gladiators: Galactic Circus Games"
+  ],
+  "totalSales": 5000000,
+  "whyMatters": "它把街机竞速与回合制炮弹战场带进欧洲市场，并借 Worms 完成从受托开发到自持 IP 的转型，是独立厂牌长线经营样本。"
+}

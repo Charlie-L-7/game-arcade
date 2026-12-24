@@ -1,0 +1,144 @@
+{
+  "id": "android",
+  "name": "Android 平台榜",
+  "desc": "Android 平台以免费轻度手游为主，用户基数庞大但付费偏浅，二次元与竞技头部高度集中，中小厂商靠买量与联动突围。",
+  "totalGames": 15,
+  "totalSales": 3605,
+  "items": [
+    {
+      "title": "原神",
+      "titleEn": "Genshin Impact",
+      "category": "角色扮演",
+      "sales": 680,
+      "downloads": 5400,
+      "rating": 9.2,
+      "note": "多端同步与开放世界让它成为移动端内容体量的标杆"
+    },
+    {
+      "title": "王者荣耀",
+      "titleEn": "Honor of Kings",
+      "category": "多人竞技",
+      "sales": 520,
+      "downloads": 8200,
+      "rating": 9.0,
+      "note": "国民级 MOBA，几乎定义了中国手游的竞技标准"
+    },
+    {
+      "title": "和平精英",
+      "titleEn": "Peacekeeper Elite",
+      "category": "射击",
+      "sales": 460,
+      "downloads": 7600,
+      "rating": 8.8,
+      "note": "正版 PUBG 授权，吃鸡玩法在移动端的国民级入口"
+    },
+    {
+      "title": "崩坏：星穹铁道",
+      "titleEn": "Honkai: Star Rail",
+      "category": "角色扮演",
+      "sales": 390,
+      "downloads": 3900,
+      "rating": 9.1,
+      "note": "回合制叙事与抽卡养成并重，二次元爆款新标杆"
+    },
+    {
+      "title": "第五人格",
+      "titleEn": "Identity V",
+      "category": "恐怖生存",
+      "sales": 260,
+      "downloads": 3200,
+      "rating": 8.6,
+      "note": "非对称对抗把恐怖悬疑与竞技结合得恰到好处"
+    },
+    {
+      "title": "植物大战僵尸 2",
+      "titleEn": "Plants vs. Zombies 2",
+      "category": "策略",
+      "sales": 210,
+      "downloads": 4100,
+      "rating": 8.5,
+      "note": "策略塔防长青 IP，手游化后生命周期再度延长"
+    },
+    {
+      "title": "我的世界",
+      "titleEn": "Minecraft",
+      "category": "沙盒创造",
+      "sales": 180,
+      "downloads": 5600,
+      "rating": 9.0,
+      "note": "沙盒创造自由度极高，跨端联机拉拢大量玩家"
+    },
+    {
+      "title": "炉石传说",
+      "titleEn": "Hearthstone",
+      "category": "卡牌棋牌",
+      "sales": 150,
+      "downloads": 2600,
+      "rating": 8.7,
+      "note": "卡牌策略深度决定留存，是暴雪最成功的移动作品"
+    },
+    {
+      "title": "蛋仔派对",
+      "titleEn": "Eggy Party",
+      "category": "益智休闲",
+      "sales": 145,
+      "downloads": 4300,
+      "rating": 8.4,
+      "note": "UGC 闯关加低龄用户，社交裂变带来极高新增"
+    },
+    {
+      "title": "香肠派对",
+      "titleEn": "Sausage Man",
+      "category": "动作",
+      "sales": 130,
+      "downloads": 3900,
+      "rating": 8.0,
+      "note": "轻量化射击配搞笑设定，覆盖泛用户与下沉市场"
+    },
+    {
+      "title": "光遇",
+      "titleEn": "Sky: Children of the Light",
+      "category": "冒险解谜",
+      "sales": 120,
+      "downloads": 2700,
+      "rating": 8.9,
+      "note": "无文字社交与唯美美术，让合作闯关成为主流"
+    },
+    {
+      "title": "节奏大师",
+      "titleEn": "Rhythm Master",
+      "category": "音舞游戏",
+      "sales": 95,
+      "downloads": 1900,
+      "rating": 8.2,
+      "note": "国内音游标杆，曲库与判定手感构成核心战力"
+    },
+    {
+      "title": "狂野飙车 9",
+      "titleEn": "Asphalt 9: Legends",
+      "category": "体育竞速",
+      "sales": 110,
+      "downloads": 2300,
+      "rating": 8.3,
+      "note": "拟真竞速搭配车库养成，稳居中重度赛车头部"
+    },
+    {
+      "title": "模拟城市",
+      "titleEn": "SimCity BuildIt",
+      "category": "模拟经营",
+      "sales": 85,
+      "downloads": 1600,
+      "rating": 8.1,
+      "note": "沙盒经营结合城市建设，长线留存依赖社交玩法"
+    },
+    {
+      "title": "纪念碑谷",
+      "titleEn": "Monument Valley",
+      "category": "独立佳作",
+      "sales": 70,
+      "downloads": 1400,
+      "rating": 9.2,
+      "note": "解谜与美术高度统一，独立佳作手游化的标杆"
+    }
+  ]
+}

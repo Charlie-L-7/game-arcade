@@ -1,0 +1,730 @@
+[
+  {
+    "id": 1001,
+    "title": "黑神话：悟空",
+    "titleEn": "Black Myth: Wukong",
+    "category": "动作",
+    "sub": "类魂",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "杭州游科互动科技有限公司",
+    "publisher": "英雄游戏",
+    "sales": 2300,
+    "downloads": 3400,
+    "rating": 9.0,
+    "reviews": 210000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "类魂",
+      "西游题材",
+      "高画质",
+      "Boss战",
+      "动作"
+    ],
+    "summary": "以西游记为背景的国产类魂动作RPG，黑神话悟空用棍法三式、奇术、身外身与禁字法构建扎实战斗循环，小西天、黄风岭等章节各具法术主题，Boss战演出极具东方美学。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 1002,
+    "title": "艾尔登法环",
+    "titleEn": "Elden Ring",
+    "category": "动作",
+    "sub": "类魂",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "FromSoftware",
+    "publisher": "万代南梦宫",
+    "sales": 2500,
+    "downloads": 3100,
+    "rating": 9.3,
+    "reviews": 420000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "类魂",
+      "开放世界",
+      "高难度",
+      "魂系",
+      "动作"
+    ],
+    "summary": "魂系开放世界巅峰之作，艾尔登法环把交界地做成可自由探索的巨大荒野，战灰与法术无限组合，苇草之地的动态天气与地下洞窟让每次死亡都充满信息量。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 1003,
+    "title": "只狼：影逝二度",
+    "titleEn": "Sekiro: Shadows Die Twice",
+    "category": "动作",
+    "sub": "类魂",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "FromSoftware",
+    "publisher": "万代南梦宫",
+    "sales": 1000,
+    "downloads": 1300,
+    "rating": 9.0,
+    "reviews": 150000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "类魂",
+      "格挡",
+      "忍者",
+      "剑斗",
+      "动作"
+    ],
+    "summary": "只狼以架势条与弹刀为核心，将格挡闪避打磨到极致，狼的义手流派与忍义手忍法带来多路线战斗，苇名城之战的立体攻防堪称动作游戏教科书。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 1004,
+    "title": "战神：诸神黄昏",
+    "titleEn": "God of War Ragnarök",
+    "category": "动作",
+    "sub": "开放世界",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Santa Monica Studio",
+    "publisher": "索尼互动娱乐",
+    "sales": 1500,
+    "downloads": 1900,
+    "rating": 9.1,
+    "reviews": 120000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "开放世界",
+      "北欧神话",
+      "父子",
+      "斧刃连招",
+      "动作"
+    ],
+    "summary": "战神诸神黄昏延续奎托与阿特柔斯的父子旅程，九大世界自由连通，斧刃与利维坦之斧无缝切换，狂怒与处决机制让重武器连招极具节奏感。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 1005,
+    "title": "怪物猎人：崛起",
+    "titleEn": "Monster Hunter Rise",
+    "category": "动作",
+    "sub": "狩猎动作",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "Capcom",
+    "publisher": "卡普空",
+    "sales": 950,
+    "downloads": 1200,
+    "rating": 8.7,
+    "reviews": 60000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "狩猎",
+      "共斗",
+      "翔龙",
+      "装甲",
+      "动作"
+    ],
+    "summary": "怪物猎人崛起以翔龙与铁虫丝技让猎人瞬间贴脸狩猎，火炎村据点与炎州生态相呼应，太刀居合与重炮蓄力等武器动作各有爽快手感，四人共斗热闹。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 1006,
+    "title": "怪物猎人：荒野",
+    "titleEn": "Monster Hunter Wilds",
+    "category": "动作",
+    "sub": "狩猎动作",
+    "year": 2025,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Capcom",
+    "publisher": "卡普空",
+    "sales": 1000,
+    "downloads": 1300,
+    "rating": 9.0,
+    "reviews": 35000,
+    "price": 398,
+    "isFree": false,
+    "tags": [
+      "狩猎",
+      "开放地图",
+      "多人共斗",
+      "Wound系统",
+      "动作"
+    ],
+    "summary": "怪物猎人荒野将无缝大地图与伤口系统结合，猎人可从任意方向发动骑乘式追击，锁刃处决与部位破坏让每场狩猎都紧凑连贯，跨平台联机是其最大亮点。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 1007,
+    "title": "永劫无间",
+    "titleEn": "NARAKA: BLADEPOINT",
+    "category": "动作",
+    "sub": "战术竞技",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "网易",
+    "publisher": "网易游戏",
+    "sales": 300,
+    "downloads": 6000,
+    "rating": 7.6,
+    "reviews": 180000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "武侠",
+      "大逃杀",
+      "多人竞技",
+      "轻功",
+      "动作"
+    ],
+    "summary": "永劫无间以振刀、蓄力与身法位移打造硬核武侠对局，武器飞索与钩锁让追击充满博弈，赛博江南等地图藏有大量地形杀，成为免费武侠竞技标杆。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 1008,
+    "title": "绝区零",
+    "titleEn": "Zenless Zone Zero",
+    "category": "动作",
+    "sub": "都市动作",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "移动"
+    ],
+    "developer": "库洛游戏",
+    "publisher": "米哈游",
+    "sales": 150,
+    "downloads": 4000,
+    "rating": 8.5,
+    "reviews": 120000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "二次元",
+      "都市",
+      "闪避",
+      "音游战斗",
+      "动作"
+    ],
+    "summary": "绝区零把动作战斗融入新潮州都市叙事，以切人闪避、极限支援与音游式连招构成高频爽快体验，主线影像与日常委托并行推进，风格辨识度极高。",
+    "accent": "#f15bb5"
+  },
+  {
+    "id": 1009,
+    "title": "鸣潮",
+    "titleEn": "Wuthering Waves",
+    "category": "动作",
+    "sub": "开放世界",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "移动"
+    ],
+    "developer": "库洛游戏",
+    "publisher": "米哈游",
+    "sales": 120,
+    "downloads": 4500,
+    "rating": 8.3,
+    "reviews": 100000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "开放世界",
+      "二次元",
+      "共鸣",
+      "探索",
+      "动作"
+    ],
+    "summary": "鸣潮以无缝大世界与灾变后的黎耀沉城为主舞台，共鸣者之间的属性连携构成战斗核心，常态与变奏形态切换带来明显的技能流派差异与连招空间。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 1010,
+    "title": "燕云十六声",
+    "titleEn": "Where Winds Meet",
+    "category": "动作",
+    "sub": "开放世界",
+    "year": 2025,
+    "platforms": [
+      "PC",
+      "移动"
+    ],
+    "developer": "网易",
+    "publisher": "网易游戏",
+    "sales": 80,
+    "downloads": 3000,
+    "rating": 8.0,
+    "reviews": 60000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "武侠",
+      "开放世界",
+      "轻功",
+      "国风",
+      "动作"
+    ],
+    "summary": "燕云十六声把宋代江湖与轻功点穴系统结合，开放世界中可乘轻功越水登楼，招式拆解与奇穴配置决定打法，浮生万象玩法为免费武侠提供了长线内容。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": 1011,
+    "title": "剑星",
+    "titleEn": "Stellar Blade",
+    "category": "动作",
+    "sub": "动作冒险",
+    "year": 2025,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "J.shift Up",
+    "publisher": "索尼互动娱乐",
+    "sales": 300,
+    "downloads": 380,
+    "rating": 8.4,
+    "reviews": 25000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "动作",
+      "刀剑",
+      "闪避",
+      "高画质",
+      "角色扮演"
+    ],
+    "summary": "剑星以高速刀剑连击与完美闪避为核心，技能格子搭配连招背打带来爽快割草体验，艾登与|xyle的场景密度极高，动作反馈与打击感是同类中的标杆。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 1012,
+    "title": "匹诺曹的谎言",
+    "titleEn": "Lies of P",
+    "category": "动作",
+    "sub": "类魂",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Round8 Studio",
+    "publisher": "Neowiz",
+    "sales": 150,
+    "downloads": 220,
+    "rating": 8.5,
+    "reviews": 12000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "类魂",
+      "蒸汽朋克",
+      "假人",
+      "铁 vs 义肢",
+      "动作"
+    ],
+    "summary": "匹诺曹的谎言用假人之躯替换灵魂，义肢可换装成大剑、鞭刃与长枪，招架与闪避并重的战斗节奏干脆，重复挑战高难关卡收集记忆碎片是核心动机。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 1013,
+    "title": "仁王2",
+    "titleEn": "Nioh 2",
+    "category": "动作",
+    "sub": "类魂",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Team NINJA",
+    "publisher": "光荣特库摩",
+    "sales": 100,
+    "downloads": 150,
+    "rating": 8.0,
+    "reviews": 8000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "类魂",
+      "战国",
+      "处决",
+      "随机装备",
+      "动作"
+    ],
+    "summary": "仁王2以日式战国为舞台，残心系统与妖术消耗形成硬派节奏，处决与暗影收割让战斗节奏明快，随机装备与守护魂搭配带来极高重玩性。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 1014,
+    "title": "龙之信条2",
+    "titleEn": "Dragon's Dogma 2",
+    "category": "动作",
+    "sub": "开放世界",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "PlatinumGames",
+    "publisher": "世嘉",
+    "sales": 250,
+    "downloads": 340,
+    "rating": 8.7,
+    "reviews": 20000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "开放世界",
+      "抓取",
+      "职业",
+      "高自由度",
+      "动作"
+    ],
+    "summary": "龙之信条2允许抓取 NPC 与怪物并骑乘，把职业、属性与抓取系统深度结合，双人联机与pawn AI 同伴让战斗既有配合又有临场变化。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 1015,
+    "title": "装甲核心6：焰纹琰炀",
+    "titleEn": "Armored Core VI: Fires of Rubicon",
+    "category": "动作",
+    "sub": "机甲动作",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "FromSoftware",
+    "publisher": "万代南梦宫",
+    "sales": 300,
+    "downloads": 380,
+    "rating": 8.7,
+    "reviews": 30000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "机甲",
+      "高机动",
+      "自定义",
+      "类魂",
+      "动作"
+    ],
+    "summary": "装甲核心6用重量、推进器与部件损伤构出真实机甲手感，垂直冲刺与空中连段的机动性极高，装甲组装自由度极大，被玩家奉为机魂类天花板。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 1016,
+    "title": "消逝的光芒2",
+    "titleEn": "Dying Light 2 Stay Human",
+    "category": "动作",
+    "sub": "开放世界",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Techland",
+    "publisher": "Techland",
+    "sales": 200,
+    "downloads": 260,
+    "rating": 7.6,
+    "reviews": 25000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "开放世界",
+      "跑酷",
+      "丧尸",
+      "多角色",
+      "动作"
+    ],
+    "summary": "消逝的光芒2在末世城市与郊外间展开，滑铲、翻越与抓钩跑酷构成骨架，护身武器加徒手连招让近身缠斗紧张，多角色视角切换带来叙事与操作差异。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 1017,
+    "title": "星球大战绝地：陨落的武士团",
+    "titleEn": "Star Wars Jedi: Survivor",
+    "category": "动作",
+    "sub": "动作冒险",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Respawn Entertainment",
+    "publisher": "Electronic Arts",
+    "sales": 330,
+    "downloads": 420,
+    "rating": 8.7,
+    "reviews": 20000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "星球大战",
+      "光剑",
+      "原力",
+      "开放区域",
+      "动作"
+    ],
+    "summary": "绝地：陨落的武士团把光剑格斗与原力反制结合，自定义光剑颜色与姿态影响战斗手感，不同星球生态的攀爬滑翔跑酷让探索与战斗交织成流畅节奏。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 1018,
+    "title": "漫威蜘蛛侠2",
+    "titleEn": "Marvel's Spider-Man 2",
+    "category": "动作",
+    "sub": "开放世界",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Insomniac Games",
+    "publisher": "索尼互动娱乐",
+    "sales": 250,
+    "downloads": 300,
+    "rating": 9.0,
+    "reviews": 25000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "超级英雄",
+      "蜘蛛侠",
+      "摆荡",
+      "开放世界",
+      "动作"
+    ],
+    "summary": "漫威蜘蛛侠2强化了摆荡与空中连击手感，两套蛛丝技能让高空战斗更自由，纽约城市刻画极具细节，毒液共生体登场后战斗规模与叙事同步升级。",
+    "accent": "#f15bb5"
+  },
+  {
+    "id": 1019,
+    "title": "小骨：英雄杀手",
+    "titleEn": "Skeleton Knight",
+    "category": "动作",
+    "sub": "肉鸽动作",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "18Point",
+    "publisher": "eastasiasoft",
+    "sales": 5,
+    "downloads": 18,
+    "rating": 7.8,
+    "reviews": 400,
+    "price": 48,
+    "isFree": false,
+    "tags": [
+      "独立",
+      "肉鸽",
+      "像素风",
+      "横版",
+      "动作"
+    ],
+    "summary": "小骨：英雄杀手是国产独立横版肉鸽动作，小骷髅持剑与骨盾迎战亡灵军团，随机三选一强化构筑，回合衔接与处决动画让它在同类小体量作品中手感出众。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 1020,
+    "title": "枪火重生",
+    "titleEn": "Gunfire Reborn",
+    "category": "动作",
+    "sub": "肉鸽射击",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "渡鸦游戏",
+    "publisher": "Duoyi Games",
+    "sales": 150,
+    "downloads": 900,
+    "rating": 8.4,
+    "reviews": 15000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "肉鸽",
+      "第一人称",
+      "多人",
+      "国风",
+      "动作"
+    ],
+    "summary": "枪火重生把第一人称枪战塞进肉鸽框架，四名兔子英雄各具技能树，武器词条与元素宝石的组合产生夸张build，清爽的射击手感与暗黑国风美术令人上瘾。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": 1021,
+    "title": "暖雪",
+    "titleEn": "Warm Snow",
+    "category": "动作",
+    "sub": "肉鸽动作",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "烂泥工作室",
+    "publisher": "心动网络",
+    "sales": 30,
+    "downloads": 60,
+    "rating": 8.0,
+    "reviews": 1500,
+    "price": 45,
+    "isFree": false,
+    "tags": [
+      "独立",
+      "国风",
+      "肉鸽",
+      "横版",
+      "动作"
+    ],
+    "summary": "暖雪以民国妖异画风讲述雪中旅途，废土与雪山关卡串起肉鸽循环，拳套、飞剑、符箓等流派各有连段手感，章节式叙事与中文打磨是加分项。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 1022,
+    "title": "渡神纪",
+    "titleEn": "Forspoken",
+    "category": "动作",
+    "sub": "动作冒险",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Square Enix",
+    "publisher": "Square Enix",
+    "sales": 100,
+    "downloads": 150,
+    "rating": 6.8,
+    "reviews": 4000,
+    "price": 228,
+    "isFree": false,
+    "tags": [
+      "开放世界",
+      "奇幻",
+      "穿墙跑酷",
+      "评价两极",
+      "动作"
+    ],
+    "summary": "渡神纪让芙蕾在九界缝隙中穿墙飞奔、贴墙滑行，翻滚与后空翻构成闪避核心，咒印系统提供元素连携，但线性关卡与叙事节奏让它口碑明显分化。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 1023,
+    "title": "最后生还者 第一部",
+    "titleEn": "The Last of Us Part I",
+    "category": "动作",
+    "sub": "动作冒险",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Naughty Dog",
+    "publisher": "索尼互动娱乐",
+    "sales": 200,
+    "downloads": 260,
+    "rating": 8.8,
+    "reviews": 20000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "末日",
+      "潜行",
+      "叙事",
+      "近战",
+      "动作"
+    ],
+    "summary": "最后生还者第一部让乔尔与艾莉穿越末日美国，潜行、撬棍近战与枪械资源管理互相牵制，重制版补齐画面与双端支持，被视为叙事动作标杆。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 1024,
+    "title": "真人快打1",
+    "titleEn": "Mortal Kombat 1",
+    "category": "动作",
+    "sub": "格斗",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "NetherRealm Studios",
+    "publisher": "Midway Games",
+    "sales": 300,
+    "downloads": 360,
+    "rating": 7.8,
+    "reviews": 15000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "格斗",
+      "终结技",
+      "连段",
+      "3D",
+      "动作"
+    ],
+    "summary": "真人快打1重启全新宇宙并回归FATALITY终结技，Kameo援护系统为连段加入策略层，三段式必杀与破防机制让对局节奏偏快，连招表深度可观。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 1025,
+    "title": "街头霸王6",
+    "titleEn": "Street Fighter 6",
+    "category": "动作",
+    "sub": "格斗",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Capcom",
+    "publisher": "卡普空",
+    "sales": 500,
+    "downloads": 620,
+    "rating": 8.5,
+    "reviews": 30000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "格斗",
+      "2D",
+      "连段",
+      "知名IP",
+      "动作"
+    ],
+    "summary": "街头霸王6引入现代与经典双模式，Drive系统把资源管理与进攻时机结合，连段确取消却仍有深度，Battle Hub的线上对战与World Tour自定义角色吸引大量新玩家。",
+    "accent": "#9b5de5"
+  }
+]

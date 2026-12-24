@@ -1,0 +1,198 @@
+{
+  "year": 2026,
+  "headline": "生存恐怖与日式动作双峰并立，开放世界巨头集体归来的一年",
+  "totalGames": 240,
+  "totalSales": 41200,
+  "topSales": [
+    {
+      "title": "宝可梦：风起",
+      "titleEn": "Pokémon Winds",
+      "category": "角色扮演",
+      "sales": 900,
+      "downloads": 1400,
+      "rating": 8.7,
+      "note": "开放世界御龙正统续作，收集与探索成为全年最稳的基本盘。"
+    },
+    {
+      "title": "死亡搁浅3：彼岸",
+      "titleEn": "Death Stranding 3: On the Beach",
+      "category": "动作",
+      "sales": 500,
+      "downloads": 650,
+      "rating": 8.4,
+      "note": "山姆第三次送货，跨地形节奏与配乐依旧独一份。"
+    },
+    {
+      "title": "魔兽世界：午夜",
+      "titleEn": "World of Warcraft: Midnight",
+      "category": "MMORPG",
+      "sales": 380,
+      "downloads": 760,
+      "rating": 8.3,
+      "note": "二十五周年后的全新篇章，订阅玩家大规模回流。"
+    },
+    {
+      "title": "蜘蛛侠4",
+      "titleEn": "Marvel's Spider-Man 4",
+      "category": "动作",
+      "sales": 320,
+      "downloads": 800,
+      "rating": 8.6,
+      "note": "新一代蜘蛛侠登场，纽约街区的跑酷手感更上一层楼。"
+    },
+    {
+      "title": "生化危机：安魂曲",
+      "titleEn": "Resident Evil Requiem",
+      "category": "恐怖生存",
+      "sales": 320,
+      "downloads": 620,
+      "rating": 8.8,
+      "note": "系列正统回归压迫式求生，资源紧张感重新拉满。"
+    },
+    {
+      "title": "马拉松",
+      "titleEn": "Marathon",
+      "category": "射击",
+      "sales": 300,
+      "downloads": 900,
+      "rating": 7.9,
+      "note": "Bungie 二次重启，撤离射击循环终于打磨到能玩。"
+    },
+    {
+      "title": "深海迷航2",
+      "titleEn": "Subnautica 2",
+      "category": "冒险解谜",
+      "sales": 260,
+      "downloads": 520,
+      "rating": 9.0,
+      "note": "再度潜进外星海洋，生物恐怖与遗迹谜题依旧惊艳。"
+    },
+    {
+      "title": "EA Sports F1 26",
+      "titleEn": "EA Sports F1 26",
+      "category": "体育竞速",
+      "sales": 260,
+      "downloads": 400,
+      "rating": 7.6,
+      "note": "授权车手阵容扩充，操控与策略深度双双小步升级。"
+    },
+    {
+      "title": "喵门",
+      "titleEn": "Mewgenics",
+      "category": "独立佳作",
+      "sales": 180,
+      "downloads": 420,
+      "rating": 8.8,
+      "note": "回合配种与猫咪养成交织，小体量里塞进了硬核深度。"
+    },
+    {
+      "title": "杀戮尖塔2",
+      "titleEn": "Slay the Spire 2",
+      "category": "卡牌棋牌",
+      "sales": 150,
+      "downloads": 480,
+      "rating": 8.7,
+      "note": "爬塔构筑续作加入职业与分支，卡牌策略再上一层。"
+    }
+  ],
+  "topDownloads": [
+    {
+      "title": "宝可梦：风起",
+      "titleEn": "Pokémon Winds",
+      "category": "角色扮演",
+      "sales": 900,
+      "downloads": 1400,
+      "rating": 8.7,
+      "note": "粉丝基数最庞大的一款，首周下载就冲到年度第一。"
+    },
+    {
+      "title": "马拉松",
+      "titleEn": "Marathon",
+      "category": "射击",
+      "sales": 300,
+      "downloads": 900,
+      "rating": 7.9,
+      "note": "预购与抢先体验带来海量下载，长尾在线率仍在涨。"
+    },
+    {
+      "title": "蜘蛛侠4",
+      "titleEn": "Marvel's Spider-Man 4",
+      "category": "动作",
+      "sales": 320,
+      "downloads": 800,
+      "rating": 8.6,
+      "note": "情怀客与新玩家同步涌入，全平台首发推高下载量。"
+    },
+    {
+      "title": "魔兽世界：午夜",
+      "titleEn": "World of Warcraft: Midnight",
+      "category": "MMORPG",
+      "sales": 380,
+      "downloads": 760,
+      "rating": 8.3,
+      "note": "资料片上线首周下载刷新纪录，老玩家排队回归。"
+    },
+    {
+      "title": "死亡搁浅3：彼岸",
+      "titleEn": "Death Stranding 3: On the Beach",
+      "category": "动作",
+      "sales": 500,
+      "downloads": 650,
+      "rating": 8.4,
+      "note": "系列拥趸第一时间入场，送货玩法的口碑持续发酵。"
+    },
+    {
+      "title": "生化危机：安魂曲",
+      "titleEn": "Resident Evil Requiem",
+      "category": "恐怖生存",
+      "sales": 320,
+      "downloads": 620,
+      "rating": 8.8,
+      "note": "系列粉再度集结，多平台同步发售把首周下载拉满。"
+    },
+    {
+      "title": "深海迷航2",
+      "titleEn": "Subnautica 2",
+      "category": "冒险解谜",
+      "sales": 260,
+      "downloads": 520,
+      "rating": 9.0,
+      "note": "口碑带货效应显著，下载量在发售数月后仍在爬升。"
+    },
+    {
+      "title": "杀戮尖塔2",
+      "titleEn": "Slay the Spire 2",
+      "category": "卡牌棋牌",
+      "sales": 150,
+      "downloads": 480,
+      "rating": 8.7,
+      "note": "试玩版本先一步刷屏，构筑党贡献了大半下载量。"
+    },
+    {
+      "title": "喵门",
+      "titleEn": "Mewgenics",
+      "category": "独立佳作",
+      "sales": 180,
+      "downloads": 420,
+      "rating": 8.8,
+      "note": "直播社区自发安利，小体量独立照样冲上下载前列。"
+    },
+    {
+      "title": "EA Sports F1 26",
+      "titleEn": "EA Sports F1 26",
+      "category": "体育竞速",
+      "sales": 260,
+      "downloads": 400,
+      "rating": 7.6,
+      "note": "赛季开幕带动常态化下载，年度更新依旧稳定输出。"
+    }
+  ],
+  "notable": [
+    "生化危机安魂曲回归恐怖本源",
+    "宝可梦风起改写开放世界御龙",
+    "蜘蛛侠4续写纽约故事，口碑稳住",
+    "喵门异军突起，独立品类封神",
+    "跨平台同步首发成为全年常态",
+    "订阅制与免费开服同时升温"
+  ]
+}

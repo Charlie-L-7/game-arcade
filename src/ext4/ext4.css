@@ -1,0 +1,453 @@
+/* ==========================================================================
+   game-arcade · ext4 词云模块样式 (ext4.css)
+   --------------------------------------------------------------------------
+   作用：src/ext4/wordcloud.js（标签词云）的全部样式。
+   约定：所有类名一律以 "ext4-" 前缀，id 一律以 "ext4-" 前缀，避免与
+         src/styles.css、src/ext/ext.css 冲突。
+
+   主题：默认深色（与项目主样式一致）；body.light / [data-theme="light"]
+         / .ext4-wc.is-light 切换为浅色主题（同一套变量覆盖实现）。
+         颜色全部使用 CSS 变量并带兜底色，即使变量缺失也能正常显示。
+
+   数据契约（仅依赖全局 window.GAMES）：
+     { id, title, titleEn, category, sub, year, platforms[],
+       developer, publisher, sales, downloads, rating, reviews,
+       price, isFree, tags[], summary, accent }
+   单位口径：sales / downloads 为「万」量级（sales=3200 -> 3200 万份；
+             downloads=12000 -> 1.2 亿次）。
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. 主题变量（作用域限定在 .ext4-wc，模块自包含，不依赖主样式表）
+   -------------------------------------------------------------------------- */
+.ext4-wc {
+  /* 表面 */
+  --ext4-surface: #161b22;
+  --ext4-surface-2: #1c2230;
+  --ext4-surface-3: #212a38;
+  /* 文字 */
+  --ext4-text: #e6edf3;
+  --ext4-text-dim: #9aa7b6;
+  --ext4-text-mute: #7b8797;
+  /* 线条 */
+  --ext4-border: #2b3542;
+  --ext4-border-soft: #232c38;
+  /* 强调 */
+  --ext4-accent: #66c0f4;
+  --ext4-focus: #4cc9f0;
+  /* 频次分层色（分类色板前三槽位，已通过 CVD 校验） */
+  --ext4-tier-1: #338ced;   /* 高频 */
+  --ext4-tier-2: #e76624;   /* 中频 */
+  --ext4-tier-3: #00a888;   /* 低频 */
+
+  color-scheme: dark;
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 22px 22px 18px;
+  border-radius: 16px;
+  background: var(--ext4-surface, #161b22);
+  color: var(--ext4-text, #e6edf3);
+  border: 1px solid var(--ext4-border, #2b3542);
+  font-family: "Inter", "HarmonyOS Sans SC", "PingFang SC", "Microsoft YaHei",
+    "Noto Sans SC", system-ui, -apple-system, sans-serif;
+  line-height: 1.55;
+}
+
+.ext4-wc *,
+.ext4-wc *::before,
+.ext4-wc *::after { box-sizing: border-box; }
+
+/* 浅色主题：同一组变量换成浅表面与更深的色阶 */
+body.light .ext4-wc,
+[data-theme="light"] .ext4-wc,
+.ext4-wc.is-light {
+  --ext4-surface: #ffffff;
+  --ext4-surface-2: #f5f7fb;
+  --ext4-surface-3: #eef1f7;
+  --ext4-text: #14202b;
+  --ext4-text-dim: #5b6b7c;
+  --ext4-text-mute: #7c8798;
+  --ext4-border: #dde3ec;
+  --ext4-border-soft: #e8ecf3;
+  --ext4-accent: #1b64be;
+  --ext4-focus: #257de0;
+  --ext4-tier-1: #257de0;
+  --ext4-tier-2: #f47230;
+  --ext4-tier-3: #00b894;
+
+  color-scheme: light;
+}
+
+/* --------------------------------------------------------------------------
+   2. 标题区
+   -------------------------------------------------------------------------- */
+.ext4-wc__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px 20px;
+  margin-bottom: 14px;
+}
+
+.ext4-wc__title {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: .01em;
+  color: var(--ext4-text, #e6edf3);
+}
+
+.ext4-wc__subtitle {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: var(--ext4-text-dim, #9aa7b6);
+}
+
+/* --------------------------------------------------------------------------
+   3. 工具条（维度切换 / 数据表）
+   -------------------------------------------------------------------------- */
+.ext4-wc__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.ext4-wc__btn {
+  appearance: none;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  padding: 5px 13px;
+  border-radius: 999px;
+  border: 1px solid var(--ext4-border, #2b3542);
+  background: var(--ext4-surface-2, #1c2230);
+  color: var(--ext4-text-dim, #9aa7b6);
+  transition: background .18s ease, color .18s ease, border-color .18s ease;
+}
+
+.ext4-wc__btn:hover {
+  background: var(--ext4-surface-3, #212a38);
+  color: var(--ext4-text, #e6edf3);
+}
+
+.ext4-wc__btn:focus-visible {
+  outline: 2px solid var(--ext4-focus, #4cc9f0);
+  outline-offset: 2px;
+}
+
+.ext4-wc__btn.is-active {
+  background: var(--ext4-accent, #66c0f4);
+  border-color: var(--ext4-accent, #66c0f4);
+  color: var(--ext4-surface, #161b22);
+  font-weight: 600;
+}
+
+.ext4-wc__toolbar-spacer { flex: 1 1 auto; }
+
+/* --------------------------------------------------------------------------
+   4. 图例
+   -------------------------------------------------------------------------- */
+.ext4-wc__legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+  margin: 0 0 10px;
+  padding: 10px 14px;
+  border: 1px solid var(--ext4-border-soft, #232c38);
+  border-radius: 12px;
+  background: var(--ext4-surface-2, #1c2230);
+  font-size: 12.5px;
+  color: var(--ext4-text-dim, #9aa7b6);
+}
+
+.ext4-wc__legend-title {
+  font-weight: 600;
+  color: var(--ext4-text, #e6edf3);
+}
+
+.ext4-wc__legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.ext4-wc__swatch {
+  width: 11px;
+  height: 11px;
+  border-radius: 3px;
+  flex: 0 0 auto;
+  background: var(--ext4-text-mute, #7b8797);
+}
+
+.ext4-wc__swatch--t1 { background: var(--ext4-tier-1, #338ced); }
+.ext4-wc__swatch--t2 { background: var(--ext4-tier-2, #e76624); }
+.ext4-wc__swatch--t3 { background: var(--ext4-tier-3, #00a888); }
+
+.ext4-wc__size-key {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.ext4-wc__size-dot {
+  display: inline-block;
+  border-radius: 50%;
+  background: var(--ext4-text-mute, #7b8797);
+  opacity: .85;
+}
+
+.ext4-wc__size-dot--s { width: 7px; height: 7px; }
+.ext4-wc__size-dot--m { width: 11px; height: 11px; }
+.ext4-wc__size-dot--l { width: 16px; height: 16px; }
+
+/* --------------------------------------------------------------------------
+   5. 词云画布
+   -------------------------------------------------------------------------- */
+.ext4-wc__stage {
+  position: relative;
+  border: 1px solid var(--ext4-border-soft, #232c38);
+  border-radius: 12px;
+  background: var(--ext4-surface-2, #1c2230);
+  overflow: hidden;
+}
+
+.ext4-wc__cloud {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.ext4-wc__word {
+  cursor: pointer;
+  font-weight: 600;
+  paint-order: stroke fill;
+  transition: opacity .16s ease, fill .16s ease;
+}
+
+.ext4-wc__word--t1 { fill: var(--ext4-tier-1, #338ced); }
+.ext4-wc__word--t2 { fill: var(--ext4-tier-2, #e76624); }
+.ext4-wc__word--t3 { fill: var(--ext4-tier-3, #00a888); }
+
+.ext4-wc__word:hover,
+.ext4-wc__word:focus-visible {
+  opacity: 1;
+  text-decoration: underline;
+}
+
+.ext4-wc__word:focus-visible {
+  outline: none;
+  stroke: var(--ext4-focus, #4cc9f0);
+  stroke-width: 2px;
+}
+
+.ext4-wc__word.is-selected {
+  text-decoration: underline;
+  stroke: var(--ext4-text, #e6edf3);
+  stroke-width: 1.5px;
+}
+
+.ext4-wc__word.is-dim { opacity: .28; }
+
+.ext4-wc__empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 220px;
+  padding: 40px 16px;
+  color: var(--ext4-text-mute, #7b8797);
+  font-size: 14px;
+}
+
+.ext4-wc__empty-text {
+  fill: var(--ext4-text-mute, #7b8797);
+  font-size: 15px;
+}
+
+/* --------------------------------------------------------------------------
+   6. 悬浮提示（tooltip）
+   -------------------------------------------------------------------------- */
+.ext4-wc__tip {
+  position: absolute;
+  z-index: 20;
+  max-width: 300px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--ext4-surface, #161b22);
+  border: 1px solid var(--ext4-border, #2b3542);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, .38);
+  font-size: 12.5px;
+  color: var(--ext4-text, #e6edf3);
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .12s ease;
+}
+
+.ext4-wc__tip.is-open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.ext4-wc__tip-title {
+  font-weight: 700;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+.ext4-wc__tip-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  color: var(--ext4-text-dim, #9aa7b6);
+}
+
+.ext4-wc__tip-row b {
+  color: var(--ext4-text, #e6edf3);
+  font-weight: 600;
+}
+
+.ext4-wc__tip-list {
+  margin: 6px 0 0;
+  padding-left: 16px;
+  color: var(--ext4-text-dim, #9aa7b6);
+}
+
+/* --------------------------------------------------------------------------
+   7. 选中详情
+   -------------------------------------------------------------------------- */
+.ext4-wc__detail {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--ext4-border-soft, #232c38);
+  border-radius: 12px;
+  background: var(--ext4-surface-2, #1c2230);
+  font-size: 13px;
+}
+
+.ext4-wc__detail[hidden] { display: none; }
+
+.ext4-wc__detail-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.ext4-wc__detail-title {
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.ext4-wc__detail-meta {
+  color: var(--ext4-text-dim, #9aa7b6);
+}
+
+.ext4-wc__game-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 6px 16px;
+}
+
+.ext4-wc__game-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 3px 0;
+  border-bottom: 1px dashed var(--ext4-border-soft, #232c38);
+  color: var(--ext4-text-dim, #9aa7b6);
+}
+
+.ext4-wc__game-list li b {
+  color: var(--ext4-text, #e6edf3);
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* --------------------------------------------------------------------------
+   8. 数据表（可访问性替代视图）
+   -------------------------------------------------------------------------- */
+.ext4-wc__table-wrap {
+  margin-top: 12px;
+  overflow-x: auto;
+  border: 1px solid var(--ext4-border-soft, #232c38);
+  border-radius: 12px;
+}
+
+.ext4-wc__table-wrap[hidden] { display: none; }
+
+.ext4-wc__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.ext4-wc__table caption {
+  caption-side: top;
+  text-align: left;
+  padding: 10px 14px 4px;
+  color: var(--ext4-text-dim, #9aa7b6);
+  font-size: 12.5px;
+}
+
+.ext4-wc__table th,
+.ext4-wc__table td {
+  padding: 6px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--ext4-border-soft, #232c38);
+  white-space: nowrap;
+}
+
+.ext4-wc__table th {
+  color: var(--ext4-text, #e6edf3);
+  font-weight: 600;
+  background: var(--ext4-surface-3, #212a38);
+}
+
+.ext4-wc__table td { color: var(--ext4-text-dim, #9aa7b6); }
+
+.ext4-wc__table td:first-child { color: var(--ext4-text, #e6edf3); }
+
+.ext4-wc__table tbody tr:hover td { background: var(--ext4-surface-3, #212a38); }
+
+/* --------------------------------------------------------------------------
+   9. 脚注（单位说明 + 数据来源）
+   -------------------------------------------------------------------------- */
+.ext4-wc__foot {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--ext4-border-soft, #232c38);
+  font-size: 12px;
+  color: var(--ext4-text-mute, #7b8797);
+}
+
+.ext4-wc__foot p { margin: 2px 0; }
+
+.ext4-wc__foot b { color: var(--ext4-text-dim, #9aa7b6); font-weight: 600; }
+
+/* --------------------------------------------------------------------------
+   10. 响应式
+   -------------------------------------------------------------------------- */
+@media (max-width: 640px) {
+  .ext4-wc { padding: 16px 14px 14px; border-radius: 12px; }
+  .ext4-wc__title { font-size: 17px; }
+  .ext4-wc__legend { gap: 6px 12px; font-size: 12px; }
+  .ext4-wc__game-list { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ext4-wc__word,
+  .ext4-wc__tip,
+  .ext4-wc__btn { transition: none; }
+}

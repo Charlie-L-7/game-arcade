@@ -1,0 +1,541 @@
+[
+  {
+    "id": "genshin-impact",
+    "title": "原神",
+    "titleEn": "Genshin Impact",
+    "category": "动作",
+    "sub": "开放世界",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "移动端"
+    ],
+    "developer": "米哈游（miHoYo）",
+    "publisher": "米哈游（miHoYo）",
+    "sales": 5000,
+    "downloads": 10000,
+    "rating": 9.0,
+    "reviews": 480000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "开放世界",
+      "元素反应",
+      "跨平台"
+    ],
+    "summary": "米哈游出品的开放世界动作RPG，玩家在提瓦特大陆探索七个国度，通过元素反应与角色搭配战斗，手机与PC、主机同步上线并支持跨端存档。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": "wuthering-waves",
+    "title": "鸣潮",
+    "titleEn": "Wuthering Waves",
+    "category": "动作",
+    "sub": "开放世界",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "移动端"
+    ],
+    "developer": "库洛游戏",
+    "publisher": "库洛游戏",
+    "sales": 800,
+    "downloads": 3000,
+    "rating": 8.4,
+    "reviews": 96000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "开放世界",
+      "音游战斗",
+      "跨平台"
+    ],
+    "summary": "库洛游戏研发的开放世界动作RPG，主打音游式战斗节奏与元素连携，深渊探索与卡牌养成并行，移动端与PC、主机同步发行。",
+    "accent": "#3aa6a0"
+  },
+  {
+    "id": "honor-of-kings",
+    "title": "王者荣耀",
+    "titleEn": "Honor of Kings",
+    "category": "动作",
+    "sub": "MOBA",
+    "year": 2015,
+    "platforms": [
+      "移动端"
+    ],
+    "developer": "腾讯天美工作室群",
+    "publisher": "腾讯游戏",
+    "sales": 20000,
+    "downloads": 50000,
+    "rating": 8.6,
+    "reviews": 620000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "MOBA",
+      "5V5",
+      "推塔"
+    ],
+    "summary": "腾讯推出的国民级MOBA手游，5V5公平对抗与三条兵线推塔，英雄技能组合与出装博弈，赛事体系完善，手机与平板皆可畅玩。",
+    "accent": "#e63946"
+  },
+  {
+    "id": "pubg-mobile-global",
+    "title": "绝地求生手游",
+    "titleEn": "PUBG Mobile",
+    "category": "动作",
+    "sub": "大逃杀",
+    "year": 2018,
+    "platforms": [
+      "移动端",
+      "PC"
+    ],
+    "developer": "腾讯光子工作室",
+    "publisher": "腾讯游戏",
+    "sales": 10000,
+    "downloads": 50000,
+    "rating": 8.2,
+    "reviews": 380000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "大逃杀",
+      "射击",
+      "百人竞技"
+    ],
+    "summary": "光子工作室研发的绝地求生手游，保留百人空投、载具与缩圈生存的核心玩法，枪械手感与画面优化适配触屏，一局十分钟。",
+    "accent": "#f2a33c"
+  },
+  {
+    "id": "call-of-duty-mobile-2019",
+    "title": "使命召唤手游",
+    "titleEn": "Call of Duty: Mobile",
+    "category": "动作",
+    "sub": "第一人称射击",
+    "year": 2019,
+    "platforms": [
+      "移动端"
+    ],
+    "developer": "腾讯天美工作室群",
+    "publisher": "动视暴雪（Activision Blizzard）",
+    "sales": 10000,
+    "downloads": 30000,
+    "rating": 8.3,
+    "reviews": 410000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "FPS",
+      "射击",
+      "僵尸模式"
+    ],
+    "summary": "动视与天美合作的第一人称射击手游，容纳多人对战、使命召唤战役与僵尸模式，海量武器配件与赛季通行证，手机端开黑顺畅。",
+    "accent": "#6c5ce7"
+  },
+  {
+    "id": "cod-warzone-mobile",
+    "title": "使命召唤：战区手游",
+    "titleEn": "Call of Duty: Warzone Mobile",
+    "category": "动作",
+    "sub": "大逃杀",
+    "year": 2024,
+    "platforms": [
+      "移动端"
+    ],
+    "developer": "动视暴雪工作室",
+    "publisher": "动视暴雪（Activision Blizzard）",
+    "sales": 1000,
+    "downloads": 10000,
+    "rating": 7.8,
+    "reviews": 52000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "大逃杀",
+      "射击",
+      "搜集物资"
+    ],
+    "summary": "动视推出的战区手游延续使命召唤战场质感，海岛地图争夺物资与载具，圈外缩圈制造压迫感，还原端游级枪械与护甲机制。",
+    "accent": "#8d99ae"
+  },
+  {
+    "id": "apex-legends-mobile",
+    "title": "Apex英雄手游",
+    "titleEn": "Apex Legends Mobile",
+    "category": "动作",
+    "sub": "大逃杀",
+    "year": 2022,
+    "platforms": [
+      "移动端",
+      "PC"
+    ],
+    "developer": "Respawn Entertainment",
+    "publisher": "艺电（Electronic Arts）",
+    "sales": 1000,
+    "downloads": 10000,
+    "rating": 8.0,
+    "reviews": 88000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "大逃杀",
+      "英雄技能",
+      "小队配合"
+    ],
+    "summary": "Respawn工作室的Apex英雄移动版，英雄技能与大逃杀枪战结合，三人小队配合与装备管理，跨平台账号与PC端进度互通。",
+    "accent": "#ff6b35"
+  },
+  {
+    "id": "free-fire-battlegrounds",
+    "title": "Free Fire",
+    "titleEn": "Free Fire",
+    "category": "动作",
+    "sub": "大逃杀",
+    "year": 2017,
+    "platforms": [
+      "移动端",
+      "PC"
+    ],
+    "developer": "111dots工作室",
+    "publisher": "Garena",
+    "sales": 8000,
+    "downloads": 40000,
+    "rating": 7.6,
+    "reviews": 210000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "大逃杀",
+      "射击",
+      "低配友好"
+    ],
+    "summary": "Garena发行的全球现象级大逃杀手游，五十人快节奏对局与短平地图设计，装备系统与建造机制简化，低配手机也能流畅运行。",
+    "accent": "#2ed573"
+  },
+  {
+    "id": "mobile-legends-bang-bang",
+    "title": "Mobile Legends：传说对决",
+    "titleEn": "Mobile Legends: Bang Bang",
+    "category": "动作",
+    "sub": "MOBA",
+    "year": 2016,
+    "platforms": [
+      "移动端",
+      "PC"
+    ],
+    "developer": "Moonton",
+    "publisher": "Moonton",
+    "sales": 3000,
+    "downloads": 20000,
+    "rating": 8.4,
+    "reviews": 190000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "MOBA",
+      "5V5",
+      "东南亚"
+    ],
+    "summary": "Moonton开发的东南亚国民MOBA手游，三路推塔与草丛视野博弈，英雄阵容与皮肤养成丰富，全球电竞赛事推动玩家规模持续增长。",
+    "accent": "#00b894"
+  },
+  {
+    "id": "brawl-stars",
+    "title": "荒野乱斗",
+    "titleEn": "Brawl Stars",
+    "category": "动作",
+    "sub": "团队乱斗",
+    "year": 2018,
+    "platforms": [
+      "移动端"
+    ],
+    "developer": "Supercell",
+    "publisher": "Supercell",
+    "sales": 2000,
+    "downloads": 10000,
+    "rating": 8.7,
+    "reviews": 320000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "团队乱斗",
+      "射击",
+      "短局"
+    ],
+    "summary": "Supercell的快节奏团队乱斗手游，三十秒一回合的多人混战，地图机关与道具带来随机变数，超能英雄技能实现一键爆发。",
+    "accent": "#ffe66d"
+  },
+  {
+    "id": "pokemon-go",
+    "title": "宝可梦GO",
+    "titleEn": "Pokémon GO",
+    "category": "动作",
+    "sub": "AR收集",
+    "year": 2016,
+    "platforms": [
+      "移动端"
+    ],
+    "developer": "Niantic",
+    "publisher": "Niantic",
+    "sales": 5000,
+    "downloads": 20000,
+    "rating": 8.1,
+    "reviews": 560000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "AR",
+      "收集养成",
+      "社交"
+    ],
+    "summary": "Niantic打造的AR手机游戏，玩家在现实街区捕捉精灵、收集宝可梦图鉴，道馆对战与社区社交让散步变成持续冒险。",
+    "accent": "#4d96ff"
+  },
+  {
+    "id": "goddess-of-victory-nikke",
+    "title": "胜利女神：妮姬",
+    "titleEn": "GODDESS OF VICTORY: NIKKE",
+    "category": "动作",
+    "sub": "二次元射击",
+    "year": 2022,
+    "platforms": [
+      "移动端",
+      "PC"
+    ],
+    "developer": "SHIFT UP",
+    "publisher": "Level Infinite",
+    "sales": 500,
+    "downloads": 5000,
+    "rating": 8.0,
+    "reviews": 74000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "二次元",
+      "射击",
+      "角色养成"
+    ],
+    "summary": "Shift Up开发的二次元射击手游，角色养成搭配掩体推进与技能爆发，剧情演出精致，跨平台上线兼顾PC端画质体验。",
+    "accent": "#ff70a6"
+  },
+  {
+    "id": "punishing-gray-raven",
+    "title": "战双帕弥什",
+    "titleEn": "Punishing: Gray Raven",
+    "category": "动作",
+    "sub": "横版动作",
+    "year": 2019,
+    "platforms": [
+      "移动端",
+      "PC"
+    ],
+    "developer": "库洛游戏",
+    "publisher": "库洛游戏",
+    "sales": 800,
+    "downloads": 5000,
+    "rating": 8.5,
+    "reviews": 63000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "横版动作",
+      "闪避连招",
+      "二次元"
+    ],
+    "summary": "库洛游戏打造的动作向二次元手游，切换双角色打出连携与闪避取消，横版清关与深渊高难挑战并行，手机操作优化到位。",
+    "accent": "#a29bfe"
+  },
+  {
+    "id": "honkai-impact-3rd",
+    "title": "崩坏3",
+    "titleEn": "Honkai Impact 3rd",
+    "category": "动作",
+    "sub": "动作角色扮演",
+    "year": 2016,
+    "platforms": [
+      "移动端",
+      "PC"
+    ],
+    "developer": "米哈游（miHoYo）",
+    "publisher": "米哈游（miHoYo）",
+    "sales": 1500,
+    "downloads": 5000,
+    "rating": 8.9,
+    "reviews": 97000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "动作RPG",
+      "空中连段",
+      "装备养成"
+    ],
+    "summary": "米哈游的动作角色扮演手机游戏，御三家切换与空中连段打法崩坏式战斗，装备养成与深渊关卡长期运营，剧情与角色塑造出色。",
+    "accent": "#fdcb6e"
+  },
+  {
+    "id": "league-of-legends-wild-rift",
+    "title": "英雄联盟手游",
+    "titleEn": "League of Legends: Wild Rift",
+    "category": "动作",
+    "sub": "MOBA",
+    "year": 2020,
+    "platforms": [
+      "移动端"
+    ],
+    "developer": "Riot Games",
+    "publisher": "Riot Games",
+    "sales": 1000,
+    "downloads": 10000,
+    "rating": 8.3,
+    "reviews": 145000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "MOBA",
+      "5V5",
+      "召唤师峡谷"
+    ],
+    "summary": "拳头公司的英雄联盟正版授权手游，针对触屏重做操作与地图节奏，保留连招走位与视野博弈，跨端玩家可与好友组队对战。",
+    "accent": "#0984e3"
+  },
+  {
+    "id": "diablo-immortal",
+    "title": "暗黑破坏神：不朽",
+    "titleEn": "Diablo Immortal",
+    "category": "动作",
+    "sub": "刷宝ARPG",
+    "year": 2022,
+    "platforms": [
+      "移动端",
+      "PC"
+    ],
+    "developer": "暴雪娱乐与网易",
+    "publisher": "网易",
+    "sales": 1000,
+    "downloads": 3000,
+    "rating": 7.4,
+    "reviews": 58000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "刷宝",
+      "ARPG",
+      "暗黑"
+    ],
+    "summary": "暴雪与网易合作开发的暗黑类ARPG手游，无尽赛季与限时活动带来刷宝狂潮，职业流派搭配与装备词条构筑深，手机也能肝满级。",
+    "accent": "#b33939"
+  },
+  {
+    "id": "valorant-mobile",
+    "title": "无畏契约手游",
+    "titleEn": "VALORANT Mobile",
+    "category": "动作",
+    "sub": "战术射击",
+    "year": 2024,
+    "platforms": [
+      "移动端"
+    ],
+    "developer": "Riot Games",
+    "publisher": "Riot Games",
+    "sales": 500,
+    "downloads": 5000,
+    "rating": 8.2,
+    "reviews": 42000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "战术射击",
+      "特工技能",
+      "爆头竞技"
+    ],
+    "summary": "无畏契约正版手游，特工技能与射击精度一脉相承，搜点、架枪与开局策略在方寸屏幕重现，跨平台匹配让主机玩家同场竞技。",
+    "accent": "#ff4655"
+  },
+  {
+    "id": "delta-force-hawk",
+    "title": "三角洲行动",
+    "titleEn": "Delta Force",
+    "category": "动作",
+    "sub": "撤离射击",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "移动端"
+    ],
+    "developer": "腾讯天美工作室群",
+    "publisher": "腾讯游戏",
+    "sales": 1000,
+    "downloads": 10000,
+    "rating": 8.0,
+    "reviews": 68000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "撤离射击",
+      "搜打撤",
+      "军事"
+    ],
+    "summary": "腾讯天美研发的现代军事射击游戏，撤离玩法要求玩家搜集物资并及时撤离，战场与烽火地带多模式并行，手机与PC数据互通。",
+    "accent": "#7f8c8d"
+  },
+  {
+    "id": "rocket-league",
+    "title": "火箭联盟",
+    "titleEn": "Rocket League",
+    "category": "动作",
+    "sub": "竞技足球",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "移动端"
+    ],
+    "developer": "Psyonix",
+    "publisher": "Psyonix",
+    "sales": 3000,
+    "downloads": 2000,
+    "rating": 8.6,
+    "reviews": 280000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "竞技足球",
+      "载具",
+      "跨平台"
+    ],
+    "summary": "Psyonix打造的高速火箭车竞技足球，车辆腾空翻滚与空中传球极具观赏性，跨平台匹配让手机、PC与主机玩家同场竞技。",
+    "accent": "#1e90ff"
+  },
+  {
+    "id": "minecraft-dungeons",
+    "title": "我的世界：地牢",
+    "titleEn": "Minecraft Dungeons",
+    "category": "动作",
+    "sub": "地牢动作",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "Nintendo Switch",
+      "移动端"
+    ],
+    "developer": "Mojang Studios",
+    "publisher": "Xbox Game Studios",
+    "sales": 500,
+    "downloads": 3000,
+    "rating": 8.0,
+    "reviews": 46000,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "地牢",
+      "近战",
+      "随机生成"
+    ],
+    "summary": "Mojang的方块世界动作冒险衍生作，地牢随机生成与近战回旋镖战斗，装备掉落与好友联机让单人刷关不孤单。",
+    "accent": "#5cb85c"
+  }
+]

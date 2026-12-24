@@ -1,0 +1,146 @@
+{
+  "kind": "plat",
+  "title": "Nintendo Switch平台入门路线",
+  "scope": "面向刚入手Nintendo Switch的新手玩家，按主机世代与热度分四阶段推进，约三个月走完入门",
+  "desc": "Switch 的入坑路径从马里奥赛车与旷野之息起步，用体感与派对把人拉进来，再靠独占第一方和移植精品稳住长线。四阶段走完，就能看懂任天堂的独占手感与第一笔预算该怎么花。",
+  "stages": [
+    {
+      "stage": "第一阶段 · 世代基石",
+      "goal": "摸清Switch的手感与独占气质，建立第一印象",
+      "tips": "先调好手柄键位与震动强度，赛车适合练手，塞尔达前期别急着打Boss",
+      "picks": [
+        {
+          "title": "马里奥赛车8 豪华版",
+          "titleEn": "Mario Kart 8 Deluxe",
+          "category": "体育竞速",
+          "sales": 3400,
+          "downloads": 5000,
+          "rating": 9.4,
+          "note": "四键操作零门槛又暗藏漂移硬核，最稳的第一款多人游戏"
+        },
+        {
+          "title": "塞尔达传说：旷野之息",
+          "titleEn": "The Legend of Zelda: Breath of the Wild",
+          "category": "冒险解谜",
+          "sales": 3200,
+          "downloads": 4500,
+          "rating": 9.6,
+          "note": "开放世界神作起点，攀爬与物理交互重定义Switch的自由度"
+        },
+        {
+          "title": "喷射战士2",
+          "titleEn": "Splatoon 2",
+          "category": "多人竞技",
+          "sales": 500,
+          "downloads": 2000,
+          "rating": 8.8,
+          "note": "墨水涂地射击开创另类竞技，和朋友联机才好玩"
+        }
+      ]
+    },
+    {
+      "stage": "第二阶段 · 独占黄金期",
+      "goal": "体验第一方独占大作，感受派对与体感的合家欢氛围",
+      "tips": "大乱斗要练熟操作和抓帧，体感游戏注意留出空间与手部干燥",
+      "picks": [
+        {
+          "title": "任天堂明星大乱斗 特别版",
+          "titleEn": "Super Smash Bros. Ultimate",
+          "category": "格斗",
+          "sales": 3000,
+          "downloads": 4500,
+          "rating": 9.4,
+          "note": "跨世代全角色格斗殿堂，本地与线上对战是社交核心"
+        },
+        {
+          "title": "集合啦！动物森友会",
+          "titleEn": "Animal Crossing: New Horizons",
+          "category": "模拟经营",
+          "sales": 4500,
+          "downloads": 6000,
+          "rating": 9.1,
+          "note": "慢节奏经营与自我表达并存，长线在线留存撑起长尾"
+        },
+        {
+          "title": "健身环大冒险",
+          "titleEn": "Ring Fit Adventure",
+          "category": "益智休闲",
+          "sales": 1500,
+          "downloads": 2600,
+          "rating": 8.4,
+          "note": "体感跑酷把运动游戏化，压力反馈让全身都能玩起来"
+        }
+      ]
+    },
+    {
+      "stage": "第三阶段 · 续作与移植精品",
+      "goal": "补齐续作与策略角色扮演，拓宽Switch的玩法边界",
+      "tips": "究极手需要慢慢摸索，RPG建议先建号再刷养成，别急着推主线",
+      "picks": [
+        {
+          "title": "塞尔达传说：王国之泪",
+          "titleEn": "The Legend of Zelda: Tears of the Kingdom",
+          "category": "冒险解谜",
+          "sales": 2200,
+          "downloads": 2400,
+          "rating": 9.6,
+          "note": "究极手让建造与穿越并行，是Switch独占玩法的天花板"
+        },
+        {
+          "title": "火焰纹章：风花雪月",
+          "titleEn": "Fire Emblem: Three Houses",
+          "category": "角色扮演",
+          "sales": 200,
+          "downloads": 280,
+          "rating": 9.2,
+          "note": "战棋加校园叙事，养成与转职系统深，适合长线慢玩"
+        },
+        {
+          "title": "八方旅人2",
+          "titleEn": "Octopath Traveler II",
+          "category": "角色扮演",
+          "sales": 110,
+          "downloads": 160,
+          "rating": 8.6,
+          "note": "HD-2D复古画面惊艳，八条角色线各有风味，节奏轻松"
+        }
+      ]
+    },
+    {
+      "stage": "第四阶段 · 长期与竞技",
+      "goal": "选定长期陪伴作品，把Switch变成日常娱乐时段",
+      "tips": "排位刷图都别过度，注册长期会员更划算，别被首发黄牛价劝退",
+      "picks": [
+        {
+          "title": "喷射战士3",
+          "titleEn": "Splatoon 3",
+          "category": "多人竞技",
+          "sales": 1200,
+          "downloads": 1600,
+          "rating": 8.5,
+          "note": "单排大乱斗与高塔爬升让人上瘾，最耐玩的社交场景"
+        },
+        {
+          "title": "宝可梦 朱紫",
+          "titleEn": "Pokémon Scarlet and Violet",
+          "category": "角色扮演",
+          "sales": 2500,
+          "downloads": 3000,
+          "rating": 8.2,
+          "note": "御三家自由探索与团战对战兼具，收集党能玩几百小时"
+        },
+        {
+          "title": "异度神剑3",
+          "titleEn": "Xenoblade Chronicles 3",
+          "category": "角色扮演",
+          "sales": 150,
+          "downloads": 320,
+          "rating": 8.5,
+          "note": "巨型机甲与横跨六地的叙事，JRPG长线体验的压轴选择"
+        }
+      ]
+    }
+  ],
+  "budget": "第一笔预算先买卡带或二手盘补齐两三款第一方大作，余钱留给年卡与配件；首发新机溢价高，等半年更划算。",
+  "starter": "首款推荐《马里奥赛车8 豪华版》：规则易上手、容错高，立刻能约到人一起玩。"
+}

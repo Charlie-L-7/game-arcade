@@ -1,0 +1,198 @@
+{
+  "year": 2020,
+  "headline": "疫情之年宅家狂欢，社交裂变与跨平台免费时代开启",
+  "totalGames": 74,
+  "totalSales": 28500,
+  "topSales": [
+    {
+      "title": "赛博朋克2077",
+      "titleEn": "Cyberpunk 2077",
+      "category": "角色扮演",
+      "sales": 3500,
+      "downloads": 6000,
+      "rating": 8.5,
+      "note": "年度销量冠军，开放世界叙事野心之作"
+    },
+    {
+      "title": "集合啦！动物森友会",
+      "titleEn": "Animal Crossing: New Horizons",
+      "category": "模拟经营",
+      "sales": 3400,
+      "downloads": 6120,
+      "rating": 9.0,
+      "note": "疫情下的逃离桃源，岛民生活成为顶流"
+    },
+    {
+      "title": "使命召唤：战区",
+      "titleEn": "Call of Duty: Warzone",
+      "category": "多人竞技",
+      "sales": 2200,
+      "downloads": 3600,
+      "rating": 7.9,
+      "note": "免费大逃杀推动装机量，跨平台同步开战"
+    },
+    {
+      "title": "无畏契约",
+      "titleEn": "VALORANT",
+      "category": "多人竞技",
+      "sales": 1600,
+      "downloads": 2800,
+      "rating": 8.9,
+      "note": "战术射击新标杆，拳头精准切中年轻玩家"
+    },
+    {
+      "title": "糖豆人",
+      "titleEn": "Fall Guys",
+      "category": "多人竞技",
+      "sales": 1500,
+      "downloads": 3000,
+      "rating": 8.0,
+      "note": "派对闯关全员爆笑，一夜成为社交硬通货"
+    },
+    {
+      "title": "魔兽世界：暗影之地",
+      "titleEn": "World of Warcraft: Shadowlands",
+      "category": "MMORPG",
+      "sales": 1200,
+      "downloads": 2400,
+      "rating": 8.5,
+      "note": "资料片再续史诗长线，怀旧服拉回老玩家"
+    },
+    {
+      "title": "最终幻想7 重制版",
+      "titleEn": "Final Fantasy VII Remake",
+      "category": "角色扮演",
+      "sales": 900,
+      "downloads": 1400,
+      "rating": 9.2,
+      "note": "重制经典战斗系统回归，情怀与品质双收"
+    },
+    {
+      "title": "最后生还者2",
+      "titleEn": "The Last of Us Part II",
+      "category": "恐怖生存",
+      "sales": 500,
+      "downloads": 900,
+      "rating": 9.6,
+      "note": "叙事与表演双双封神，年度口碑顶点"
+    },
+    {
+      "title": "对马岛之魂",
+      "titleEn": "Ghost of Tsushima",
+      "category": "动作",
+      "sales": 300,
+      "downloads": 500,
+      "rating": 8.6,
+      "note": "武士美学与开放沙盒结合，风中之声动人"
+    },
+    {
+      "title": "鬼泣5",
+      "titleEn": "Devil May Cry 5",
+      "category": "动作",
+      "sales": 240,
+      "downloads": 400,
+      "rating": 8.8,
+      "note": "连招手感依旧顶级，三部曲迎来收官"
+    }
+  ],
+  "topDownloads": [
+    {
+      "title": "太空狼人杀",
+      "titleEn": "Among Us",
+      "category": "益智休闲",
+      "sales": 100,
+      "downloads": 12000,
+      "rating": 9.0,
+      "note": "社交推理病毒式传播，直播推手不可忽视"
+    },
+    {
+      "title": "原神",
+      "titleEn": "Genshin Impact",
+      "category": "动作",
+      "sales": 300,
+      "downloads": 9000,
+      "rating": 8.0,
+      "note": "免费开放世界炸开移动端，年度下载冠军"
+    },
+    {
+      "title": "罗布乐思",
+      "titleEn": "Roblox",
+      "category": "沙盒创造",
+      "sales": 200,
+      "downloads": 8000,
+      "rating": 8.5,
+      "note": "UGC 平台用户暴涨，年轻人社区属性凸显"
+    },
+    {
+      "title": "集合啦！动物森友会",
+      "titleEn": "Animal Crossing: New Horizons",
+      "category": "模拟经营",
+      "sales": 3400,
+      "downloads": 6120,
+      "rating": 9.0,
+      "note": "疫情居家日常的温柔出口，销量下载双高"
+    },
+    {
+      "title": "赛博朋克2077",
+      "titleEn": "Cyberpunk 2077",
+      "category": "角色扮演",
+      "sales": 3500,
+      "downloads": 6000,
+      "rating": 8.5,
+      "note": "Bug频出却挡不住热度，顶级IP号召力"
+    },
+    {
+      "title": "使命召唤：战区",
+      "titleEn": "Call of Duty: Warzone",
+      "category": "多人竞技",
+      "sales": 2200,
+      "downloads": 3600,
+      "rating": 7.9,
+      "note": "跨平台免费大逃杀拉动的海量新增装机"
+    },
+    {
+      "title": "糖豆人",
+      "titleEn": "Fall Guys",
+      "category": "多人竞技",
+      "sales": 1500,
+      "downloads": 3000,
+      "rating": 8.0,
+      "note": "低门槛派对神作，朋友之间的大规模同乐"
+    },
+    {
+      "title": "绝地求生",
+      "titleEn": "PUBG",
+      "category": "射击",
+      "sales": 900,
+      "downloads": 2500,
+      "rating": 8.0,
+      "note": "吃鸡长线运营，移动端版本持续拉新"
+    },
+    {
+      "title": "恐鬼症",
+      "titleEn": "Phasmophobia",
+      "category": "恐怖生存",
+      "sales": 50,
+      "downloads": 2200,
+      "rating": 8.3,
+      "note": "四人语音驱鬼，独立恐怖带来社交笑点"
+    },
+    {
+      "title": "无畏契约",
+      "titleEn": "VALORANT",
+      "category": "多人竞技",
+      "sales": 1600,
+      "downloads": 2800,
+      "rating": 8.9,
+      "note": "服务端稳定加上电竞赛事，下载长线强劲"
+    }
+  ],
+  "notable": [
+    "疫情封城催生全球宅家游戏热潮",
+    "太空狼人杀病毒式传播成社交爆款",
+    "原神上线引爆免费开放世界浪潮",
+    "任天堂动森成年度最治愈陪伴",
+    "赛博朋克2077上线后Bug争议不断",
+    "免费跨平台大逃杀重塑多人格局"
+  ]
+}

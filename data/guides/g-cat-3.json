@@ -1,0 +1,146 @@
+{
+  "kind": "cat",
+  "title": "策略入门路线",
+  "scope": "面向零基础玩家，从轻松建造到长线4X的四周上手规划",
+  "desc": "这份路线把策略拆成四个阶段：第一周用回合短、规则少的经营建造类作品练手，第二个月上手卡牌与资源调度，第三阶段啃下即时与自动化难度，进阶长期投入4X与沙盘模拟。每款都标注了推荐理由与上手前的准备事项。",
+  "stages": [
+    {
+      "stage": "第一阶段 · 第一周",
+      "goal": "用规则简单的小体量作品建立资源规划直觉",
+      "tips": "先玩带引导的短流程游戏，别一上来就碰重度4X，很容易劝退。",
+      "picks": [
+        {
+          "title": "泰拉利尔",
+          "titleEn": "Terra Nil",
+          "category": "策略",
+          "sales": 45,
+          "downloads": 90,
+          "rating": 8.4,
+          "note": "靠拆除机器反推生态规划，回合短适合当策略第一课。"
+        },
+        {
+          "title": "北境之地",
+          "titleEn": "Northgard",
+          "category": "策略",
+          "sales": 30,
+          "downloads": 80,
+          "rating": 8.2,
+          "note": "维京村落求生，资源点分配逻辑清晰，节奏轻松。"
+        },
+        {
+          "title": "陷阵之志",
+          "titleEn": "Into the Breach",
+          "category": "策略",
+          "sales": 150,
+          "downloads": 380,
+          "rating": 8.8,
+          "note": "回合制三格战棋，失败可预判重试，最适合练规划。"
+        }
+      ]
+    },
+    {
+      "stage": "第二阶段 · 第二个月",
+      "goal": "掌握卡牌构筑与多资源线路调度",
+      "tips": "准备笔记本记下每局取舍，重开前先想清失败原因再复盘。",
+      "picks": [
+        {
+          "title": "杀戮尖塔",
+          "titleEn": "Slay the Spire",
+          "category": "策略",
+          "sales": 500,
+          "downloads": 1800,
+          "rating": 9.3,
+          "note": "卡牌构筑混肉鸽，每局随机逼你做资源取舍决策。"
+        },
+        {
+          "title": "氧气不足",
+          "titleEn": "Oxygen Not Included",
+          "category": "策略",
+          "sales": 250,
+          "downloads": 620,
+          "rating": 8.9,
+          "note": "殖民地生态管理，管好氧气温度与食物链条很有成就感。"
+        },
+        {
+          "title": "都市：天际线",
+          "titleEn": "Cities: Skylines",
+          "category": "策略",
+          "sales": 260,
+          "downloads": 700,
+          "rating": 8.4,
+          "note": "城市分区与交通模拟，让你直观看到规划的后果。"
+        }
+      ]
+    },
+    {
+      "stage": "第三阶段 · 进阶",
+      "goal": "啃下即时战术与自动化流水线的硬骨头",
+      "tips": "这类作品吃硬件，先确认电脑性能，配置不达标会很影响体验。",
+      "picks": [
+        {
+          "title": "全面战争：三国",
+          "titleEn": "Total War: Three Kingdoms",
+          "category": "策略",
+          "sales": 1500,
+          "downloads": 2400,
+          "rating": 8.9,
+          "note": "回合经营加实时战场两套循环，练兵种克制正合适。"
+        },
+        {
+          "title": "异星工厂",
+          "titleEn": "Factorio",
+          "category": "模拟经营",
+          "sales": 500,
+          "downloads": 1250,
+          "rating": 9.4,
+          "note": "产线设计到自动化，工程师思维入门的最优解。"
+        },
+        {
+          "title": "边缘世界",
+          "titleEn": "RimWorld",
+          "category": "策略",
+          "sales": 260,
+          "downloads": 420,
+          "rating": 9.1,
+          "note": "殖民地模拟加故事生成，事件连锁特别考验长期规划。"
+        }
+      ]
+    },
+    {
+      "stage": "第四阶段 · 长期",
+      "goal": "投入长线沙盘与4X，形成自己的策略偏好",
+      "tips": "开新档前先定好胜利条件，别把时间浪费在反复重开的无谓细节上。",
+      "picks": [
+        {
+          "title": "文明VI",
+          "titleEn": "Sid Meier's Civilization VI",
+          "category": "策略",
+          "sales": 3300,
+          "downloads": 5200,
+          "rating": 8.6,
+          "note": "4X标杆，科技树与文明路线就是长线规划的教科书。"
+        },
+        {
+          "title": "十字军之王3",
+          "titleEn": "Crusader Kings III",
+          "category": "策略",
+          "sales": 700,
+          "downloads": 1100,
+          "rating": 9.1,
+          "note": "中世纪角色扮演式策略，人物与继承玩法深不见底。"
+        },
+        {
+          "title": "群星",
+          "titleEn": "Stellaris",
+          "category": "策略",
+          "sales": 300,
+          "downloads": 500,
+          "rating": 8.6,
+          "note": "太空帝国沙盘，外交与科技树撑起数百小时的想象。"
+        }
+      ]
+    }
+  ],
+  "budget": "四阶段预算建议：第一周先买一款低价试水，五十元内即可起步；确认喜欢后再购入后期大作，靠打折季与捆绑包把四阶段总花费控制在三百到五百元之间。",
+  "starter": "第一周从《陷阵之志》入手，失败就重试，最能快速建立策略自信。再配《泰拉利尔》调剂节奏，两款加起来不到一百五十元。"
+}

@@ -1,0 +1,721 @@
+[
+  {
+    "id": 46001,
+    "title": "街头霸王5",
+    "titleEn": "Street Fighter V",
+    "category": "格斗",
+    "sub": "2D格斗",
+    "year": 2016,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Capcom",
+    "publisher": "卡普空",
+    "sales": 600,
+    "downloads": 1200,
+    "rating": 8.9,
+    "reviews": 12000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "2D格斗",
+      "对战",
+      "连段",
+      "街机",
+      "竞技"
+    ],
+    "summary": "全新六人对战框架与经典波动拳博弈并存，回归的必杀技取消与连段系统让攻防节奏更紧凑，角色阵容覆盖历代格斗家，线上对战与排位模式成熟。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 46002,
+    "title": "铁拳7",
+    "titleEn": "Tekken 7",
+    "category": "格斗",
+    "sub": "3D格斗",
+    "year": 2017,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Bandai Namco Studios",
+    "publisher": "万代南梦宫",
+    "sales": 1500,
+    "downloads": 2900,
+    "rating": 9.0,
+    "reviews": 45000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "3D格斗",
+      "摇杆操作",
+      "连段",
+      "电竞",
+      "格斗游戏"
+    ],
+    "summary": "回归摇杆操作的3D格斗正统续作，帧数与角色平衡被反复打磨，墙壁与地板反弹等系统让立回博弈极为丰富，斗技厅与自定义招式表充满研究乐趣。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 46003,
+    "title": "真人快打9",
+    "titleEn": "Mortal Kombat 9",
+    "category": "格斗",
+    "sub": "2.5D格斗",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "NetherRealm Studios",
+    "publisher": "华纳兄弟游戏",
+    "sales": 900,
+    "downloads": 1800,
+    "rating": 8.3,
+    "reviews": 38000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "血腥",
+      "2.5D格斗",
+      "处决",
+      "电影化",
+      "连段"
+    ],
+    "summary": "以致命血腥著称的2.5D格斗巨作，空中连段与X式系统带来极高观赏性，角色电影化造型与处决演出的暴力美学成为系列最鲜明的记忆点。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 46004,
+    "title": "真人快打11",
+    "titleEn": "Mortal Kombat 11",
+    "category": "格斗",
+    "sub": "2.5D格斗",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "NetherRealm Studios",
+    "publisher": "华纳兄弟游戏",
+    "sales": 1500,
+    "downloads": 3200,
+    "rating": 8.6,
+    "reviews": 42000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "血腥",
+      "援护系统",
+      "处决",
+      "电影化",
+      "对战"
+    ],
+    "summary": "延续致命处决与电影化过场的系列续作，全新Kameo援护系统重塑对战策略，火焰与冰霜两套系统分化明显，夸张的终结技演出张力十足。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 46005,
+    "title": "任天堂明星大乱斗 特别版",
+    "titleEn": "Super Smash Bros. Ultimate",
+    "category": "格斗",
+    "sub": "平台格斗",
+    "year": 2018,
+    "platforms": [
+      "主机"
+    ],
+    "developer": "Nintendo",
+    "publisher": "任天堂",
+    "sales": 3000,
+    "downloads": 4500,
+    "rating": 9.4,
+    "reviews": 180000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "平台格斗",
+      "派对",
+      "全角色",
+      "对战",
+      "跨作品"
+    ],
+    "summary": "任天堂历代角色大乱斗的巅峰合集，上百名可操作角色、丰富的场地与图鉴收集深度兼备，线上对战与本地同屏派对皆具水准，公认的派对之王。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 46006,
+    "title": "任天堂明星大乱斗 for Nintendo Switch",
+    "titleEn": "Super Smash Bros. for Nintendo Switch",
+    "category": "格斗",
+    "sub": "平台格斗",
+    "year": 2018,
+    "platforms": [
+      "主机"
+    ],
+    "developer": "Nintendo",
+    "publisher": "任天堂",
+    "sales": 1500,
+    "downloads": 2200,
+    "rating": 8.8,
+    "reviews": 60000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "平台格斗",
+      "派对",
+      "便携",
+      "对战",
+      "全角色"
+    ],
+    "summary": "Switch平台专属的大乱斗合集，收录历代可操作角色与额外追加角色，掌机与家用机皆可畅玩，作品本身即是Switch最畅销的数字内容之一。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 46007,
+    "title": "任天堂明星大乱斗DX",
+    "titleEn": "Super Smash Bros. Special",
+    "category": "格斗",
+    "sub": "平台格斗",
+    "year": 2018,
+    "platforms": [
+      "主机",
+      "移动"
+    ],
+    "developer": "Nintendo",
+    "publisher": "任天堂",
+    "sales": 650,
+    "downloads": 1000,
+    "rating": 8.8,
+    "reviews": 25000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "平台格斗",
+      "便携",
+      "派对",
+      "4人对战",
+      "全角色"
+    ],
+    "summary": "3DS与Wii U平台大乱斗作品的合集版本，囊括Wii与3DS全部角色和场地，追加下载内容后阵容空前完整，掌机四人本地对战体验十分优秀。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 46008,
+    "title": "龙珠斗士Z",
+    "titleEn": "Dragon Ball FighterZ",
+    "category": "格斗",
+    "sub": "2.5D格斗",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Arc System Works",
+    "publisher": "万代南梦宫",
+    "sales": 900,
+    "downloads": 1800,
+    "rating": 8.8,
+    "reviews": 25000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "2.5D格斗",
+      "动漫",
+      "援护",
+      "搓招",
+      "合作"
+    ],
+    "summary": "《龙珠》正版授权的2.5D格斗作品，援护系统与极限气韵演出高度还原原作战斗节奏，龟仙人等经典角色集结，团队搓招爽快感十足。",
+    "accent": "#f15bb5"
+  },
+  {
+    "id": 46009,
+    "title": "罪恶装备 意志",
+    "titleEn": "Guilty Gear -Strive-",
+    "category": "格斗",
+    "sub": "2D格斗",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Arc System Works",
+    "publisher": "Arc System Works",
+    "sales": 200,
+    "downloads": 500,
+    "rating": 9.0,
+    "reviews": 9000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "2D格斗",
+      "高难度",
+      "立回",
+      "连段",
+      "竞技"
+    ],
+    "summary": "罪恶装备系列的旗舰正统续作，立体连段与风险资源管理带来极高博弈深度，角色手感锐利且立回紧张，连段资源计算成为核心竞技乐趣。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 46010,
+    "title": "罪恶装备 Xrd：行为兆号",
+    "titleEn": "Guilty Gear Xrd -SIGN OF RAGE-",
+    "category": "格斗",
+    "sub": "2D格斗",
+    "year": 2016,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Arc System Works",
+    "publisher": "Arc System Works",
+    "sales": 100,
+    "downloads": 250,
+    "rating": 8.5,
+    "reviews": 5000,
+    "price": 128,
+    "isFree": false,
+    "tags": [
+      "2D格斗",
+      "浮空连段",
+      "符文石",
+      "画面华丽",
+      "对战"
+    ],
+    "summary": "罪恶装备Xrd的动作巅峰之作，浮空连段与空中追击体系高度成熟，符文石强化系统为对局加入策略深度，角色设计华丽且战斗节奏干脆利落。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": 46011,
+    "title": "拳皇14",
+    "titleEn": "The King of Fighters XIV",
+    "category": "格斗",
+    "sub": "2D格斗",
+    "year": 2016,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "SNK",
+    "publisher": "SNK",
+    "sales": 120,
+    "downloads": 300,
+    "rating": 8.4,
+    "reviews": 6000,
+    "price": 128,
+    "isFree": false,
+    "tags": [
+      "2D格斗",
+      "三人组队",
+      "超必杀",
+      "街机",
+      "画质升级"
+    ],
+    "summary": "拳皇系列HD化回归之作，三人对战与华丽的超必杀演出一如既往，传统摇杆操作加上简化的辅助系统更易上手，角色立绘与演出全面进化。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 46012,
+    "title": "侍魂",
+    "titleEn": "Samurai Shodown",
+    "category": "格斗",
+    "sub": "2D格斗",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "SNK",
+    "publisher": "SNK",
+    "sales": 90,
+    "downloads": 220,
+    "rating": 8.3,
+    "reviews": 4500,
+    "price": 128,
+    "isFree": false,
+    "tags": [
+      "2D格斗",
+      "武器",
+      "一击决胜",
+      "和风",
+      "处决"
+    ],
+    "summary": "SNK经典横版格斗的现代重制版，武器与远程牵制构成独特攻防节奏，一击决胜与断刀系统制造强烈压迫感，水墨和风画面质感出色。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 46013,
+    "title": "漫威对卡普空 无限",
+    "titleEn": "Marvel vs. Capcom: Infinite",
+    "category": "格斗",
+    "sub": "2.5D格斗",
+    "year": 2017,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Capcom",
+    "publisher": "卡普空",
+    "sales": 150,
+    "downloads": 400,
+    "rating": 8.6,
+    "reviews": 8000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "2.5D格斗",
+      "辅助角色",
+      "换人",
+      "漫威",
+      "高连段"
+    ],
+    "summary": "漫威与卡普空角色大乱斗，两个辅助角色可接力进攻，点空与换人机制让攻防转换充满戏剧性，连段上限极高，观赏性与深度兼具。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 46014,
+    "title": "苍翼：交叉标签战斗",
+    "titleEn": "BlazBlue Cross Tag Battle",
+    "category": "格斗",
+    "sub": "2D格斗",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Arc System Works",
+    "publisher": "Arc System Works",
+    "sales": 80,
+    "downloads": 220,
+    "rating": 8.2,
+    "reviews": 4000,
+    "price": 128,
+    "isFree": false,
+    "tags": [
+      "2D格斗",
+      "标签系统",
+      "自由度高",
+      "角色阵容",
+      "华丽演出"
+    ],
+    "summary": "苍翼系列的跨作品乱斗格斗，四人与三人的标签组合能衍生出无数连段路线，双人切换与超必杀演出极为华丽，自由度是同類作品之最。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 46015,
+    "title": "女神异闻录5 打击者",
+    "titleEn": "Persona 5 Strikers",
+    "category": "格斗",
+    "sub": "团队ARPG",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "Atlus",
+    "publisher": "SEGA",
+    "sales": 30,
+    "downloads": 120,
+    "rating": 7.6,
+    "reviews": 2500,
+    "price": 128,
+    "isFree": false,
+    "tags": [
+      "回合制",
+      "即时战斗",
+      "女神异闻录",
+      "剧情",
+      "四人组队"
+    ],
+    "summary": "女神异闻录5衍生的团队乱斗作品，召唤人格进行回合制与即时混合战斗，剧情篇幅可观，但战斗节奏偏慢与移动端操作体验是主要短板。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 46016,
+    "title": "Jump 大乱斗",
+    "titleEn": "Jump Force",
+    "category": "格斗",
+    "sub": "跨作品格斗",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "Spike Chunsoft",
+    "publisher": "Spike Chunsoft",
+    "sales": 60,
+    "downloads": 150,
+    "rating": 7.5,
+    "reviews": 3500,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "跨作品",
+      "动漫角色",
+      "护盾",
+      "派对",
+      "3D格斗"
+    ],
+    "summary": "集结《Jump》系列漫画改编角色的跨作品大乱斗，护盾与连段系统简化了操作门槛，阵容辨识度极高，但平衡性与策略深度略逊于专业格斗作品。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 46017,
+    "title": "UFC 4",
+    "titleEn": "UFC 4",
+    "category": "格斗",
+    "sub": "体育格斗",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "EA Vancouver",
+    "publisher": "艺电",
+    "sales": 400,
+    "downloads": 700,
+    "rating": 8.3,
+    "reviews": 12000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "体育格斗",
+      "拳击",
+      "MMA",
+      "生涯模式",
+      "线上对战"
+    ],
+    "summary": "EA最新的UFC正统续作，全新出拳慢动作系统与地面缠斗手感显著提升，授权选手数量庞大，格斗模式深度结合养成与线上对战。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 46018,
+    "title": "UFC 5",
+    "titleEn": "UFC 5",
+    "category": "格斗",
+    "sub": "体育格斗",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "EA Vancouver",
+    "publisher": "艺电",
+    "sales": 150,
+    "downloads": 400,
+    "rating": 8.1,
+    "reviews": 6000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "体育格斗",
+      "拳击",
+      "MMA",
+      "拳王",
+      "生涯模式"
+    ],
+    "summary": "以重量级拳王迈克·泰森为主角作品的UFC续作，冲击力极强的击倒表现与生涯模式养成紧密结合，游戏内还原了拳击史上多个经典时刻。",
+    "accent": "#f15bb5"
+  },
+  {
+    "id": 46019,
+    "title": "WWE 2K19",
+    "titleEn": "WWE 2K19",
+    "category": "格斗",
+    "sub": "体育格斗",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Yuke's",
+    "publisher": "2K",
+    "sales": 90,
+    "downloads": 250,
+    "rating": 8.2,
+    "reviews": 4500,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "摔角",
+      "体育格斗",
+      "赛况掌控",
+      "传奇选手",
+      "生涯模式"
+    ],
+    "summary": "2K系列口碑最佳的摔角模拟杰作，绳圈规则与接近真人的手感结合，赛况掌控系统让玩家能主导比赛走向，登场传奇选手数量创系列之最。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 46020,
+    "title": "拳皇命运",
+    "titleEn": "The King of Fighters Mobile",
+    "category": "格斗",
+    "sub": "移动格斗",
+    "year": 2017,
+    "platforms": [
+      "移动"
+    ],
+    "developer": "SNK",
+    "publisher": "天游网络",
+    "sales": 20,
+    "downloads": 3000,
+    "rating": 7.5,
+    "reviews": 20000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "免费",
+      "横版格斗",
+      "IP授权",
+      "养成",
+      "街机"
+    ],
+    "summary": "拳皇正版授权的横版格斗手游，经典三人组与必杀技还原度尚可，街机式搓招操作配合角色养成与公会体系，适合碎片时间体验格斗乐趣。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": 46021,
+    "title": "暗影格斗4",
+    "titleEn": "Shadow Fight 4",
+    "category": "格斗",
+    "sub": "移动格斗",
+    "year": 2017,
+    "platforms": [
+      "移动"
+    ],
+    "developer": "Nekki",
+    "publisher": "Nekki",
+    "sales": 15,
+    "downloads": 4000,
+    "rating": 8.0,
+    "reviews": 30000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "免费",
+      "水墨风",
+      "横版动作",
+      "武器切换",
+      "处决"
+    ],
+    "summary": "暗影格斗系列口碑最佳作之一，水墨剪影风格与横版动作结合，武器切换与处决动画爽快感十足，全球下载量突破千万级别，长线运营稳健。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 46022,
+    "title": "荒野乱斗",
+    "titleEn": "Brawl Stars",
+    "category": "格斗",
+    "sub": "竞技射击",
+    "year": 2018,
+    "platforms": [
+      "移动"
+    ],
+    "developer": "Supercell",
+    "publisher": "Supercell",
+    "sales": 5,
+    "downloads": 8000,
+    "rating": 8.3,
+    "reviews": 40000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "免费",
+      "团队竞技",
+      "快节奏",
+      "角色养成",
+      "对战"
+    ],
+    "summary": "Supercell出品的团队竞技手游，三人对战、夺宝与生存模式节奏极快，草丛灌木与狙击战术造就大量策略瞬间，跨平台互通且更新频繁。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 46023,
+    "title": "忍者必须死3",
+    "titleEn": "Ninja Must Die",
+    "category": "格斗",
+    "sub": "移动格斗",
+    "year": 2018,
+    "platforms": [
+      "移动"
+    ],
+    "developer": "Pandada Games",
+    "publisher": "快更",
+    "sales": 200,
+    "downloads": 420,
+    "rating": 8.2,
+    "reviews": 15000,
+    "price": 18,
+    "isFree": false,
+    "tags": [
+      "跑酷",
+      "横版动作",
+      "武器搭配",
+      "关卡挑战",
+      "轻量"
+    ],
+    "summary": "跑酷与格斗混搭的横版动作手游，一键冲刺与多武器搭配节奏明快，关卡挑战与角色养成紧密结合，篇幅轻量但关卡设计精巧耐玩。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 46024,
+    "title": "暗影格斗3",
+    "titleEn": "Shadow Fight 3",
+    "category": "格斗",
+    "sub": "移动格斗",
+    "year": 2015,
+    "platforms": [
+      "移动"
+    ],
+    "developer": "Nekki",
+    "publisher": "Nekki",
+    "sales": 150,
+    "downloads": 260,
+    "rating": 8.4,
+    "reviews": 12000,
+    "price": 18,
+    "isFree": false,
+    "tags": [
+      "水墨风",
+      "横版动作",
+      "武器库",
+      "处决",
+      "闯关"
+    ],
+    "summary": "以武器库与处决系统著称的横版格斗续作，关卡机关与连招引导体系完善，水墨美术辨识度极高，装备养成线驱动着长期的游玩动力。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 46025,
+    "title": "街霸：对决",
+    "titleEn": "Street Fighter Duel",
+    "category": "格斗",
+    "sub": "移动格斗",
+    "year": 2021,
+    "platforms": [
+      "移动"
+    ],
+    "developer": "天游工作室",
+    "publisher": "天游网络",
+    "sales": 10,
+    "downloads": 2500,
+    "rating": 7.2,
+    "reviews": 15000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "免费",
+      "IP授权",
+      "横版格斗",
+      "摇杆操作",
+      "角色养成"
+    ],
+    "summary": "街头霸王正版授权的横版格斗手游，街机摇杆式搓招与连段引导较为完善，角色收集与养成结合，忠于原作手感但后期养成成本偏高。",
+    "accent": "#4cc9f0"
+  }
+]

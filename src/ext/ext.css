@@ -1,0 +1,659 @@
+/* ==========================================================================
+   game-arcade · 扩展组件共用样式 (ext.css)
+   --------------------------------------------------------------------------
+   作用：所有 src/ext/*.js 扩展模块共用的样式表。
+   约定：所有类名一律以 "ext-" 前缀，避免与 src/styles.css 主样式表冲突。
+   主题：默认深色；body.light 切换为浅色主题（同一套变量覆盖实现）。
+   依赖：仅使用原生 CSS，无外部资源、无网络请求、无框架。
+
+   数据契约（供各模块参考，实际取值来自 window.GAMES）：
+     { id, title, titleEn, category, sub, year, platforms[],
+       developer, publisher, sales, downloads, rating, reviews,
+       price, isFree, tags[], summary, accent }
+   说明：本文件不直接消费数据，仅约定承载数据的 DOM 结构与样式。
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. 主题变量
+   -------------------------------------------------------------------------- */
+:root {
+  /* 深色主题（默认） */
+  --ext-bg: #12141a;
+  --ext-bg-soft: #1a1d26;
+  --ext-bg-elev: #21252f;
+  --ext-bg-hover: #272c38;
+  --ext-fg: #e8ebf2;
+  --ext-fg-dim: #a3a9bb;
+  --ext-fg-mute: #737a8c;
+  --ext-border: #2c3140;
+  --ext-border-soft: #232734;
+  --ext-shadow: 0 8px 28px rgba(0, 0, 0, .38);
+  --ext-shadow-soft: 0 2px 10px rgba(0, 0, 0, .28);
+
+  --ext-accent: #4cc9f0;
+  --ext-accent-2: #7bd389;
+  --ext-warn: #ffb454;
+  --ext-danger: #ff5c5c;
+  --ext-star: #ffc94d;
+
+  --ext-track: #262b37;
+  --ext-overlay: rgba(8, 10, 14, .72);
+
+  --ext-radius: 14px;
+  --ext-radius-sm: 9px;
+  --ext-radius-lg: 20px;
+  --ext-gap: 14px;
+  --ext-pad: 16px;
+
+  --ext-ring: 0 0 0 2px rgba(76, 201, 240, .55);
+  --ext-transition: .18s ease;
+}
+
+body.light {
+  --ext-bg: #f5f7fb;
+  --ext-bg-soft: #ffffff;
+  --ext-bg-elev: #ffffff;
+  --ext-bg-hover: #eef1f7;
+  --ext-fg: #1c2030;
+  --ext-fg-dim: #596074;
+  --ext-fg-mute: #858c9e;
+  --ext-border: #dde2ec;
+  --ext-border-soft: #e9edf4;
+  --ext-shadow: 0 8px 24px rgba(31, 42, 68, .10);
+  --ext-shadow-soft: 0 2px 8px rgba(31, 42, 68, .08);
+
+  --ext-accent: #0f9fd6;
+  --ext-accent-2: #2f9e5a;
+  --ext-warn: #d98b18;
+  --ext-danger: #d8453f;
+  --ext-star: #e8a317;
+
+  --ext-track: #e3e8f1;
+  --ext-overlay: rgba(28, 32, 48, .48);
+
+  --ext-ring: 0 0 0 2px rgba(15, 159, 214, .5);
+}
+
+/* --------------------------------------------------------------------------
+   2. 基础与通用工具
+   -------------------------------------------------------------------------- */
+.ext-root {
+  color: var(--ext-fg);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.ext-root *,
+.ext-root *::before,
+.ext-root *::after {
+  box-sizing: border-box;
+}
+
+.ext-muted { color: var(--ext-fg-mute); }
+.ext-dim { color: var(--ext-fg-dim); }
+.ext-mono {
+  font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+.ext-num {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+.ext-hide { display: none !important; }
+.ext-right { text-align: right; }
+.ext-center { text-align: center; }
+
+.ext-scroll-x {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+
+.ext-scroll-x::-webkit-scrollbar {
+  height: 8px;
+}
+.ext-scroll-x::-webkit-scrollbar-thumb {
+  background: var(--ext-border);
+  border-radius: 8px;
+}
+.ext-scroll-x::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* --------------------------------------------------------------------------
+   3. .ext-section 区块
+   -------------------------------------------------------------------------- */
+.ext-section {
+  background: var(--ext-bg-soft);
+  border: 1px solid var(--ext-border-soft);
+  border-radius: var(--ext-radius);
+  box-shadow: var(--ext-shadow-soft);
+  padding: var(--ext-pad);
+  margin: 0 0 var(--ext-gap);
+  overflow: hidden;
+}
+
+.ext-section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.ext-section-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: .02em;
+  color: var(--ext-fg);
+}
+
+.ext-section-sub {
+  font-size: 12px;
+  color: var(--ext-fg-mute);
+}
+
+.ext-section-actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ext-section-body { min-width: 0; }
+
+.ext-section.is-collapsed .ext-section-body { display: none; }
+.ext-section.is-collapsed .ext-section-title { opacity: .65; }
+
+/* --------------------------------------------------------------------------
+   4. .ext-bar 条形条
+   -------------------------------------------------------------------------- */
+.ext-bar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ext-bar-row {
+  display: grid;
+  grid-template-columns: minmax(90px, 22%) 1fr auto;
+  align-items: center;
+  gap: 10px;
+  cursor: default;
+}
+
+.ext-bar-label {
+  font-size: 13px;
+  color: var(--ext-fg-dim);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ext-bar-track {
+  position: relative;
+  height: 12px;
+  border-radius: 999px;
+  background: var(--ext-track);
+  overflow: hidden;
+}
+
+.ext-bar-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 0;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--ext-accent), var(--ext-accent-2));
+  transition: width .6s cubic-bezier(.22, .61, .36, 1);
+}
+
+.ext-bar-fill.is-animate { transition: none; }
+
+.ext-bar-value {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ext-fg);
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.ext-bar-row:hover .ext-bar-label { color: var(--ext-fg); }
+.ext-bar-row:hover .ext-bar-track { background: var(--ext-bg-hover); }
+
+/* 竖向条形 */
+.ext-bar.is-vertical .ext-bar-row {
+  grid-template-columns: auto 1fr;
+  grid-template-areas: "label value" "track track";
+}
+.ext-bar.is-vertical .ext-bar-label { grid-area: label; }
+.ext-bar.is-vertical .ext-bar-value { grid-area: value; text-align: right; }
+.ext-bar.is-vertical .ext-bar-track { grid-area: track; }
+
+/* --------------------------------------------------------------------------
+   5. .ext-table 对比表
+   -------------------------------------------------------------------------- */
+.ext-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.ext-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+  white-space: nowrap;
+}
+
+.ext-table caption {
+  caption-side: top;
+  text-align: left;
+  font-size: 12px;
+  color: var(--ext-fg-mute);
+  padding-bottom: 8px;
+}
+
+.ext-table th,
+.ext-table td {
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--ext-border-soft);
+  text-align: left;
+}
+
+.ext-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--ext-bg-elev);
+  color: var(--ext-fg-dim);
+  font-weight: 600;
+  font-size: 12px;
+  letter-spacing: .04em;
+  border-bottom: 1px solid var(--ext-border);
+}
+
+.ext-table tbody tr:nth-child(even) { background: rgba(127, 140, 170, .05); }
+.ext-table tbody tr:hover { background: var(--ext-bg-hover); }
+
+.ext-table tbody tr.is-highlight {
+  background: color-mix(in srgb, var(--ext-accent) 12%, transparent);
+}
+
+.ext-table .ext-col-num { text-align: right; font-variant-numeric: tabular-nums; }
+.ext-table .ext-col-name { font-weight: 600; color: var(--ext-fg); }
+.ext-table tfoot td {
+  border-top: 1px solid var(--ext-border);
+  border-bottom: none;
+  font-weight: 700;
+  color: var(--ext-fg);
+}
+
+.ext-table-sort {
+  cursor: pointer;
+  user-select: none;
+}
+.ext-table-sort::after {
+  content: "";
+  display: inline-block;
+  margin-left: 5px;
+  border: 4px solid transparent;
+  border-bottom-color: currentColor;
+  opacity: .45;
+  vertical-align: middle;
+  transform: translateY(-1px);
+}
+.ext-table-sort.is-asc::after { transform: translateY(1px) rotate(180deg); opacity: .95; }
+.ext-table-sort.is-desc::after { transform: translateY(-1px); opacity: .95; }
+
+/* --------------------------------------------------------------------------
+   6. .ext-chip 标签
+   -------------------------------------------------------------------------- */
+.ext-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--ext-border);
+  background: var(--ext-bg-elev);
+  color: var(--ext-fg-dim);
+  font-size: 12px;
+  line-height: 1.8;
+  white-space: nowrap;
+  cursor: default;
+  transition: background var(--ext-transition), color var(--ext-transition),
+              border-color var(--ext-transition);
+}
+
+.ext-chip.is-accent {
+  border-color: color-mix(in srgb, var(--ext-accent) 55%, transparent);
+  background: color-mix(in srgb, var(--ext-accent) 16%, transparent);
+  color: var(--ext-accent);
+}
+
+.ext-chip.is-outline { background: transparent; }
+.ext-chip.is-solid { background: var(--ext-accent); border-color: var(--ext-accent); color: #08131a; }
+body.light .ext-chip.is-solid { color: #ffffff; }
+
+.ext-chip.is-clickable { cursor: pointer; }
+.ext-chip.is-clickable:hover {
+  background: var(--ext-bg-hover);
+  color: var(--ext-fg);
+  border-color: var(--ext-accent);
+}
+.ext-chip.is-active {
+  background: var(--ext-accent);
+  border-color: var(--ext-accent);
+  color: #08131a;
+}
+body.light .ext-chip.is-active { color: #ffffff; }
+
+.ext-chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.ext-chip-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--ext-accent);
+  flex: none;
+}
+
+/* --------------------------------------------------------------------------
+   7. .ext-toggle 开关
+   -------------------------------------------------------------------------- */
+.ext-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  cursor: pointer;
+  user-select: none;
+  font-size: 13px;
+  color: var(--ext-fg-dim);
+}
+
+.ext-toggle input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.ext-toggle-track {
+  position: relative;
+  width: 40px;
+  height: 22px;
+  flex: none;
+  border-radius: 999px;
+  background: var(--ext-track);
+  border: 1px solid var(--ext-border);
+  transition: background var(--ext-transition), border-color var(--ext-transition);
+}
+
+.ext-toggle-thumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--ext-fg-dim);
+  transition: transform var(--ext-transition), background var(--ext-transition);
+}
+
+.ext-toggle input:checked + .ext-toggle-track {
+  background: var(--ext-accent);
+  border-color: var(--ext-accent);
+}
+.ext-toggle input:checked + .ext-toggle-track .ext-toggle-thumb {
+  transform: translateX(18px);
+  background: #fff;
+}
+.ext-toggle input:focus-visible + .ext-toggle-track {
+  box-shadow: var(--ext-ring);
+}
+.ext-toggle:hover .ext-toggle-track { border-color: var(--ext-accent); }
+.ext-toggle input:checked ~ .ext-toggle-label { color: var(--ext-fg); }
+.ext-toggle.is-disabled { opacity: .5; pointer-events: none; }
+
+/* --------------------------------------------------------------------------
+   8. .ext-star 收藏星标
+   -------------------------------------------------------------------------- */
+.ext-star {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 8px;
+  border: 1px solid var(--ext-border);
+  border-radius: var(--ext-radius-sm);
+  background: var(--ext-bg-elev);
+  color: var(--ext-fg-mute);
+  font-size: 12px;
+  line-height: 1.8;
+  cursor: pointer;
+  transition: background var(--ext-transition), color var(--ext-transition),
+              border-color var(--ext-transition), transform var(--ext-transition);
+}
+
+.ext-star-icon {
+  width: 15px;
+  height: 15px;
+  flex: none;
+  display: inline-block;
+  background: currentColor;
+  -webkit-mask: var(--ext-star-mask) center / contain no-repeat;
+  mask: var(--ext-star-mask) center / contain no-repeat;
+}
+
+:root {
+  --ext-star-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z'/%3E%3C/svg%3E");
+}
+
+.ext-star:hover {
+  color: var(--ext-star);
+  border-color: var(--ext-star);
+  transform: translateY(-1px);
+}
+
+.ext-star.is-on {
+  color: var(--ext-star);
+  border-color: color-mix(in srgb, var(--ext-star) 60%, transparent);
+  background: color-mix(in srgb, var(--ext-star) 15%, transparent);
+}
+
+.ext-star.is-on .ext-star-icon { -webkit-mask-image: var(--ext-star-mask); }
+
+/* 评分星（只读） */
+.ext-stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  color: var(--ext-star);
+}
+.ext-star-item { width: 12px; height: 12px; background: currentColor;
+  -webkit-mask: var(--ext-star-mask) center / contain no-repeat;
+  mask: var(--ext-star-mask) center / contain no-repeat; }
+.ext-star-item.is-half { opacity: .55; }
+.ext-star-item.is-empty { color: var(--ext-track); }
+.ext-stars-value { margin-left: 5px; color: var(--ext-fg-dim); font-size: 12px; }
+
+/* --------------------------------------------------------------------------
+   9. .ext-trend 图表
+   -------------------------------------------------------------------------- */
+.ext-trend {
+  position: relative;
+  width: 100%;
+  min-height: 140px;
+  padding: 10px 4px 22px;
+}
+
+.ext-trend-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.ext-trend-grid {
+  stroke: var(--ext-border-soft);
+  stroke-width: 1;
+  shape-rendering: crispEdges;
+}
+.ext-trend-axis {
+  fill: var(--ext-fg-mute);
+  font-size: 10px;
+}
+.ext-trend-line {
+  fill: none;
+  stroke: var(--ext-accent);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.ext-trend-area {
+  fill: url(#extTrendGradient);
+  opacity: .28;
+}
+.ext-trend-dot {
+  fill: var(--ext-bg-soft);
+  stroke: var(--ext-accent);
+  stroke-width: 2;
+  cursor: pointer;
+  transition: r var(--ext-transition);
+}
+.ext-trend-dot:hover { r: 5; }
+.ext-trend-bar {
+  fill: color-mix(in srgb, var(--ext-accent) 65%, transparent);
+  transition: fill var(--ext-transition);
+}
+.ext-trend-bar:hover { fill: var(--ext-accent); }
+
+.ext-trend-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--ext-fg-dim);
+}
+.ext-trend-legend-item { display: inline-flex; align-items: center; gap: 6px; }
+.ext-trend-legend-swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: var(--ext-accent);
+  flex: none;
+}
+.ext-trend-legend-swatch.is-alt { background: var(--ext-accent-2); }
+
+/* 柱状趋势 */
+.ext-trend.is-bars { min-height: 160px; }
+
+/* --------------------------------------------------------------------------
+   10. 通用按钮 / 空态 / 提示
+   -------------------------------------------------------------------------- */
+.ext-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: var(--ext-radius-sm);
+  border: 1px solid var(--ext-border);
+  background: var(--ext-bg-elev);
+  color: var(--ext-fg-dim);
+  font-size: 12.5px;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background var(--ext-transition), color var(--ext-transition),
+              border-color var(--ext-transition);
+}
+.ext-btn:hover {
+  background: var(--ext-bg-hover);
+  color: var(--ext-fg);
+  border-color: var(--ext-accent);
+}
+.ext-btn:focus-visible { outline: none; box-shadow: var(--ext-ring); }
+.ext-btn.is-primary {
+  background: var(--ext-accent);
+  border-color: var(--ext-accent);
+  color: #08131a;
+}
+body.light .ext-btn.is-primary { color: #ffffff; }
+
+.ext-empty {
+  padding: 26px 12px;
+  text-align: center;
+  color: var(--ext-fg-mute);
+  font-size: 13px;
+  border: 1px dashed var(--ext-border);
+  border-radius: var(--ext-radius-sm);
+}
+
+.ext-hint {
+  font-size: 12px;
+  color: var(--ext-fg-mute);
+  margin-top: 8px;
+}
+
+/* --------------------------------------------------------------------------
+   11. 响应式
+   -------------------------------------------------------------------------- */
+@media (max-width: 860px) {
+  .ext-bar-row { grid-template-columns: minmax(76px, 32%) 1fr auto; }
+  .ext-table { font-size: 13px; }
+  .ext-table th, .ext-table td { padding: 8px 9px; }
+}
+
+@media (max-width: 560px) {
+  .ext-root { font-size: 13.5px; }
+  .ext-section { padding: 13px; border-radius: var(--ext-radius-sm); }
+  .ext-section-head { gap: 6px; }
+  .ext-section-title { font-size: 15px; }
+  .ext-section-actions { width: 100%; margin-left: 0; }
+
+  .ext-bar-row {
+    grid-template-columns: 1fr auto;
+    grid-template-areas: "label value" "track track";
+    gap: 4px 8px;
+  }
+  .ext-bar-label { grid-area: label; }
+  .ext-bar-value { grid-area: value; }
+  .ext-bar-track { grid-area: track; height: 10px; }
+
+  .ext-table { font-size: 12.5px; white-space: normal; }
+  .ext-table th, .ext-table td { padding: 7px 8px; }
+  .ext-table thead th { font-size: 11.5px; }
+
+  .ext-trend { min-height: 120px; }
+}
+
+@media (max-width: 380px) {
+  .ext-chip { font-size: 11.5px; padding: 2px 7px; }
+  .ext-star { padding: 2px 6px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ext-bar-fill,
+  .ext-toggle-track,
+  .ext-toggle-thumb,
+  .ext-star,
+  .ext-trend-dot {
+    transition: none !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   12. 打印
+   -------------------------------------------------------------------------- */
+@media print {
+  .ext-root { color: #000; }
+  .ext-toggle, .ext-star, .ext-btn { display: none !important; }
+  .ext-section { border: 1px solid #999; box-shadow: none; break-inside: avoid; }
+  .ext-table thead th { position: static; }
+}

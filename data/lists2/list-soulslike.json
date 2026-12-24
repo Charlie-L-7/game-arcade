@@ -1,0 +1,116 @@
+{
+  "id": "soulslike",
+  "name": "类魂代表作",
+  "criteria": "以受魂系列影响或延续其死亡惩罚、翻滚闪避与篝火检查点设计的作品入榜",
+  "desc": "梳理类魂玩法的传播链：从《黑暗之魂》奠定范式，到《艾尔登法环》集大成，《只狼》《血源诅咒》各自改造弹反与枪械机制。结论是类魂已成动作游戏通用语汇，但把死亡变成学习快感的仍屈指可数。",
+  "items": [
+    {
+      "title": "艾尔登法环",
+      "titleEn": "Elden Ring",
+      "category": "角色扮演",
+      "sales": 3000,
+      "downloads": 5200,
+      "rating": 9.4,
+      "note": "类魂集大成者，开放世界让魂系框架获得前所未有的商业体量"
+    },
+    {
+      "title": "只狼：影逝二度",
+      "titleEn": "Sekiro: Shadows Die Twice",
+      "category": "动作",
+      "sales": 1000,
+      "downloads": 2100,
+      "rating": 9.2,
+      "note": "以弹反为核心重构类魂，把精准格挡做成主流玩家能驾驭的爽点"
+    },
+    {
+      "title": "黑暗之魂3",
+      "titleEn": "Dark Souls III",
+      "category": "角色扮演",
+      "sales": 1000,
+      "downloads": 1800,
+      "rating": 9.0,
+      "note": "系列口碑巅峰，节奏更紧凑且首次引入纯魂系续作标杆"
+    },
+    {
+      "title": "血源诅咒",
+      "titleEn": "Bloodborne",
+      "category": "动作",
+      "sales": 700,
+      "downloads": 1500,
+      "rating": 9.3,
+      "note": "哥特猎奇美学与枪械火药玩法，把类魂带进维多利亚幻境"
+    },
+    {
+      "title": "黑暗之魂",
+      "titleEn": "Dark Souls",
+      "category": "角色扮演",
+      "sales": 500,
+      "downloads": 1200,
+      "rating": 9.1,
+      "note": "定义了翻滚、篝火与死亡掉落这套类魂底层语法"
+    },
+    {
+      "title": "遗迹：灰烬重生",
+      "titleEn": "Remnant: From the Ashes",
+      "category": "射击",
+      "sales": 400,
+      "downloads": 900,
+      "rating": 8.0,
+      "note": "把类魂检查点机制嫁接到枪械射击，主打随机生成关卡"
+    },
+    {
+      "title": "仁王",
+      "titleEn": "Nioh",
+      "category": "动作",
+      "sales": 400,
+      "downloads": 800,
+      "rating": 8.5,
+      "note": "日本动作与魂系惩罚机制融合度高，架势系统有其独特性"
+    },
+    {
+      "title": "黑暗之魂2",
+      "titleEn": "Dark Souls II",
+      "category": "角色扮演",
+      "sales": 300,
+      "downloads": 700,
+      "rating": 8.4,
+      "note": "系列中最被低估的一作，关卡设计与人性系统自成一格"
+    },
+    {
+      "title": "恶魔城魂",
+      "titleEn": "Castlevania: Lords of Shadow",
+      "category": "动作",
+      "sales": 200,
+      "downloads": 600,
+      "rating": 7.2,
+      "note": "类魂早期模仿者之一，把恶魔城式连段与查德式操作结合"
+    },
+    {
+      "title": "盐与避难所",
+      "titleEn": "Salt and Sanctuary",
+      "category": "动作",
+      "sales": 100,
+      "downloads": 300,
+      "rating": 8.3,
+      "note": "像素独立神作，证明类魂公式在小体量作品里同样成立"
+    },
+    {
+      "title": "渎神",
+      "titleEn": "Blasphemous",
+      "category": "动作",
+      "sales": 100,
+      "downloads": 250,
+      "rating": 8.4,
+      "note": "西班牙教画风与惩罚机制结合，画面辨识度极高"
+    },
+    {
+      "title": "死亡之壳",
+      "titleEn": "Mortal Shell",
+      "category": "动作",
+      "sales": 50,
+      "downloads": 200,
+      "rating": 7.5,
+      "note": "类魂与地牢探索结合，小体量作品中的设计紧凑样本"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "region": "俄罗斯与独联体",
+  "primaryLang": "俄语",
+  "desc": "俄罗斯与独联体是全球最大的单一语种游戏市场，付费核心在PC，Steam份额压倒性领先，移动端靠少数爆款拉动。玩家偏爱重度PVP、生存沙盒与开放世界，接受免费加内购模式，对高价买断敏感，信用卡受限又催生本地支付渠道。",
+  "topPlatforms": [
+    { "name": "Steam", "share": "PC下载量约七成，几乎所有3A大作首发即同步上架" },
+    { "name": "移动端（Google Play / App Store）", "share": "下载量约两成，少数爆款手游即可拉高总量" },
+    { "name": "PlayStation / Xbox 主机", "share": "占比较小，但PS俄区商店的高端买断仍有稳定付费用户" },
+    { "name": "官方商店与本地支付商", "share": "卡巴尔斯克等本地渠道分流部分交易，国际卡受限催生代购" }
+  ],
+  "topGenres": [
+    { "name": "射击", "heat": "最热，撤离射击与军事竞技长期霸占榜单" },
+    { "name": "多人竞技", "heat": "极高，MOBA与战术竞技拥有最稳定的常驻人群" },
+    { "name": "角色扮演", "heat": "极高，赛博朋克2077等大作在俄区销量突出" },
+    { "name": "沙盒创造", "heat": "高，硬核生存服务器玩家忠诚度极高" },
+    { "name": "恐怖生存", "heat": "中高，地铁与潜行系列口碑驱动复购" }
+  ],
+  "milestones": [
+    { "year": 2011, "event": "《坦克世界》上线，Wargaming用免费加内购模式确立俄区发行范式" },
+    { "year": 2021, "event": "手游《Standoff 2》下载破亿，成为独联体国民级竞技产品" },
+    { "year": 2022, "event": "国际支付通道收紧，玩家加速转向本地支付与灰色分销渠道" },
+    { "year": 2024, "event": "《潜行者2》发售引爆独联体排队，成为年度最大话题之一" }
+  ],
+  "flagship": [
+    {
+      "title": "逃离塔科夫",
+      "titleEn": "Escape from Tarkov",
+      "category": "射击",
+      "sales": 4200000,
+      "downloads": 4200000,
+      "rating": 8.0,
+      "note": "本土团队硬核撤离射击，买量与主播带货能力极强"
+    },
+    {
+      "title": "稳瞄2",
+      "titleEn": "Standoff 2",
+      "category": "射击",
+      "sales": 0,
+      "downloads": 150000000,
+      "rating": 4.5,
+      "note": "免费手游靠皮肤变现，移动端下载量冠绝俄区"
+    },
+    {
+      "title": "赛博朋克2077",
+      "titleEn": "Cyberpunk 2077",
+      "category": "角色扮演",
+      "sales": 32000000,
+      "downloads": 32000000,
+      "rating": 9.0,
+      "note": "俄区销量长期居全球前列，波兰叙事获意外热捧"
+    },
+    {
+      "title": "地铁：离去",
+      "titleEn": "Metro Exodus",
+      "category": "恐怖生存",
+      "sales": 7000000,
+      "downloads": 7000000,
+      "rating": 8.5,
+      "note": "废土叙事与本土口味契合，主机端口碑带动销量"
+    },
+    {
+      "title": "腐蚀",
+      "titleEn": "Rust",
+      "category": "沙盒创造",
+      "sales": 20000000,
+      "downloads": 20000000,
+      "rating": 8.6,
+      "note": "硬核生存服务器在俄区最活跃，玩家留存极高"
+    },
+    {
+      "title": "Dota 2",
+      "titleEn": "Dota 2",
+      "category": "多人竞技",
+      "sales": 0,
+      "downloads": 150000000,
+      "rating": 8.2,
+      "note": "赛事驱动的常青竞技，不靠买量而靠社区沉淀"
+    }
+  ],
+  "tips": "优先选Steam折扣区与支持本地支付的游戏，手游先试免费版；用国际卡结算前确认区域定价。"
+}

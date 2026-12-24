@@ -1,0 +1,553 @@
+[
+  {
+    "id": "animal-well-2024",
+    "title": "动物井",
+    "titleEn": "Animal Well",
+    "category": "动作",
+    "sub": "密室解谜",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Nintendo Switch"
+    ],
+    "developer": "Shared Memory",
+    "publisher": "Bigmode",
+    "sales": 120,
+    "downloads": 260,
+    "rating": 8.7,
+    "reviews": 12000,
+    "price": 128,
+    "isFree": false,
+    "tags": [
+      "类银河恶魔城",
+      "解谜",
+      "像素风"
+    ],
+    "summary": "密室解谜探索游戏，玩家操控无名旅人钻入地下世界，用石块、图钉与权杖破解层层机关，照看宠物的同时躲避潜伏的生物，隐藏的水彩画面下埋着大量秘密。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": "ufo-50",
+    "title": "UFO 50",
+    "titleEn": "UFO 50",
+    "category": "动作",
+    "sub": "复古平台",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "Nintendo Switch"
+    ],
+    "developer": "Mossmouth",
+    "publisher": "Mossmouth",
+    "sales": 80,
+    "downloads": 150,
+    "rating": 8.7,
+    "reviews": 9000,
+    "price": 98,
+    "isFree": false,
+    "tags": [
+      "复古游戏",
+      "平台跳跃",
+      "收集要素"
+    ],
+    "summary": "合集式复古平台冒险，八款灵感源自八九十年代的游戏共用同一座星球：探索、射击、格斗与解谜机制层层嵌套，数十小时的隐藏挑战等待玩家逐个挖出。",
+    "accent": "#f72585"
+  },
+  {
+    "id": "chained-echoes-2024",
+    "title": "连锁回响",
+    "titleEn": "Chained Echoes",
+    "category": "动作",
+    "sub": "动作角色扮演",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "Nintendo Switch"
+    ],
+    "developer": "2P Games",
+    "publisher": "Chorus Worldwide",
+    "sales": 40,
+    "downloads": 90,
+    "rating": 8.5,
+    "reviews": 6000,
+    "price": 128,
+    "isFree": false,
+    "tags": [
+      "水彩画风",
+      "回合与实时战斗",
+      "成长系统"
+    ],
+    "summary": "水彩点画风的动作角色扮演，讲述猎魔人西尔维娅与五位同伴的成长故事，实时战斗配合瞬移、空中冲刺与升级加点，形成独特而紧凑的战斗节奏。",
+    "accent": "#4361ee"
+  },
+  {
+    "id": "enotria-the-last-song",
+    "title": "恩诺提亚：最后的歌",
+    "titleEn": "Enotria: The Last Song",
+    "category": "动作",
+    "sub": "类魂",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "developer": "Mandese Games",
+    "publisher": "RedDeer.Games",
+    "sales": 30,
+    "downloads": 70,
+    "rating": 8.4,
+    "reviews": 3000,
+    "price": 138,
+    "isFree": false,
+    "tags": [
+      "油画美术",
+      "记忆系统",
+      "魂系"
+    ],
+    "summary": "文艺复兴油画风的类魂动作游戏，角色记忆被洗净重塑，玩家需要在脆弱与强大两种形态间切换，用剑盾与魔法对抗食腐恶兽与狂想化首领。",
+    "accent": "#b5651d"
+  },
+  {
+    "id": "axiom-verge-2",
+    "title": " Axiom Verge 2",
+    "titleEn": "Axiom Verge 2",
+    "category": "动作",
+    "sub": "类银河恶魔城",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Nintendo Switch"
+    ],
+    "developer": "Thomas Happ Games",
+    "publisher": "Thomas Happ Games",
+    "sales": 60,
+    "downloads": 130,
+    "rating": 8.5,
+    "reviews": 5000,
+    "price": 118,
+    "isFree": false,
+    "tags": [
+      "高难度",
+      "赛博朋克",
+      "区域探索"
+    ],
+    "summary": "高难度类银河恶魔城，在几何与霓虹构成的赛博废土中，主角与同伴踏上传送网络，用多种枪械、攀墙滑索和场景破坏硬闯层层封锁区域。",
+    "accent": "#7209b7"
+  },
+  {
+    "id": "antonblast",
+    "title": "安托内爆破",
+    "titleEn": "Antonblast",
+    "category": "动作",
+    "sub": "平台动作",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "Nintendo Switch"
+    ],
+    "developer": "Summitsphere",
+    "publisher": "Summitsphere",
+    "sales": 40,
+    "downloads": 85,
+    "rating": 8.3,
+    "reviews": 3000,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "紧凑关卡",
+      "速通",
+      "复古点阵"
+    ],
+    "summary": "紧凑的横版平台动作，爆破狂人闯关时用抓墙踢击与爆炸冲刺击碎障碍，数十个短小关卡里藏了大量彩蛋与速通要素，玩后依然回味十足。",
+    "accent": "#ff595e"
+  },
+  {
+    "id": "kill-knight",
+    "title": "杀戮骑士",
+    "titleEn": "Kill Knight",
+    "category": "动作",
+    "sub": "肉鸽射击",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "Nintendo Switch"
+    ],
+    "developer": "TrySomeGames",
+    "publisher": "TrySomeGames",
+    "sales": 100,
+    "downloads": 210,
+    "rating": 8.4,
+    "reviews": 4000,
+    "price": 78,
+    "isFree": false,
+    "tags": [
+      "黑白像素",
+      "武器构筑",
+      "无尽回廊"
+    ],
+    "summary": "黑白像素风格的肉鸽射击，玩家扮演重装骑士在无尽回廊中翻滚冲刺，武器随机生成并层层强化，一路清算成群的机械怪物与武装暴徒。",
+    "accent": "#adb5bd"
+  },
+  {
+    "id": "dungeon-clawler",
+    "title": "地牢爪行",
+    "titleEn": "Dungeon Clawler",
+    "category": "动作",
+    "sub": "肉鸽",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "Nintendo Switch"
+    ],
+    "developer": "Stray Fawn Studio",
+    "publisher": "Stray Fawn Studio",
+    "sales": 50,
+    "downloads": 110,
+    "rating": 8.0,
+    "reviews": 2000,
+    "price": 88,
+    "isFree": false,
+    "tags": [
+      "卡牌随机",
+      "地牢爬行",
+      "自动战斗"
+    ],
+    "summary": "把地牢爬行与卡牌随机性结合的动作肉鸽，玩家抽出的牌决定移动方向、攻击方式与召唤效果，在层层叠叠的地牢中杀出一条通往宝藏的路。",
+    "accent": "#38b000"
+  },
+  {
+    "id": "windblown",
+    "title": "逐风",
+    "titleEn": "Windblown",
+    "category": "动作",
+    "sub": "肉鸽",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "Nintendo Switch"
+    ],
+    "developer": "Motion Twin",
+    "publisher": "Motion Twin",
+    "sales": 30,
+    "downloads": 75,
+    "rating": 8.0,
+    "reviews": 2000,
+    "price": 88,
+    "isFree": false,
+    "tags": [
+      "随机生成",
+      "横版冲刺",
+      "救援题材"
+    ],
+    "summary": "风之绘制者踏入灾后的绘图之境，用飓风般的攻击撕开敌人防御，在随机生成的楼层中跳跃冲刺，追逐消失的公主完成一场无尽营救。",
+    "accent": "#90e0ef"
+  },
+  {
+    "id": "slitterhead",
+    "title": "刃灵",
+    "titleEn": "Slitterhead",
+    "category": "动作",
+    "sub": "开放世界",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "developer": "Bokeh Game Studio",
+    "publisher": "Bokeh Game Studio",
+    "sales": 30,
+    "downloads": 65,
+    "rating": 8.4,
+    "reviews": 3000,
+    "price": 288,
+    "isFree": false,
+    "tags": [
+      "都市幻想",
+      "小队指挥",
+      "现代画风"
+    ],
+    "summary": "在虚构的华埠都市中，玩家指挥一群被恶疾缠身的刃灵生物攻城略地，用组合技能与站位调度撕开敌阵，现代感极强的画面极为抓眼。",
+    "accent": "#d00000"
+  },
+  {
+    "id": "the-plucky-squire",
+    "title": "幸运小将",
+    "titleEn": "The Plucky Squire",
+    "category": "动作",
+    "sub": "动作冒险",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "All Possible Futures",
+    "publisher": "All Possible Futures",
+    "sales": 60,
+    "downloads": 120,
+    "rating": 8.4,
+    "reviews": 4000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "绘本画风",
+      "叙事解谜",
+      "实时动作"
+    ],
+    "summary": "绘本般的三维奇幻冒险，故事随玩家进度实时改写，主角与来自两个界面的伙伴在动作战斗与解谜段落间来回切换，带来不重复的叙事体验。",
+    "accent": "#ffb703"
+  },
+  {
+    "id": "greedfall-ii",
+    "title": "贪婪之岛2",
+    "titleEn": "GreedFall II",
+    "category": "动作",
+    "sub": "动作角色扮演",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "developer": "Spiders",
+    "publisher": "Spiders",
+    "sales": 80,
+    "downloads": 150,
+    "rating": 8.0,
+    "reviews": 4000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "殖民奇幻",
+      "火枪剑盾",
+      "势力外交"
+    ],
+    "summary": "殖民异世界的中世纪角色扮演，新主角继承债务与声望，在各派势力之间周旋，切换剑盾与火枪近距离作战，并参与动人心魄的大规模海战。",
+    "accent": "#9c6644"
+  },
+  {
+    "id": "neva",
+    "title": "涅瓦",
+    "titleEn": "Neva",
+    "category": "动作",
+    "sub": "横版动作",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Nomada Studio",
+    "publisher": "Devolver Digital",
+    "sales": 40,
+    "downloads": 95,
+    "rating": 8.5,
+    "reviews": 3000,
+    "price": 138,
+    "isFree": false,
+    "tags": [
+      "手绘水彩",
+      "伙伴羁绊",
+      "生态寓言"
+    ],
+    "summary": "手绘水彩风格的横版动作冒险，小女孩与幼狼在荒芜天地间行走，以剑与撕咬对抗风暴巨兽，成长中的伙伴羁绊让每场战斗都充满情感。",
+    "accent": "#7fb069"
+  },
+  {
+    "id": "sword-of-the-sea",
+    "title": "海之剑",
+    "titleEn": "Sword of the Sea",
+    "category": "动作",
+    "sub": "探索动作",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Nintendo Switch"
+    ],
+    "developer": "Giant Squid",
+    "publisher": "Giant Squid",
+    "sales": 30,
+    "downloads": 70,
+    "rating": 8.0,
+    "reviews": 2000,
+    "price": 128,
+    "isFree": false,
+    "tags": [
+      "梦幻海底",
+      "短篇体验",
+      "自由探索"
+    ],
+    "summary": "梦幻水彩海底世界中的探索动作短作，玩家操控潜水少女用长矛战斗，跃出海面穿越岛屿，解开光之塔的秘密并逐步面对深处的黑暗阴影。",
+    "accent": "#48cae4"
+  },
+  {
+    "id": "nobody-the-turnaround",
+    "title": "Nobody - The Turnaround",
+    "titleEn": "Nobody - The Turnaround",
+    "category": "动作",
+    "sub": "清版动作",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "Nintendo Switch",
+      "PlayStation"
+    ],
+    "developer": "YYZ",
+    "publisher": "Ysbryd Games",
+    "sales": 20,
+    "downloads": 55,
+    "rating": 8.2,
+    "reviews": 1500,
+    "price": 78,
+    "isFree": false,
+    "tags": [
+      "九龙城寨",
+      "连段格斗",
+      "港式题材"
+    ],
+    "summary": "九龙城寨风格的横版清版动作，底层青年在压抑街区内学拳还手，用连段与闪避对抗数名恶霸，叙事与拳脚节奏都充满港味。",
+    "accent": "#e07a5f"
+  },
+  {
+    "id": "phantom-brave-the-lost-hero",
+    "title": "幻影勇者：迷失英雄",
+    "titleEn": "Phantom Brave: The Lost Hero",
+    "category": "动作",
+    "sub": "类银河恶魔城",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "Nintendo Switch",
+      "PlayStation"
+    ],
+    "developer": "SFB Games",
+    "publisher": "SFB Games",
+    "sales": 30,
+    "downloads": 65,
+    "rating": 8.2,
+    "reviews": 2000,
+    "price": 78,
+    "isFree": false,
+    "tags": [
+      "水彩绘本",
+      "变身系统",
+      "机关谜题"
+    ],
+    "summary": "水彩绘本风的类银河恶魔城，幽灵少年带着同伴潜入神秘宅邸，用变身与灵体能力破解机关谜题，糖画般的画面下藏着机智的关卡设计。",
+    "accent": "#c77dff"
+  },
+  {
+    "id": "shadow-of-the-ninja-reborn",
+    "title": "忍者之影：重生",
+    "titleEn": "Shadow of the Ninja - Reborn",
+    "category": "动作",
+    "sub": "平台动作",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Nintendo Switch"
+    ],
+    "developer": "Nicalis",
+    "publisher": "Nicalis",
+    "sales": 20,
+    "downloads": 50,
+    "rating": 8.6,
+    "reviews": 2500,
+    "price": 88,
+    "isFree": false,
+    "tags": [
+      "经典重制",
+      "一击必杀",
+      "潜行屋顶"
+    ],
+    "summary": "经典忍者动作的高清重制，考验精准跳跃、飞檐走壁与一击必杀的处决手感，暗屋潜行与屋顶追逐依旧保留原作那种紧张到屏息的节奏。",
+    "accent": "#2a363b"
+  },
+  {
+    "id": "senuas-saga-hellblade-ii",
+    "title": "冥界之女：Hellblade II",
+    "titleEn": "Senua's Saga: Hellblade II",
+    "category": "动作",
+    "sub": "沉浸叙事",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "Xbox"
+    ],
+    "developer": "Ninja Theory",
+    "publisher": "Xbox Game Studios",
+    "sales": 200,
+    "downloads": 320,
+    "rating": 8.7,
+    "reviews": 12000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "北欧神话",
+      "精神幻象",
+      "电影化演出"
+    ],
+    "summary": "北欧神话沉浸式动作冒险，瑟努亚在冰岛巨浪与黑暗幻象中追寻儿子的真相，电影级画面与配乐配合极致的心理演出，让神话与崩溃同时压来。",
+    "accent": "#06d6a0"
+  },
+  {
+    "id": "blade-chimera",
+    "title": "刃之奇美拉",
+    "titleEn": "Blade Chimera",
+    "category": "动作",
+    "sub": "类银河恶魔城",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "Nintendo Switch"
+    ],
+    "developer": "Team Ladybug",
+    "publisher": "Dangen Entertainment",
+    "sales": 15,
+    "downloads": 40,
+    "rating": 8.2,
+    "reviews": 1500,
+    "price": 78,
+    "isFree": false,
+    "tags": [
+      "横版动作",
+      "装备流派",
+      "凌厉美术"
+    ],
+    "summary": "红发剑士在诅咒之地挥舞斩妖刀，实时横版动作融合银河恶魔城式地图探索，装备搭配与技能加点决定战斗节奏，整体美术风格凌厉独特。",
+    "accent": "#ef476f"
+  },
+  {
+    "id": "kunitsu-gami-path-of-the-goddess",
+    "title": "祇：女神之路",
+    "titleEn": "Kunitsu-Gami: Path of the Goddess",
+    "category": "动作",
+    "sub": "策略动作",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "Nintendo Switch"
+    ],
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "sales": 200,
+    "downloads": 300,
+    "rating": 8.5,
+    "reviews": 8000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "白昼夜晚",
+      "实时动作",
+      "即时策略"
+    ],
+    "summary": "神山上的少女巫女率领被诅咒的士兵守卫圣物，实时动作与即时策略结合，白天斩妖布阵，夜晚借助符卡御敌，受众可随时转职成不同战士。",
+    "accent": "#e63946"
+  }
+]

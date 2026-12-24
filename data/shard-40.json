@@ -1,0 +1,670 @@
+[
+  {
+    "id": 40001,
+    "title": "魔兽世界",
+    "titleEn": "World of Warcraft",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "暴雪娱乐",
+    "publisher": "暴雪娱乐",
+    "sales": 1500,
+    "downloads": 3200,
+    "rating": 8.8,
+    "reviews": 62000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "艾泽拉斯",
+      "艾奥泰尔",
+      "团队副本"
+    ],
+    "summary": "开创性奇幻MMORPG，十几种族与双阵营对抗，副本开荒与战场合战构成核心循环，历经多个资料片长线运营至今仍是网游标杆。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 40002,
+    "title": "最终幻想十四",
+    "titleEn": "Final Fantasy XIV",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "史克威尔艾尼克斯",
+    "publisher": "史克威尔艾尼克斯",
+    "sales": 900,
+    "downloads": 1800,
+    "rating": 8.6,
+    "reviews": 41000,
+    "price": 318,
+    "isFree": false,
+    "tags": [
+      "水晶之战",
+      "职业特化",
+      "剧情向"
+    ],
+    "summary": "重制成功的日式MMORPG，以水晶之战与角色捏塑系统闻名，四个资料片拓展世界舞台，战场与房屋玩法兼顾战斗与生活。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 40003,
+    "title": "剑网3",
+    "titleEn": "JX3",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2016,
+    "platforms": [
+      "PC"
+    ],
+    "developer": "西山居",
+    "publisher": "西山居",
+    "sales": 700,
+    "downloads": 1400,
+    "rating": 8.2,
+    "reviews": 38000,
+    "price": 98,
+    "isFree": false,
+    "tags": [
+      "武侠",
+      "轻功",
+      "团队副本"
+    ],
+    "summary": "国产武侠MMORPG代表作，以轻功空战与门派搭配著称，团队副本挑战与平衡性更新长期维持高活跃度。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 40004,
+    "title": "梦幻西游",
+    "titleEn": "Fantasy Westward Journey",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2015,
+    "platforms": [
+      "PC"
+    ],
+    "developer": "网易",
+    "publisher": "网易",
+    "sales": 1200,
+    "downloads": 2400,
+    "rating": 8.4,
+    "reviews": 52000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "回合制",
+      "国风",
+      "点卡"
+    ],
+    "summary": "长线运营的国风回合制网游，经典门派与梦幻赛事构筑了稳固的竞技生态，剧情任务与师徒系统同样经久不衰。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 40005,
+    "title": "原神",
+    "titleEn": "Genshin Impact",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "米哈游",
+    "publisher": "米哈游",
+    "sales": 8,
+    "downloads": 3400,
+    "rating": 8.7,
+    "reviews": 88000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "开放世界",
+      "元素反应",
+      "抽卡"
+    ],
+    "summary": "现象级开放世界动作游戏，元素反应战斗体系与自由度极高的探索迷题结合，持续更新的赛季内容支撑全球运营。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 40006,
+    "title": "黑色沙漠",
+    "titleEn": "Black Desert",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2017,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "Pearl Abyss",
+    "publisher": "Pearl Abyss",
+    "sales": 400,
+    "downloads": 900,
+    "rating": 8.5,
+    "reviews": 21000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "无锁定",
+      "自建工坊",
+      "玩家经济"
+    ],
+    "summary": "以自建房屋与生产交易为核心的无锁定MMORPG，真实的经济系统和战斗手感让它在韩欧美市场长线保持热度。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 40007,
+    "title": "上古卷轴Online",
+    "titleEn": "The Elder Scrolls Online",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2017,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "贝塞斯达工作室",
+    "publisher": "贝塞斯达工作室",
+    "sales": 500,
+    "downloads": 1100,
+    "rating": 8.0,
+    "reviews": 26000,
+    "price": 198,
+    "isFree": false,
+    "tags": [
+      "泰姆瑞尔",
+      "自定义装备",
+      "开放世界"
+    ],
+    "summary": "无缝开放世界的泰姆瑞尔大陆，公会战争与自定义装备锻造体系带来强烈社交黏性，资料片不断扩张地图。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 40008,
+    "title": "eveOnline",
+    "titleEn": "EVE Online",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2018,
+    "platforms": [
+      "PC"
+    ],
+    "developer": "冰岛 CCP",
+    "publisher": "冰岛 CCP",
+    "sales": 120,
+    "downloads": 400,
+    "rating": 8.3,
+    "reviews": 18000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "太空",
+      "玩家经济",
+      "势力战争"
+    ],
+    "summary": "硬核太空MMORPG，巨额玩家驱动经济与大规模舰队战役让每一场大规模战争都载入太空史册。",
+    "accent": "#f15bb5"
+  },
+  {
+    "id": 40009,
+    "title": "逆水寒",
+    "titleEn": "Justice Online",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "移动"
+    ],
+    "developer": "网易",
+    "publisher": "网易",
+    "sales": 12,
+    "downloads": 800,
+    "rating": 7.9,
+    "reviews": 15000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "武侠",
+      "开放世界",
+      "轻松社交"
+    ],
+    "summary": "以动态武侠叙事与开放世界闻名的国风MMORPG，轻社交与外观玩法驱动，赛事与新资料片持续维持热度。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 40010,
+    "title": "最终幻想14：影之刻",
+    "titleEn": "Final Fantasy XIV: Heavensward",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "史克威尔艾尼克斯",
+    "publisher": "史克威尔艾尼克斯",
+    "sales": 80,
+    "downloads": 200,
+    "rating": 8.1,
+    "reviews": 6000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "资料片",
+      "剧情向",
+      "魂系战斗"
+    ],
+    "summary": "重制版第一弹资料片，魂系化战斗节奏与空中飞空玩法获好评，为最终幻想十四重制奠定口碑基础。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": 40011,
+    "title": "炉石传说",
+    "titleEn": "Hearthstone",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "移动",
+      "主机"
+    ],
+    "developer": "暴雪娱乐",
+    "publisher": "暴雪娱乐",
+    "sales": 6,
+    "downloads": 1600,
+    "rating": 8.5,
+    "reviews": 46000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "卡牌",
+      "竞技场",
+      "免费"
+    ],
+    "summary": "暴雪出品的免费卡牌对战网游，天梯与竞技场构筑竞技乐趣，资料片与新卡平衡维持长线活跃。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 40012,
+    "title": "剑网3：重制版",
+    "titleEn": "JX3: Reforged",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2022,
+    "platforms": [
+      "PC"
+    ],
+    "developer": "西山居",
+    "publisher": "西山居",
+    "sales": 150,
+    "downloads": 400,
+    "rating": 7.8,
+    "reviews": 9000,
+    "price": 78,
+    "isFree": false,
+    "tags": [
+      "重制",
+      "武侠",
+      "画面升级"
+    ],
+    "summary": "全面重制美术与战斗体验的武侠续章，保留经典门派与副本并重做引擎表现，等待新资料的玩家持续回归。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 40013,
+    "title": "激战2",
+    "titleEn": "Guild Wars 2",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "竞技场工作室",
+    "publisher": "ncsoft",
+    "sales": 260,
+    "downloads": 650,
+    "rating": 8.6,
+    "reviews": 24000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "格挡闪避",
+      "动态世界",
+      "个人故事"
+    ],
+    "summary": "以格挡闪避机制和动态世界事件闻名的英雄射击MMORPG，每个职业拥有独立个人剧情，跨服战场是招牌玩法。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 40014,
+    "title": "诛仙",
+    "titleEn": "Zhu Xian",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2016,
+    "platforms": [
+      "PC"
+    ],
+    "developer": "完美世界",
+    "publisher": "完美世界",
+    "sales": 60,
+    "downloads": 140,
+    "rating": 6.8,
+    "reviews": 4200,
+    "price": 88,
+    "isFree": false,
+    "tags": [
+      "武侠",
+      "怀旧",
+      "帮派"
+    ],
+    "summary": "以御剑与仙侠修真为核心的大型国风MMORPG，阵营对抗与帮派战塑造经典设定，口碑表现中规中矩。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 40015,
+    "title": "火炬之光",
+    "titleEn": "Torchlight",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Runic Games",
+    "publisher": "完美世界",
+    "sales": 30,
+    "downloads": 90,
+    "rating": 7.6,
+    "reviews": 3200,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "刷宝",
+      "赛季",
+      "独立"
+    ],
+    "summary": "暗黑破坏神式刷宝体验的动作角色扮演网状作品，赛季制重置与职业build深度让小众玩家长线投入。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 40016,
+    "title": "地下城与勇士",
+    "titleEn": "Dungeon & Fighter",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2016,
+    "platforms": [
+      "PC"
+    ],
+    "developer": "Neople",
+    "publisher": "腾讯游戏",
+    "sales": 10,
+    "downloads": 1900,
+    "rating": 8.0,
+    "reviews": 40000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "横版动作",
+      "刷图",
+      "国服"
+    ],
+    "summary": "国民级横版刷图网游，动作手感与装备成长双线驱动，深渊副本与竞速场构成核心日常玩法。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 40017,
+    "title": "魔兽世界：燃烧的远征",
+    "titleEn": "World of Warcraft: Warlords of Draenor",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2016,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "暴雪娱乐",
+    "publisher": "暴雪娱乐",
+    "sales": 180,
+    "downloads": 420,
+    "rating": 8.2,
+    "reviews": 12000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "资料片",
+      "军团战争",
+      "兽族"
+    ],
+    "summary": "第六个资料片以部落史诗为主线，重做职业与副本难度，重新锻造装备体系让回归玩家迅速上手。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 40018,
+    "title": "大话西游2",
+    "titleEn": "Westward Journey Online II",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2015,
+    "platforms": [
+      "PC"
+    ],
+    "developer": "网易",
+    "publisher": "网易",
+    "sales": 250,
+    "downloads": 550,
+    "rating": 7.7,
+    "reviews": 11000,
+    "price": 128,
+    "isFree": false,
+    "tags": [
+      "回合制",
+      "国风",
+      "召唤兽"
+    ],
+    "summary": "以回合制战斗与召唤兽养成构筑深度策略的国风网游，情怀与竞技并重，是长线老玩家的记忆符号。",
+    "accent": "#f15bb5"
+  },
+  {
+    "id": 40019,
+    "title": "喷射战士3",
+    "titleEn": "Splatoon 3",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2022,
+    "platforms": [
+      "主机",
+      "PC"
+    ],
+    "developer": "任天堂",
+    "publisher": "任天堂",
+    "sales": 350,
+    "downloads": 800,
+    "rating": 8.4,
+    "reviews": 22000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "射击",
+      "墨水",
+      "对战"
+    ],
+    "summary": "以墨水对喷为核心的非对称竞技网游，单人模式深度不输联机对抗，喷射与自制装备持续更新。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 40020,
+    "title": "黑色沙漠国际版",
+    "titleEn": "Black Desert Global",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "移动"
+    ],
+    "developer": "Pearl Abyss",
+    "publisher": "Pearl Abyss",
+    "sales": 130,
+    "downloads": 380,
+    "rating": 8.0,
+    "reviews": 7000,
+    "price": 98,
+    "isFree": false,
+    "tags": [
+      "跨平台",
+      "自建工坊",
+      "赛季"
+    ],
+    "summary": "黑色沙漠全球版本，跨平台同进度与工坊经济驱动玩家自营内容，赛季更新带来新职业与地图。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": 40021,
+    "title": "冒险岛2",
+    "titleEn": "MapleStory 2",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "NEXON",
+    "publisher": "NEXON",
+    "sales": 90,
+    "downloads": 250,
+    "rating": 7.5,
+    "reviews": 5600,
+    "price": 78,
+    "isFree": false,
+    "tags": [
+      "卡通",
+      "二次元",
+      "刷怪"
+    ],
+    "summary": "经典横版刷怪MMORPG续作，职业转职与地图成长保留老味道，跨平台版本扩大了玩家基本盘。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 40022,
+    "title": "魔力宝贝",
+    "titleEn": "Cross Gate",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2015,
+    "platforms": [
+      "PC"
+    ],
+    "developer": "Nexon",
+    "publisher": "盛大游戏",
+    "sales": 70,
+    "downloads": 180,
+    "rating": 8.0,
+    "reviews": 5200,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "回合制",
+      "宠物",
+      "国风"
+    ],
+    "summary": "以回合制战斗与宠物收集养成为核心的经典国风MMORPG，宠物合成与转职体系经久不衰。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 40023,
+    "title": "新天龙八部",
+    "titleEn": "New Tian Long Ba Bu",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2017,
+    "platforms": [
+      "PC"
+    ],
+    "developer": "搜狐畅游",
+    "publisher": "搜狐畅游",
+    "sales": 25,
+    "downloads": 60,
+    "rating": 6.4,
+    "reviews": 2100,
+    "price": 48,
+    "isFree": false,
+    "tags": [
+      "武侠",
+      "资料片",
+      "小众"
+    ],
+    "summary": "以帮派对抗与帮会争霸为核心的武侠MMORPG，运营节奏稳健但玩法创新有限，口碑表现中规中矩。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 40024,
+    "title": "梦幻诛仙",
+    "titleEn": "Mengzhuan Online",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2016,
+    "platforms": [
+      "PC"
+    ],
+    "developer": "完美世界",
+    "publisher": "完美世界",
+    "sales": 18,
+    "downloads": 45,
+    "rating": 7.2,
+    "reviews": 1500,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "东方玄幻",
+      "小众",
+      "单机向"
+    ],
+    "summary": "以东方仙侠叙事与单人式关卡体验为卖点的国产MMORPG，玩法融合度高但在线规模偏小。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 40025,
+    "title": "剑灵",
+    "titleEn": "Blade & Soul",
+    "category": "MMORPG",
+    "sub": "MMORPG",
+    "year": 2016,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "NCsoft",
+    "publisher": "腾讯游戏",
+    "sales": 70,
+    "downloads": 180,
+    "rating": 7.9,
+    "reviews": 7000,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "武侠",
+      "动作",
+      "灵核"
+    ],
+    "summary": "以灵动动作战斗与灵核系统著称的武侠MMORPG，职业动作各具特色，浮空与连招设计备受好评。",
+    "accent": "#4cc9f0"
+  }
+]

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="年度游戏大全：逐年回望经典，用数据读懂每年的游戏江湖。收录历年正版游戏的销量、下载量、评分与厂商信息。">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="src/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="src/favicon.svg">
+<title>游戏年鉴 · 年度游戏大全</title>
+<link rel="stylesheet" href="src/styles.css">
+<script src="data/games.js" defer></script>
+<script src="src/app.js" defer></script>
+
+
+
+
+
+
+<!-- AUTO-INJECT:START -->
+<link rel="stylesheet" href="src/ext/ext.css">
+<link rel="stylesheet" href="src/ext4/ext4.css">
+<script src="src/ext/compare.js" defer></script>
+<script src="src/ext/fav.js" defer></script>
+<script src="src/ext/publishers.js" defer></script>
+<script src="src/ext/stats.js" defer></script>
+<script src="src/ext/trend.js" defer></script>
+<script src="src/ext4/radar.js" defer></script>
+<script src="src/ext4/wordcloud.js" defer></script>
+<!-- AUTO-INJECT:END -->
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="#"><span class="logo-mark">◆</span> <span id="siteName">游戏年鉴</span></a>
+  <nav class="main-nav" id="mainNav"></nav>
+  <div class="search-box"><input id="searchInput" type="search" placeholder="搜索游戏…"><button id="searchBtn">搜索</button></div>
+  <button id="themeToggle" class="icon-btn" title="切换主题">◐</button>
+</header>
+
+<main>
+  <section class="hero">
+    <h1 id="heroTitle">每一年的好游戏，都值得被记住</h1>
+    <p id="heroSub">收录 2015–2026 年间的经典游戏，逐款标注累计销量、下载量、评分、上线年份与厂商信息。</p>
+    <div class="hero-stats" id="heroStats"></div>
+  </section>
+
+  <section class="cat-section">
+    <h2 id="catSectionTitle">按类型浏览</h2>
+    <div class="cat-cards" id="categoryCards"></div>
+  </section>
+
+  <section class="filters" id="filterBar">
+    <select id="sortSelect" aria-label="排序方式"></select>
+    <select id="yearSelect" aria-label="发行年份"></select>
+    <select id="platformSelect" aria-label="发行平台"></select>
+    <select id="rangeSelect" aria-label="筛选区间"></select>
+    <button id="resetFilters" class="ghost-btn">重置筛选</button>
+    <div class="chips" id="activeFilters"></div>
+  </section>
+
+  <section class="grid-section">
+    <h2 id="gridTitle">年度游戏收录列表</h2>
+    <div class="game-grid" id="gameGrid"></div>
+    <div id="emptyState" hidden>没有匹配的游戏</div>
+  </section>
+
+  <section class="top-section">
+    <div class="top-col">
+      <h2 id="topSalesTitle">年度销量榜</h2>
+      <ol id="topSalesList" class="top-list"></ol>
+    </div>
+    <div class="top-col">
+      <h2 id="topDownloadsTitle">年度下载榜</h2>
+      <ol id="topDownloadsList" class="top-list"></ol>
+    </div>
+  </section>
+</main>
+
+<div class="modal" id="gameModal" hidden>
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" aria-label="关闭">✕</button>
+    <div id="modalCover" class="modal-cover"></div>
+    <h2 id="modalTitle"></h2>
+    <div id="modalMeta" class="modal-meta"></div>
+    <div id="modalStats" class="modal-stats"></div>
+    <p id="modalSummary"></p>
+    <div id="modalTags" class="modal-tags"></div>
+  </div>
+</div>
+
+<footer class="site-footer" id="siteFooter">
+  <p>本站数据来源为官方商店公开销量统计、第三方评测媒体评分与发行商公示信息，每日凌晨自动同步更新，排名仅供参考，不代表任何商业立场。</p>
+</footer>
+</body>
+</html>

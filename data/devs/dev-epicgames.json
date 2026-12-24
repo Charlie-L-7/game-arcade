@@ -1,0 +1,79 @@
+{
+  "developer": "Epic Games",
+  "country": "美国",
+  "founded": 1991,
+  "size": "约四千人的全球化团队，覆盖引擎研发、多家内部工作室、自有发行与商城平台运营",
+  "genre": "射击、多人竞技、沙盒创造、体育竞速",
+  "desc": "Epic Games 于 1991 年创立于美国北卡罗来纳州，最初以引擎授权与开发工具起家，凭借虚幻引擎积累技术口碑，后转型为全球顶级发行商。《堡垒之夜》以免费大逃杀改变行业，《火箭联盟》定义车战竞技，《糖豆人》主打欢乐闯关，同时以虚幻引擎5 与自有商城构建引擎加平台的闭环。",
+  "timeline": [
+    {
+      "year": 1991,
+      "event": "蒂姆·斯weeney 在北卡罗来纳州创立 Epic MegaGames，替第三方开发游戏引擎"
+    },
+    {
+      "year": 1999,
+      "event": "虚幻引擎首发并用于《虚幻竞技场》，厂商凭底层技术正式站稳脚跟"
+    },
+    {
+      "year": 2014,
+      "event": "Epic Games Store 上线，配合高分成比例扶持独立开发者生态"
+    },
+    {
+      "year": 2017,
+      "event": "《堡垒之夜》推出免费大逃杀模式，迅速成长为现象级全球服务"
+    },
+    {
+      "year": 2021,
+      "event": "虚幻引擎5 发布，Nanite 与 Lumen 等技术重塑次世代画面标准"
+    }
+  ],
+  "signature": [
+    {
+      "title": "堡垒之夜",
+      "titleEn": "Fortnite",
+      "category": "射击",
+      "sales": 12000,
+      "downloads": 15000,
+      "rating": 8.8,
+      "note": "免费大逃杀的开创者，长期稳居全球收入榜首"
+    },
+    {
+      "title": "堡垒之夜：拯救世界",
+      "titleEn": "Fortnite: Save the World",
+      "category": "沙盒创造",
+      "sales": 3000,
+      "downloads": 3500,
+      "rating": 8.2,
+      "note": "英雄射击与建造经营结合的买断制长线作品"
+    },
+    {
+      "title": "火箭联盟",
+      "titleEn": "Rocket League",
+      "category": "体育竞速",
+      "sales": 4000,
+      "downloads": 5000,
+      "rating": 9.0,
+      "note": "物理驱动的车球竞技，跨平台赛事运营标杆"
+    },
+    {
+      "title": "糖豆人",
+      "titleEn": "Fall Guys",
+      "category": "多人竞技",
+      "sales": 1500,
+      "downloads": 2500,
+      "rating": 8.0,
+      "note": "综艺化闯关派对，轻度社交玩法的破圈代表"
+    },
+    {
+      "title": "虚幻引擎5",
+      "titleEn": "Unreal Engine 5",
+      "category": "沙盒创造",
+      "sales": 200,
+      "downloads": 800,
+      "rating": 9.2,
+      "note": "开放世界建造工具箱，支撑主机与影视级制作"
+    }
+  ],
+  "totalSales": 20700,
+  "notable": "《堡垒之夜》以免费大逃杀模式横扫全球，让 Epic 从引擎供应商一跃成为同时握有爆款内容、自有商城与虚幻引擎的头部平台巨头。"
+}

@@ -1,0 +1,116 @@
+{
+  "id": "console",
+  "name": "主机独占作品榜",
+  "criteria": "仅统计在主机平台（Switch/PlayStation/Xbox/Nintendo）发行、且不提供 PC 版本的独占作品，按累计销量从高到低排序",
+  "desc": "只认主机独占：须登陆主机平台且不提供 PC 版。任天堂第一方独占仍是主力，前六名皆为 Switch 独占；PlayStation 独占走精品路线，恐怖与独立佳作突出。",
+  "items": [
+    {
+      "title": "动物森友会：新的 Horizons",
+      "titleEn": "Animal Crossing: New Horizons",
+      "category": "模拟经营",
+      "sales": 4600,
+      "downloads": 3800,
+      "rating": 8.9,
+      "note": "Switch 独占的经营神话，靠社交玩法把主机销量推到历史级"
+    },
+    {
+      "title": "马里奥赛车 8 豪华版",
+      "titleEn": "Mario Kart 8 Deluxe",
+      "category": "体育竞速",
+      "sales": 4200,
+      "downloads": 3200,
+      "rating": 9.0,
+      "note": "家庭聚会向的赛车标杆，Switch 独占让它卖到数千万份"
+    },
+    {
+      "title": "任天堂明星大乱斗 特别版",
+      "titleEn": "Super Smash Bros. Ultimate",
+      "category": "格斗",
+      "sales": 3300,
+      "downloads": 2500,
+      "rating": 9.3,
+      "note": "跨厂商角色齐聚的乱斗盛宴，仅在主机平台长期运营"
+    },
+    {
+      "title": "塞尔达传说：旷野之息",
+      "titleEn": "The Legend of Zelda: Breath of the Wild",
+      "category": "动作",
+      "sales": 3000,
+      "downloads": 2100,
+      "rating": 9.5,
+      "note": "开放世界的标杆，缺席 PC 版反而把主机销量推到三千万"
+    },
+    {
+      "title": "宝可梦 朱／紫",
+      "titleEn": "Pokémon Scarlet and Violet",
+      "category": "角色扮演",
+      "sales": 2900,
+      "downloads": 1900,
+      "rating": 8.0,
+      "note": "宝可梦正统续作仅在 Switch 发售，照样卖出近三千万份"
+    },
+    {
+      "title": "超级马力欧 奥德赛",
+      "titleEn": "Super Mario Odyssey",
+      "category": "动作",
+      "sales": 2500,
+      "downloads": 1700,
+      "rating": 9.2,
+      "note": "马力欧 3D 里程碑，Switch 独占的开放收集玩法热销"
+    },
+    {
+      "title": "喷射战士 3",
+      "titleEn": "Splatoon 3",
+      "category": "射击",
+      "sales": 1100,
+      "downloads": 800,
+      "rating": 8.7,
+      "note": "涂地竞技只留在主机生态，靠分区对战撑起千万级销量"
+    },
+    {
+      "title": "血源诅咒",
+      "titleEn": "Bloodborne",
+      "category": "恐怖生存",
+      "sales": 750,
+      "downloads": 600,
+      "rating": 9.4,
+      "note": "PS4 独占的魂系杰作，销量不高却靠口碑成为神作"
+    },
+    {
+      "title": "健身环 冒险",
+      "titleEn": "Adventures of Fitness Ring",
+      "category": "益智休闲",
+      "sales": 400,
+      "downloads": 320,
+      "rating": 7.8,
+      "note": "靠一个健身环撬动玩法，主机独占也能做出现象级周边话题"
+    },
+    {
+      "title": "舞力全开 2020",
+      "titleEn": "Just Dance 2020",
+      "category": "音舞游戏",
+      "sales": 300,
+      "downloads": 260,
+      "rating": 7.5,
+      "note": "体感舞游独占主机，靠派对属性在欧美市场持续走量"
+    },
+    {
+      "title": "旺达与巨像",
+      "titleEn": "Shadow of the Colossus",
+      "category": "独立佳作",
+      "sales": 260,
+      "downloads": 180,
+      "rating": 9.1,
+      "note": "PS 独占美术神作，无对白叙事至今被反复重玩"
+    },
+    {
+      "title": "火焰纹章 Engage",
+      "titleEn": "Fire Emblem Engage",
+      "category": "策略",
+      "sales": 180,
+      "downloads": 140,
+      "rating": 8.6,
+      "note": "战棋经典回归主机独占，高难度与画师争议催生大量讨论"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "id": "ios",
+  "name": "iOS 平台榜",
+  "desc": "iOS 平台以轻中度游戏为收入基本盘，竞技与角色扮演撑起流水大盘，音舞、卡牌与独立小品靠口碑维持热度。",
+  "totalGames": 185000,
+  "totalSales": 4200,
+  "items": [
+    {
+      "title": "王者荣耀",
+      "titleEn": "Honor of Kings",
+      "category": "多人竞技",
+      "sales": 1650,
+      "downloads": 9800,
+      "rating": 9.0,
+      "note": "国民级 MOBA 手游，iOS 端流水霸榜，电竞生态完整。"
+    },
+    {
+      "title": "和平精英",
+      "titleEn": "Peacekeeper Elite",
+      "category": "射击",
+      "sales": 1180,
+      "downloads": 8600,
+      "rating": 8.6,
+      "note": "射击品类下载王，与端游互通用户，赛事带动活跃度最高。"
+    },
+    {
+      "title": "原神",
+      "titleEn": "Genshin Impact",
+      "category": "角色扮演",
+      "sales": 1520,
+      "downloads": 7400,
+      "rating": 9.1,
+      "note": "开放世界标杆，跨平台发行让 iOS 侧长期保持高营收高评分。"
+    },
+    {
+      "title": "梦幻西游",
+      "titleEn": "Fantasy Westward Journey Mobile",
+      "category": "MMORPG",
+      "sales": 980,
+      "downloads": 2600,
+      "rating": 8.8,
+      "note": "端游 IP 移植的国民长线 MMO，情怀用户支撑稳定流水。"
+    },
+    {
+      "title": "第五人格",
+      "titleEn": "Identity V",
+      "category": "恐怖生存",
+      "sales": 720,
+      "downloads": 4900,
+      "rating": 8.4,
+      "note": "非对称对抗恐怖手游，庄园玩法与联动持续制造话题热度。"
+    },
+    {
+      "title": "迷你世界",
+      "titleEn": "Mini World",
+      "category": "沙盒创造",
+      "sales": 560,
+      "downloads": 6300,
+      "rating": 8.2,
+      "note": "国产沙盒代表，UGC 社区规模庞大，学生群体贡献主要流量。"
+    },
+    {
+      "title": "明日方舟",
+      "titleEn": "Arknights",
+      "category": "策略",
+      "sales": 640,
+      "downloads": 3900,
+      "rating": 9.0,
+      "note": "塔防策略在 iOS 端的高分典范，抽卡节奏与美术口碑俱佳。"
+    },
+    {
+      "title": "阴阳师",
+      "titleEn": "Onmyoji",
+      "category": "卡牌棋牌",
+      "sales": 690,
+      "downloads": 3200,
+      "rating": 8.7,
+      "note": "和风卡牌长线标杆，平安京世界观与赛事化运营延展生命周期。"
+    },
+    {
+      "title": "开心消消乐",
+      "titleEn": "Anipop",
+      "category": "益智休闲",
+      "sales": 430,
+      "downloads": 5100,
+      "rating": 7.9,
+      "note": "三消品类常青树，低门槛高留存，是 iOS 榜单的基础流水盘。"
+    },
+    {
+      "title": "模拟经营我的城市",
+      "titleEn": "SimCity BuildIt",
+      "category": "模拟经营",
+      "sales": 310,
+      "downloads": 2900,
+      "rating": 8.1,
+      "note": "城市建设模拟标杆，长线运营稳定，属于 iOS 经典常青品类。"
+    },
+    {
+      "title": "极品飞车",
+      "titleEn": "Need for Speed",
+      "category": "体育竞速",
+      "sales": 380,
+      "downloads": 2400,
+      "rating": 8.0,
+      "note": "EA 赛车系列移动版，授权与画质卖点突出，撑起竞速细分盘子。"
+    },
+    {
+      "title": "拳皇命运",
+      "titleEn": "The King of Fighters Fate",
+      "category": "格斗",
+      "sales": 290,
+      "downloads": 1900,
+      "rating": 7.6,
+      "note": "格斗品类在 iOS 的主要载体，IP 情怀强但用户老化明显。"
+    },
+    {
+      "title": "缪斯冲刺",
+      "titleEn": "Muse Dash",
+      "category": "音舞游戏",
+      "sales": 180,
+      "downloads": 1500,
+      "rating": 8.5,
+      "note": "音游黑马，凭高强度曲库与二创传播在 iOS 独立圈层突围。"
+    },
+    {
+      "title": "神庙逃亡",
+      "titleEn": "Temple Run",
+      "category": "冒险解谜",
+      "sales": 340,
+      "downloads": 6100,
+      "rating": 8.3,
+      "note": "跑酷解谜开山之作，移动端免费模式商业化的教科书案例。"
+    },
+    {
+      "title": "纪念碑谷",
+      "titleEn": "Monument Valley",
+      "category": "独立佳作",
+      "sales": 260,
+      "downloads": 900,
+      "rating": 9.2,
+      "note": "几何解谜独立神作，靠设计口碑赢得高分与高溢价。"
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "year": 2021,
+  "headline": "合作神作与开放竞速齐飞，手游出海点燃全球下载狂潮",
+  "totalGames": 132,
+  "totalSales": 29860,
+  "topSales": [
+    {
+      "title": "极限竞速：地平线 5",
+      "titleEn": "Forza Horizon 5",
+      "category": "体育竞速",
+      "sales": 3200,
+      "downloads": 5400,
+      "rating": 9.0,
+      "note": "墨西哥风光无限，音画与操控双双拿下年度最佳"
+    },
+    {
+      "title": "FIFA 22",
+      "titleEn": "FIFA 22",
+      "category": "体育竞速",
+      "sales": 2800,
+      "downloads": 4300,
+      "rating": 7.8,
+      "note": "足球年货稳定输出，豪阵终于凑齐却仍是旧味道"
+    },
+    {
+      "title": "宝可梦 朱紫",
+      "titleEn": "Pokémon Scarlet and Violet",
+      "category": "角色扮演",
+      "sales": 2500,
+      "downloads": 3600,
+      "rating": 8.2,
+      "note": "御三家自由捏人加开放世界，系统打磨仍留遗憾"
+    },
+    {
+      "title": "永劫无间",
+      "titleEn": "NARAKA: BLADEPOINT",
+      "category": "动作",
+      "sales": 2400,
+      "downloads": 6200,
+      "rating": 7.8,
+      "note": "武侠吃鸡扬帆出海，振刀飞索撑起国风战场"
+    },
+    {
+      "title": "光环：无限",
+      "titleEn": "Halo Infinite",
+      "category": "射击",
+      "sales": 1800,
+      "downloads": 2900,
+      "rating": 8.0,
+      "note": "士官长回归搭配开放地图，战役欠佳仍成世代招牌"
+    },
+    {
+      "title": "模拟农场 22",
+      "titleEn": "Farming Simulator 22",
+      "category": "模拟经营",
+      "sales": 1400,
+      "downloads": 2520,
+      "rating": 8.2,
+      "note": "农机畜牧越堆越深，慢节奏经营玩家的常年本命"
+    },
+    {
+      "title": "生化危机：村庄",
+      "titleEn": "Resident Evil Village",
+      "category": "恐怖生存",
+      "sales": 1200,
+      "downloads": 1900,
+      "rating": 9.0,
+      "note": "重回哥特城堡与吸血鬼，重生系列口碑强势翻盘"
+    },
+    {
+      "title": "吸血鬼幸存者",
+      "titleEn": "Vampire Survivors",
+      "category": "益智休闲",
+      "sales": 1100,
+      "downloads": 3200,
+      "rating": 9.0,
+      "note": "低成本高魔性的幸存者肉鸽，小体量撬动大流量"
+    },
+    {
+      "title": "消逝的光芒 2",
+      "titleEn": "Dying Light 2 Stay Human",
+      "category": "恐怖生存",
+      "sales": 1000,
+      "downloads": 4000,
+      "rating": 8.0,
+      "note": "跑酷与夜战依旧带感，首发评价两极拉开口碑差"
+    },
+    {
+      "title": "双人成行",
+      "titleEn": "It Takes Two",
+      "category": "冒险解谜",
+      "sales": 950,
+      "downloads": 800,
+      "rating": 8.9,
+      "note": "合作闯关教科书，把两个人硬绑成一个人来玩"
+    }
+  ],
+  "topDownloads": [
+    {
+      "title": "永劫无间",
+      "titleEn": "NARAKA: BLADEPOINT",
+      "category": "动作",
+      "sales": 2400,
+      "downloads": 6200,
+      "rating": 7.8,
+      "note": "多平台同步上线免费游玩，拉满全球下载量"
+    },
+    {
+      "title": "极限竞速：地平线 5",
+      "titleEn": "Forza Horizon 5",
+      "category": "体育竞速",
+      "sales": 3200,
+      "downloads": 5400,
+      "rating": 9.0,
+      "note": "跨平台首发策略奏效，订阅免费周带来海量下载"
+    },
+    {
+      "title": "绝地求生：未来",
+      "titleEn": "PUBG: New State",
+      "category": "射击",
+      "sales": 0,
+      "downloads": 5200,
+      "rating": 6.8,
+      "note": "未来战场全新开荒，开局爆量后口碑一路跌宕"
+    },
+    {
+      "title": "英雄联盟手游",
+      "titleEn": "League of Legends: Wild Rift",
+      "category": "多人竞技",
+      "sales": 0,
+      "downloads": 4100,
+      "rating": 8.2,
+      "note": "召唤师峡谷手游化，跨端互通让老玩家直接搬家"
+    },
+    {
+      "title": "FIFA 22",
+      "titleEn": "FIFA 22",
+      "category": "体育竞速",
+      "sales": 2800,
+      "downloads": 4300,
+      "rating": 7.8,
+      "note": "足球年货的稳定下载盘，年度更新迭代诚意尚可"
+    },
+    {
+      "title": "宝可梦大集结",
+      "titleEn": "Pokémon UNITE",
+      "category": "多人竞技",
+      "sales": 620,
+      "downloads": 3800,
+      "rating": 7.6,
+      "note": "宝可梦首支团队竞技作，五人对战补齐手游拼图"
+    },
+    {
+      "title": "宝可梦 朱紫",
+      "titleEn": "Pokémon Scarlet and Violet",
+      "category": "角色扮演",
+      "sales": 2500,
+      "downloads": 3600,
+      "rating": 8.2,
+      "note": "双版本同时发售，预约热度带动首发下载爆表"
+    },
+    {
+      "title": "鬼灭之刃：无限列车篇",
+      "titleEn": "Demon Slayer: Kimetsu no Yaiba - Mugen Ressha hen",
+      "category": "动作",
+      "sales": 0,
+      "downloads": 3300,
+      "rating": 7.4,
+      "note": "动漫IP改编大卖，剧情演出与手感参差不齐"
+    },
+    {
+      "title": "英灵神殿",
+      "titleEn": "Valheim",
+      "category": "沙盒创造",
+      "sales": 700,
+      "downloads": 2800,
+      "rating": 8.5,
+      "note": "维京生存建造乐园，长期更新把口碑越养越稳"
+    },
+    {
+      "title": "光环：无限",
+      "titleEn": "Halo Infinite",
+      "category": "射击",
+      "sales": 1800,
+      "downloads": 2900,
+      "rating": 8.0,
+      "note": "多人免费开放地图，长线运营撑住下载与在线"
+    }
+  ],
+  "notable": [
+    "双人成行横扫全球年度游戏大奖",
+    "生化危机村庄首发口碑强势翻盘",
+    "永劫无间全球上线引爆国产出海",
+    "宝可梦大集结补齐手游竞技拼图",
+    "Steam Deck 上市掀起掌机热潮",
+    "光环无限重启系列开放地图路线"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "category": "格斗",
+  "tagline": "以帧数博弈与连段拆解为核心的竞技对抗品类",
+  "intro": "格斗游戏用固定招式表与精确帧数，构筑一对一的高强度博弈：立回、牵制、确反、压制，一念之差便胜负逆转。从《街头霸王6》的手感打磨、《铁拳8》的新引擎重制，到《拳皇15》三人组队，胜负全靠日复一日的练习。",
+  "traits": [
+    "以帧数与硬直决定胜负，读招是基本功",
+    "连段与起身博弈构成攻防基本循环",
+    "单局节奏短促，对抗密度极高",
+    "角色相性与队伍搭配决定对战上限",
+    "线上天梯与跨平台对战撑起长线留存"
+  ],
+  "subgenres": [
+    "2D 对战格斗",
+    "3D 自由格斗",
+    "FTG 搓招格斗",
+    "兵器格斗",
+    "乱斗混战",
+    "格斗 RPG",
+    "像素复古格斗"
+  ],
+  "audience": "偏爱精准操作与竞技对抗的硬核玩家，愿为段位与研究对手持续投入",
+  "highlights": [
+    {
+      "title": "街头霸王6",
+      "titleEn": "Street Fighter 6",
+      "category": "格斗",
+      "sales": 420,
+      "downloads": 600,
+      "rating": 9.2,
+      "note": "驱动式手感彻底重做，Battle Hub让街机对战热潮回归"
+    },
+    {
+      "title": "铁拳8",
+      "titleEn": "Tekken 8",
+      "category": "格斗",
+      "sales": 1100,
+      "downloads": 2200,
+      "rating": 9.3,
+      "note": "新引擎重塑角色与场景，防守大幅简化，销量破千万"
+    },
+    {
+      "title": "真人快打1",
+      "titleEn": "Mortal Kombat 1",
+      "category": "格斗",
+      "sales": 700,
+      "downloads": 900,
+      "rating": 8.4,
+      "note": "回归经典机制并加入Kameo援护，保留血腥终结风格"
+    },
+    {
+      "title": "拳皇15",
+      "titleEn": "The King of Fighters XV",
+      "category": "格斗",
+      "sales": 480,
+      "downloads": 500,
+      "rating": 8.7,
+      "note": "三人组队与援护重塑SNK招牌阵容，赛事观赏性依旧高"
+    },
+    {
+      "title": "罪恶装备 悦而不偈",
+      "titleEn": "Guilty Gear Strive",
+      "category": "格斗",
+      "sales": 250,
+      "downloads": 300,
+      "rating": 9.1,
+      "note": "硬核帧数博弈高峰，画师级演出与高连段上限吸粉"
+    }
+  ],
+  "milestones": [
+    "《街头霸王II》奠定现代格斗范式，全球对战热潮开启",
+    "《铁拳》系列把3D招式与连段系统推到工业级水准",
+    "《街头霸王6》以Rollback联机重振竞技格斗市场"
+  ],
+  "trendNote": "Rollback联机普及，新作普遍加入跨平台对战与赛季天梯"
+}

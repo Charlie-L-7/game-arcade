@@ -1,0 +1,79 @@
+{
+  "developer": "Valve Software",
+  "country": "美国",
+  "founded": 1996,
+  "size": "约400人规模，扁平化组织，团队以程序与工程背景为主",
+  "genre": "射击",
+  "desc": "Valve 1996年创立于美国西雅图，从《半条命》开创第一人称叙事范式，成长为以Steam平台为核心的自研兼发行商。技术风格强调物理化场景与可交互道具，用自研引擎支撑竞技平衡，近年以《艾莉克斯》重启VR交互，并靠《CS2》延续长线运营。",
+  "timeline": [
+    {
+      "year": 1996,
+      "event": "两名微软前员工Gabe Newell等人在西雅图创办Valve"
+    },
+    {
+      "year": 2003,
+      "event": "推出Steam数字发行平台，逐步改写全球PC游戏的发行与分成方式"
+    },
+    {
+      "year": 2016,
+      "event": "《反恐精英：全球攻势》转为免费上线，长期稳居全球电竞规模第一"
+    },
+    {
+      "year": 2020,
+      "event": "《半条命：艾莉克斯》随Index首发，被公认为VR射击交互的标杆"
+    },
+    {
+      "year": 2023,
+      "event": "《反恐精英2》上线，以Source 2引擎重做枪械手感与投掷物系统"
+    }
+  ],
+  "signature": [
+    {
+      "title": "反恐精英2",
+      "titleEn": "Counter-Strike 2",
+      "category": "射击",
+      "sales": 0,
+      "downloads": 12000,
+      "rating": 8.4,
+      "note": "Source 2重做武器检视与弹道，竞技手感更细腻"
+    },
+    {
+      "title": "半衰期：艾莉克斯",
+      "titleEn": "Half-Life: Alyx",
+      "category": "射击",
+      "sales": 400,
+      "downloads": 600,
+      "rating": 9.4,
+      "note": "重力手套与物理碎裂，让VR叙事真正成立"
+    },
+    {
+      "title": "死锁",
+      "titleEn": "Deadlock",
+      "category": "多人竞技",
+      "sales": 0,
+      "downloads": 400,
+      "rating": 7.5,
+      "note": "蒸汽朋克推车玩法尚在测试，前景被普遍看好"
+    },
+    {
+      "title": "反恐精英：全球攻势",
+      "titleEn": "Counter-Strike: Global Offensive",
+      "category": "射击",
+      "sales": 1300,
+      "downloads": 40000,
+      "rating": 9.0,
+      "note": "免费化后统治全球电竞，一击必杀成为招牌"
+    },
+    {
+      "title": "神器",
+      "titleEn": "Artifact",
+      "category": "卡牌棋牌",
+      "sales": 40,
+      "downloads": 1100,
+      "rating": 6.7,
+      "note": "Dota宇宙卡牌诚意之作，运营停摆后迅速式微"
+    }
+  ],
+  "totalSales": 1740,
+  "notable": "《半条命：艾莉克斯》让它在VR赛道重回舆论中心，证明了物理化交互也能承载叙事野心。"
+}

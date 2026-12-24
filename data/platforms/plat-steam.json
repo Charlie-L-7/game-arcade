@@ -1,0 +1,144 @@
+{
+  "id": "steam",
+  "name": "Steam 热门榜",
+  "desc": "Steam 是全球最大 PC 游戏商店，动作射击稳居销量头部，独立佳作靠口碑带动长尾，促销与新品首发持续改写榜单。",
+  "totalGames": 150000,
+  "totalSales": 85000000,
+  "items": [
+    {
+      "title": "艾尔登法环",
+      "titleEn": "Elden Ring",
+      "category": "动作",
+      "sales": 2400,
+      "downloads": 3600,
+      "rating": 9.4,
+      "note": "开放世界动作标杆，销量与口碑双高，长期占据榜首"
+    },
+    {
+      "title": "黑神话：悟空",
+      "titleEn": "Black Myth: Wukong",
+      "category": "动作",
+      "sales": 1800,
+      "downloads": 2600,
+      "rating": 9.2,
+      "note": "国产 3A 旗舰，首月销量刷新纪录并带动主机话题"
+    },
+    {
+      "title": "侠盗飞车5",
+      "titleEn": "Grand Theft Auto V",
+      "category": "动作",
+      "sales": 4200,
+      "downloads": 4100,
+      "rating": 9.0,
+      "note": "开放世界长销神话，持续运营靠迭代更新维持续命"
+    },
+    {
+      "title": "我的世界",
+      "titleEn": "Minecraft",
+      "category": "沙盒创造",
+      "sales": 5600,
+      "downloads": 5200,
+      "rating": 9.1,
+      "note": "沙盒品类绝对头部，教育版与衍生版本不断扩展"
+    },
+    {
+      "title": "反恐精英2",
+      "titleEn": "Counter-Strike 2",
+      "category": "射击",
+      "sales": 3800,
+      "downloads": 4400,
+      "rating": 9.0,
+      "note": "电竞生态核心，赛事运营与箱子营收双双爆表"
+    },
+    {
+      "title": "绝地求生",
+      "titleEn": "PUBG: Battlegrounds",
+      "category": "射击",
+      "sales": 3200,
+      "downloads": 3600,
+      "rating": 8.5,
+      "note": "大逃爆款标杆，与手游联动让长线热度保持稳定"
+    },
+    {
+      "title": "博德之门3",
+      "titleEn": "Baldur's Gate 3",
+      "category": "角色扮演",
+      "sales": 1600,
+      "downloads": 2400,
+      "rating": 9.6,
+      "note": "叙事与玩法口碑双封顶，拿下多项年度游戏大奖"
+    },
+    {
+      "title": "赛博朋克 2077",
+      "titleEn": "Cyberpunk 2077",
+      "category": "角色扮演",
+      "sales": 1400,
+      "downloads": 1900,
+      "rating": 8.3,
+      "note": "初代口碑翻车后靠 2.0 更新与大型资料片逆袭"
+    },
+    {
+      "title": "只狼：影逝二度",
+      "titleEn": "Sekiro: Shadows Die Twice",
+      "category": "动作",
+      "sales": 900,
+      "downloads": 1100,
+      "rating": 9.3,
+      "note": "高难度硬核动作代表，销量随奖季再迎高峰"
+    },
+    {
+      "title": "泰拉瑞亚",
+      "titleEn": "Terraria",
+      "category": "独立佳作",
+      "sales": 1100,
+      "downloads": 900,
+      "rating": 9.2,
+      "note": "低价高销量标杆，独立开发长线更新的教科书"
+    },
+    {
+      "title": "杀戮尖塔",
+      "titleEn": "Slay the Spire",
+      "category": "卡牌棋牌",
+      "sales": 700,
+      "downloads": 850,
+      "rating": 9.4,
+      "note": "肉鸽卡牌设计标杆，直接改写同类游戏开发范式"
+    },
+    {
+      "title": "恐鬼症",
+      "titleEn": "Phasmophobia",
+      "category": "恐怖生存",
+      "sales": 500,
+      "downloads": 1000,
+      "rating": 8.7,
+      "note": "四人协作恐怖类型爆款，直播传播放大社交裂变"
+    },
+    {
+      "title": "双人成行",
+      "titleEn": "It Takes Two",
+      "category": "冒险解谜",
+      "sales": 450,
+      "downloads": 600,
+      "rating": 9.2,
+      "note": "合作闯关创意取胜，年度最佳作品的稀缺类型样本"
+    },
+    {
+      "title": "极限竞速：地平线5",
+      "titleEn": "Forza Horizon 5",
+      "category": "体育竞速",
+      "sales": 800,
+      "downloads": 700,
+      "rating": 8.9,
+      "note": "开放世界竞速巅峰代表，墨西哥风情美术口碑爆棚"
+    },
+    {
+      "title": "火箭联盟",
+      "titleEn": "Rocket League",
+      "category": "多人竞技",
+      "sales": 750,
+      "downloads": 800,
+      "rating": 9.0,
+      "note": "跨平台竞技常青树，电竞体系与免费化运营标杆"
+    }
+  ]
+}

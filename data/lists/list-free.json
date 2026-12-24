@@ -1,0 +1,116 @@
+{
+  "id": "free",
+  "name": "免费游戏销量榜",
+  "criteria": "按累计下载量从高到低排列可免费游玩、通过内购、广告或赛季通行证变现的知名游戏。",
+  "desc": "榜单按累计下载量排序，聚焦“先免费、后变现”的生态：头部产品靠庞大用户池摊薄成本，再用皮肤、通行证与抽卡收割付费；中腰部靠轻玩法留客。下载越大，付费要求越高。",
+  "items": [
+    {
+      "title": "堡垒之夜",
+      "titleEn": "Fortnite",
+      "category": "多人竞技",
+      "sales": 4200,
+      "downloads": 52000,
+      "rating": 8.2,
+      "note": "跨平台免费大逃杀标杆，跨界联动与赛季皮肤把下载量直接变成营收"
+    },
+    {
+      "title": "原神",
+      "titleEn": "Genshin Impact",
+      "category": "角色扮演",
+      "sales": 1800,
+      "downloads": 21000,
+      "rating": 8.6,
+      "note": "开放世界抽卡标杆，零门槛下载带来全球规模最大的移动付费盘"
+    },
+    {
+      "title": "绝地求生手游",
+      "titleEn": "PUBG MOBILE",
+      "category": "射击",
+      "sales": 2600,
+      "downloads": 12000,
+      "rating": 8.0,
+      "note": "移动端吃鸡流量入口，赛事联名与套装军需撑起高付费转化"
+    },
+    {
+      "title": "罗布乐思",
+      "titleEn": "Roblox",
+      "category": "沙盒创造",
+      "sales": 1500,
+      "downloads": 9500,
+      "rating": 8.4,
+      "note": "UGC平台型免费产品，创作者分成让下载与内容供给自我循环"
+    },
+    {
+      "title": "无畏契约",
+      "titleEn": "VALORANT",
+      "category": "射击",
+      "sales": 900,
+      "downloads": 7600,
+      "rating": 8.7,
+      "note": "免费开玩的战术射击新贵，通行证皮肤定价成为长线利润引擎"
+    },
+    {
+      "title": "我的世界",
+      "titleEn": "Minecraft",
+      "category": "沙盒创造",
+      "sales": 3600,
+      "downloads": 6800,
+      "rating": 9.0,
+      "note": "现象级免费沙盒，账号绑定与联机服务让庞大下载持续付费"
+    },
+    {
+      "title": "第五人格",
+      "titleEn": "Identity V",
+      "category": "恐怖生存",
+      "sales": 700,
+      "downloads": 4200,
+      "rating": 8.1,
+      "note": "非对称对抗恐怖手游，赛季限定时装与联动持续拉高ARPU"
+    },
+    {
+      "title": "糖豆人",
+      "titleEn": "Fall Guys",
+      "category": "多人竞技",
+      "sales": 800,
+      "downloads": 3600,
+      "rating": 7.8,
+      "note": "派对闯关免费开放后下载暴涨，通行证与皮肤靠欢乐外观变现"
+    },
+    {
+      "title": "火箭联盟",
+      "titleEn": "Rocket League",
+      "category": "体育竞速",
+      "sales": 1200,
+      "downloads": 3200,
+      "rating": 8.9,
+      "note": "零成本入门的车战球类竞技，跨平台互通与外观商城放大收益"
+    },
+    {
+      "title": "明日方舟",
+      "titleEn": "Arknights",
+      "category": "策略",
+      "sales": 600,
+      "downloads": 2600,
+      "rating": 8.5,
+      "note": "塔防策略免费首发即爆满，限定干员热度把免费用户推向抽卡"
+    },
+    {
+      "title": "蛋仔派对",
+      "titleEn": "Eggy Party",
+      "category": "益智休闲",
+      "sales": 500,
+      "downloads": 2300,
+      "rating": 7.9,
+      "note": "低龄向免费派对游戏，靠皮肤盲盒与联名乐园维持高下载高付费"
+    },
+    {
+      "title": "光遇",
+      "titleEn": "Sky: Children of the Light",
+      "category": "冒险解谜",
+      "sales": 300,
+      "downloads": 1900,
+      "rating": 8.3,
+      "note": "无压力的免费社交冒险，季节通行证与装饰道具驱动轻付费"
+    }
+  ]
+}

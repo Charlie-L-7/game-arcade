@@ -1,0 +1,146 @@
+{
+  "kind": "rookie",
+  "title": "主机独占党入门指南",
+  "scope": "面向认准主机独占才肯买机器的新玩家，覆盖从试水选单到长期补库的四个阶段",
+  "desc": "独占作品是买主机的最大理由。这条路线分四阶段：先用轻松向独占建立上手门槛，再靠动作与射击感受手柄差异，接着用高难度独占练耐力，最后用开放世界独占补齐长线内容量。",
+  "stages": [
+    {
+      "stage": "第一阶段 · 轻松独占试水",
+      "goal": "从节奏轻快、门槛低的独占作品起步，先熟悉主机操作手感",
+      "tips": "先确认电视与手柄都趁手，独占往往需要大屏与稳定网络，别急着囤盘",
+      "picks": [
+        {
+          "title": "集合啦！动物森友会",
+          "titleEn": "Animal Crossing: New Horizons",
+          "category": "模拟经营",
+          "sales": 4500,
+          "downloads": 6000,
+          "rating": 9.1,
+          "note": "上手零压力，每天半小时就能养成小岛"
+        },
+        {
+          "title": "极限竞速：地平线5",
+          "titleEn": "Forza Horizon 5",
+          "category": "体育竞速",
+          "sales": 1200,
+          "downloads": 2800,
+          "rating": 9.0,
+          "note": "开放墨西哥随便开，单圈十分钟就够放松"
+        },
+        {
+          "title": "光环：无限",
+          "titleEn": "Halo Infinite",
+          "category": "射击",
+          "sales": 1800,
+          "downloads": 2900,
+          "rating": 8.0,
+          "note": "抢点射击清爽易懂，单局十五分钟很上头"
+        }
+      ]
+    },
+    {
+      "stage": "第二阶段 · 动作手感进阶",
+      "goal": "用线性动作与开放动作独占，摸清手柄震动与节奏",
+      "tips": "动作独占普遍重视闪避时机，别急着推进，先把基础连招练成本能",
+      "picks": [
+        {
+          "title": "漫威蜘蛛侠",
+          "titleEn": "Marvel's Spider-Man",
+          "category": "动作",
+          "sales": 500,
+          "downloads": 900,
+          "rating": 9.2,
+          "note": "跑酷打斗明快，主线十小时左右有头有尾"
+        },
+        {
+          "title": "战神4",
+          "titleEn": "God of War Ragnarök",
+          "category": "动作",
+          "sales": 900,
+          "downloads": 1800,
+          "rating": 9.3,
+          "note": "斧盾切换利落，二十小时流程打得很扎实"
+        },
+        {
+          "title": "地平线：西之绝境",
+          "titleEn": "Horizon Forbidden West",
+          "category": "动作",
+          "sales": 1000,
+          "downloads": 1800,
+          "rating": 9.1,
+          "note": "猎宠配弓箭，二十五小时流程中等难度"
+        }
+      ]
+    },
+    {
+      "stage": "第三阶段 · 高难度独占挑战",
+      "goal": "尝试硬核独占高难度内容，养成看攻略与练操作的耐心",
+      "tips": "魂系与类魂独占死亡率极高，先玩最低难度熟悉敌人套路再硬刚",
+      "picks": [
+        {
+          "title": "血源诅咒",
+          "titleEn": "Bloodborne",
+          "category": "恐怖生存",
+          "sales": 750,
+          "downloads": 1600,
+          "rating": 9.2,
+          "note": "类魂猎魔强度高，二十小时通关全靠耐心"
+        },
+        {
+          "title": "塞尔达传说：旷野之息",
+          "titleEn": "The Legend of Zelda: Breath of the Wild",
+          "category": "角色扮演",
+          "sales": 3200,
+          "downloads": 4500,
+          "rating": 9.6,
+          "note": "百小时可玩，摸索机制就够花掉一个周末"
+        },
+        {
+          "title": "喷射战士3",
+          "titleEn": "Splatoon 3",
+          "category": "多人竞技",
+          "sales": 1200,
+          "downloads": 1600,
+          "rating": 8.5,
+          "note": "涂地对战自成体系，排位耐玩需要长期练"
+        }
+      ]
+    },
+    {
+      "stage": "第四阶段 · 长期独占补库",
+      "goal": "补齐高完成度独占大作用来补库，建立长期游玩清单",
+      "tips": "新品独占常在发售季打折入手，二手盘要先确认账号与存档兼容性",
+      "picks": [
+        {
+          "title": "塞尔达传说：王国之泪",
+          "titleEn": "The Legend of Zelda: Tears of the Kingdom",
+          "category": "动作",
+          "sales": 3000,
+          "downloads": 4500,
+          "rating": 9.6,
+          "note": "究极手加自制机关，五十小时内容也不腻"
+        },
+        {
+          "title": "瑞奇与叮当：分离",
+          "titleEn": "Ratchet & Clank: Rift Apart",
+          "category": "动作",
+          "sales": 300,
+          "downloads": 650,
+          "rating": 8.9,
+          "note": "次元跳跃爽快，六七小时通关适合放松"
+        },
+        {
+          "title": "双人成行",
+          "titleEn": "It Takes Two",
+          "category": "益智休闲",
+          "sales": 1400,
+          "downloads": 2000,
+          "rating": 9.0,
+          "note": "必须两人合作，十小时流程朋友都会爱上"
+        }
+      ]
+    }
+  ],
+  "budget": "先买主机再分批补独占盘，首批选两到三款打折老独占试水，年度大作留到发售季降价时入，避免首发溢价压钱包。",
+  "starter": "第一份独占从《集合啦！动物森友会》起步，没有战斗压力还顺手练熟手柄，两个月后再进动作独占不迟。"
+}

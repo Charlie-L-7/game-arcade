@@ -1,0 +1,146 @@
+{
+  "kind": "rookie",
+  "title": "和朋友一起玩入门指南",
+  "scope": "适合两到四人、想在周末约着一起玩的新手玩家，按派对破冰到长期联机四阶段推进。",
+  "desc": "第一次约朋友开黑不用研究太多规则，先用马里奥赛车和糖豆人制造笑声，再靠胡闹厨房练配合，最后用双人成行与恐鬼症把两小时变成整个周末的记忆。",
+  "stages": [
+    {
+      "stage": "第一阶段 · 派对破冰",
+      "goal": "先用零门槛派对游戏打开局面，让四个人立刻笑出声",
+      "tips": "第一局别急着分胜负，先把规则讲完再开，输赢不重要",
+      "picks": [
+        {
+          "title": "马里奥赛车8 豪华版",
+          "titleEn": "Mario Kart 8 Deluxe",
+          "category": "体育竞速",
+          "sales": 3400,
+          "downloads": 5000,
+          "rating": 9.4,
+          "note": "四张分屏同场竞速，道具乱飞是聚会气氛的最佳开关"
+        },
+        {
+          "title": "糖豆人",
+          "titleEn": "Fall Guys",
+          "category": "多人竞技",
+          "sales": 1500,
+          "downloads": 3000,
+          "rating": 8.0,
+          "note": "一局十分钟的淘汰闯关，摔跤式搞笑最适合暖场"
+        },
+        {
+          "title": "胡闹厨房 2",
+          "titleEn": "Overcooked! 2",
+          "category": "益智休闲",
+          "sales": 230,
+          "downloads": 520,
+          "rating": 8.4,
+          "note": "切菜端锅互相搭手，混乱本身就是笑点也最没门槛"
+        }
+      ]
+    },
+    {
+      "stage": "第二阶段 · 双人默契",
+      "goal": "锁定双人合作玩法，体会默契与沟通带来的成就感",
+      "tips": "两个人时要有人愿意听指挥，太容易反而玩不过瘾",
+      "picks": [
+        {
+          "title": "双人成行",
+          "titleEn": "It Takes Two",
+          "category": "益智休闲",
+          "sales": 1400,
+          "downloads": 2000,
+          "rating": 9.0,
+          "note": "双人冒险专精设计，机关逼着两人不停开口商量"
+        },
+        {
+          "title": "恐鬼症",
+          "titleEn": "Phasmophobia",
+          "category": "冒险解谜",
+          "sales": 900,
+          "downloads": 2200,
+          "rating": 8.6,
+          "note": "语音里轮流报线索，最适合喜欢烧脑的两人小组"
+        },
+        {
+          "title": "绝地潜兵2",
+          "titleEn": "Helldivers 2",
+          "category": "多人竞技",
+          "sales": 1500,
+          "downloads": 2000,
+          "rating": 8.5,
+          "note": "四人小队打虫带友军伤害，混乱里喊救命最好笑"
+        }
+      ]
+    },
+    {
+      "stage": "第三阶段 · 四人同屏",
+      "goal": "把熟悉的派对加到四人同屏，热闹程度直接翻倍",
+      "tips": "四人局里关卡要挑短流程，队友掉队太多容易玩到麻木",
+      "picks": [
+        {
+          "title": "马里奥赛车8 豪华版",
+          "titleEn": "Mario Kart 8 Deluxe",
+          "category": "体育竞速",
+          "sales": 3400,
+          "downloads": 5000,
+          "rating": 9.4,
+          "note": "四人同屏时赛道随机分组，打完一局还愿意再来一局"
+        },
+        {
+          "title": "胡闹厨房 2",
+          "titleEn": "Overcooked! 2",
+          "category": "益智休闲",
+          "sales": 230,
+          "downloads": 520,
+          "rating": 8.4,
+          "note": "关卡难度陡升，四人分工才撑得起后段那堆订单"
+        },
+        {
+          "title": "绝地潜兵2",
+          "titleEn": "Helldivers 2",
+          "category": "多人竞技",
+          "sales": 1500,
+          "downloads": 2000,
+          "rating": 8.5,
+          "note": "任务接力制让每局都有话头，陌生人也能很快融入"
+        }
+      ]
+    },
+    {
+      "stage": "第四阶段 · 长期联机",
+      "goal": "用带语音社交的长线作品，把好友关系维持成日常习惯",
+      "tips": "这类游戏靠固定队友练默契，语音开着比打字快三倍",
+      "picks": [
+        {
+          "title": "双人成行",
+          "titleEn": "It Takes Two",
+          "category": "益智休闲",
+          "sales": 1400,
+          "downloads": 2000,
+          "rating": 9.0,
+          "note": "通关后仍有大量隐藏房间，适合续摊再战一整晚"
+        },
+        {
+          "title": "恐鬼症",
+          "titleEn": "Phasmophobia",
+          "category": "冒险解谜",
+          "sales": 900,
+          "downloads": 2200,
+          "rating": 8.6,
+          "note": "老玩家带新人的经典配方，重复挑战也仍有惊喜"
+        },
+        {
+          "title": "糖豆人",
+          "titleEn": "Fall Guys",
+          "category": "多人竞技",
+          "sales": 1500,
+          "downloads": 3000,
+          "rating": 8.0,
+          "note": "跨平台好友列表长，凑不齐人时也能随时补位开黑"
+        }
+      ]
+    }
+  ],
+  "budget": "先只买一款主打派对的，其余等折扣再补齐；四人份年票更划算，单买重复最亏。",
+  "starter": "第一周从《马里奥赛车8豪华版》起步，四人分屏十分钟就能开赛，几乎没有门槛。"
+}

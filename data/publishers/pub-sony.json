@@ -1,0 +1,119 @@
+{
+  "id": "sony",
+  "name": "索尼互动娱乐",
+  "country": "日本",
+  "desc": "索尼互动娱乐总部位于日本东京，是全球主机游戏龙头发行商，依托 PlayStation 主机与第一方工作室矩阵长期位居营收榜首，《战神》《最后生还者》以顶级画面与电影化叙事著称。",
+  "totalGames": 12,
+  "totalSales": 12650,
+  "totalDownloads": 27320,
+  "items": [
+    {
+      "title": "战神：诸神黄昏",
+      "titleEn": "God of War Ragnarok",
+      "category": "动作",
+      "sales": 1500,
+      "downloads": 3200,
+      "rating": 9.3,
+      "note": "PS5 年度神作，九界篇口碑销量双丰收"
+    },
+    {
+      "title": "血源诅咒",
+      "titleEn": "Bloodborne",
+      "category": "动作",
+      "sales": 900,
+      "downloads": 1500,
+      "rating": 9.2,
+      "note": "魂系巅峰之作，狩猎人气长线IP"
+    },
+    {
+      "title": "最后生还者",
+      "titleEn": "The Last of Us",
+      "category": "冒险解谜",
+      "sales": 3000,
+      "downloads": 6200,
+      "rating": 9.5,
+      "note": "以其开创的互动叙事奠定影视级标杆"
+    },
+    {
+      "title": "神秘海域：德雷克的宝藏",
+      "titleEn": "Uncharted: Drake's Fortune",
+      "category": "动作",
+      "sales": 1700,
+      "downloads": 3400,
+      "rating": 9.0,
+      "note": "初代销量破千万，奠定纳迪男神IP"
+    },
+    {
+      "title": "对马岛之魂",
+      "titleEn": "Ghost of Tsushima",
+      "category": "动作",
+      "sales": 800,
+      "downloads": 1900,
+      "rating": 9.1,
+      "note": "斩获多项金奖，风筝与武士美学出圈"
+    },
+    {
+      "title": "死亡搁浅",
+      "titleEn": "Death Stranding",
+      "category": "冒险解谜",
+      "sales": 1100,
+      "downloads": 2400,
+      "rating": 8.6,
+      "note": "小岛秀夫作品，打破销量口碑双纪录"
+    },
+    {
+      "title": "地平线：西之绝境",
+      "titleEn": "Horizon Forbidden West",
+      "category": "角色扮演",
+      "sales": 700,
+      "downloads": 1600,
+      "rating": 8.9,
+      "note": "自研开放世界标杆，续作稳定续写传奇"
+    },
+    {
+      "title": "漫威蜘蛛侠2",
+      "titleEn": "Marvel's Spider-Man 2",
+      "category": "动作",
+      "sales": 1100,
+      "downloads": 2600,
+      "rating": 9.4,
+      "note": "2023年最强独占，蜘蛛侠IP商业巅峰"
+    },
+    {
+      "title": "宇宙机器人",
+      "titleEn": "Astro Bot",
+      "category": "冒险解谜",
+      "sales": 500,
+      "downloads": 1300,
+      "rating": 9.2,
+      "note": "TGA年度最佳游戏，PS5独占品牌名片"
+    },
+    {
+      "title": "GT赛车7",
+      "titleEn": "Gran Turismo 7",
+      "category": "体育竞速",
+      "sales": 1000,
+      "downloads": 2300,
+      "rating": 8.4,
+      "note": "三十余年竞速王牌系列最新正统作"
+    },
+    {
+      "title": "撕纸玩偶",
+      "titleEn": "Tearaway",
+      "category": "沙盒创造",
+      "sales": 150,
+      "downloads": 420,
+      "rating": 8.7,
+      "note": "纸片美学交互创新，小而美的代表作"
+    },
+    {
+      "title": "无尽的任务",
+      "titleEn": "EverQuest",
+      "category": "MMORPG",
+      "sales": 200,
+      "downloads": 500,
+      "rating": 8.0,
+      "note": "长线运营鼻祖，MMO品类教科书作品"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "kind": "cat",
+  "title": "益智休闲入门路线",
+  "scope": "适合零基础玩家，从轻量手感练习到长线肉鸽与经营的四周上手规划",
+  "desc": "这条路线把益智休闲拆成四段：第一周用轻量直觉型小品练手感，第二个月转向需要规划的系统玩法，进阶阶段挑战规则重构与隐藏线索，长期投入可反复游玩的肉鸽与经营作品。",
+  "stages": [
+    {
+      "stage": "第一阶段 · 第一周",
+      "goal": "用轻量直觉型小游戏建立手感与兴趣",
+      "tips": "先玩单局三分钟的轻量作，别一上来碰复杂规则，容易劝退。",
+      "picks": [
+        {
+          "title": "合果游戏",
+          "titleEn": "Suika Game",
+          "category": "益智休闲",
+          "sales": 1100,
+          "downloads": 2400,
+          "rating": 8.7,
+          "note": "水果落堆合成规则一句话讲完，零门槛又极易上瘾。"
+        },
+        {
+          "title": "纪念碑谷2",
+          "titleEn": "Monument Valley 2",
+          "category": "益智休闲",
+          "sales": 620,
+          "downloads": 1240,
+          "rating": 9.0,
+          "note": "几何错觉空间谜题，靠画面提示就能通关，压力为零。"
+        },
+        {
+          "title": "超级热",
+          "titleEn": "SUPERHOT",
+          "category": "益智休闲",
+          "sales": 300,
+          "downloads": 700,
+          "rating": 8.1,
+          "note": "子弹时间让思考从容，节奏感极适合入门练习。"
+        }
+      ]
+    },
+    {
+      "stage": "第二阶段 · 第二个月",
+      "goal": "升级到需要提前规划的系统性玩法",
+      "tips": "开始画草图记步骤，养成先规划再落子的习惯，效率翻倍。",
+      "picks": [
+        {
+          "title": "多洛托米克",
+          "titleEn": "Dorfromantik",
+          "category": "益智休闲",
+          "sales": 85,
+          "downloads": 190,
+          "rating": 8.8,
+          "note": "铺木块拼风景，规则温和却有长期策略深度。"
+        },
+        {
+          "title": "堆叠小镇",
+          "titleEn": "Stacklands",
+          "category": "益智休闲",
+          "sales": 100,
+          "downloads": 150,
+          "rating": 8.3,
+          "note": "卡牌与建筑层层叠加，教会你资源如何滚雪球。"
+        },
+        {
+          "title": "俄罗斯方块 效应",
+          "titleEn": "Tetris Effect",
+          "category": "益智休闲",
+          "sales": 68,
+          "downloads": 150,
+          "rating": 8.6,
+          "note": "消除加场景变化，经典方块也玩出全新层次。"
+        }
+      ]
+    },
+    {
+      "stage": "第三阶段 · 进阶",
+      "goal": "挑战规则重构与隐藏线索型高阶益智",
+      "tips": "备好纸笔推演逻辑，先看完机制再试玩，别急着看攻略。",
+      "picks": [
+        {
+          "title": "Baba就是你",
+          "titleEn": "Baba Is You",
+          "category": "益智休闲",
+          "sales": 260,
+          "downloads": 620,
+          "rating": 9.1,
+          "note": "改写规则文字解开死局，是规则解谜的分水岭。"
+        },
+        {
+          "title": "动物之井",
+          "titleEn": "Animal Well",
+          "category": "益智休闲",
+          "sales": 120,
+          "downloads": 200,
+          "rating": 8.9,
+          "note": "像素迷宫藏满道具秘密，探索感远超同类。"
+        },
+        {
+          "title": "潜水员戴夫",
+          "titleEn": "Dave the Diver",
+          "category": "益智休闲",
+          "sales": 800,
+          "downloads": 1200,
+          "rating": 9.0,
+          "note": "潜航解谜加餐厅经营，两套循环互相成就。"
+        }
+      ]
+    },
+    {
+      "stage": "第四阶段 · 长期",
+      "goal": "投入可反复游玩的肉鸽与经营长线作品",
+      "tips": "接受反复失败，存档备份别丢，随手记下通关思路模板。",
+      "picks": [
+        {
+          "title": "小丑牌",
+          "titleEn": "Balatro",
+          "category": "益智休闲",
+          "sales": 800,
+          "downloads": 1200,
+          "rating": 9.0,
+          "note": "牌型构筑加肉鸽随机，百小时重开仍不腻。"
+        },
+        {
+          "title": "吸血鬼幸存者",
+          "titleEn": "Vampire Survivors",
+          "category": "益智休闲",
+          "sales": 1500,
+          "downloads": 3000,
+          "rating": 9.0,
+          "note": "走位加升级构筑，一局半小时压力恰到好处。"
+        },
+        {
+          "title": "城市天际线",
+          "titleEn": "Cities: Skylines",
+          "category": "益智休闲",
+          "sales": 150,
+          "downloads": 500,
+          "rating": 7.8,
+          "note": "城市规划长线经营，看城市慢慢成型的满足感。"
+        }
+      ]
+    }
+  ],
+  "budget": "先用几十元买第一款试水，不合口味立刻换；确认喜好后再分批买进阶与长期款，赶打折季，总价控在三百元内。",
+  "starter": "第一周从《合果游戏》开始，搭一款《纪念碑谷2》。前者十分钟学会，后者负责放松。"
+}

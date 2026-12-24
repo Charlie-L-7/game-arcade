@@ -1,0 +1,146 @@
+{
+  "kind": "cat",
+  "title": "恐怖生存入门路线",
+  "scope": "适用于没玩过或只玩过两三款恐怖生存游戏的新手，按周推进约三个月",
+  "desc": "恐怖生存的门槛不在操作，而在习惯。这条路线先用低强度作品建立听觉敏感与资源焦虑，再过渡到叙事压迫型大作，最后用合作与生存建造收尾，每一步都告诉你该玩什么、玩之前要准备什么。",
+  "stages": [
+    {
+      "stage": "第一阶段：第一周",
+      "goal": "克服恐惧阈值，学会听声辨位和基础走位",
+      "tips": "先看十分钟实况再上手，音量调高但别用耳机吓自己，死亡后立刻重来练手感",
+      "picks": [
+        {
+          "title": "致命公司",
+          "titleEn": "Lethal Company",
+          "category": "恐怖生存",
+          "sales": 500,
+          "downloads": 800,
+          "rating": 8.6,
+          "note": "四人搜刮废土，欢乐成分高，最适合用来试探自己的恐怖耐受度"
+        },
+        {
+          "title": "纸嫁衣",
+          "titleEn": "Paper Bride",
+          "category": "恐怖生存",
+          "sales": 200,
+          "downloads": 800,
+          "rating": 7.8,
+          "note": "中式民俗解谜，压力温和，靠线索推理而非惊吓推进流程"
+        },
+        {
+          "title": "黎明杀机",
+          "titleEn": "Dead by Daylight",
+          "category": "恐怖生存",
+          "sales": 900,
+          "downloads": 6200,
+          "rating": 8.4,
+          "note": "非对称追逃练听觉定位，八人混战比单机更能快速制造紧张感"
+        }
+      ]
+    },
+    {
+      "stage": "第二阶段：第二个月",
+      "goal": "适应资源管理式生存恐怖，掌握搜刮与背包规划",
+      "tips": "开荒前先查地图与道具表，死亡点记录下来，别急着推主线浪费弹药",
+      "picks": [
+        {
+          "title": "生化危机7",
+          "titleEn": "Resident Evil 7 Biohazard",
+          "category": "恐怖生存",
+          "sales": 1600,
+          "downloads": 2400,
+          "rating": 9.1,
+          "note": "第一人称女鬼追逐压迫感拉满，是这一代新手的标准起点"
+        },
+        {
+          "title": "返校",
+          "titleEn": "Detention",
+          "category": "恐怖生存",
+          "sales": 120,
+          "downloads": 180,
+          "rating": 8.5,
+          "note": "台湾校园怪谈两小时通关，短流程适合建立正向的恐怖体验"
+        },
+        {
+          "title": "小小梦魇2",
+          "titleEn": "Little Nightmares II",
+          "category": "恐怖生存",
+          "sales": 300,
+          "downloads": 620,
+          "rating": 8.6,
+          "note": "黑暗童话式关卡设计，没有射击也能撑起完整恐怖体验"
+        }
+      ]
+    },
+    {
+      "stage": "第三阶段：进阶",
+      "goal": "挑战心理恐怖与叙事压迫，忍受长线压抑氛围",
+      "tips": "确认能连续坐住两小时不焦躁，碎片时间别碰，备好降噪耳机与手柄",
+      "picks": [
+        {
+          "title": "生化危机2 重制版",
+          "titleEn": "Resident Evil 2 Remake",
+          "category": "恐怖生存",
+          "sales": 1400,
+          "downloads": 2100,
+          "rating": 9.3,
+          "note": "资源焦虑与场景压迫的教科书，看懂为何需要背板"
+        },
+        {
+          "title": "死亡空间：重制版",
+          "titleEn": "Dead Space",
+          "category": "恐怖生存",
+          "sales": 130,
+          "downloads": 400,
+          "rating": 8.5,
+          "note": "断肢反馈与太空幽闭感兼具，适合作为第一人称震撼课"
+        },
+        {
+          "title": "寂静岭2",
+          "titleEn": "Silent Hill 2 Remake",
+          "category": "恐怖生存",
+          "sales": 100,
+          "downloads": 300,
+          "rating": 8.9,
+          "note": "心理恐怖标杆，谜题与剧情意象层层递进，节奏偏慢"
+        }
+      ]
+    },
+    {
+      "stage": "第四阶段：长期",
+      "goal": "养成长线耐受，转向合作与开放世界生存恐怖",
+      "tips": "找固定联机队友或社区，长期存档做好备份，别在疲劳时段开夜战",
+      "picks": [
+        {
+          "title": "逃生试炼",
+          "titleEn": "The Outlast Trials",
+          "category": "恐怖生存",
+          "sales": 400,
+          "downloads": 1600,
+          "rating": 8.2,
+          "note": "回合制合作搜刮，重复挑战有成长感，适合长期组队"
+        },
+        {
+          "title": "森林之子",
+          "titleEn": "Sons of the Forest",
+          "category": "恐怖生存",
+          "sales": 300,
+          "downloads": 700,
+          "rating": 8.0,
+          "note": "建造加怪谈的自由度极高，能自定义自己的恐惧玩法"
+        },
+        {
+          "title": "消逝的光芒2：极乐",
+          "titleEn": "Dying Light 2 Stay Human",
+          "category": "恐怖生存",
+          "sales": 250,
+          "downloads": 380,
+          "rating": 8.0,
+          "note": "跑酷与废土生存结合，用位移爽感冲淡恐怖疲劳"
+        }
+      ]
+    }
+  ],
+  "budget": "首月只买一款生化危机7或纸嫁衣试水，两百元内足够；确认上瘾再补购重制大作，促销季常省三分之一。",
+  "starter": "第一款推荐致命公司或纸嫁衣：前者单价低能喊上朋友，后者节奏温和不吓人，都能无痛过渡到硬核作品。"
+}

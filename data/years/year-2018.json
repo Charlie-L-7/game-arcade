@@ -1,0 +1,198 @@
+{
+  "year": 2018,
+  "headline": "开放世界与吃鸡手游双主线，2018是巨头与独立共振之年",
+  "totalGames": 128,
+  "totalSales": 71240,
+  "topSales": [
+    {
+      "title": "荒野大镖客2",
+      "titleEn": "Red Dead Redemption 2",
+      "category": "动作",
+      "sales": 3000,
+      "downloads": 2600,
+      "rating": 9.4,
+      "note": "工业化叙事的巅峰，细节密度让整个西部活起来"
+    },
+    {
+      "title": "怪物猎人：世界",
+      "titleEn": "Monster Hunter: World",
+      "category": "动作",
+      "sales": 2600,
+      "downloads": 3200,
+      "rating": 9.1,
+      "note": "无缝大地图重定义狩猎体验，联机共斗格外上头"
+    },
+    {
+      "title": "任天堂明星大乱斗 特别版",
+      "titleEn": "Super Smash Bros. Ultimate",
+      "category": "格斗",
+      "sales": 2400,
+      "downloads": 4000,
+      "rating": 9.3,
+      "note": "全角色全命途集结，跨世代乱斗的终极形态"
+    },
+    {
+      "title": "堡垒之夜",
+      "titleEn": "Fortnite",
+      "category": "多人竞技",
+      "sales": 2200,
+      "downloads": 12000,
+      "rating": 8.5,
+      "note": "赛季化免费吃鸡，跨界联名与直播运营的教科书"
+    },
+    {
+      "title": "战神",
+      "titleEn": "God of War",
+      "category": "动作",
+      "sales": 1900,
+      "downloads": 2600,
+      "rating": 9.0,
+      "note": "奎爷转身父子同行，斧头砍出史诗新高度"
+    },
+    {
+      "title": "极限竞速：地平线4",
+      "titleEn": "Forza Horizon 4",
+      "category": "体育竞速",
+      "sales": 1700,
+      "downloads": 3000,
+      "rating": 8.8,
+      "note": "跨平台开放竞速，四季与英国乡村成为招牌"
+    },
+    {
+      "title": "FIFA 19",
+      "titleEn": "FIFA 19",
+      "category": "体育竞速",
+      "sales": 1600,
+      "downloads": 3800,
+      "rating": 8.2,
+      "note": "终极球队与生涯模式，足球年货依旧稳定输出"
+    },
+    {
+      "title": "孤岛惊魂5",
+      "titleEn": "Far Cry 5",
+      "category": "恐怖生存",
+      "sales": 1400,
+      "downloads": 3200,
+      "rating": 8.5,
+      "note": "田园小镇装满狂信教，反乌托邦的温和一击"
+    },
+    {
+      "title": "使命召唤：黑色行动4",
+      "titleEn": "Call of Duty: Black Ops 4",
+      "category": "射击",
+      "sales": 1200,
+      "downloads": 2000,
+      "rating": 7.5,
+      "note": "首度取消战役，黑市模式成了最大争议焦点"
+    },
+    {
+      "title": "刺客信条：奥德赛",
+      "titleEn": "Assassin's Creed Odyssey",
+      "category": "动作",
+      "sales": 1100,
+      "downloads": 1300,
+      "rating": 8.5,
+      "note": "爱琴海中的狂战士，从列颠争霸到城邦崛起"
+    }
+  ],
+  "topDownloads": [
+    {
+      "title": "和平精英",
+      "titleEn": "Peacekeeper Elite",
+      "category": "多人竞技",
+      "sales": 2200,
+      "downloads": 20000,
+      "rating": 8.1,
+      "note": "上线首月下载狂潮，直接改写国内手游格局"
+    },
+    {
+      "title": "绝地求生 手游版",
+      "titleEn": "PUBG Mobile",
+      "category": "射击",
+      "sales": 1500,
+      "downloads": 18000,
+      "rating": 7.8,
+      "note": "移动端吃鸡出海主力，全球下载量一路领跑"
+    },
+    {
+      "title": "Free Fire",
+      "titleEn": "Free Fire",
+      "category": "射击",
+      "sales": 900,
+      "downloads": 15000,
+      "rating": 7.6,
+      "note": "轻量级吃鸡在东南亚持续放量，下载量称霸"
+    },
+    {
+      "title": "节拍光剑",
+      "titleEn": "Beat Saber",
+      "category": "音舞游戏",
+      "sales": 900,
+      "downloads": 2600,
+      "rating": 8.6,
+      "note": "光剑切开节拍，VR音游化身年度爆款"
+    },
+    {
+      "title": "第五人格",
+      "titleEn": "Identity V",
+      "category": "恐怖生存",
+      "sales": 700,
+      "downloads": 2500,
+      "rating": 8.0,
+      "note": "非对称对抗加哥特画风，网易的又一款爆款"
+    },
+    {
+      "title": "荒野乱斗",
+      "titleEn": "Brawl Stars",
+      "category": "多人竞技",
+      "sales": 300,
+      "downloads": 2000,
+      "rating": 8.1,
+      "note": "三分钟一局，快节奏对战在手游端风靡"
+    },
+    {
+      "title": "深潜者",
+      "titleEn": "Subnautica",
+      "category": "沙盒创造",
+      "sales": 560,
+      "downloads": 1800,
+      "rating": 8.7,
+      "note": "深海恐惧与探索并存，生存沙盒的教科书"
+    },
+    {
+      "title": "死亡细胞",
+      "titleEn": "Dead Cells",
+      "category": "独立佳作",
+      "sales": 700,
+      "downloads": 1400,
+      "rating": 9.0,
+      "note": "肉鸽动作手感极佳，独立游戏的天花板之一"
+    },
+    {
+      "title": "巫师之昆特牌",
+      "titleEn": "Gwent",
+      "category": "卡牌棋牌",
+      "sales": 300,
+      "downloads": 1200,
+      "rating": 8.6,
+      "note": "昆特牌独立成篇，卡牌平衡性再度封神"
+    },
+    {
+      "title": "双点医院",
+      "titleEn": "Two Point Hospital",
+      "category": "模拟经营",
+      "sales": 300,
+      "downloads": 1200,
+      "rating": 8.3,
+      "note": "喜剧式医院经营，续写模拟经营黄金组合"
+    }
+  ],
+  "notable": [
+    "荒野大镖客2拿下年度最高销量",
+    "吃鸡手游扎堆上线，移动端混战开打",
+    "怪猎世界重塑联机狩猎体验",
+    "大乱斗特别版年末强势发售",
+    "冰汽时代末日叙事风靡一时",
+    "底特律与蔚蓝让独立游戏再攀高峰"
+  ]
+}

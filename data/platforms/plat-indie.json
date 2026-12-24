@@ -1,0 +1,144 @@
+{
+  "id": "indie",
+  "name": "独立发行榜",
+  "desc": "该平台以小团队自研自发为脉络，头部由沙盒经营与肉鸽卡牌占据，销量靠口碑与直播扩散，长尾多为操作与解谜小品。",
+  "totalGames": 3200,
+  "totalSales": 22100,
+  "items": [
+    {
+      "title": "泰拉瑞亚",
+      "titleEn": "Terraria",
+      "category": "沙盒创造",
+      "sales": 3600,
+      "downloads": 5400,
+      "rating": 9.0,
+      "note": "沙盒与动作融合标杆，随机生成撑出极高重玩价值。"
+    },
+    {
+      "title": "星露谷物语",
+      "titleEn": "Stardew Valley",
+      "category": "模拟经营",
+      "sales": 4100,
+      "downloads": 5800,
+      "rating": 9.0,
+      "note": "一人开发的田园经营神作，靠细节成为长销常青树。"
+    },
+    {
+      "title": "我的世界",
+      "titleEn": "Minecraft",
+      "category": "沙盒创造",
+      "sales": 5800,
+      "downloads": 9800,
+      "rating": 8.5,
+      "note": "独立发行的沙盒巨兽，UGC 生态让它十年保持热度。"
+    },
+    {
+      "title": "空洞骑士",
+      "titleEn": "Hollow Knight",
+      "category": "冒险解谜",
+      "sales": 1500,
+      "downloads": 2600,
+      "rating": 9.0,
+      "note": "手绘风类魂迷宫，隐藏地图与Boss设计成就销量神话。"
+    },
+    {
+      "title": "蔚蓝",
+      "titleEn": "Celeste",
+      "category": "动作",
+      "sales": 700,
+      "downloads": 1400,
+      "rating": 9.0,
+      "note": "精准到帧的操作手感与作者自述，难度反成魅力。"
+    },
+    {
+      "title": "饥荒",
+      "titleEn": "Don't Starve",
+      "category": "恐怖生存",
+      "sales": 900,
+      "downloads": 1600,
+      "rating": 8.5,
+      "note": "手绘暗黑生存的早期标杆，联机与模组延续其热度。"
+    },
+    {
+      "title": "杀戮尖塔",
+      "titleEn": "Slay the Spire",
+      "category": "卡牌棋牌",
+      "sales": 500,
+      "downloads": 1200,
+      "rating": 9.0,
+      "note": "肉鸽卡牌构筑原型，被无数后来者模仿与超越。"
+    },
+    {
+      "title": "小丑牌",
+      "titleEn": "Balatro",
+      "category": "卡牌棋牌",
+      "sales": 700,
+      "downloads": 1500,
+      "rating": 8.5,
+      "note": "扑克牌面玩出乘法构筑，直播传播带动销量爆发。"
+    },
+    {
+      "title": "激战2",
+      "titleEn": "Guild Wars 2",
+      "category": "MMORPG",
+      "sales": 1200,
+      "downloads": 2000,
+      "rating": 8.5,
+      "note": "独立工作室长期运营的MMO，赛季更新留住老玩家。"
+    },
+    {
+      "title": "挺进地牢",
+      "titleEn": "Enter the Gungeon",
+      "category": "射击",
+      "sales": 400,
+      "downloads": 900,
+      "rating": 8.5,
+      "note": "弹幕与掩体射击的教科书写法，独立发行中的硬派代表。"
+    },
+    {
+      "title": "以撒的结合",
+      "titleEn": "The Binding of Isaac",
+      "category": "独立佳作",
+      "sales": 600,
+      "downloads": 1100,
+      "rating": 8.0,
+      "note": "肉鸽射击原型，靠随机道具组合撑起极高复玩。"
+    },
+    {
+      "title": "陷阵之志",
+      "titleEn": "Into the Breach",
+      "category": "策略",
+      "sales": 300,
+      "downloads": 700,
+      "rating": 8.5,
+      "note": "回合制战棋与推箱解谜结合，小体量却是设计范本。"
+    },
+    {
+      "title": "极乐迪斯科",
+      "titleEn": "Disco Elysium",
+      "category": "角色扮演",
+      "sales": 500,
+      "downloads": 1300,
+      "rating": 9.0,
+      "note": "对话与技能检定驱动的叙事RPG，文本量无可替代。"
+    },
+    {
+      "title": "节奏光刀",
+      "titleEn": "Beat Saber",
+      "category": "音舞游戏",
+      "sales": 900,
+      "downloads": 2000,
+      "rating": 8.0,
+      "note": "砍方块配节奏的直觉玩法，VR让它成为破圈爆款。"
+    },
+    {
+      "title": "恐鬼症",
+      "titleEn": "Phasmophobia",
+      "category": "多人竞技",
+      "sales": 400,
+      "downloads": 900,
+      "rating": 8.5,
+      "note": "四人联机灵异调查，全网主播带火的多人玩法样本。"
+    }
+  ]
+}

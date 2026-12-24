@@ -1,0 +1,146 @@
+{
+  "kind": "cat",
+  "title": "音舞游戏入门路线",
+  "scope": "适合零基础到有一定手感的音舞游戏玩家，按四周节奏从入门到长期游玩逐步推进",
+  "desc": "音舞游戏分体感、键鼠与下落式几条路线，新手容易在选择过多时迷路。本指南用四个阶段，从派对向的《舞力全开》起步，逐步过渡到下落式判定、节奏动作与长期更新型作品，帮你在四周内建立稳定的节奏感。",
+  "stages": [
+    {
+      "stage": "第一阶段",
+      "goal": "用体感与休闲判定建立基本节拍感，让身体先记住拍子",
+      "tips": "先看教学关再上手，判定线出现时再按键，体感游戏记得让出足够空间",
+      "picks": [
+        {
+          "title": "舞力全开2026",
+          "titleEn": "Just Dance 2026",
+          "category": "音舞游戏",
+          "sales": 850,
+          "downloads": 1500,
+          "rating": 7.5,
+          "note": "跟跳门槛最低，曲库覆盖流行热歌，最适合练身体节奏"
+        },
+        {
+          "title": "太鼓之达人：节奏祭",
+          "titleEn": "Taiko no Tatsujin: Rhythm Festival",
+          "category": "音舞游戏",
+          "sales": 200,
+          "downloads": 900,
+          "rating": 8.0,
+          "note": "咚咔咚四键判定简单直觉，还原经典太鼓手感"
+        },
+        {
+          "title": "火与冰之舞",
+          "titleEn": "A Dance of Fire and Ice",
+          "category": "音舞游戏",
+          "sales": 500,
+          "downloads": 1100,
+          "rating": 8.9,
+          "note": "一踩一放的极简判定，关卡自制且难度稳步爬升"
+        }
+      ]
+    },
+    {
+      "stage": "第二阶段",
+      "goal": "转向下落式与虚拟现实路线，专注练习精确度与连击",
+      "tips": "下落式谱面先练短曲，VR 需要站姿空间并提前校准延迟",
+      "picks": [
+        {
+          "title": "节奏光剑",
+          "titleEn": "Beat Saber",
+          "category": "音舞游戏",
+          "sales": 2800,
+          "downloads": 4200,
+          "rating": 9.0,
+          "note": "光剑切歌沉浸感顶级，VR 新手的第一款必玩作品"
+        },
+        {
+          "title": "Phigros",
+          "titleEn": "Phigros",
+          "category": "音舞游戏",
+          "sales": 1200,
+          "downloads": 3600,
+          "rating": 8.8,
+          "note": "下落式判定与长押尾音并存，是手速流的核心训练"
+        },
+        {
+          "title": "Cytus II",
+          "titleEn": "Cytus II",
+          "category": "音舞游戏",
+          "sales": 32,
+          "downloads": 2600,
+          "rating": 8.4,
+          "note": "触屏滑切玩法清爽，曲库更新频繁适合长期练习"
+        }
+      ]
+    },
+    {
+      "stage": "第三阶段",
+      "goal": "扩展节奏玩法边界，尝试高难度谱面与独特机制",
+      "tips": "把基础判定打满后再上高难，机制向作品先读说明再挑战",
+      "picks": [
+        {
+          "title": "节奏天国",
+          "titleEn": "Rhythm Heaven",
+          "category": "音舞游戏",
+          "sales": 320,
+          "downloads": 640,
+          "rating": 9.2,
+          "note": "每关一个小游戏，用节奏讲荒诞故事，创意满分"
+        },
+        {
+          "title": "节拍医生",
+          "titleEn": "Rhythm Doctor",
+          "category": "音舞游戏",
+          "sales": 60,
+          "downloads": 150,
+          "rating": 9.1,
+          "note": "用敲击制造节拍障碍，机制独特但难度曲线温和"
+        },
+        {
+          "title": "节奏地牢：裂隙",
+          "titleEn": "Rift of the NecroDancer",
+          "category": "音舞游戏",
+          "sales": 30,
+          "downloads": 70,
+          "rating": 8.3,
+          "note": "肉鸽节奏动作，节拍与走位双线考验反应"
+        }
+      ]
+    },
+    {
+      "stage": "第四阶段",
+      "goal": "长期游玩兼顾社交与曲线运营，保持新鲜度和好友互动",
+      "tips": "关注赛季更新节奏，免费作品搭配订阅更省预算，好友约玩要固定时间",
+      "picks": [
+        {
+          "title": "堡垒之夜：节庆",
+          "titleEn": "Fortnite Festival",
+          "category": "音舞游戏",
+          "sales": 60,
+          "downloads": 4000,
+          "rating": 7.4,
+          "note": "免费赛季制音游，联机派对撑起长期社交乐趣"
+        },
+        {
+          "title": "舞萌DX",
+          "titleEn": "maimai DX",
+          "category": "音舞游戏",
+          "sales": 110,
+          "downloads": 190,
+          "rating": 8.1,
+          "note": "街机体感加角色养成，实体机与手游双端可玩"
+        },
+        {
+          "title": "ROTAENO",
+          "titleEn": "ROTAENO",
+          "category": "音舞游戏",
+          "sales": 24,
+          "downloads": 1500,
+          "rating": 8.1,
+          "note": "回合制外衣的多人音游，低门槛也保留硬核谱面"
+        }
+      ]
+    }
+  ],
+  "budget": "首选免费与低价作品试水，体感游戏准备舞蹈垫减少踩踏，VR 需先确认头显与手柄预算，订阅制曲库按月开通更划算。",
+  "starter": "从《舞力全开2026》开始，先跟教学关熟悉节拍，再买《太鼓之达人：节奏祭》练准判定，把习惯建立在一周之内。"
+}

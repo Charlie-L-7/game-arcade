@@ -1,0 +1,729 @@
+[
+  {
+    "id": 91001,
+    "title": "喷射战士",
+    "titleEn": "Splatoon",
+    "category": "射击",
+    "sub": "二次元涂地射击",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "任天堂",
+    "publisher": "任天堂",
+    "sales": 1300,
+    "downloads": 2000,
+    "rating": 8.8,
+    "reviews": 9000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "涂地竞技",
+      "团队对战",
+      "二次元",
+      "交换武器",
+      "任天堂"
+    ],
+    "summary": "用墨水喷射武器占领地图、涂色面积决胜负的团队竞技射击，对战双方靠交换墨水枪与走位抢占优势，喷涂得分与花式操作带来极强的观赏性。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 91002,
+    "title": "星球大战：前线",
+    "titleEn": "Star Wars Battlefront",
+    "category": "射击",
+    "sub": "战争大片",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "DICE工作室",
+    "publisher": "美国艺电",
+    "sales": 2500,
+    "downloads": 3800,
+    "rating": 8.4,
+    "reviews": 18000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "星战IP",
+      "大规模团战",
+      "载具战",
+      "线上多人",
+      "电影化"
+    ],
+    "summary": "重现银河帝国与义军对抗的星战战场，扮演冲锋队或帝国暴风兵在多张行星地图作战，载具、英雄技能与鲜明的光剑光束让战场极具电影感。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 91003,
+    "title": "热线迈阿密2",
+    "titleEn": "Hotline Miami 2",
+    "category": "射击",
+    "sub": "俯视角动作射击",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Dennaton工作室",
+    "publisher": "Devolver Interactive",
+    "sales": 40,
+    "downloads": 65,
+    "rating": 8.6,
+    "reviews": 1800,
+    "price": 78,
+    "isFree": false,
+    "tags": [
+      "俯视角",
+      "像素风",
+      "暴力美学",
+      "电音配乐",
+      "独立佳作"
+    ],
+    "summary": "在疯狂霓虹的迈阿密用枪支与各种奇葩武器横扫黑帮，八十年代电音配乐加俯视角像素画面，反射弹跳与连杀机制让每局都像一场狂想曲。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 91004,
+    "title": "使命召唤：无限战争",
+    "titleEn": "Call of Duty: Infinite Warfare",
+    "category": "射击",
+    "sub": "太空战争射击",
+    "year": 2016,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Treyarch工作室",
+    "publisher": "动视暴雪",
+    "sales": 500,
+    "downloads": 800,
+    "rating": 6.9,
+    "reviews": 5200,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "太空作战",
+      "未来科技",
+      "僵尸模式",
+      "系列续作",
+      "口碑下滑"
+    ],
+    "summary": "把战场搬到太阳系外星空间，反重力钩索与滑翔成为移动核心，还有巨型机器与无人机协同作战，但被诟病节奏拖沓、重复度偏高。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 91005,
+    "title": "杀戮空间2",
+    "titleEn": "Killing Floor 2",
+    "category": "射击",
+    "sub": "尸潮合作射击",
+    "year": 2016,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Tripwire Interactive",
+    "publisher": "Tripwire Interactive",
+    "sales": 60,
+    "downloads": 90,
+    "rating": 8.0,
+    "reviews": 2400,
+    "price": 78,
+    "isFree": false,
+    "tags": [
+      "尸潮",
+      "四人对战",
+      "武器改装",
+      "硬核合作",
+      "Unreal引擎"
+    ],
+    "summary": "对抗不断涌来的变异生物与武装特种兵，团队分工、武器改装与金属切割器构成核心乐趣，硬核的物理反馈让每一场尸潮都紧张刺激。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 91006,
+    "title": "XCOM2：敌境",
+    "titleEn": "XCOM 2",
+    "category": "射击",
+    "sub": "回合战术射击",
+    "year": 2017,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "Firaxis工作室",
+    "publisher": "2K游戏",
+    "sales": 200,
+    "downloads": 300,
+    "rating": 8.8,
+    "reviews": 4600,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "回合制",
+      "外星入侵",
+      "基地建设",
+      "策略射击",
+      "随机事件"
+    ],
+    "summary": "外星人卷土重来，指挥小队在废墟中打游击战并经营地下基地，射击与策略双轨并行，随机出现的危机事件让每一局部署都充满变数。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 91007,
+    "title": "狙击精英4",
+    "titleEn": "Sniper Elite 4",
+    "category": "射击",
+    "sub": "狙击战术",
+    "year": 2017,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "Rebellion工作室",
+    "publisher": "Rebellion",
+    "sales": 100,
+    "downloads": 160,
+    "rating": 7.8,
+    "reviews": 2900,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "狙击",
+      "二战背景",
+      "潜行暗杀",
+      "配件定制",
+      "第三人称"
+    ],
+    "summary": "回到二战战场用望远镜与瞄准镜完成远距离猎杀，隐蔽观察、伪造证件与击杀镜头重现让每一发子弹都有仪式感，合作模式支持小队分工。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 91008,
+    "title": "乱斗之星",
+    "titleEn": "Brawl Stars",
+    "category": "射击",
+    "sub": "轻竞技射击",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "移动"
+    ],
+    "developer": "Supercell",
+    "publisher": "Supercell",
+    "sales": 50,
+    "downloads": 9000,
+    "rating": 8.2,
+    "reviews": 12000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "免费游戏",
+      "竖屏操作",
+      "三分钟对局",
+      "角色养成",
+      "手游常青"
+    ],
+    "summary": "Supercell 打造的竖屏快节奏射击，角色技能与地形道具决定胜负，三分钟一局适合碎片时间，靠抽取角色养成与赛季运营维持长线热度。",
+    "accent": "#f15bb5"
+  },
+  {
+    "id": 91009,
+    "title": "使命召唤：黑色行动4",
+    "titleEn": "Call of Duty: Black Ops 4",
+    "category": "射击",
+    "sub": "战争大片",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Treyarch工作室",
+    "publisher": "动视暴雪",
+    "sales": 1400,
+    "downloads": 2200,
+    "rating": 7.7,
+    "reviews": 11000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "多人对战",
+      "黑色行动",
+      "僵尸",
+      "使命召唤",
+      "赛季更新"
+    ],
+    "summary": "系列首次主打全程联网，加入装甲兵与专家技能的战场模式，以及回归的黑尸位僵尸模式，地图与装备的赛季更新让长线运营成为主线。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 91010,
+    "title": "战争机器5",
+    "titleEn": "Gears 5",
+    "category": "射击",
+    "sub": "掩体战术射击",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "The Coalition工作室",
+    "publisher": "微软",
+    "sales": 200,
+    "downloads": 320,
+    "rating": 8.2,
+    "reviews": 3200,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "第三人称",
+      "掩体射击",
+      "丧尸",
+      "合作闯关",
+      "微软第一方"
+    ],
+    "summary": "以掩体推进与交叉火力为核心的第三人称射击，重量级武器与推进器让走位充满节奏，战役与巢穴模式都支持好友并肩作战。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": 91011,
+    "title": "狂怒2",
+    "titleEn": "Rage 2",
+    "category": "射击",
+    "sub": "开放世界射击",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Avalanche工作室",
+    "publisher": "贝塞斯达",
+    "sales": 300,
+    "downloads": 480,
+    "rating": 8.0,
+    "reviews": 3600,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "开放世界",
+      "狂怒系统",
+      "废土",
+      "霰弹枪",
+      "贝塞斯达"
+    ],
+    "summary": "在荒芜废土上驾驶装甲车四处劫掠，接管充满敌意的城镇并用狂怒技能撕裂敌人，弹药的爆炸与电锯近战让战斗爽快感十足。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 91012,
+    "title": "严肃的萨姆4",
+    "titleEn": "Serious Sam 4",
+    "category": "射击",
+    "sub": "快节奏射击",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Croteam工作室",
+    "publisher": "Devolver Interactive",
+    "sales": 40,
+    "downloads": 55,
+    "rating": 8.1,
+    "reviews": 1400,
+    "price": 118,
+    "isFree": false,
+    "tags": [
+      "波次怪物",
+      "四武器连携",
+      "大规模混战",
+      "复古情怀",
+      "独立"
+    ],
+    "summary": "回归系列标志性的波次怪物混战，四把武器可随时切换连携，巨型怪物成群涌来时的轰炸感是纯粹的爽感来源，复古音效同样是一大卖点。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 91013,
+    "title": "深岩银河",
+    "titleEn": "Deep Rock Galactic",
+    "category": "射击",
+    "sub": "矿洞合作射击",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Ghost Ship工作室",
+    "publisher": "Funday Games",
+    "sales": 250,
+    "downloads": 400,
+    "rating": 8.8,
+    "reviews": 5200,
+    "price": 128,
+    "isFree": false,
+    "tags": [
+      "四人合作",
+      "挖矿建造",
+      "矮人喜剧",
+      "随机任务",
+      "程序生成"
+    ],
+    "summary": "四名矮人矿工深入随机生成的岩洞采矿并抵御虫群，挖掘、建造与战斗的循环无缝衔接，幽默的矮人设定让合作体验格外欢乐。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 91014,
+    "title": "死亡循环",
+    "titleEn": "Deathloop",
+    "category": "射击",
+    "sub": "沉浸模拟射击",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Arkane工作室",
+    "publisher": "贝塞斯达",
+    "sales": 90,
+    "downloads": 140,
+    "rating": 8.6,
+    "reviews": 3400,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "时间循环",
+      "潜行射击",
+      "开放岛屿",
+      "黑白视觉",
+      "Arkane"
+    ],
+    "summary": "被困在同一天的循环中，用超能力潜入浮空岛各处猎杀目标并收集线索，昼夜交替的视觉风格与烧脑的时空谜题让每一次循环都有新解法。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 91015,
+    "title": "死亡回归",
+    "titleEn": "Returnal",
+    "category": "射击",
+    "sub": "银河恶魔城射击",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Housemarque工作室",
+    "publisher": "索尼互动娱乐",
+    "sales": 80,
+    "downloads": 130,
+    "rating": 8.3,
+    "reviews": 2900,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "Roguelite",
+      "双摇杆射击",
+      "科幻循环",
+      "高难度",
+      "索尼"
+    ],
+    "summary": "在不断循环的异星遗迹中用双摇杆射击清理虫群并挑战巨型首领，随机生成的房间与武器组合让每轮探索都充满未知。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 91016,
+    "title": "战锤40K：暗潮",
+    "titleEn": "Warhammer 40,000: Darktide",
+    "category": "射击",
+    "sub": "团队合作射击",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Fatshark工作室",
+    "publisher": "世嘉",
+    "sales": 400,
+    "downloads": 650,
+    "rating": 8.0,
+    "reviews": 5200,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "四人对战",
+      "战锤40K",
+      "黑暗工业风",
+      "尸潮",
+      "长线运营"
+    ],
+    "summary": "扮演帝国卫队对抗腐化教派，四种职业分工明确地清剿尸潮与恶魔，能量护盾与处刑机制带来强烈反馈，工业哥特画风极具压迫感。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 91017,
+    "title": "狙击手：幽灵战士契约2",
+    "titleEn": "Sniper Ghost Warrior Contracts 2",
+    "category": "射击",
+    "sub": "狙击战术",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Sniper Ghost Warrior工作室",
+    "publisher": "微软",
+    "sales": 70,
+    "downloads": 110,
+    "rating": 7.4,
+    "reviews": 1500,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "狙击",
+      "无人机侦查",
+      "任务制",
+      "真实弹道",
+      "单人剧情"
+    ],
+    "summary": "以任务制关卡回归狙击手定位，无人机侦查标记、弹道预判与多目标暗杀让射击手感扎实，可惜剧情与关卡规模较前作略显单薄。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 91018,
+    "title": "生化危机4：重制版",
+    "titleEn": "Resident Evil 4",
+    "category": "射击",
+    "sub": "生存恐怖射击",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "卡普空",
+    "publisher": "卡普空",
+    "sales": 1300,
+    "downloads": 2000,
+    "rating": 9.2,
+    "reviews": 20000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "重制经典",
+      "精准射击",
+      "村庄场景",
+      "资源紧张",
+      "口碑神作"
+    ],
+    "summary": "把经典马里奥城堡式恐怖重做成可闪避的精准射击，绳索飞爪、匕首闪避与资源管理层层递进，恐怖谷式场景营造出极强的压迫感。",
+    "accent": "#f15bb5"
+  },
+  {
+    "id": 91019,
+    "title": "THE FINALS",
+    "titleEn": "THE FINALS",
+    "category": "射击",
+    "sub": "竞技射击",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Embark工作室",
+    "publisher": "新力",
+    "sales": 30,
+    "downloads": 800,
+    "rating": 8.0,
+    "reviews": 8000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "免费游戏",
+      "破坏系统",
+      "三人小队",
+      "快节奏竞技",
+      "直播友好"
+    ],
+    "summary": "在可彻底摧毁的银行、商场等场景中三人组队竞技，垂直机动与爆炸破坏让战术千变万化，免费开玩加上高观赏度迅速成为直播热门。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 91020,
+    "title": "绝地潜兵2",
+    "titleEn": "Helldivers 2",
+    "category": "射击",
+    "sub": "友军伤害射击",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Arrowhead游戏工作室",
+    "publisher": "索尼互动娱乐",
+    "sales": 1200,
+    "downloads": 1900,
+    "rating": 8.6,
+    "reviews": 12000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "民主管理",
+      "友军伤害",
+      "虫族入侵",
+      "合作射击",
+      "银河战争"
+    ],
+    "summary": "以民主管理为核心理念的四人合作射击，呼叫轨道炮时容易误伤队友的友军伤害成为名场面，银河战争让每场战斗都牵动全服进度。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": 91021,
+    "title": "战锤40K：星际战士2",
+    "titleEn": "Warhammer 40,000: Space Marine 2",
+    "category": "射击",
+    "sub": "重装战术射击",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Saber Interactive",
+    "publisher": "焦点互动",
+    "sales": 250,
+    "downloads": 400,
+    "rating": 8.3,
+    "reviews": 4200,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "战锤40K",
+      "重甲战士",
+      "近战处决",
+      "PvE",
+      "高杀伤"
+    ],
+    "summary": "穿上动力甲为人类帝国冲锋陷阵，冲锋枪、链锯剑与处决动作带来沉重打击感，战役与无尽模式让嗜血战斗持续不断。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 91022,
+    "title": "ARC Raiders",
+    "titleEn": "ARC Raiders",
+    "category": "射击",
+    "sub": "撤离射击",
+    "year": 2025,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Embark工作室",
+    "publisher": "新力",
+    "sales": 300,
+    "downloads": 480,
+    "rating": 8.0,
+    "reviews": 6000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "撤离玩法",
+      "机器人收集",
+      "小队配合",
+      "再利用装备",
+      "新潮"
+    ],
+    "summary": "在机器人统治的废弃都市中搜集战利品并成功撤离，装备复用机制让每次出行都有取舍，机器人 AI 的智能追击让逃跑时刻极度紧张。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 91023,
+    "title": "FBC：火线突围",
+    "titleEn": "FBC: Firebreak",
+    "category": "射击",
+    "sub": "合作解谜射击",
+    "year": 2025,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Coffee Stain工作室",
+    "publisher": "新力",
+    "sales": 60,
+    "downloads": 90,
+    "rating": 7.6,
+    "reviews": 1800,
+    "price": 118,
+    "isFree": false,
+    "tags": [
+      "火警主题",
+      "异常现象",
+      "团队合作",
+      "环境破坏",
+      "解谜"
+    ],
+    "summary": "扮演消防员在异常现象引发的火灾中冲入建筑，用灭火器压制火焰、搬移家具并破解装置救出人质，环境破坏系统让每次救援都狼狈又欢乐。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 91024,
+    "title": "007：初光",
+    "titleEn": "007 First Light",
+    "category": "射击",
+    "sub": "潜行射击",
+    "year": 2026,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "IO互动",
+    "publisher": "IO互动",
+    "sales": 300,
+    "downloads": 480,
+    "rating": 8.4,
+    "reviews": 5000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "007授权",
+      "潜行",
+      "特工冒险",
+      "电影化叙事",
+      "新IP"
+    ],
+    "summary": "以年轻邦德为主角的特工潜行冒险，用扑克牌、烟熏弹与旅行装备潜入戒备森严的据点，叙事与操作都更贴近现代动作冒险。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 91025,
+    "title": "战地6",
+    "titleEn": "Battlefield 6",
+    "category": "射击",
+    "sub": "大规模团战",
+    "year": 2026,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "DICE工作室",
+    "publisher": "美国艺电",
+    "sales": 1800,
+    "downloads": 2800,
+    "rating": 8.3,
+    "reviews": 15000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "百人战场",
+      "载具战",
+      "破坏系统",
+      "现代军事",
+      "系列回归"
+    ],
+    "summary": "回到现代战场的百人规模对抗，载具与可破坏建筑构成战术核心，小队配合、抢点与资源争夺让每一局都充满高强度交火。",
+    "accent": "#4cc9f0"
+  }
+]

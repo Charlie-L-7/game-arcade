@@ -1,0 +1,24 @@
+{
+  "studio": "Bend Studio",
+  "country": "澳大利亚",
+  "founded": 2001,
+  "genre": "射击",
+  "desc": "位于澳大利亚墨尔本的工作室，前身Eidos Melbourne于1993年成立，2001年被索尼收购成为第一方团队。凭《Syphon Filter》的潜行射击、《SOCOM》的多人战术手感与《Resistance》的科幻射击奠定地位。",
+  "milestones": [
+    "1993年在墨尔本成立，前身为Eidos互动分部",
+    "2001年被索尼收购更名Bend Studio",
+    "2002年《Syphon Filter》续作推出，口碑积攒",
+    "2003年《SOCOM：海军陆战队》首发，多人战术成名",
+    "2006年《Resistance：陨落》登场，PS3招牌射击",
+    "2009年后转向外包，参与开发《往日不再》"
+  ],
+  "signature": [
+    "Syphon Filter",
+    "SOCOM: U.S. Navy SEALs",
+    "Resistance: Fall of Man",
+    "Resistance 2",
+    "Days Gone"
+  ],
+  "totalSales": 15000000,
+  "whyMatters": "它把潜行与多人战术射击带进主机黄金年代，《SOCOM》的协同与《Resistance》的独占实验影响了主机联机射击。"
+}

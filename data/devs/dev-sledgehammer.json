@@ -1,0 +1,79 @@
+{
+  "developer": "Sledgehammer Games",
+  "country": "美国",
+  "founded": 2009,
+  "size": "约千人规模的大型研发团队，总部位于加州旧金山湾区，2011 年起隶属动视暴雪",
+  "genre": "射击、动作",
+  "desc": "Sledgehammer Games 于 2009 年创立，2011 年被动视暴雪收购，成为《使命召唤》系列的主力开发团队。作品以电影化叙事、军旅写实与大规模战场见长，《现代战争》《黑色行动》不断重塑射击手感，《战区》则把免费大逃杀做成了现象级产品。",
+  "timeline": [
+    {
+      "year": 2009,
+      "event": "Michael Condrey 与 Glen Schofield 在加州 Foster City 创立 Sledgehammer"
+    },
+    {
+      "year": 2011,
+      "event": "工作室被动视收购，成为《使命召唤》新分支的核心开发力量"
+    },
+    {
+      "year": 2017,
+      "event": "首部独立主导作品《使命召唤：二战》发售，二战题材与引擎重制引热议"
+    },
+    {
+      "year": 2020,
+      "event": "《使命召唤：战区》免费上线，跨平台大逃杀迅速成为现象级产品"
+    },
+    {
+      "year": 2024,
+      "event": "《使命召唤：黑色行动 6》发售，系列销量突破五亿并引入开放世界元素"
+    }
+  ],
+  "signature": [
+    {
+      "title": "使命召唤：现代战争",
+      "titleEn": "Call of Duty: Modern Warfare",
+      "category": "射击",
+      "sales": 5500,
+      "downloads": 7000,
+      "rating": 8.6,
+      "note": "重启现代战场叙事，枪械手感与关卡设计被视为系列巅峰"
+    },
+    {
+      "title": "使命召唤：黑色行动 4",
+      "titleEn": "Call of Duty: Black Ops 4",
+      "category": "射击",
+      "sales": 3500,
+      "downloads": 4200,
+      "rating": 7.8,
+      "note": "首次加入大逃杀模式与角色技能，奠定系列玩法转向"
+    },
+    {
+      "title": "使命召唤：战区",
+      "titleEn": "Call of Duty: Warzone",
+      "category": "射击",
+      "sales": 4000,
+      "downloads": 9000,
+      "rating": 8.0,
+      "note": "免费大逃杀独立运营，跨平台玩家规模刷新免费游戏纪录"
+    },
+    {
+      "title": "使命召唤：先锋",
+      "titleEn": "Call of Duty: Vanguard",
+      "category": "射击",
+      "sales": 1400,
+      "downloads": 2000,
+      "rating": 7.6,
+      "note": "回到二战起源，僵尸模式与战役节奏回归传统系列气质"
+    },
+    {
+      "title": "使命召唤：黑色行动 6",
+      "titleEn": "Call of Duty: Black Ops 6",
+      "category": "射击",
+      "sales": 1800,
+      "downloads": 2600,
+      "rating": 8.1,
+      "note": "半开放世界地图与装模作战系统，让系列再度焕发新意"
+    }
+  ],
+  "totalSales": 16200,
+  "notable": "《使命召唤：战区》以免费模式撬动上亿级玩家，把系列从买断制推向长线运营，也确立了 Sledgehammer 在动视体系中的核心地位。"
+}

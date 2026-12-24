@@ -1,0 +1,144 @@
+{
+  "id": "mobile",
+  "name": "移动端榜",
+  "desc": "移动端是当下规模最大的游戏市场，依赖碎片时间与免费内购，头部由竞技与开放世界主导，中小团队靠独特玩法突围。",
+  "totalGames": 85000,
+  "totalSales": 19110,
+  "items": [
+    {
+      "title": "王者荣耀",
+      "titleEn": "Honor of Kings",
+      "category": "多人竞技",
+      "sales": 5200,
+      "downloads": 92000,
+      "rating": 8.5,
+      "note": "国民级MOBA，社交关系链把海量用户长期锁在峡谷战场。"
+    },
+    {
+      "title": "和平精英",
+      "titleEn": "Game for Peace",
+      "category": "射击",
+      "sales": 4300,
+      "downloads": 71000,
+      "rating": 8.2,
+      "note": "大逃杀手游标杆，占据国内竞技射击市场的绝对主场。"
+    },
+    {
+      "title": "原神",
+      "titleEn": "Genshin Impact",
+      "category": "角色扮演",
+      "sales": 1600,
+      "downloads": 21000,
+      "rating": 9.0,
+      "note": "开放世界二次元破圈，把主机级体验完整装进口袋。"
+    },
+    {
+      "title": "第五人格",
+      "titleEn": "Identity V",
+      "category": "恐怖生存",
+      "sales": 850,
+      "downloads": 12500,
+      "rating": 8.8,
+      "note": "非对称对抗开创者，猫鼠博弈让恐怖题材也能社交。"
+    },
+    {
+      "title": "明日方舟",
+      "titleEn": "Arknights",
+      "category": "策略",
+      "sales": 900,
+      "downloads": 10500,
+      "rating": 9.2,
+      "note": "塔防策略的高分天花板，美术与叙事同时封神。"
+    },
+    {
+      "title": "炉石传说",
+      "titleEn": "Hearthstone",
+      "category": "卡牌棋牌",
+      "sales": 1200,
+      "downloads": 16000,
+      "rating": 8.6,
+      "note": "卡牌对战品类标杆，把收集与竞技做成长期留存。"
+    },
+    {
+      "title": "我的世界",
+      "titleEn": "Minecraft",
+      "category": "沙盒创造",
+      "sales": 1100,
+      "downloads": 30000,
+      "rating": 8.4,
+      "note": "沙盒游戏全球符号，自由创造与低龄用户基本盘。"
+    },
+    {
+      "title": "蛋仔派对",
+      "titleEn": "Eggy Party",
+      "category": "益智休闲",
+      "sales": 700,
+      "downloads": 26000,
+      "rating": 8.1,
+      "note": "派对休闲新顶流，社交裂变把年轻用户大量拉进。"
+    },
+    {
+      "title": "拳皇：命运",
+      "titleEn": "KOF Mobile",
+      "category": "格斗",
+      "sales": 260,
+      "downloads": 3200,
+      "rating": 7.9,
+      "note": "正版格斗手游代表，街机手感与养成体系并存。"
+    },
+    {
+      "title": "跑跑卡丁车",
+      "titleEn": "KartRider Rush+",
+      "category": "体育竞速",
+      "sales": 480,
+      "downloads": 6400,
+      "rating": 8.3,
+      "note": "竞速品类常青树，怀旧IP与竞技玩法持续吸引。"
+    },
+    {
+      "title": "节奏光刃",
+      "titleEn": "Beat Saber",
+      "category": "音舞游戏",
+      "sales": 520,
+      "downloads": 5800,
+      "rating": 8.7,
+      "note": "VR音游移植王牌，切块手感成为移动端现象。"
+    },
+    {
+      "title": "未上锁的房间",
+      "titleEn": "The Room",
+      "category": "冒险解谜",
+      "sales": 180,
+      "downloads": 4200,
+      "rating": 9.1,
+      "note": "机关解谜系列精品，小体量却拿下顶级口碑。"
+    },
+    {
+      "title": "纪念碑谷",
+      "titleEn": "Monument Valley",
+      "category": "独立佳作",
+      "sales": 120,
+      "downloads": 3600,
+      "rating": 9.3,
+      "note": "独立游戏美学标杆，视觉错觉设计影响整个行业。"
+    },
+    {
+      "title": "梦幻西游手游",
+      "titleEn": "Fantasy Westward Journey Mobile",
+      "category": "MMORPG",
+      "sales": 1400,
+      "downloads": 19000,
+      "rating": 7.8,
+      "note": "长线运营的国风端游IP，点卡经济撑起十年。"
+    },
+    {
+      "title": "动物森友会：口袋营地",
+      "titleEn": "Animal Crossing: Pocket Camp",
+      "category": "模拟经营",
+      "sales": 300,
+      "downloads": 5200,
+      "rating": 8.9,
+      "note": "慢节奏经营代表，用治愈系节奏拉开与快餐作差距。"
+    }
+  ]
+}

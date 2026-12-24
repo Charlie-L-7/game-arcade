@@ -1,0 +1,116 @@
+{
+  "id": "mobile",
+  "name": "移动端热门榜",
+  "criteria": "按累计下载量从高到低排列以移动平台为主或移动端优先发行的知名游戏。",
+  "desc": "本榜单按累计下载量排序，观察移动端独占与移动优先产品的真实热度：竞技与射击稳占头部，开放世界抽卡紧随其后，休闲与沙盒则靠低门槛玩法持续拉新。",
+  "items": [
+    {
+      "title": "王者荣耀",
+      "titleEn": "Honor of Kings",
+      "category": "多人竞技",
+      "sales": 1200,
+      "downloads": 98000,
+      "rating": 8.9,
+      "note": "国民级手游顶流，赛事与社交裂变把装机量推到全球前列"
+    },
+    {
+      "title": "和平精英",
+      "titleEn": "Game for Peace",
+      "category": "射击",
+      "sales": 1500,
+      "downloads": 85000,
+      "rating": 8.5,
+      "note": "吃鸡手游的国内主力，用户基数庞大且赛季复购稳定"
+    },
+    {
+      "title": "原神",
+      "titleEn": "Genshin Impact",
+      "category": "角色扮演",
+      "sales": 1800,
+      "downloads": 21000,
+      "rating": 8.6,
+      "note": "开放世界抽卡标杆，跨平台同步让移动端下载持续放量"
+    },
+    {
+      "title": "绝地求生手游",
+      "titleEn": "PUBG MOBILE",
+      "category": "射击",
+      "sales": 2600,
+      "downloads": 12000,
+      "rating": 8.0,
+      "note": "全球移动吃鸡流量入口，电竞联名带来二次拉新高峰"
+    },
+    {
+      "title": "我的世界",
+      "titleEn": "Minecraft",
+      "category": "沙盒创造",
+      "sales": 3200,
+      "downloads": 9500,
+      "rating": 8.7,
+      "note": "沙盒品类常青树，长线内容更新与跨端互通维持高留存"
+    },
+    {
+      "title": "罗布乐思",
+      "titleEn": "Roblox",
+      "category": "沙盒创造",
+      "sales": 1500,
+      "downloads": 9200,
+      "rating": 8.4,
+      "note": "UGC平台型手游，创作者生态持续产出内容吸引海量装机"
+    },
+    {
+      "title": "荒野行动",
+      "titleEn": "Knives Out",
+      "category": "射击",
+      "sales": 900,
+      "downloads": 7200,
+      "rating": 7.8,
+      "note": "早期移动大逃杀代表，多人混战与赛季玩法支撑长尾下载"
+    },
+    {
+      "title": "第五人格",
+      "titleEn": "Identity V",
+      "category": "恐怖生存",
+      "sales": 700,
+      "downloads": 6800,
+      "rating": 8.3,
+      "note": "非对称对抗题材出圈，联动皮肤与角色更新带动安装量"
+    },
+    {
+      "title": "开心消消乐",
+      "titleEn": "Candy Crush Saga",
+      "category": "益智休闲",
+      "sales": 600,
+      "downloads": 6500,
+      "rating": 8.2,
+      "note": "三消休闲常青产品，低门槛关卡设计带来海量泛用户装机"
+    },
+    {
+      "title": "地铁跑酷",
+      "titleEn": "Subway Surfers",
+      "category": "动作",
+      "sales": 500,
+      "downloads": 6200,
+      "rating": 8.1,
+      "note": "跑酷品类全球标杆，联动角色与短周期玩法推高下载"
+    },
+    {
+      "title": "蛋仔派对",
+      "titleEn": "Eggy Party",
+      "category": "多人竞技",
+      "sales": 400,
+      "downloads": 6000,
+      "rating": 8.4,
+      "note": "派对游戏黑马，靠低龄社交与皮肤经济快速完成用户扩张"
+    },
+    {
+      "title": "部落冲突",
+      "titleEn": "Clash of Clans",
+      "category": "策略",
+      "sales": 1100,
+      "downloads": 5800,
+      "rating": 8.5,
+      "note": "策略经营长线标杆，电竞体系与赛季更新维持高位下载"
+    }
+  ]
+}

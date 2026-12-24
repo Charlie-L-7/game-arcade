@@ -1,0 +1,116 @@
+{
+  "id": "retro",
+  "name": "经典怀旧榜",
+  "criteria": "筛选 1990 年代前后发行、至今仍有全球影响力的游戏，按累计下载量从高到低排序。",
+  "desc": "回看主机与街机黄金年代留下的作品：俄罗斯方块、超级马里奥、塞尔达等老游戏，至今下载量仍居高不下。它们定下的玩法语言被反复继承，仍是当下许多设计的源头。",
+  "items": [
+    {
+      "title": "俄罗斯方块",
+      "titleEn": "Tetris",
+      "category": "益智休闲",
+      "sales": 5000,
+      "downloads": 18000,
+      "rating": 8.8,
+      "note": "方块消除的原型之作，规则极简却衍生出无数变体与赛事。"
+    },
+    {
+      "title": "我的世界",
+      "titleEn": "Minecraft",
+      "category": "沙盒创造",
+      "sales": 30000,
+      "downloads": 15000,
+      "rating": 9.0,
+      "note": "沙盒建造的代表，玩家用方块拼出从城镇到宇宙的无限想象。"
+    },
+    {
+      "title": "超级马里奥兄弟",
+      "titleEn": "Super Mario Bros.",
+      "category": "动作",
+      "sales": 2000,
+      "downloads": 12000,
+      "rating": 9.2,
+      "note": "横版卷轴操作的模板，连跳跃手感都影响了后世无数作品。"
+    },
+    {
+      "title": "魔兽世界",
+      "titleEn": "World of Warcraft",
+      "category": "MMORPG",
+      "sales": 1500,
+      "downloads": 11000,
+      "rating": 8.9,
+      "note": "把持续更新的在线世界做成日常，订阅式运营的早期标杆。"
+    },
+    {
+      "title": "反恐精英",
+      "titleEn": "Counter-Strike",
+      "category": "多人竞技",
+      "sales": 1500,
+      "downloads": 9500,
+      "rating": 9.1,
+      "note": "回合制爆头与经济系统塑造了竞技射击的标准答案。"
+    },
+    {
+      "title": "塞尔达传说",
+      "titleEn": "The Legend of Zelda",
+      "category": "冒险解谜",
+      "sales": 1000,
+      "downloads": 8200,
+      "rating": 9.3,
+      "note": "非线性探索与解谜开创冒险解谜范式，至今仍是同类标杆。"
+    },
+    {
+      "title": "模拟城市",
+      "titleEn": "SimCity",
+      "category": "模拟经营",
+      "sales": 300,
+      "downloads": 7600,
+      "rating": 8.5,
+      "note": "城市建设经营的先驱，用模拟逻辑演绎都市生长与失衡。"
+    },
+    {
+      "title": "文明",
+      "titleEn": "Civilization",
+      "category": "策略",
+      "sales": 800,
+      "downloads": 7000,
+      "rating": 8.8,
+      "note": "回合制策略四驱框架，把历史进程压缩成可推演的棋局。"
+    },
+    {
+      "title": "街头霸王Ⅱ",
+      "titleEn": "Street Fighter II",
+      "category": "格斗",
+      "sales": 400,
+      "downloads": 6500,
+      "rating": 9.0,
+      "note": "确立连段、必杀与帧数对抗，格斗游戏由此走向黄金年代。"
+    },
+    {
+      "title": "魂斗罗",
+      "titleEn": "Contra",
+      "category": "射击",
+      "sales": 500,
+      "downloads": 5800,
+      "rating": 8.4,
+      "note": "横版射击与双人协作的代名词，八方向操作至今经典。"
+    },
+    {
+      "title": "生化危机",
+      "titleEn": "Resident Evil",
+      "category": "恐怖生存",
+      "sales": 300,
+      "downloads": 5200,
+      "rating": 8.6,
+      "note": "有限视角与资源焦虑定义了生存恐怖，开山之作名副其实。"
+    },
+    {
+      "title": "舞力全开",
+      "titleEn": "Just Dance",
+      "category": "音舞游戏",
+      "sales": 1500,
+      "downloads": 4600,
+      "rating": 7.8,
+      "note": "用家用体感承接街机节奏玩法，让音乐游戏走出电玩城。"
+    }
+  ]
+}

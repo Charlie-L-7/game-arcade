@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" width="220" height="48" role="img" aria-label="游戏年鉴">
+  <defs>
+    <linearGradient id="lgNeon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#66C0F4"/>
+      <stop offset="1" stop-color="#F0883E"/>
+    </linearGradient>
+    <filter id="lgGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1.4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- geometric diamond mark -->
+  <g filter="url(#lgGlow)">
+    <path d="M24 4l14 20-14 20L10 24z" fill="none" stroke="url(#lgNeon)" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M24 12l7 12-7 12-7-12z" fill="url(#lgNeon)" opacity="0.85"/>
+  </g>
+
+  <text x="50" y="31"
+        font-family="Inter, 'HarmonyOS Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', system-ui, -apple-system, sans-serif"
+        font-size="21" font-weight="700" fill="#E6EDF3">游戏年鉴</text>
+</svg>

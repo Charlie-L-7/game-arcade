@@ -1,0 +1,116 @@
+{
+  "id": "co-op",
+  "name": "合作玩法佳作",
+  "criteria": "以多人协作、共同目标为核心体验、且合作体验质量长期获认可的十二款作品。",
+  "desc": "本榜挑选十二款真正把「一起玩」做好的游戏：从合作打怪、共同建造到分工解谜。结论是：优秀合作不是简单加人数，而是让每位玩家都有不可替代的位置，缺一个人就转不动。",
+  "items": [
+    {
+      "title": "怪物猎人：世界",
+      "titleEn": "Monster Hunter: World",
+      "category": "动作",
+      "sales": 900,
+      "downloads": 1500,
+      "rating": 8.5,
+      "note": "四人小队狩猎，弱肉强食的配合乐趣做到了动作品类顶格。"
+    },
+    {
+      "title": "泰拉瑞亚",
+      "titleEn": "Terraria",
+      "category": "沙盒创造",
+      "sales": 4000,
+      "downloads": 6000,
+      "rating": 9.0,
+      "note": "开图与建造全靠分工协作，把沙盒的社交潜力彻底挖了出来。"
+    },
+    {
+      "title": "无人深空",
+      "titleEn": "No Man's Sky",
+      "category": "沙盒创造",
+      "sales": 700,
+      "downloads": 1200,
+      "rating": 8.0,
+      "note": "小型远征队的星际航行，探险进度由全队共享与共建。"
+    },
+    {
+      "title": "传送门2",
+      "titleEn": "Portal 2",
+      "category": "益智休闲",
+      "sales": 200,
+      "downloads": 400,
+      "rating": 9.2,
+      "note": "双人默契解谜的标杆，交接配合本身就是谜题的一部分。"
+    },
+    {
+      "title": "求生之路2",
+      "titleEn": "Left 4 Dead 2",
+      "category": "射击",
+      "sales": 600,
+      "downloads": 1000,
+      "rating": 8.5,
+      "note": "四人逃生清图，抢药救人的互相照应成就年度游戏口碑。"
+    },
+    {
+      "title": "彩虹六号：围攻",
+      "titleEn": "Tom Clancy's Rainbow Six Siege",
+      "category": "射击",
+      "sales": 4000,
+      "downloads": 6000,
+      "rating": 8.5,
+      "note": "五对五攻防拆弹，进点与守点全靠语音协同配合。"
+    },
+    {
+      "title": "幻兽帕鲁",
+      "titleEn": "Palworld",
+      "category": "角色扮演",
+      "sales": 1500,
+      "downloads": 2500,
+      "rating": 8.5,
+      "note": "联机驯兽与据点共建，让生存经营的合作门槛降得很低。"
+    },
+    {
+      "title": "双人成行",
+      "titleEn": "It Takes Two",
+      "category": "冒险解谜",
+      "sales": 300,
+      "downloads": 500,
+      "rating": 9.0,
+      "note": "强制双人专属设计，每关都要两个人各施所长才过得去。"
+    },
+    {
+      "title": "胡闹厨房2",
+      "titleEn": "Overcooked! 2",
+      "category": "益智休闲",
+      "sales": 100,
+      "downloads": 200,
+      "rating": 8.0,
+      "note": "厨房分工与抢锅救火，把混乱协作做成了欢乐喜剧。"
+    },
+    {
+      "title": "恐鬼症",
+      "titleEn": "Phasmophobia",
+      "category": "恐怖生存",
+      "sales": 300,
+      "downloads": 600,
+      "rating": 8.5,
+      "note": "四人在废弃房屋里协作取证，语音驱动的恐怖感拉满。"
+    },
+    {
+      "title": "深岩银河",
+      "titleEn": "Deep Rock Galactic",
+      "category": "射击",
+      "sales": 200,
+      "downloads": 350,
+      "rating": 8.5,
+      "note": "四人矿工小队打虫子采矿职业配合，程序生成永不重复。"
+    },
+    {
+      "title": "极限竞速：地平线5",
+      "titleEn": "Forza Horizon 5",
+      "category": "体育竞速",
+      "sales": 800,
+      "downloads": 1200,
+      "rating": 8.5,
+      "note": "车队共享进度与涂装改车，竞速也能靠队友互相成就。"
+    }
+  ]
+}

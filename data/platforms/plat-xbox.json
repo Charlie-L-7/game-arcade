@@ -1,0 +1,144 @@
+{
+  "id": "xbox",
+  "name": "Xbox 平台榜",
+  "desc": "Xbox 靠光环等第一方独占动作射击打天下，极限竞速稳住销量，Game Pass 又把独立佳作与跨世代作品大量带进主机。",
+  "totalGames": 15,
+  "totalSales": 10930,
+  "items": [
+    {
+      "title": "光环：无限",
+      "titleEn": "Halo Infinite",
+      "category": "射击",
+      "sales": 1200,
+      "downloads": 3500,
+      "rating": 8.0,
+      "note": "微软第一方招牌，跨平台免费上线让它成为订阅拉新的核心入口"
+    },
+    {
+      "title": "极限竞速：地平线 5",
+      "titleEn": "Forza Horizon 5",
+      "category": "体育竞速",
+      "sales": 900,
+      "downloads": 1500,
+      "rating": 8.8,
+      "note": "开放世界赛车标杆，主打无主机差异化的美术与光照表现"
+    },
+    {
+      "title": "我的世界",
+      "titleEn": "Minecraft",
+      "category": "沙盒创造",
+      "sales": 2600,
+      "downloads": 4200,
+      "rating": 9.0,
+      "note": "微软全资后长期独占主机，新老玩家沙盒创作的基础设施"
+    },
+    {
+      "title": "盗贼之海",
+      "titleEn": "Sea of Thieves",
+      "category": "冒险解谜",
+      "sales": 380,
+      "downloads": 2600,
+      "rating": 8.2,
+      "note": "海盗航行与夺宝的派对式作品，靠订阅用户撑起长线运营"
+    },
+    {
+      "title": "茶杯头",
+      "titleEn": "Cuphead",
+      "category": "独立佳作",
+      "sales": 280,
+      "downloads": 180,
+      "rating": 9.1,
+      "note": "手绘动画与高难度弹幕的代名词，证明了主机平台的独立发行能力"
+    },
+    {
+      "title": "巫师3：狂猎",
+      "titleEn": "The Witcher 3: Wild Hunt",
+      "category": "角色扮演",
+      "sales": 620,
+      "downloads": 900,
+      "rating": 9.3,
+      "note": "叙事 RPG 的标杆，后劲与昆特牌玩法让它长尾销量极稳"
+    },
+    {
+      "title": "街头霸王 6",
+      "titleEn": "Street Fighter 6",
+      "category": "格斗",
+      "sales": 420,
+      "downloads": 700,
+      "rating": 9.0,
+      "note": "重制系统与斗气能量的革新，把系列热度重新推回主机"
+    },
+    {
+      "title": "消逝的光芒",
+      "titleEn": "Dying Light",
+      "category": "恐怖生存",
+      "sales": 500,
+      "downloads": 800,
+      "rating": 8.5,
+      "note": "跑酷与末世生存结合，是Xbox恐怖向发行的代表销量作"
+    },
+    {
+      "title": "文明 6",
+      "titleEn": "Sid Meier's Civilization VI",
+      "category": "策略",
+      "sales": 480,
+      "downloads": 650,
+      "rating": 9.0,
+      "note": "回合制策略长跑型选手，与Game Pass结合后游玩时长暴涨"
+    },
+    {
+      "title": "仁王 2",
+      "titleEn": "Nioh 2",
+      "category": "动作",
+      "sales": 180,
+      "downloads": 260,
+      "rating": 8.9,
+      "note": "硬核动作魂系代表，在Xbox平台上撑起日式动作的一块版图"
+    },
+    {
+      "title": "堡垒之夜",
+      "titleEn": "Fortnite",
+      "category": "多人竞技",
+      "sales": 1500,
+      "downloads": 3800,
+      "rating": 8.6,
+      "note": "跨平台大逃杀的流量池，Xbox端靠独占联动与版本更新留人"
+    },
+    {
+      "title": "舞力全开",
+      "titleEn": "Just Dance",
+      "category": "音舞游戏",
+      "sales": 700,
+      "downloads": 1100,
+      "rating": 8.0,
+      "note": "合家欢舞蹈主力，低门槛体感玩法是主机客厅场景刚需"
+    },
+    {
+      "title": "魔兽世界",
+      "titleEn": "World of Warcraft",
+      "category": "MMORPG",
+      "sales": 900,
+      "downloads": 1400,
+      "rating": 8.6,
+      "note": "MMO长寿范本，订阅制与资料片节奏共同维持长线营收"
+    },
+    {
+      "title": "俄罗斯方块：效应",
+      "titleEn": "Tetris Effect: Connected",
+      "category": "益智休闲",
+      "sales": 120,
+      "downloads": 150,
+      "rating": 8.8,
+      "note": "音画反馈极致的消除作品，本世代续作成为平台独占佳话"
+    },
+    {
+      "title": "微软飞行模拟器",
+      "titleEn": "Microsoft Flight Simulator",
+      "category": "模拟经营",
+      "sales": 150,
+      "downloads": 900,
+      "rating": 8.4,
+      "note": "订阅制沙盒模拟的极限样本，靠云端数据还原真实飞行体验"
+    }
+  ]
+}

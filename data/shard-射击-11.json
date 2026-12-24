@@ -1,0 +1,603 @@
+[
+  {
+    "id": "blood-west",
+    "title": "血染西部",
+    "titleEn": "Blood West",
+    "category": "射击",
+    "sub": "西部射击",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "developer": "Bitter Paw",
+    "publisher": "Armor Games Studios",
+    "sales": 22,
+    "downloads": 30,
+    "rating": 8.2,
+    "reviews": 1500,
+    "price": 78,
+    "isFree": false,
+    "tags": [
+      "西部",
+      "吸血鬼",
+      "潜行",
+      "开放关卡",
+      "复仇"
+    ],
+    "summary": "西部题材的吸血鬼猎杀动作射击，玩家扮演赏金猎人追查血族小镇的真相。昼夜循环与天气影响视野，枪械与超自然能力搭配使用，构图浓烈的美术风格令人印象深刻。",
+    "accent": "#c1440e"
+  },
+  {
+    "id": "black-future-88",
+    "title": "黑色未来88",
+    "titleEn": "Black Future '88",
+    "category": "射击",
+    "sub": "肉鸽射击",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "Nintendo Switch"
+    ],
+    "developer": "Good Shepherd Entertainment",
+    "publisher": "Good Shepherd Entertainment",
+    "sales": 25,
+    "downloads": 40,
+    "rating": 8.2,
+    "reviews": 1800,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "Roguelite",
+      "像素风",
+      "赛博朋克",
+      "双武器",
+      "高重玩"
+    ],
+    "summary": "近未来赛博都市背景的像素风肉鸽射击，玩家可自由搭配双武器与技能芯片，死亡后从头再来，清爽射击手感与随机构筑深度让它成为小体量高重玩代表。",
+    "accent": "#f72585"
+  },
+  {
+    "id": "scourgebringer",
+    "title": "噬血骑士",
+    "titleEn": "ScourgeBringer",
+    "category": "射击",
+    "sub": "横版肉鸽",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Black Salt Games",
+    "publisher": "Digerati",
+    "sales": 80,
+    "downloads": 120,
+    "rating": 8.3,
+    "reviews": 2600,
+    "price": 88,
+    "isFree": false,
+    "tags": [
+      "横版",
+      "Roguelite",
+      "快节奏",
+      "冲刺闪避",
+      "高帧率"
+    ],
+    "summary": "横版卷轴动作射击与肉鸽随机生成结合，冲刺、闪避与技能组合打造爽快砍杀体验，超高帧率下敌人成片倒下，硬派动作手感出色。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": "sphere-null",
+    "title": "球形虚无",
+    "titleEn": "Sphere Null",
+    "category": "射击",
+    "sub": "解谜射击",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "Nintendo Switch"
+    ],
+    "developer": "Mew Games",
+    "publisher": "Mew Games",
+    "sales": 10,
+    "downloads": 12,
+    "rating": 8.0,
+    "reviews": 700,
+    "price": 52,
+    "isFree": false,
+    "tags": [
+      "解谜",
+      "第一人称",
+      "空间谜题",
+      "独立",
+      "沉浸"
+    ],
+    "summary": "在超现实球体建筑中展开的第一人称解谜射击，玩家通过移动与切换视角改变空间结构，让场景中的光路与机关彼此对齐，逐步解开通往深处的路径。",
+    "accent": "#48cae4"
+  },
+  {
+    "id": "danmaku-unlimited-3",
+    "title": "弹幕无限3",
+    "titleEn": "Danmaku Unlimited 3",
+    "category": "射击",
+    "sub": "弹幕射击",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "Nintendo Switch"
+    ],
+    "developer": "Doesbit Games",
+    "publisher": "Degica",
+    "sales": 9,
+    "downloads": 11,
+    "rating": 8.4,
+    "reviews": 600,
+    "price": 45,
+    "isFree": false,
+    "tags": [
+      "弹幕",
+      "STG",
+      "难度曲线",
+      "自制机体",
+      "高难度"
+    ],
+    "summary": "高难度自制弹幕射击，自造机体能力繁多且可自由组合，弹幕密度与走位容错被反复打磨，出招判定严苛，是同人和硬核玩家眼中经久耐玩的经典作品。",
+    "accent": "#c77dff"
+  },
+  {
+    "id": "viscerafest",
+    "title": "内脏狂欢",
+    "titleEn": "Viscerafest",
+    "category": "射击",
+    "sub": "复古清版",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "Nintendo Switch",
+      "Xbox"
+    ],
+    "developer": "Sluggerfly",
+    "publisher": "Akupara Games",
+    "sales": 18,
+    "downloads": 22,
+    "rating": 8.1,
+    "reviews": 1200,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "复古",
+      "横向卷轴",
+      "快节奏",
+      "血浆",
+      "街机"
+    ],
+    "summary": "致敬九十年代街机横版射击的硬核作品，四方向卷轴关卡配上手雷、散弹与近战砍刀，招式表与隐藏连段深挖格斗乐趣，狂躁的美术与音效极具风格。",
+    "accent": "#e85d04"
+  },
+  {
+    "id": "pepper-grinder",
+    "title": "辣椒研磨器",
+    "titleEn": "Pepper Grinder",
+    "category": "射击",
+    "sub": "平台射击",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Ahr Ech",
+    "publisher": "Devolver Digital",
+    "sales": 30,
+    "downloads": 50,
+    "rating": 8.0,
+    "reviews": 2400,
+    "price": 78,
+    "isFree": false,
+    "tags": [
+      "像素",
+      "平台动作",
+      "喷射火焰",
+      "关卡设计",
+      "独立"
+    ],
+    "summary": "以辣椒忍者为主题的像素平台射击，喷射火焰开路、贴墙冲刺闪避，节奏明快且关卡设计精巧，独特美术让横版动作充满个性。",
+    "accent": "#e85d04"
+  },
+  {
+    "id": "disc-room",
+    "title": "圆盘房间",
+    "titleEn": "Disc Room",
+    "category": "射击",
+    "sub": "清版射击",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "Nintendo Switch",
+      "PlayStation"
+    ],
+    "developer": "Jan Kavan",
+    "publisher": "Jan Kavan",
+    "sales": 22,
+    "downloads": 30,
+    "rating": 8.2,
+    "reviews": 1500,
+    "price": 48,
+    "isFree": false,
+    "tags": [
+      "清版",
+      "街机",
+      "物理反弹",
+      "限时",
+      "复古"
+    ],
+    "summary": "七十年代街机风清版射击，玩家操控角色在限时内碾碎所有圆盘，武器有限但场景充满可利用的机关与陷阱，物理反弹与破除反馈极其爽快。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": "fatum-betula",
+    "title": "命运桦木",
+    "titleEn": "Fatum Betula",
+    "category": "射击",
+    "sub": "非欧解谜",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Bryce Bucher",
+    "publisher": "Secret Mode",
+    "sales": 15,
+    "downloads": 25,
+    "rating": 8.1,
+    "reviews": 900,
+    "price": 58,
+    "isFree": false,
+    "tags": [
+      "非欧几何",
+      "解谜",
+      "探索",
+      "独立佳作",
+      "空间扭曲"
+    ],
+    "summary": "在非欧几何森林中穿行的解谜射击，空间折叠与纹理扭曲让路线反复重排，弹射、反冲与瞬移被用作解谜手段，探索感极强。",
+    "accent": "#2a9d8f"
+  },
+  {
+    "id": "void-bastards",
+    "title": "虚空杂兵",
+    "titleEn": "Void Bastards",
+    "category": "射击",
+    "sub": "指令射击",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Blue Manchu",
+    "publisher": "Blue Manchu",
+    "sales": 60,
+    "downloads": 70,
+    "rating": 8.0,
+    "reviews": 2200,
+    "price": 78,
+    "isFree": false,
+    "tags": [
+      "回合制",
+      "指令编程",
+      "Roguelite",
+      "飞船",
+      "策略"
+    ],
+    "summary": "为飞船招募炮手并编排回合制射击指令，用诱敌与走位一步步清剿敌舰，Roguelite 的随机命令与资源管理带来独特节奏。",
+    "accent": "#4361ee"
+  },
+  {
+    "id": "painkiller",
+    "title": "痛苦杀手",
+    "titleEn": "Painkiller",
+    "category": "射击",
+    "sub": "竞技场射击",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "id Software",
+    "publisher": "3D Realms",
+    "sales": 20,
+    "downloads": 26,
+    "rating": 7.4,
+    "reviews": 2100,
+    "price": 118,
+    "isFree": false,
+    "tags": [
+      "竞技场",
+      "快节奏",
+      "高速移动",
+      "复古",
+      "处决"
+    ],
+    "summary": "id Software 复活经典系列的动作射击，玩家在立体竞技场中高速连跳冲刺，用霰弹枪与处决终结技清理敌人，节奏凌厉但关卡设计仍留有复古解谜彩蛋。",
+    "accent": "#6a994e"
+  },
+  {
+    "id": "high-on-life",
+    "title": "超能异战队",
+    "titleEn": "High on Life",
+    "category": "射击",
+    "sub": "欢乐FPS",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "developer": "Squanch Games",
+    "publisher": "Aiming Circle",
+    "sales": 100,
+    "downloads": 150,
+    "rating": 6.8,
+    "reviews": 11000,
+    "price": 198,
+    "isFree": false,
+    "tags": [
+      "喜剧",
+      "外星",
+      "第一人称",
+      "超能力",
+      "轻度"
+    ],
+    "summary": "高调荒诞外星殖民背景的太空FPS，笑点密集的对话与超自然机动穿插战斗，手感轻快但深度不足，适合喜欢欢乐割草的玩家。",
+    "accent": "#ffd60a"
+  },
+  {
+    "id": "prodeus",
+    "title": "普罗狄斯",
+    "titleEn": "Prodeus",
+    "category": "射击",
+    "sub": "复古快打",
+    "year": 2021,
+    "platforms": [
+      "PC"
+    ],
+    "developer": "Bounding Box",
+    "publisher": "Bounding Box",
+    "sales": 30,
+    "downloads": 35,
+    "rating": 8.4,
+    "reviews": 2900,
+    "price": 48,
+    "isFree": false,
+    "tags": [
+      "复古",
+      "像素",
+      "高速",
+      "Boss",
+      "程序生成"
+    ],
+    "summary": "以 Doom 为蓝本的高强度复古射击，像素房间与像素怪物拼贴成怪诞世界，快节奏推进与高伤武器让清关如同割草，血浆四溅的视觉风格极为张扬。",
+    "accent": "#f3722c"
+  },
+  {
+    "id": "system-shock-2023",
+    "title": "系统惊魂",
+    "titleEn": "System Shock",
+    "category": "射击",
+    "sub": "沉浸模拟",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "developer": "Nightdive Studios",
+    "publisher": "Nightdive Studios",
+    "sales": 80,
+    "downloads": 120,
+    "rating": 8.3,
+    "reviews": 9000,
+    "price": 198,
+    "isFree": false,
+    "tags": [
+      "沉浸模拟",
+      "复古未来",
+      "芯片系统",
+      "资源管理",
+      "恐怖"
+    ],
+    "summary": "经典沉浸模拟的现代重制版，接口芯片与改造系统深度重现，幽暗空间、随机遇敌与碎片化叙事营造压迫感，弹药与资源管理仍是核心。",
+    "accent": "#38b000"
+  },
+  {
+    "id": "faith-unholy-trinity",
+    "title": "信仰：神圣三一",
+    "titleEn": "Faith: The Unholy Trinity",
+    "category": "射击",
+    "sub": "恐怖射击",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Airdorf",
+    "publisher": "New Blood Interactive",
+    "sales": 30,
+    "downloads": 45,
+    "rating": 8.4,
+    "reviews": 3200,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "恐怖",
+      "章节制",
+      "像素",
+      "驱魔",
+      "氛围"
+    ],
+    "summary": "章节式像素恐怖射击，以宗教符号、仪式与恶魔猎杀为主题，手枪与十字架驱魔交替使用，节奏克制而气氛阴森，是独立恐怖类型中的独特一支。",
+    "accent": "#9d4edd"
+  },
+  {
+    "id": "vampire-bloodlines-2",
+    "title": "吸血鬼：血族2",
+    "titleEn": "Vampire: Bloodlines 2",
+    "category": "射击",
+    "sub": "动作RPG",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "developer": "The Chinese Room",
+    "publisher": "Nacon",
+    "sales": 70,
+    "downloads": 90,
+    "rating": 7.2,
+    "reviews": 8600,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "吸血鬼",
+      "现代都市",
+      "RPG",
+      "潜行",
+      "昼夜循环"
+    ],
+    "summary": "现代都市背景的动作角色扮演射击，扮演吸血鬼在洛杉矶与西雅图之间潜行猎食，昼夜循环与社交选择影响剧情走向，枪战与肉搏并重。",
+    "accent": "#b5179e"
+  },
+  {
+    "id": "witchfire",
+    "title": "巫火",
+    "titleEn": "Witchfire",
+    "category": "射击",
+    "sub": "撤离射击",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "developer": "The Astronauts",
+    "publisher": "The Astronauts",
+    "sales": 40,
+    "downloads": 60,
+    "rating": 7.4,
+    "reviews": 5800,
+    "price": 148,
+    "isFree": false,
+    "tags": [
+      "撤离",
+      "搜刮",
+      "装备词条",
+      "PvPvE",
+      "废土"
+    ],
+    "summary": "被侵蚀的火星地表中进行的撤离式射击，搜集战利品后必须跑回传送点，装备稀有度与随机词条结合，随时可能遭遇其他玩家的猎杀。",
+    "accent": "#f4a261"
+  },
+  {
+    "id": "everspace-2",
+    "title": "永恒空间2",
+    "titleEn": "Everspace 2",
+    "category": "射击",
+    "sub": "太空沙盒",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "ROCKFISH Games",
+    "publisher": "ROCKFISH Games",
+    "sales": 30,
+    "downloads": 55,
+    "rating": 8.0,
+    "reviews": 2900,
+    "price": 128,
+    "isFree": false,
+    "tags": [
+      "太空",
+      "沙盒",
+      "Roguelite",
+      "装备词条",
+      "探索"
+    ],
+    "summary": "无缝太空沙盒与肉鸽射击的结合，驾驶飞船在残骸带中跳跃突袭并搜刮物资，随机装备词条与局外成长让每次跃迁都有新配置。",
+    "accent": "#48cae4"
+  },
+  {
+    "id": "mother-russia-bleeds",
+    "title": "俄罗斯妈妈流血",
+    "titleEn": "Mother Russia Bleeds",
+    "category": "射击",
+    "sub": "复古横版",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Chonky Donkey",
+    "publisher": "Akupara Games",
+    "sales": 18,
+    "downloads": 25,
+    "rating": 8.2,
+    "reviews": 1400,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "复古",
+      "横版",
+      "苏联",
+      "黑色幽默",
+      "血浆"
+    ],
+    "summary": "苏联时代设定下的复古横版清关射击，武器与关卡都充满黑色幽默，血浆横飞的手感爽快，冷战符号混搭超自然元素风格极其张扬。",
+    "accent": "#d00000"
+  },
+  {
+    "id": "severed",
+    "title": "断肢",
+    "titleEn": "Severed",
+    "category": "射击",
+    "sub": "主观视角",
+    "year": 2016,
+    "platforms": [
+      "PC",
+      "PlayStation"
+    ],
+    "developer": "Grasshopper Manufacture",
+    "publisher": "Grasshopper Manufacture",
+    "sales": 12,
+    "downloads": 15,
+    "rating": 7.9,
+    "reviews": 1300,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "主观视角",
+      "实验性",
+      "黑色幽默",
+      "解谜",
+      "断肢"
+    ],
+    "summary": "以主观视角呈现的创新动作游戏，屏幕拟作受创的残肢与头部，可主动切断肢体制成武器，独特的黑血与断肢机制带来另类体验。",
+    "accent": "#adb5bd"
+  }
+]

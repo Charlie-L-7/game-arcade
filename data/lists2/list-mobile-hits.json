@@ -1,0 +1,116 @@
+{
+  "id": "mobile-hits",
+  "name": "手游现象级",
+  "criteria": "移动端全球下载量或用户规模达到现象级、影响行业格局的产品",
+  "desc": "这份榜单看在手机上真正统治过市场的产品：它们靠单一玩法的极致规模与免费内购模型重塑了行业。结论是，手游的胜负不靠画面堆料，而靠社交关系链和随时可玩的门槛。",
+  "items": [
+    {
+      "title": "王者荣耀",
+      "titleEn": "Honor of Kings",
+      "category": "多人竞技",
+      "sales": 5200,
+      "downloads": 92000,
+      "rating": 8.5,
+      "note": "国民级MOBA，社交关系链把五亿级用户牢牢锁在峡谷。"
+    },
+    {
+      "title": "和平精英",
+      "titleEn": "Game for Peace",
+      "category": "射击",
+      "sales": 4300,
+      "downloads": 71000,
+      "rating": 8.2,
+      "note": "大逃杀手游标杆，占据国内竞技射击的绝对主场。"
+    },
+    {
+      "title": "原神",
+      "titleEn": "Genshin Impact",
+      "category": "角色扮演",
+      "sales": 1600,
+      "downloads": 21000,
+      "rating": 9.0,
+      "note": "开放世界二次元破圈，把主机级体验装进口袋。"
+    },
+    {
+      "title": "第五人格",
+      "titleEn": "Identity V",
+      "category": "恐怖生存",
+      "sales": 850,
+      "downloads": 12500,
+      "rating": 8.8,
+      "note": "非对称对抗开创者，猫鼠玩法让恐怖题材也能社交。"
+    },
+    {
+      "title": "明日方舟",
+      "titleEn": "Arknights",
+      "category": "策略",
+      "sales": 900,
+      "downloads": 10500,
+      "rating": 9.2,
+      "note": "塔防策略的高度天花板，美术与叙事双双封神。"
+    },
+    {
+      "title": "迷你世界",
+      "titleEn": "Mini World",
+      "category": "沙盒创造",
+      "sales": 2100,
+      "downloads": 52000,
+      "rating": 8.0,
+      "note": "本土沙盒代表，低龄用户规模撑起现象级下载。"
+    },
+    {
+      "title": "炉石传说",
+      "titleEn": "Hearthstone",
+      "category": "卡牌棋牌",
+      "sales": 1300,
+      "downloads": 20000,
+      "rating": 8.7,
+      "note": "卡牌对战全球标杆，把炉边酒馆变成线上竞技场。"
+    },
+    {
+      "title": "崩坏：星穹铁道",
+      "titleEn": "Honkai: Star Rail",
+      "category": "角色扮演",
+      "sales": 750,
+      "downloads": 8600,
+      "rating": 9.0,
+      "note": "回合制叙事巅峰，新玩家与老玩家同时被牢牢吸住。"
+    },
+    {
+      "title": "动物餐厅",
+      "titleEn": "Animal Restaurant",
+      "category": "模拟经营",
+      "sales": 320,
+      "downloads": 8400,
+      "rating": 8.6,
+      "note": "轻经营治愈系爆款，用极简美术撬动女性玩家。"
+    },
+    {
+      "title": "FIFA足球世界",
+      "titleEn": "EA SPORTS FC Mobile",
+      "category": "体育竞速",
+      "sales": 1500,
+      "downloads": 31000,
+      "rating": 8.1,
+      "note": "正版足球授权手游，长期稳居体育品类下载榜首。"
+    },
+    {
+      "title": "纪念碑谷",
+      "titleEn": "Monument Valley",
+      "category": "冒险解谜",
+      "sales": 520,
+      "downloads": 12000,
+      "rating": 9.3,
+      "note": "几何解谜美学巅峰，小体量撬动亿级安装量。"
+    },
+    {
+      "title": "节奏大师",
+      "titleEn": "Rhythm Master",
+      "category": "音舞游戏",
+      "sales": 620,
+      "downloads": 15000,
+      "rating": 8.4,
+      "note": "国民音游长线运营，音游品类的下载常青树。"
+    }
+  ]
+}

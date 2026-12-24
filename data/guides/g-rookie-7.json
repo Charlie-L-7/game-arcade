@@ -1,0 +1,146 @@
+{
+ "kind": "rookie",
+ "title": "手残友好入门指南",
+ "scope": "面向手指不灵、怕被判定、容易紧张的新手玩家",
+ "desc": "手残不等于玩不了游戏，思路要换成节奏和容错。这条路线分四阶段：先用零失败的日常循环找到手感，再靠拼图整理降低操作压力，接着尝试轻度策略，最后挑一款能长期陪伴的沙盒慢慢养。",
+ "stages": [
+  {
+   "stage": "第一阶段：先玩最不费手的日常循环",
+   "goal": "用零失败的循环找到手感，建立每天开机的小习惯",
+   "tips": "别追排名和速通，按自己节奏推进，随时暂停休息也不亏",
+   "picks": [
+    {
+     "title": "星露谷物语",
+     "titleEn": "Stardew Valley",
+     "category": "模拟经营",
+     "sales": 4100,
+     "downloads": 5800,
+     "rating": 9.0,
+     "note": "种田钓鱼睡觉，节奏自定，失败不扣钱，最适合开局"
+    },
+    {
+     "title": "我的世界",
+     "titleEn": "Minecraft",
+     "category": "沙盒创造",
+     "sales": 3000,
+     "downloads": 9000,
+     "rating": 8.6,
+     "note": "砍树盖房随你造，操作容错极高，摔了也不怕疼"
+    },
+    {
+     "title": "史莱姆牧场",
+     "titleEn": "Slime Rancher",
+     "category": "模拟经营",
+     "sales": 400,
+     "downloads": 700,
+     "rating": 8.6,
+     "note": "收服喂食都是点一下，没有战斗也能玩很久"
+    }
+   ]
+  },
+  {
+   "stage": "第二阶段：把注意力从手速转到画面",
+   "goal": "降低操作压力，享受摆放与拼接带来的秩序感",
+   "tips": "难度别调高，卡住就查攻略，看清规则比手快更重要",
+   "picks": [
+    {
+     "title": "多诺曼提克",
+     "titleEn": "Dorfromantik",
+     "category": "卡牌棋牌",
+     "sales": 250,
+     "downloads": 600,
+     "rating": 8.6,
+     "note": "拼块拼风景不计时间，压力为零的解压手感一流"
+    },
+    {
+     "title": "Unpacking",
+     "titleEn": "Unpacking",
+     "category": "益智休闲",
+     "sales": 130,
+     "downloads": 280,
+     "rating": 9.0,
+     "note": "拆箱摆件不评分，整理过程本身就是治愈式放松"
+    },
+    {
+     "title": "短途旅行",
+     "titleEn": "A Short Hike",
+     "category": "独立佳作",
+     "sales": 95,
+     "downloads": 260,
+     "rating": 8.7,
+     "note": "半小时走一座山，拍照看风景，零战斗零惩罚"
+    }
+   ]
+  },
+  {
+   "stage": "第三阶段：在低惩罚环境里尝点脑力",
+   "goal": "在宽松节奏中接触轻度策略，锻炼判断而非反应",
+   "tips": "先读说明再上手，卡关查攻略不算作弊，反而更省时间",
+   "picks": [
+    {
+     "title": "史莱姆牧场",
+     "titleEn": "Slime Rancher",
+     "category": "模拟经营",
+     "sales": 400,
+     "downloads": 700,
+     "rating": 8.6,
+     "note": "设施摆放与杂交组合有点讲究，错了也能重来"
+    },
+    {
+     "title": "多诺曼提克",
+     "titleEn": "Dorfromantik",
+     "category": "卡牌棋牌",
+     "sales": 250,
+     "downloads": 600,
+     "rating": 8.6,
+     "note": "规划林地湖泊走向适合练脑子，失败没有任何代价"
+    },
+    {
+     "title": "星露谷物语",
+     "titleEn": "Stardew Valley",
+     "category": "模拟经营",
+     "sales": 4100,
+     "downloads": 5800,
+     "rating": 9.0,
+     "note": "作物排期与送礼时机是软策略，做错顶多少赚一点"
+    }
+   ]
+  },
+  {
+   "stage": "第四阶段：选定长期陪玩的那款",
+   "goal": "挑一款愿意长期留下的沙盒，把游戏变成日常习惯",
+   "tips": "这类游戏适合促销时一次买齐，扩展内容慢慢补不必追首发",
+   "picks": [
+    {
+     "title": "我的世界",
+     "titleEn": "Minecraft",
+     "category": "沙盒创造",
+     "sales": 3000,
+     "downloads": 9000,
+     "rating": 8.6,
+     "note": "目标由自己定，盖房种田钓鱼都行，越玩越上瘾"
+    },
+    {
+     "title": "Unpacking",
+     "titleEn": "Unpacking",
+     "category": "益智休闲",
+     "sales": 130,
+     "downloads": 280,
+     "rating": 9.0,
+     "note": "短流程无压力，睡前玩十分钟就能安心收尾"
+    },
+    {
+     "title": "短途旅行",
+     "titleEn": "A Short Hike",
+     "category": "独立佳作",
+     "sales": 95,
+     "downloads": 260,
+     "rating": 8.7,
+     "note": "一小时能通一关，压力小又完整，适合反复回味"
+    }
+   ]
+  }
+ ],
+ "budget": "首月预算三百元内，只买一款主作加两款独立小品；手残向游戏多为一次性低价，等促销再入库更划算。",
+ "starter": "第一款就选星露谷物语：种田钓鱼睡觉，节奏完全自定，手残也能玩得从容。"
+}

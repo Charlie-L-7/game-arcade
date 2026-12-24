@@ -1,0 +1,198 @@
+{
+  "year": 2022,
+  "headline": "开放世界与免费手游双线狂奔，暗潮与神话交织的年度游戏长卷",
+  "totalGames": 84,
+  "totalSales": 31557,
+  "topSales": [
+    {
+      "title": "使命召唤：现代战争II",
+      "titleEn": "Call of Duty: Modern Warfare II",
+      "category": "射击",
+      "sales": 4000,
+      "downloads": 5600,
+      "rating": 8.1,
+      "note": "战争叙事回归多年前的现代战场，沉浸感与手感依旧硬核。"
+    },
+    {
+      "title": "艾尔登法环",
+      "titleEn": "Elden Ring",
+      "category": "动作",
+      "sales": 3000,
+      "downloads": 5000,
+      "rating": 9.4,
+      "note": "开放世界与类魂深度融合的年度神作，开放设计近乎完美。"
+    },
+    {
+      "title": "蛋仔派对",
+      "titleEn": "Eggy Party",
+      "category": "益智休闲",
+      "sales": 3000,
+      "downloads": 40000,
+      "rating": 7.8,
+      "note": "派对游戏杀入移动端头部，社交裂变把年轻人牢牢抓住。"
+    },
+    {
+      "title": "宝可梦朱紫",
+      "titleEn": "Pokémon Scarlet and Violet",
+      "category": "角色扮演",
+      "sales": 2500,
+      "downloads": 3000,
+      "rating": 8.2,
+      "note": "御三家自由捏人与开放世界同行，系统打磨仍有瑕疵。"
+    },
+    {
+      "title": "消逝的光芒2",
+      "titleEn": "Dying Light 2 Stay Human",
+      "category": "恐怖生存",
+      "sales": 2000,
+      "downloads": 4000,
+      "rating": 8.0,
+      "note": "跑酷与夜战依旧带感，但首发评价两极拉开口碑落差。"
+    },
+    {
+      "title": "战神：诸神黄昏",
+      "titleEn": "God of War Ragnarok",
+      "category": "动作",
+      "sales": 1500,
+      "downloads": 2000,
+      "rating": 9.1,
+      "note": "父子同行与诸神终局收尾，剧情演出堪称系列最佳篇章。"
+    },
+    {
+      "title": "霍格沃兹之遗",
+      "titleEn": "Hogwarts Legacy",
+      "category": "冒险解谜",
+      "sales": 1300,
+      "downloads": 1600,
+      "rating": 8.7,
+      "note": "魔法世界自由度超乎想象，开放探索让巫师迷连夜开学。"
+    },
+    {
+      "title": "GT 赛车 7",
+      "titleEn": "Gran Turismo 7",
+      "category": "体育竞速",
+      "sales": 1200,
+      "downloads": 1900,
+      "rating": 8.5,
+      "note": "生涯模式回归并加入捏车系统，竞速沉浸感再上一层。"
+    },
+    {
+      "title": "喷射战士3",
+      "titleEn": "Splatoon 3",
+      "category": "多人竞技",
+      "sales": 1200,
+      "downloads": 1600,
+      "rating": 8.5,
+      "note": "染色地带的攻防节奏越发大胆，双人对战成为最大惊喜。"
+    },
+    {
+      "title": "彩虹六号：撤离行动",
+      "titleEn": "Rainbow Six Extraction",
+      "category": "射击",
+      "sales": 1000,
+      "downloads": 2000,
+      "rating": 8.2,
+      "note": "撤离射击开辟新赛道，撤离玩法让回合制博弈更紧绷。"
+    }
+  ],
+  "topDownloads": [
+    {
+      "title": "蛋仔派对",
+      "titleEn": "Eggy Party",
+      "category": "益智休闲",
+      "sales": 3000,
+      "downloads": 40000,
+      "rating": 7.8,
+      "note": "下载量断层领先，UGC 关卡与萌系外观驱动病毒式传播。"
+    },
+    {
+      "title": "漫威终极逆转",
+      "titleEn": "Marvel Snap",
+      "category": "卡牌棋牌",
+      "sales": 30,
+      "downloads": 20000,
+      "rating": 7.6,
+      "note": "漫威卡组对战靠美术与构筑取胜，长线运营仍有缺课。"
+    },
+    {
+      "title": "羊了个羊",
+      "titleEn": "Sheep a Sheep",
+      "category": "益智休闲",
+      "sales": 0,
+      "downloads": 15000,
+      "rating": 5.2,
+      "note": "小游戏靠社交裂变一夜爆红，品质与热度明显不匹配。"
+    },
+    {
+      "title": "Apex英雄手游",
+      "titleEn": "Apex Legends Mobile",
+      "category": "射击",
+      "sales": 0,
+      "downloads": 8000,
+      "rating": 8.0,
+      "note": "大逃杀经典登陆移动端，操作适配与开黑体验成熟。"
+    },
+    {
+      "title": "暗黑破坏神：不朽",
+      "titleEn": "Diablo Immortal",
+      "category": "MMORPG",
+      "sales": 200,
+      "downloads": 6200,
+      "rating": 7.0,
+      "note": "刷宝刷上瘾，氪金设计与争议让口碑一路走低。"
+    },
+    {
+      "title": "游戏王：Master Duel",
+      "titleEn": "Yu-Gi-Oh! Master Duel",
+      "category": "卡牌棋牌",
+      "sales": 0,
+      "downloads": 6000,
+      "rating": 8.4,
+      "note": "决斗场规则高度还原，TCG 玩家终于等到正统手游。"
+    },
+    {
+      "title": "使命召唤：现代战争II",
+      "titleEn": "Call of Duty: Modern Warfare II",
+      "category": "射击",
+      "sales": 4000,
+      "downloads": 5600,
+      "rating": 8.1,
+      "note": "年货级号召力依旧，加上免费模式带动下载长线增长。"
+    },
+    {
+      "title": "吸血鬼幸存者",
+      "titleEn": "Vampire Survivors",
+      "category": "独立佳作",
+      "sales": 100,
+      "downloads": 5200,
+      "rating": 8.4,
+      "note": "极简肉鸽搭配自动战斗，小体量撬动千万级的大市场。"
+    },
+    {
+      "title": "失落的方舟",
+      "titleEn": "Lost Ark",
+      "category": "MMORPG",
+      "sales": 700,
+      "downloads": 5200,
+      "rating": 8.2,
+      "note": "刷宝型MMO靠赛季更新稳住日活，内容消耗速度惊人。"
+    },
+    {
+      "title": "艾尔登法环",
+      "titleEn": "Elden Ring",
+      "category": "动作",
+      "sales": 3000,
+      "downloads": 5000,
+      "rating": 9.4,
+      "note": "销量与口碑双丰收，多次获奖坐实年度最佳的位置。"
+    }
+  ],
+  "notable": [
+    "艾尔登法环横扫年度多项大奖",
+    "宝可梦朱紫首次开放世界化",
+    "使命召唤系列迎来二十周年",
+    "免费游戏全面转向下载量竞赛",
+    "吸血鬼幸存者与戴森球引爆独立热",
+    "暗黑不朽氪金争议贯穿全年"
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "nintendo",
+  "name": "任天堂",
+  "country": "日本",
+  "desc": "任天堂1889年创立于京都，从花札起家转型为游戏巨头。作品横跨动作、角色扮演、模拟经营与派对等品类，长期稳居主机销量榜前列，靠马里奥、塞尔达、宝可梦三大IP支撑主机与掌机双线布局。",
+  "totalGames": 12,
+  "totalSales": 35190,
+  "totalDownloads": 31880,
+  "items": [
+    {
+      "title": "超级马里奥兄弟",
+      "titleEn": "Super Mario Bros.",
+      "category": "动作",
+      "sales": 13000,
+      "downloads": 12000,
+      "rating": 9.5,
+      "note": "开创平台动作品类，是任天堂最长寿的招牌IP。"
+    },
+    {
+      "title": "塞尔达传说：旷野之息",
+      "titleEn": "The Legend of Zelda: Breath of the Wild",
+      "category": "冒险解谜",
+      "sales": 3200,
+      "downloads": 3400,
+      "rating": 9.8,
+      "note": "开放世界标杆，Switch首年销量最高的独占作品。"
+    },
+    {
+      "title": "动物森友会",
+      "titleEn": "Animal Crossing: New Horizons",
+      "category": "模拟经营",
+      "sales": 4600,
+      "downloads": 4500,
+      "rating": 9.4,
+      "note": "2020年现象级爆款，带动Switch销量与社交热度。"
+    },
+    {
+      "title": "宝可梦：朱紫",
+      "titleEn": "Pokémon Scarlet and Violet",
+      "category": "角色扮演",
+      "sales": 2500,
+      "downloads": 2200,
+      "rating": 9.0,
+      "note": "宝可梦系列首次开放世界化，是系列销量高峰。"
+    },
+    {
+      "title": "任天堂明星大乱斗 特别版",
+      "titleEn": "Super Smash Bros. Ultimate",
+      "category": "格斗",
+      "sales": 3300,
+      "downloads": 3000,
+      "rating": 9.5,
+      "note": "跨公司角色汇聚的跨界格斗盛宴，长期霸榜。"
+    },
+    {
+      "title": "马里奥赛车8",
+      "titleEn": "Mario Kart 8",
+      "category": "体育竞速",
+      "sales": 2000,
+      "downloads": 1800,
+      "rating": 9.3,
+      "note": "派对竞品类的常青主机，沉迷度极高。"
+    },
+    {
+      "title": "喷射战士3",
+      "titleEn": "Splatoon 3",
+      "category": "射击",
+      "sales": 1300,
+      "downloads": 1200,
+      "rating": 9.0,
+      "note": "把涂装对战打成潮流符号，联名周边热销。"
+    },
+    {
+      "title": "健身环大冒险",
+      "titleEn": "Ring Fit Adventure",
+      "category": "益智休闲",
+      "sales": 1500,
+      "downloads": 1400,
+      "rating": 8.5,
+      "note": "体感健身让Switch销量翻倍，硬件最佳推手。"
+    },
+    {
+      "title": "超级马里奥制造 2",
+      "titleEn": "Super Mario Maker 2",
+      "category": "沙盒创造",
+      "sales": 900,
+      "downloads": 850,
+      "rating": 9.2,
+      "note": "玩家共创关卡让经典IP长线保持活力。"
+    },
+    {
+      "title": "宝可梦集换式卡牌游戏",
+      "titleEn": "Pokémon Trading Card Game",
+      "category": "卡牌棋牌",
+      "sales": 2300,
+      "downloads": 1000,
+      "rating": 8.8,
+      "note": "实体卡牌累计销量数千万份，宝可梦的第二摇钱树。"
+    },
+    {
+      "title": "异度神剑2",
+      "titleEn": "Xenoblade Chronicles 2",
+      "category": "角色扮演",
+      "sales": 190,
+      "downloads": 180,
+      "rating": 9.1,
+      "note": "JRPG精品代表作，本作系列在Switch上口碑最佳。"
+    },
+    {
+      "title": "银河战士 Dread",
+      "titleEn": "Metroid Dread",
+      "category": "动作",
+      "sales": 400,
+      "downloads": 350,
+      "rating": 9.0,
+      "note": "重启的银河战士正统续作，重拾探索恐怖氛围。"
+    }
+  ]
+}

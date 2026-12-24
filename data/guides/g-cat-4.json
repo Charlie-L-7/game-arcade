@@ -1,0 +1,146 @@
+{
+  "kind": "cat",
+  "title": "模拟经营入门路线",
+  "scope": "面向没玩过经营类游戏的新手，覆盖从日常经营到自动化布局的四阶段路径",
+  "desc": "模拟经营的新手门槛不在操作而在规划。这条四周路线先体验种植采集的日常节奏，再练人员排班与产线优化，最后进入自动化与生存压力下的深度经营。",
+  "stages": [
+    {
+      "stage": "第一周：体验经营日常",
+      "goal": "体验进货生产售卖的完整循环，建立基础经营直觉",
+      "tips": "第一周只玩一款，别贪多；照着引导做满一周，把季节和需求的规律记下来",
+      "picks": [
+        {
+          "title": "星露谷物语",
+          "titleEn": "Stardew Valley",
+          "category": "模拟经营",
+          "sales": 4100,
+          "downloads": 5800,
+          "rating": 9.0,
+          "note": "种田钓鱼社交一体，压力极低，是公认的经营入门最佳教材"
+        },
+        {
+          "title": "集合啦！动物森友会",
+          "titleEn": "Animal Crossing: New Horizons",
+          "category": "模拟经营",
+          "sales": 4500,
+          "downloads": 6000,
+          "rating": 9.1,
+          "note": "无失败惩罚的岛屿经营，能让新手安心体验布局与收集的乐趣"
+        },
+        {
+          "title": "咖啡之谈",
+          "titleEn": "Coffee Talk",
+          "category": "模拟经营",
+          "sales": 85,
+          "downloads": 260,
+          "rating": 8.2,
+          "note": "咖啡馆经营外壳包着对话叙事，几十小时也能做完，适合碎片化入门"
+        }
+      ]
+    },
+    {
+      "stage": "第二个月：学会人员与排班",
+      "goal": "掌握员工调度与定价流程，把小店真正运转起来",
+      "tips": "别只顾扩张，先把人员分工和动线理顺；合伙类作品提前约好在线时间",
+      "picks": [
+        {
+          "title": "胡闹厨房",
+          "titleEn": "Overcooked",
+          "category": "模拟经营",
+          "sales": 500,
+          "downloads": 800,
+          "rating": 8.2,
+          "note": "分工协作厨房调度，两三小时就能学会配合与流程卡点"
+        },
+        {
+          "title": "游乐园大亨",
+          "titleEn": "Planet Coaster",
+          "category": "模拟经营",
+          "sales": 400,
+          "downloads": 600,
+          "rating": 8.9,
+          "note": "造景与定价层层递进，客流动线规划能带来明显的成长快感"
+        },
+        {
+          "title": "超市模拟器",
+          "titleEn": "Supermarket Simulator",
+          "category": "模拟经营",
+          "sales": 400,
+          "downloads": 900,
+          "rating": 8.2,
+          "note": "进货定价补货节奏轻快又上瘾，最适合体会经营循环的爽感"
+        }
+      ]
+    },
+    {
+      "stage": "进阶：钻研产线与人事",
+      "goal": "从单店经营转向系统设计，学会优化产线与人力",
+      "tips": "先看教程再动手，前二十小时别急着扩建；随时存档，改布局不必怕犯错",
+      "picks": [
+        {
+          "title": "异星工厂",
+          "titleEn": "Factorio",
+          "category": "模拟经营",
+          "sales": 500,
+          "downloads": 1250,
+          "rating": 9.4,
+          "note": "自动化产线的教科书，优化吞吐量本身就是极高的智力快感"
+        },
+        {
+          "title": "环世界",
+          "titleEn": "RimWorld",
+          "category": "模拟经营",
+          "sales": 500,
+          "downloads": 1250,
+          "rating": 9.0,
+          "note": "殖民地人事与情绪模拟，事故剧情会自动长成一场戏剧"
+        },
+        {
+          "title": "城市：天际线",
+          "titleEn": "Cities: Skylines",
+          "category": "模拟经营",
+          "sales": 850,
+          "downloads": 1400,
+          "rating": 8.9,
+          "note": "道路分区与预算运营难度陡峭，是从经营转向规划的关口"
+        }
+      ]
+    },
+    {
+      "stage": "长期：自动化与生存压力",
+      "goal": "把经营放进生存与工业系统，形成长期钻研的爱好",
+      "tips": "这类作品适合固定每周时段投入；资料站和模组能帮你跨过最初的卡关期",
+      "picks": [
+        {
+          "title": "缺氧",
+          "titleEn": "Oxygen Not Included",
+          "category": "模拟经营",
+          "sales": 260,
+          "downloads": 620,
+          "rating": 9.0,
+          "note": "生态循环层层相扣，后期优化系统本身就是耐玩的深度"
+        },
+        {
+          "title": "幸福工厂",
+          "titleEn": "Satisfactory",
+          "category": "模拟经营",
+          "sales": 300,
+          "downloads": 450,
+          "rating": 9.0,
+          "note": "第一人称大型工厂建造，规模扩张带来震撼又满足的观感"
+        },
+        {
+          "title": "幻兽帕鲁",
+          "titleEn": "Palworld",
+          "category": "模拟经营",
+          "sales": 2500,
+          "downloads": 4000,
+          "rating": 8.4,
+          "note": "采集建造与配种养成混合，联机合作能拉长长期游玩时间"
+        }
+      ]
+    }
+  ],
+  "budget": "首月只买星露谷物语或动物森友会一款（约150到300元），打折季再补；小体量作品可低价入手。",
+  "starter": "第一周就从星露谷物语开始，它没有失败惩罚，一小时内就能上手种植经营。"
+}

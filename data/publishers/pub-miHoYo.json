@@ -1,0 +1,119 @@
+{
+  "id": "miHoYo",
+  "name": "米哈游",
+  "country": "中国",
+  "desc": "米哈游2012年成立于上海，从《崩坏学园2》起步，靠《崩坏3》与《原神》跃升为全球头部二次元厂商。开放世界抽卡《原神》改写手游营收格局，此后陆续推出《星穹铁道》《绝区零》，并在生活模拟与写实共斗赛道开辟第二增长曲线。",
+  "totalGames": 12,
+  "totalSales": 2150,
+  "totalDownloads": 39700,
+  "items": [
+    {
+      "title": "原神",
+      "titleEn": "Genshin Impact",
+      "category": "角色扮演",
+      "sales": 900,
+      "downloads": 18000,
+      "rating": 8.8,
+      "note": "开放世界抽卡标杆，全球移动端累计收入破百亿美元"
+    },
+    {
+      "title": "崩坏：星穹铁道",
+      "titleEn": "Honkai: Star Rail",
+      "category": "角色扮演",
+      "sales": 400,
+      "downloads": 9000,
+      "rating": 8.7,
+      "note": "回合制星际叙事续作，上线两月收入突破十亿美元"
+    },
+    {
+      "title": "绝区零",
+      "titleEn": "Zenless Zone Zero",
+      "category": "角色扮演",
+      "sales": 300,
+      "downloads": 4500,
+      "rating": 8.0,
+      "note": "都市动作刷装新品，美术水准高但长线留存待考"
+    },
+    {
+      "title": "崩坏3",
+      "titleEn": "Honkai Impact 3rd",
+      "category": "动作",
+      "sales": 200,
+      "downloads": 4000,
+      "rating": 8.0,
+      "note": "旗舰动作手游鼻祖，开创舰娘养成与长线运营"
+    },
+    {
+      "title": "战双帕弥什",
+      "titleEn": "Punishing Gray Raven",
+      "category": "动作",
+      "sales": 120,
+      "downloads": 1500,
+      "rating": 7.5,
+      "note": "3D 动作角色扮演，泛用系战斗手感成为招牌"
+    },
+    {
+      "title": "崩坏学园2",
+      "titleEn": "Honkai Gakuen 2",
+      "category": "动作",
+      "sales": 80,
+      "downloads": 900,
+      "rating": 7.0,
+      "note": "公司首款主流手游，为后来的崩坏系列奠定基础"
+    },
+    {
+      "title": "未定事件簿",
+      "titleEn": "Tears of Themis",
+      "category": "卡牌棋牌",
+      "sales": 60,
+      "downloads": 700,
+      "rating": 7.2,
+      "note": "推理与恋爱并行，乙女向卡牌出海表现稳健"
+    },
+    {
+      "title": "枪神纪",
+      "titleEn": "Guns Girl Z",
+      "category": "射击",
+      "sales": 50,
+      "downloads": 600,
+      "rating": 6.5,
+      "note": "早期二次元射击手游，奠定公司自研美术与技术底子"
+    },
+    {
+      "title": "圣斗士星矢：银河之魂",
+      "titleEn": "Saint Seiya: Galaxy Spirits",
+      "category": "卡牌棋牌",
+      "sales": 40,
+      "downloads": 500,
+      "rating": 7.0,
+      "note": "国服由米哈游发行，圣斗士 IP 卡牌长线运营"
+    },
+    {
+      "title": "崩坏：因缘精灵",
+      "titleEn": "Honkai: Nexus Anima",
+      "category": "角色扮演",
+      "sales": 0,
+      "downloads": 0,
+      "rating": 7.8,
+      "note": "全新捉宠收集玩法，测试反馈评价良好但尚未发售"
+    },
+    {
+      "title": "星布谷地",
+      "titleEn": "Petit Planet",
+      "category": "模拟经营",
+      "sales": 0,
+      "downloads": 0,
+      "rating": 7.4,
+      "note": "星际慢活生活模拟，米哈游首款非抽卡向大作"
+    },
+    {
+      "title": "源初之结",
+      "titleEn": "NODUSFALL",
+      "category": "动作",
+      "sales": 0,
+      "downloads": 0,
+      "rating": 7.6,
+      "note": "3A 写实四人共斗新赛道，科隆展首曝即引爆预约"
+    }
+  ]
+}

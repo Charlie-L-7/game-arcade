@@ -1,0 +1,198 @@
+{
+  "year": 2025,
+  "headline": "开放世界回归与叙事实验齐飞，独立黑马霸榜的2025年",
+  "totalGames": 1420,
+  "totalSales": 58000,
+  "topSales": [
+    {
+      "title": "战地6",
+      "titleEn": "Battlefield 6",
+      "category": "射击",
+      "sales": 800,
+      "downloads": 1300,
+      "rating": 8.2,
+      "note": "回归大型地图征服模式，系列多人战场重回统治级体量"
+    },
+    {
+      "title": "怪物猎人：荒野",
+      "titleEn": "Monster Hunter Wilds",
+      "category": "动作",
+      "sales": 700,
+      "downloads": 1050,
+      "rating": 9.0,
+      "note": "无缝开放狩猎场加跨平台同步，销量口碑双线飘红"
+    },
+    {
+      "title": "光与影：33号远征队",
+      "titleEn": "Clair Obscur: Expedition 33",
+      "category": "角色扮演",
+      "sales": 620,
+      "downloads": 900,
+      "rating": 9.3,
+      "note": "回合制机制与电影化演出双双突破，年度口碑天花板"
+    },
+    {
+      "title": "分裂命运",
+      "titleEn": "Split Fiction",
+      "category": "冒险解谜",
+      "sales": 550,
+      "downloads": 780,
+      "rating": 8.8,
+      "note": "双人合作解谜拍案叫绝，好友通行证让销量翻倍"
+    },
+    {
+      "title": "马里奥赛车世界",
+      "titleEn": "Mario Kart World",
+      "category": "体育竞速",
+      "sales": 520,
+      "downloads": 1150,
+      "rating": 8.8,
+      "note": "开放地图与赛道合二为一，Switch 2 世代最强印钞机"
+    },
+    {
+      "title": "死亡搁浅2：海滩上的冥途",
+      "titleEn": "Death Stranding 2: On the Beach",
+      "category": "动作",
+      "sales": 500,
+      "downloads": 850,
+      "rating": 8.6,
+      "note": "小岛秀夫再攀创作高峰，节奏与音乐皆成讨论焦点"
+    },
+    {
+      "title": "毁灭战士：黑暗纪元",
+      "titleEn": "DOOM: The Dark Ages",
+      "category": "射击",
+      "sales": 450,
+      "downloads": 600,
+      "rating": 8.6,
+      "note": "重回中世纪恶魔战场，铁链与钢锯的暴力美学依旧"
+    },
+    {
+      "title": "EA Sports FC 26",
+      "titleEn": "EA Sports FC 26",
+      "category": "体育竞速",
+      "sales": 430,
+      "downloads": 950,
+      "rating": 8.0,
+      "note": "开放授权联赛与生涯模式重做，足球年货基本盘稳固"
+    },
+    {
+      "title": "宝可梦传说Z-A",
+      "titleEn": "Pokémon Legends: Z-A",
+      "category": "角色扮演",
+      "sales": 390,
+      "downloads": 820,
+      "rating": 8.4,
+      "note": "都市御龙玩法回归，情怀与重构各占一半的评价"
+    },
+    {
+      "title": "刺客信条：影",
+      "titleEn": "Assassin's Creed Shadows",
+      "category": "动作",
+      "sales": 320,
+      "downloads": 430,
+      "rating": 8.0,
+      "note": "首次以日本为舞台，双角色潜行系统互相补位"
+    }
+  ],
+  "topDownloads": [
+    {
+      "title": "侠盗猎车手6",
+      "titleEn": "Grand Theft Auto VI",
+      "category": "动作",
+      "sales": 1400,
+      "downloads": 2200,
+      "rating": 8.8,
+      "note": "双城邦德时代掀幕，全球同步预购把下载榜推上榜首"
+    },
+    {
+      "title": "空洞骑士：丝之歌",
+      "titleEn": "Hollow Knight: Silksong",
+      "category": "动作",
+      "sales": 320,
+      "downloads": 1600,
+      "rating": 9.0,
+      "note": "万众期待的续作终抵，丝之歌拿下满分级口碑与狂潮下载"
+    },
+    {
+      "title": "战地6",
+      "titleEn": "Battlefield 6",
+      "category": "射击",
+      "sales": 800,
+      "downloads": 1300,
+      "rating": 8.2,
+      "note": "系列回归多年后首周即破纪录，跨平台预装推动下载"
+    },
+    {
+      "title": "马里奥赛车世界",
+      "titleEn": "Mario Kart World",
+      "category": "体育竞速",
+      "sales": 520,
+      "downloads": 1150,
+      "rating": 8.8,
+      "note": "主机年度最大体量，联机与线上活动带来长尾下载"
+    },
+    {
+      "title": "燕云十六声",
+      "titleEn": "Where Winds Meet",
+      "category": "冒险解谜",
+      "sales": 260,
+      "downloads": 1100,
+      "rating": 8.6,
+      "note": "国风开放武侠全球同步上线，海量玩家涌入服务器"
+    },
+    {
+      "title": "怪物猎人：荒野",
+      "titleEn": "Monster Hunter Wilds",
+      "category": "动作",
+      "sales": 700,
+      "downloads": 1050,
+      "rating": 9.0,
+      "note": "多平台同步首发，预售与开服下载量双双冲高"
+    },
+    {
+      "title": "光与影：33号远征队",
+      "titleEn": "Clair Obscur: Expedition 33",
+      "category": "角色扮演",
+      "sales": 620,
+      "downloads": 900,
+      "rating": 9.3,
+      "note": "独立团队反杀大厂，口碑发酵带动下载量持续走高"
+    },
+    {
+      "title": "EA Sports FC 26",
+      "titleEn": "EA Sports FC 26",
+      "category": "体育竞速",
+      "sales": 430,
+      "downloads": 950,
+      "rating": 8.0,
+      "note": "赛季更新节奏稳定，足球下载量常年稳居全球前列"
+    },
+    {
+      "title": "宝可梦传说Z-A",
+      "titleEn": "Pokémon Legends: Z-A",
+      "category": "角色扮演",
+      "sales": 390,
+      "downloads": 820,
+      "rating": 8.4,
+      "note": "粉丝回归潮带来首发峰值，联机对战成核心卖点"
+    },
+    {
+      "title": "PEAK",
+      "titleEn": "PEAK",
+      "category": "独立佳作",
+      "sales": 180,
+      "downloads": 760,
+      "rating": 8.7,
+      "note": "四人合作攀登小体量却大获成功，好友邀请链刷屏"
+    }
+  ],
+  "notable": [
+    "丝之歌口碑炸裂，尘封六年的期待终获回报",
+    "战地6回归多人战场，首周销量刷新纪录",
+    "燕云十六声全球上线，国风开放世界出圈",
+    "光与影斩获年度游戏大奖，口碑封王",
+    "多平台同步首发成为全年发行常态",
+    "独立小体量接连破圈，PEAK 意外爆红"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "indie",
+  "name": "独立佳作口碑榜",
+  "criteria": "从独立开发的高口碑作品中，按玩家评分从高到低选取十二款代表作，兼顾销量与口碑的持续验证。",
+  "desc": "这份榜单聚焦独立开发的高口碑作品，看的是玩法原创性与叙事表达。结论是，小团队靠机制创新和情绪取胜，比大体量制作更能撬动口碑与复购。",
+  "items": [
+    {
+      "title": "泰拉瑞亚",
+      "titleEn": "Terraria",
+      "category": "沙盒创造",
+      "sales": 3600,
+      "downloads": 5400,
+      "rating": 9.0,
+      "note": "沙盒与动作融合的标杆，体量不大却靠随机生成撑出极高重玩价值。"
+    },
+    {
+      "title": "星露谷物语",
+      "titleEn": "Stardew Valley",
+      "category": "模拟经营",
+      "sales": 4100,
+      "downloads": 5800,
+      "rating": 9.0,
+      "note": "一个人做出来的田园经营神作，靠温度与细节成为长销常青树。"
+    },
+    {
+      "title": "空洞骑士",
+      "titleEn": "Hollow Knight",
+      "category": "冒险解谜",
+      "sales": 1500,
+      "downloads": 2600,
+      "rating": 9.0,
+      "note": "绘制的类魂迷宫，隐藏地图与Boss设计让它成为独立销量神话。"
+    },
+    {
+      "title": "蔚蓝",
+      "titleEn": "Celeste",
+      "category": "动作",
+      "sales": 700,
+      "downloads": 1400,
+      "rating": 9.0,
+      "note": "精准到帧的操作手感，配上作者自身的成长故事，难度反成魅力。"
+    },
+    {
+      "title": "极乐迪斯科",
+      "titleEn": "Disco Elysium",
+      "category": "角色扮演",
+      "sales": 500,
+      "downloads": 1300,
+      "rating": 9.0,
+      "note": "对话与技能检定驱动的叙事RPG，文本量与角色塑造无可替代。"
+    },
+    {
+      "title": "星际拓荒",
+      "titleEn": "Outer Wilds",
+      "category": "冒险解谜",
+      "sales": 400,
+      "downloads": 900,
+      "rating": 9.0,
+      "note": "以知识而非装备推进的太空探索，结局反转让无数玩家难平复。"
+    },
+    {
+      "title": "哈迪斯",
+      "titleEn": "Hades",
+      "category": "动作",
+      "sales": 500,
+      "downloads": 1200,
+      "rating": 9.0,
+      "note": "把死亡做成叙事循环的地牢动作，每次失败都在推进角色故事。"
+    },
+    {
+      "title": "传说之下",
+      "titleEn": "Undertale",
+      "category": "角色扮演",
+      "sales": 120,
+      "downloads": 320,
+      "rating": 9.0,
+      "note": "把道德选择做成可读可打的小体量RPG，凭理念与配乐影响深远。"
+    },
+    {
+      "title": "深海迷航",
+      "titleEn": "Subnautica",
+      "category": "沙盒创造",
+      "sales": 600,
+      "downloads": 1400,
+      "rating": 9.0,
+      "note": "海洋生态探索与生存建造结合，惊悚又治愈的口碑之作。"
+    },
+    {
+      "title": "迷失",
+      "titleEn": "Stray",
+      "category": "冒险解谜",
+      "sales": 250,
+      "downloads": 620,
+      "rating": 9.0,
+      "note": "猫咪视角的城市漫游，细腻光影与微弱情绪就足以打动人。"
+    },
+    {
+      "title": "黄金神案",
+      "titleEn": "Case of the Golden Idol",
+      "category": "益智休闲",
+      "sales": 100,
+      "downloads": 150,
+      "rating": 9.0,
+      "note": "静态画面里抠出真相的调查解谜，节奏干净且结局极有回味。"
+    },
+    {
+      "title": "死亡细胞",
+      "titleEn": "Dead Cells",
+      "category": "动作",
+      "sales": 500,
+      "downloads": 900,
+      "rating": 8.9,
+      "note": "Roguelite混搭银河恶魔城，随机地图配爽快兵器手感。"
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "year": 2024,
+  "headline": "国产3A登顶全球，免费手游与独立黑马共舞的狂欢之年",
+  "totalGames": 80,
+  "totalSales": 25610,
+  "topSales": [
+    {
+      "title": "使命召唤：黑色行动6",
+      "titleEn": "Call of Duty: Black Ops 6",
+      "category": "射击",
+      "sales": 2600,
+      "downloads": 6500,
+      "rating": 8.1,
+      "note": "冷战潜入回归，多人车库与藏身点翻新让年货仍旧稳坐头把交椅"
+    },
+    {
+      "title": "黑神话：悟空",
+      "titleEn": "Black Myth: Wukong",
+      "category": "冒险解谜",
+      "sales": 2500,
+      "downloads": 5000,
+      "rating": 9.1,
+      "note": "首月千万销量划开天堑，中国神话终于撑起一部全球级3A"
+    },
+    {
+      "title": "幻兽帕鲁",
+      "titleEn": "Palworld",
+      "category": "模拟经营",
+      "sales": 2500,
+      "downloads": 5000,
+      "rating": 8.0,
+      "note": "抓宠建造战斗三合一，开服即爆steam，手游玩家也一锅端"
+    },
+    {
+      "title": "EA 体育 FC 25",
+      "titleEn": "EA Sports FC 25",
+      "category": "体育竞速",
+      "sales": 2400,
+      "downloads": 3800,
+      "rating": 8.0,
+      "note": "高位逼抢与球员能力进化上线，年度足球旗舰依旧是稳定印钞机"
+    },
+    {
+      "title": "宇宙机器人",
+      "titleEn": "Astro Bot",
+      "category": "益智休闲",
+      "sales": 1600,
+      "downloads": 2000,
+      "rating": 9.2,
+      "note": "丝滑手感与藏彩蛋功力俱全，成了年末最惊喜的主机独占"
+    },
+    {
+      "title": "绝地潜兵2",
+      "titleEn": "Helldivers 2",
+      "category": "多人竞技",
+      "sales": 1500,
+      "downloads": 2000,
+      "rating": 8.5,
+      "note": "友军伤害与轨道炮齐飞，无限刷装备的狂欢撑起一整年"
+    },
+    {
+      "title": "艾尔登法环：暗夜君临",
+      "titleEn": "Elden Ring: Shadow of the Erdtree",
+      "category": "角色扮演",
+      "sales": 1300,
+      "downloads": 1700,
+      "rating": 8.8,
+      "note": "大型资料片把魂系难度再抬一级，米凯拉丝一战封神"
+    },
+    {
+      "title": "魔兽世界：巨龙时代",
+      "titleEn": "World of Warcraft: The War Within",
+      "category": "MMORPG",
+      "sales": 850,
+      "downloads": 1050,
+      "rating": 8.8,
+      "note": "化身巨龙史诗战役收官，经典职业专精系统依旧硬核耐刷"
+    },
+    {
+      "title": "暗黑破坏神4",
+      "titleEn": "Diablo IV",
+      "category": "角色扮演",
+      "sales": 800,
+      "downloads": 1000,
+      "rating": 7.5,
+      "note": "资料片与赛季更新不断，但刷宝疲劳让口碑始终难以回暖"
+    },
+    {
+      "title": "小丑牌",
+      "titleEn": "Balatro",
+      "category": "卡牌棋牌",
+      "sales": 700,
+      "downloads": 2000,
+      "rating": 9.0,
+      "note": "扑克牌型加小丑牌的组合爆炸，凭一己之力带火整个肉鸽赛道"
+    }
+  ],
+  "topDownloads": [
+    {
+      "title": "三角洲行动",
+      "titleEn": "Delta Force",
+      "category": "射击",
+      "sales": 300,
+      "downloads": 15000,
+      "rating": 8.1,
+      "note": "免费射击加真实军旅体验，撤离与烽火地带把下载量直接拉爆"
+    },
+    {
+      "title": "宝可梦卡牌游戏",
+      "titleEn": "Pokémon TCG Pocket",
+      "category": "卡牌棋牌",
+      "sales": 20,
+      "downloads": 15000,
+      "rating": 8.5,
+      "note": "十五分钟一局的手机卡牌对弈，靠IP号召力刷屏式揽客"
+    },
+    {
+      "title": "鸣潮",
+      "titleEn": "Wuthering Waves",
+      "category": "动作",
+      "sales": 0,
+      "downloads": 8000,
+      "rating": 8.3,
+      "note": "开放世界动作闯关配上顶流声优，开服即登顶下载榜"
+    },
+    {
+      "title": "使命召唤：黑色行动6",
+      "titleEn": "Call of Duty: Black Ops 6",
+      "category": "射击",
+      "sales": 2600,
+      "downloads": 6500,
+      "rating": 8.1,
+      "note": "多平台同步上线加上免费周末活动，把装机量推至系列新高"
+    },
+    {
+      "title": "街头霸王：决斗",
+      "titleEn": "Street Fighter: Duel",
+      "category": "格斗",
+      "sales": 0,
+      "downloads": 5200,
+      "rating": 7.6,
+      "note": "竖屏简化连段让格斗手游重回风口，IP粉基础盘足够厚实"
+    },
+    {
+      "title": "黑神话：悟空",
+      "titleEn": "Black Myth: Wukong",
+      "category": "冒险解谜",
+      "sales": 2500,
+      "downloads": 5000,
+      "rating": 9.1,
+      "note": "全球同步发售引爆下载，中外玩家一起排队进黄风岭"
+    },
+    {
+      "title": "幻兽帕鲁",
+      "titleEn": "Palworld",
+      "category": "模拟经营",
+      "sales": 2500,
+      "downloads": 5000,
+      "rating": 8.0,
+      "note": "开服三天百万在线，帕鲁梗与开箱视频带来海量自来水"
+    },
+    {
+      "title": "绝区零",
+      "titleEn": "Zenless Zone Zero",
+      "category": "动作",
+      "sales": 0,
+      "downloads": 5000,
+      "rating": 8.5,
+      "note": "都市潮酷动作配箱庭探索，Cut-in演出让动作RPG焕新"
+    },
+    {
+      "title": "漫威争锋",
+      "titleEn": "Marvel Rivals",
+      "category": "多人竞技",
+      "sales": 60,
+      "downloads": 4000,
+      "rating": 8.6,
+      "note": "免费英雄射击加上漫威角色阵容，年末档最凶猛的新入局者"
+    },
+    {
+      "title": "EA 体育 FC 25",
+      "titleEn": "EA Sports FC 25",
+      "category": "体育竞速",
+      "sales": 2400,
+      "downloads": 3800,
+      "rating": 8.0,
+      "note": "主机足球长线年货，靠终极球队模式稳住下载盘"
+    }
+  ],
+  "notable": [
+    "黑神话悟空首月销量破千万",
+    "幻兽帕鲁开服三天百万在线",
+    "三角洲行动免费射击屠榜",
+    "小丑牌带火肉鸽构筑热潮",
+    "艾尔登法环大型资料片发售",
+    "免费手游成全年下载主力"
+  ]
+}

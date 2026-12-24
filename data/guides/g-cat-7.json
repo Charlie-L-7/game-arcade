@@ -1,0 +1,146 @@
+{
+  "kind": "cat",
+  "title": "冒险解谜入门路线",
+  "scope": "适合零基础玩家，从轻度谜题到叙事解谜的四周上手规划",
+  "desc": "这份路线把冒险解谜拆成四个阶段：第一周用镜头与空间谜题建立直觉，第二个月上手观察推理类作品，进阶阶段挑战语言与世界机制，长期则投入叙事宏大的长篇佳作。每款都标注了推荐理由与上手前的准备事项。",
+  "stages": [
+    {
+      "stage": "第一阶段 · 第一周",
+      "goal": "用轻松直觉型谜题建立兴趣与观察习惯",
+      "tips": "先玩画面引导型作品，别一上来碰高难度推理，会劝退。",
+      "picks": [
+        {
+          "title": "汐",
+          "titleEn": "Ori and the Blind Forest",
+          "category": "冒险解谜",
+          "sales": 350,
+          "downloads": 980,
+          "rating": 9.0,
+          "note": "手绘森林配追逐机制，美术与操作都适合当入门第一作。"
+        },
+        {
+          "title": "纪念碑谷2",
+          "titleEn": "Monument Valley 2",
+          "category": "益智休闲",
+          "sales": 620,
+          "downloads": 1240,
+          "rating": 9.0,
+          "note": "几何错觉谜题轻松不费脑，手机碎片时间就能玩。"
+        },
+        {
+          "title": "第8号出口",
+          "titleEn": "The Exit 8",
+          "category": "冒险解谜",
+          "sales": 180,
+          "downloads": 400,
+          "rating": 8.5,
+          "note": "八分钟流程的小体量怪谈，零压力感受解谜氛围。"
+        }
+      ]
+    },
+    {
+      "stage": "第二阶段 · 第二个月",
+      "goal": "升级到需要观察与逻辑推理的中型作品",
+      "tips": "准备纸笔记录线索，卡关时先看环境细节而非攻略。",
+      "picks": [
+        {
+          "title": "画中世界",
+          "titleEn": "Gorogoa",
+          "category": "冒险解谜",
+          "sales": 130,
+          "downloads": 360,
+          "rating": 8.7,
+          "note": "十二幅画拼成叙事谜题，机制优雅是解谜迷必看。"
+        },
+        {
+          "title": "见证者",
+          "titleEn": "The Witness",
+          "category": "益智休闲",
+          "sales": 250,
+          "downloads": 320,
+          "rating": 9.2,
+          "note": "海岛面板谜题层层递进，适合练系统性思考。"
+        },
+        {
+          "title": "奥伯拉丁的回归",
+          "titleEn": "Return of the Obra Dinn",
+          "category": "冒险解谜",
+          "sales": 150,
+          "downloads": 300,
+          "rating": 9.0,
+          "note": "靠数字与线索推理还原真相，是侦探式解谜典范。"
+        }
+      ]
+    },
+    {
+      "stage": "第三阶段 · 进阶",
+      "goal": "挑战语言与世界规则类的高难度解谜",
+      "tips": "别怕看百科与翻译，制作组准备了大量隐藏设定资料。",
+      "picks": [
+        {
+          "title": "星际拓荒",
+          "titleEn": "Outer Wilds",
+          "category": "独立佳作",
+          "sales": 400,
+          "downloads": 900,
+          "rating": 9.0,
+          "note": "靠知识而非操作解谜，意识到真相那一刻终生难忘。"
+        },
+        {
+          "title": "塔洛斯的原理2",
+          "titleEn": "The Talos Principle 2",
+          "category": "冒险解谜",
+          "sales": 45,
+          "downloads": 160,
+          "rating": 8.6,
+          "note": "科幻哲学加逻辑谜题，难度陡升但结构极其严谨。"
+        },
+        {
+          "title": "圣埃萨的诗篇",
+          "titleEn": "Chants of Sennaar",
+          "category": "冒险解谜",
+          "sales": 100,
+          "downloads": 250,
+          "rating": 8.8,
+          "note": "破解多族语言与文字，读懂规则就豁然开朗。"
+        }
+      ]
+    },
+    {
+      "stage": "第四阶段 · 长期",
+      "goal": "投入叙事厚重的大作，养成长期游玩节奏",
+      "tips": "预留连续时间，配合攻略与设定集食用体验最佳。",
+      "picks": [
+        {
+          "title": "巫师3：狂猎",
+          "titleEn": "The Witcher 3: Wild Hunt",
+          "category": "冒险解谜",
+          "sales": 5000,
+          "downloads": 8200,
+          "rating": 9.2,
+          "note": "开放世界支线也是谜题，长期玩家口碑标杆。"
+        },
+        {
+          "title": "光与影：33号远征队",
+          "titleEn": "Clair Obscur: Expedition 33",
+          "category": "冒险解谜",
+          "sales": 1500,
+          "downloads": 2600,
+          "rating": 9.0,
+          "note": "回合制战斗里嵌解谜，叙事与玩法融合得极漂亮。"
+        },
+        {
+          "title": "深海迷航2",
+          "titleEn": "Subnautica 2",
+          "category": "冒险解谜",
+          "sales": 1600,
+          "downloads": 2800,
+          "rating": 8.9,
+          "note": "自由探索与资源解谜并存，几十小时沉浸体验。"
+        }
+      ]
+    }
+  ],
+  "budget": "四阶段预算建议：先花三十到六十元买第一款尝鲜，试玩不满意就换；确认喜好后再逐步购入后期大作，可用打折季与捆绑包把总价压到三百元以内。",
+  "starter": "第一周就从《汐》开始，配《纪念碑谷2》调剂。两者难度低、画面美，几十小时内就能建立对冒险解谜的信心。"
+}

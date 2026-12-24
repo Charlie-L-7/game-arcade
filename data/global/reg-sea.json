@@ -1,0 +1,120 @@
+{
+ "region": "东南亚",
+ "primaryLang": "多语种",
+ "desc": "东南亚是全球移动游戏规模最大、增速最快的区域，印尼、越南、泰国、菲律宾贡献主要下载量，安卓中低端机与网络波动是硬约束。玩家以免费竞技类MOBA和大逃杀为日常，开黑直播极普遍，本地电子钱包与话费充值推动小额高频付费。",
+ "topPlatforms": [
+  {
+   "name": "Android / Google Play",
+   "share": "占下载量七成以上，绝对主导地位"
+  },
+  {
+   "name": "iOS / App Store",
+   "share": "接近两成，菲律宾与新加坡用户付费能力更强"
+  },
+  {
+   "name": "PC（Steam 等）",
+   "share": "下载占比很小，但端游与跨端产品收入占比可观"
+  },
+  {
+   "name": "TapTap 与本地应用商店",
+   "share": "体量不大，但在新游口碑与预约上话语权突出"
+  }
+ ],
+ "topGenres": [
+  {
+   "name": "多人竞技",
+   "heat": "MOBA 是绝对霸主，印尼与菲律宾网吧、校园队伍极密集"
+  },
+  {
+   "name": "射击",
+   "heat": "大逃杀与轻量射击长期霸榜，直播观看量直接带动下载"
+  },
+  {
+   "name": "角色扮演",
+   "heat": "二次元与开放世界产品在泰国、越南上升最快"
+  },
+  {
+   "name": "益智休闲",
+   "heat": "碎片时间需求巨大，跑酷与消除是留存基本盘"
+  },
+  {
+   "name": "策略",
+   "heat": "本地化SLG与城建出海，从印尼反哺全球市场"
+  }
+ ],
+ "milestones": [
+  {
+   "year": 2016,
+   "event": "沐瞳科技在东南亚上线《Mobile Legends》，此后长期霸占区域MOBA榜首"
+  },
+  {
+   "year": 2017,
+   "event": "Garena推出《Free Fire》，低配机优化让它迅速风靡印尼与越南"
+  },
+  {
+   "year": 2020,
+   "event": "《英雄联盟手游》Wild Rift全球上线，东南亚成首发主战场与最大用户来源"
+  },
+  {
+   "year": 2021,
+   "event": "区域玩家规模突破四亿，本地工作室批量出海并反哺欧美市场"
+  }
+ ],
+ "flagship": [
+  {
+   "title": "自由火线",
+   "titleEn": "Free Fire",
+   "category": "射击",
+   "sales": 25000000,
+   "downloads": 1200000000,
+   "rating": 4.1,
+   "note": "东南亚下载量最高的射击手游，低配适配让它在印尼碾压同类。"
+  },
+  {
+   "title": "传说对决",
+   "titleEn": "Mobile Legends: Bang Bang",
+   "category": "多人竞技",
+   "sales": 20000000,
+   "downloads": 800000000,
+   "rating": 4.2,
+   "note": "东南亚最主流的MOBA，赛事与战队文化成熟，社群黏性极强。"
+  },
+  {
+   "title": "绝地求生手游",
+   "titleEn": "PUBG Mobile",
+   "category": "射击",
+   "sales": 30000000,
+   "downloads": 1500000000,
+   "rating": 4.0,
+   "note": "与Free Fire瓜分大逃杀市场，靠电竞联赛维持长线热度。"
+  },
+  {
+   "title": "王者荣耀",
+   "titleEn": "Honor of Kings",
+   "category": "多人竞技",
+   "sales": 15000000,
+   "downloads": 700000000,
+   "rating": 4.2,
+   "note": "泰国、越南玩家基础深厚，本地化赛事拉动用户回流。"
+  },
+  {
+   "title": "地铁跑酷",
+   "titleEn": "Subway Surfers",
+   "category": "益智休闲",
+   "sales": 8000000,
+   "downloads": 600000000,
+   "rating": 4.4,
+   "note": "几乎人手一款的入门跑酷，低门槛决定了它的国民级地位。"
+  },
+  {
+   "title": "原神",
+   "titleEn": "Genshin Impact",
+   "category": "角色扮演",
+   "sales": 8000000,
+   "downloads": 300000000,
+   "rating": 4.3,
+   "note": "二次元开放世界在区域的成功标杆，带玩家进入中重度市场。"
+  }
+ ],
+ "tips": "优先选轻量免费竞技产品并绑定本地钱包支付；中重度角色扮演建议先试玩，确认网络与画质后再充值。"
+}

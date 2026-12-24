@@ -1,0 +1,198 @@
+{
+  "year": 2016,
+  "headline": "战火重启与手游称王交错的2016年度全景",
+  "totalGames": 1250,
+  "totalSales": 14800,
+  "topSales": [
+    {
+      "title": "守望先锋",
+      "titleEn": "Overwatch",
+      "category": "多人竞技",
+      "sales": 1200,
+      "downloads": 2600,
+      "rating": 8.8,
+      "note": "英雄射击融合重构团队竞技，全球电竞联赛同年启动"
+    },
+    {
+      "title": "战地1",
+      "titleEn": "Battlefield 1",
+      "category": "射击",
+      "sales": 1400,
+      "downloads": 1500,
+      "rating": 8.6,
+      "note": "重返一战冷兵器战场，无主机独占成就口碑封神"
+    },
+    {
+      "title": "使命召唤：无限战争",
+      "titleEn": "Call of Duty: Infinite Warfare",
+      "category": "射击",
+      "sales": 1300,
+      "downloads": 1200,
+      "rating": 7.5,
+      "note": "科幻重启系列，品质与销量表现两极分化"
+    },
+    {
+      "title": "FIFA 17",
+      "titleEn": "FIFA 17",
+      "category": "体育竞速",
+      "sales": 1500,
+      "downloads": 1300,
+      "rating": 8.2,
+      "note": "年度最畅销足球大作，虚构球员再度引发热议"
+    },
+    {
+      "title": "文明6",
+      "titleEn": "Sid Meier's Civilization VI",
+      "category": "策略",
+      "sales": 500,
+      "downloads": 400,
+      "rating": 8.8,
+      "note": "重返策略巅峰，文明Worker与外交系统再度封神"
+    },
+    {
+      "title": "巫师3：狂猎 - 血与酒",
+      "titleEn": "The Witcher 3: Blood and Wine",
+      "category": "角色扮演",
+      "sales": 700,
+      "downloads": 600,
+      "rating": 9.2,
+      "note": "年度最佳RPG续作，新地图与红酒之城好评如潮"
+    },
+    {
+      "title": "黑暗之魂3",
+      "titleEn": "Dark Souls III",
+      "category": "角色扮演",
+      "sales": 250,
+      "downloads": 350,
+      "rating": 9.3,
+      "note": "魂系动作巅峰，节奏与关卡设计公认教科书级"
+    },
+    {
+      "title": "崩坏3",
+      "titleEn": "Honkai Impact 3",
+      "category": "角色扮演",
+      "sales": 550,
+      "downloads": 3500,
+      "rating": 8.4,
+      "note": "3D动作手游扛鼎，国产二次元崛起的标志"
+    },
+    {
+      "title": "阴阳师",
+      "titleEn": "Onmyoji",
+      "category": "卡牌棋牌",
+      "sales": 700,
+      "downloads": 3000,
+      "rating": 8.5,
+      "note": "和风卡牌爆款，网易手游生涯的最强答卷"
+    },
+    {
+      "title": "生化危机7",
+      "titleEn": "Resident Evil 7 Biohazard",
+      "category": "恐怖生存",
+      "sales": 400,
+      "downloads": 500,
+      "rating": 8.7,
+      "note": "第一人称恐怖回归，回归箱庭玩法重获新生"
+    }
+  ],
+  "topDownloads": [
+    {
+      "title": "宝可梦GO",
+      "titleEn": "Pokemon GO",
+      "category": "益智休闲",
+      "sales": 20,
+      "downloads": 5000,
+      "rating": 7.8,
+      "note": "AR现象级爆红，首周即刷新全球手游下载纪录"
+    },
+    {
+      "title": "崩坏3",
+      "titleEn": "Honkai Impact 3",
+      "category": "角色扮演",
+      "sales": 550,
+      "downloads": 3500,
+      "rating": 8.4,
+      "note": "画面表现惊艳，版本节奏失衡引发玩家抱怨"
+    },
+    {
+      "title": "阴阳师",
+      "titleEn": "Onmyoji",
+      "category": "卡牌棋牌",
+      "sales": 700,
+      "downloads": 3000,
+      "rating": 8.5,
+      "note": "美术圈粉无数，长线运营保持稳定的内容输出"
+    },
+    {
+      "title": "皇室战争",
+      "titleEn": "Clash Royale",
+      "category": "卡牌棋牌",
+      "sales": 300,
+      "downloads": 2800,
+      "rating": 8.3,
+      "note": "三分钟一局的实时卡牌对战，电竞化后运营稳健"
+    },
+    {
+      "title": "传说对决",
+      "titleEn": "Arena of Valor",
+      "category": "多人竞技",
+      "sales": 400,
+      "downloads": 2600,
+      "rating": 8.0,
+      "note": "MOBA手游出海代表作，跨区赛事带动下载长尾"
+    },
+    {
+      "title": "守望先锋",
+      "titleEn": "Overwatch",
+      "category": "多人竞技",
+      "sales": 1200,
+      "downloads": 2400,
+      "rating": 8.8,
+      "note": "上手门槛偏低，职业联赛推动用户规模持续暴涨"
+    },
+    {
+      "title": "舞力全开2017",
+      "titleEn": "Just Dance 2017",
+      "category": "音舞游戏",
+      "sales": 60,
+      "downloads": 2200,
+      "rating": 7.0,
+      "note": "音舞品类长青，客厅体感派对继续占领主机"
+    },
+    {
+      "title": "纪念碑谷2",
+      "titleEn": "Monument Valley 2",
+      "category": "益智休闲",
+      "sales": 40,
+      "downloads": 2000,
+      "rating": 8.7,
+      "note": "几何解谜美学巅峰，续作延续幻境建筑叙事"
+    },
+    {
+      "title": "绝地求生",
+      "titleEn": "PUBG",
+      "category": "恐怖生存",
+      "sales": 900,
+      "downloads": 1900,
+      "rating": 8.5,
+      "note": "年末抢先体验引爆大逃杀，百人同场改写射击史"
+    },
+    {
+      "title": "星露谷物语",
+      "titleEn": "Stardew Valley",
+      "category": "沙盒创造",
+      "sales": 150,
+      "downloads": 1800,
+      "rating": 9.0,
+      "note": "像素农场生活模拟，独立极客之作销量破百万"
+    }
+  ],
+  "notable": [
+    "《绝地求生》年末上线引爆大逃杀热潮",
+    "《宝可梦GO》AR创新席卷全球手游",
+    "《黑暗之魂3》魂系口碑再攀年度高峰",
+    "《无人深空》首发信任危机引发退款潮",
+    "《文明6》重夺年度策略游戏桂冠",
+    "《Undertale》独立神作感动全球"
+  ]
+}

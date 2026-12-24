@@ -1,0 +1,79 @@
+{
+  "developer": "Bethesda Game Studios",
+  "country": "美国",
+  "founded": 1986,
+  "size": "约 2500 人的多工作室集团，主体团队约 1500 人",
+  "genre": "角色扮演、射击、冒险解谜",
+  "desc": "Bethesda 前身是 1986 年成立的 Bethesda Softworks，以《上古卷轴》《辐射》《毁灭战士》三条长线产品线闻名，是自研引擎与开放世界能力的标杆。2014 年被微软收购成为 Xbox 第一方工作室，采用多卫星团队共享中台技术栈的分布式开发模式。",
+  "timeline": [
+    {
+      "year": 1986,
+      "event": "Bethesda Softworks 在马里兰州成立，早期以 DOS 软件起家"
+    },
+    {
+      "year": 1994,
+      "event": "《上古卷轴》初代于 DOS 发售，开放世界与对话系统奠定品牌"
+    },
+    {
+      "year": 2014,
+      "event": "微软收购 ZeniMax，Bethesda 整建成为 Xbox 第一方工作室"
+    },
+    {
+      "year": 2015,
+      "event": "《辐射4》全球发售并破千万份，重塑开放世界叙事与阵营任务"
+    },
+    {
+      "year": 2023,
+      "event": "Creation Engine 2.0 与《星空》登场，开启程序化星球探索"
+    }
+  ],
+  "signature": [
+    {
+      "title": "辐射4",
+      "titleEn": "Fallout 4",
+      "category": "角色扮演",
+      "sales": 1300,
+      "downloads": 2000,
+      "rating": 8.7,
+      "note": "对话与阵营塑造的教科书，废土叙事深度罕有对手"
+    },
+    {
+      "title": "天际：特别版",
+      "titleEn": "Skyrim Special Edition",
+      "category": "角色扮演",
+      "sales": 800,
+      "downloads": 1600,
+      "rating": 8.6,
+      "note": "重制画质与引擎稳定性兼得，mod 生态极为繁荣"
+    },
+    {
+      "title": "毁灭战士（2016）",
+      "titleEn": "DOOM (2016)",
+      "category": "射击",
+      "sales": 300,
+      "downloads": 500,
+      "rating": 8.5,
+      "note": "高速推进战斗与可打断处刑，重塑 FPS 节奏基准"
+    },
+    {
+      "title": "印第安纳·琼斯与伟大的圆环",
+      "titleEn": "Indiana Jones and the Great Circle",
+      "category": "冒险解谜",
+      "sales": 100,
+      "downloads": 150,
+      "rating": 7.8,
+      "note": "影视 IP 首度自研化，潜行解谜扎实但体量偏小"
+    },
+    {
+      "title": "星空",
+      "titleEn": "Starfield",
+      "category": "角色扮演",
+      "sales": 1300,
+      "downloads": 2200,
+      "rating": 8.2,
+      "note": "Creation 2.0 技术力足，任务设计与平衡性争议明显"
+    }
+  ],
+  "totalSales": 3800,
+  "notable": "《辐射4》与《星空》让它同时手握两条顶级开放世界长线，稳居开放世界技术标准的定义者。"
+}

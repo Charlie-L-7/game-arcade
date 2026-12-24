@@ -1,0 +1,146 @@
+{
+  "kind": "plat",
+  "title": "Xbox平台入门路线",
+  "scope": "面向刚入手Xbox主机的新手，用四个阶段覆盖Xbox One到Series X世代的代表作与订阅玩法",
+  "desc": "Xbox 的入门路径比想象中清晰：Xbox One 世代用光环与战争机器确立独占手感，中期靠极限竞速与我的世界拉进新玩家，Series X 世代由光环无限重启招牌，Game Pass 再把上百款作品变成按月订阅。按这四阶段买，第一笔预算就不会浪费。",
+  "stages": [
+    {
+      "stage": "第一阶段：Xbox One 世代入门",
+      "goal": "摸清主机手感与第一方作品基调，选到不踩雷的代表作",
+      "tips": "这一代优先买独占，光环与战争机器的手感体验别处难以复制，先玩再买更稳妥",
+      "picks": [
+        {
+          "title": "光环5：守卫者",
+          "titleEn": "Halo 5: Guardians",
+          "category": "射击",
+          "sales": 850,
+          "downloads": 0,
+          "rating": 8.4,
+          "note": "被低估的独占里程碑，护盾机制让射击手感重新回到纯正军事科幻味"
+        },
+        {
+          "title": "古墓丽影：崛起",
+          "titleEn": "Rise of the Tomb Raider",
+          "category": "冒险解谜",
+          "sales": 700,
+          "downloads": 1200,
+          "rating": 8.3,
+          "note": "重装后的探险更扎实，资源与篝火存档适合作为第一款单人通关"
+        },
+        {
+          "title": "极限竞速：地平线4",
+          "titleEn": "Forza Horizon 4",
+          "category": "体育竞速",
+          "sales": 2200,
+          "downloads": 4000,
+          "rating": 8.9,
+          "note": "开放世界赛车入门首选，昼夜天气与英国景深是Xbox画面招牌"
+        }
+      ]
+    },
+    {
+      "stage": "第二阶段：扩充自己的第一方偏好",
+      "goal": "从射击转向策略、沙盒与生存，找到自己愿意长线投入的类型",
+      "tips": "跨世代作品在老 Xbox One 上常被优化到帧数受限，先确认硬件再决定是否购入",
+      "picks": [
+        {
+          "title": "文明6",
+          "titleEn": "Sid Meier's Civilization VI",
+          "category": "策略",
+          "sales": 3300,
+          "downloads": 5200,
+          "rating": 8.6,
+          "note": "回合制长跑型杰作，进Game Pass后更容易一局接一局停不下来"
+        },
+        {
+          "title": "我的世界",
+          "titleEn": "Minecraft",
+          "category": "沙盒创造",
+          "sales": 3000,
+          "downloads": 9000,
+          "rating": 8.6,
+          "note": "微软全资后的主机常驻款，创造与生存两套玩法覆盖全年龄"
+        },
+        {
+          "title": "消逝的光芒",
+          "titleEn": "Dying Light",
+          "category": "恐怖生存",
+          "sales": 2000,
+          "downloads": 3300,
+          "rating": 8.0,
+          "note": "跑酷加末世生存，是Xbox恐怖向发行中销量最稳的一批作品"
+        }
+      ]
+    },
+    {
+      "stage": "第三阶段：Series X 世代与订阅红利",
+      "goal": "体验新一代性能与Game Pass机制，尝到独占与跨平台的新鲜感",
+      "tips": "订阅期内别急着买旧世代大作，先用月费覆盖数百款库，重复率低再单独入手",
+      "picks": [
+        {
+          "title": "光环：无限",
+          "titleEn": "Halo Infinite",
+          "category": "射击",
+          "sales": 1800,
+          "downloads": 2900,
+          "rating": 8.0,
+          "note": "跨平台免费上线让它成为订阅拉新入口，钩爪运动是最大卖点"
+        },
+        {
+          "title": "极限竞速：地平线5",
+          "titleEn": "Forza Horizon 5",
+          "category": "体育竞速",
+          "sales": 2000,
+          "downloads": 3500,
+          "rating": 8.7,
+          "note": "把开放世界赛车做成嘉年华，墨西哥场景与光照表现无可替代"
+        },
+        {
+          "title": "盗贼之海",
+          "titleEn": "Sea of Thieves",
+          "category": "冒险解谜",
+          "sales": 400,
+          "downloads": 500,
+          "rating": 8.4,
+          "note": "划船夺宝的派对式合作，Xbox独占与订阅叠加后长线热度最高"
+        }
+      ]
+    },
+    {
+      "stage": "第四阶段：长期收藏与跨世代补完",
+      "goal": "补上高质量角色扮演与格斗作品，建立自己的主机游戏库",
+      "tips": "跨世代移植常有帧率与画质妥协，Series X 上再补旧作更划算，也更值得入手实体盘",
+      "picks": [
+        {
+          "title": "星空",
+          "titleEn": "Starfield",
+          "category": "角色扮演",
+          "sales": 1300,
+          "downloads": 1500,
+          "rating": 8.2,
+          "note": " Bethesda的太空沙盒 RPG，自由探索与改装飞船是核心乐趣"
+        },
+        {
+          "title": "街头霸王6",
+          "titleEn": "Street Fighter 6",
+          "category": "格斗",
+          "sales": 500,
+          "downloads": 620,
+          "rating": 8.5,
+          "note": "重制系统与斗气能量上手友好，新手也能打出观赏性对局"
+        },
+        {
+          "title": "仁王3",
+          "titleEn": "Nioh 3",
+          "category": "动作",
+          "sales": 100,
+          "downloads": 200,
+          "rating": 8.8,
+          "note": "日式硬核魂系代表作，招式派生与处刑系统让战斗极有密度"
+        }
+      ]
+    }
+  ],
+  "budget": "首笔预算优先花在订阅加一款第一方独占上，月费百余元即可覆盖数百款游戏，旧世代作品等打折再补。",
+  "starter": "第一款玩光环5：守卫者或极限竞速：地平线4，前者验证手感，后者最容易拿到成就感。"
+}

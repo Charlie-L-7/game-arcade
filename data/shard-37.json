@@ -1,0 +1,714 @@
+[
+  {
+    "id": 37001,
+    "title": "极限竞速：地平线 5",
+    "titleEn": "Forza Horizon 5",
+    "category": "体育竞速",
+    "sub": "竞速模拟",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Playground Games",
+    "publisher": "Xbox Game Studios",
+    "sales": 1200,
+    "downloads": 2800,
+    "rating": 9.0,
+    "reviews": 118000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "开放世界",
+      "竞速",
+      "风景",
+      "收集养成",
+      "联机"
+    ],
+    "summary": "在活生生的墨西哥大地上开启嘉年华式竞速，数百种经典与试验车型、动态天气与巨型风墙跳跃让风景本身成为赛道，音画与改装深度业内顶尖。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 37002,
+    "title": "极限竞速：GT",
+    "titleEn": "Forza Motorsport",
+    "category": "体育竞速",
+    "sub": "竞速模拟",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Turn 10 Studios",
+    "publisher": "Xbox Game Studios",
+    "sales": 130,
+    "downloads": 400,
+    "rating": 8.4,
+    "reviews": 13000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "模拟驾驶",
+      "真实物理",
+      "赛道竞速",
+      "方向盘适配"
+    ],
+    "summary": "主打硬核拟真的正统竞速模拟，轮胎温度、悬挂调校与刹车点细节一比一还原，官方认证的赛道认证积分让硬核玩家欲罢不能。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 37003,
+    "title": "极品飞车：热度",
+    "titleEn": "Need for Speed Heat",
+    "category": "体育竞速",
+    "sub": "开放世界竞速",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Criterion Games",
+    "publisher": "EA",
+    "sales": 700,
+    "downloads": 1400,
+    "rating": 8.4,
+    "reviews": 46000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "开放世界",
+      "警匪追逃",
+      "速度感",
+      "改装"
+    ],
+    "summary": "以夏洛克式警匪追逐为骨架的白日竞速，玩家在阳光海岸小镇与警车周旋，通缉等级越高赏金越丰厚，速度与反追踪的博弈张力十足。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 37004,
+    "title": "极品飞车：地平线",
+    "titleEn": "Need for Speed Unbound",
+    "category": "体育竞速",
+    "sub": "开放世界竞速",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Criterion Games",
+    "publisher": "EA",
+    "sales": 300,
+    "downloads": 700,
+    "rating": 8.0,
+    "reviews": 29000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "街头赛车",
+      "涂装",
+      "联机竞速",
+      "赛季"
+    ],
+    "summary": "带霓虹涂装与街头改装文化的开放世界竞速，车辆损伤与贴纸系统极具个性，线上季度赛制与好友自定义赛事支撑了长线运营。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 37005,
+    "title": "尘埃拉力赛",
+    "titleEn": "DiRT Rally",
+    "category": "体育竞速",
+    "sub": "拉力赛",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Codemasters",
+    "publisher": "Codemasters",
+    "sales": 80,
+    "downloads": 210,
+    "rating": 8.5,
+    "reviews": 9200,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "拉力",
+      "硬核模拟",
+      "路书",
+      "团队合作"
+    ],
+    "summary": "以真实拉力车手生涯为蓝本的硬核驾驶作品，路书语音提示、轮胎管理与草地泥泞路面模拟拉满，四人同屏合作是最佳体验方式。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 37006,
+    "title": "尘埃拉力赛 3.0",
+    "titleEn": "DiRT Rally 3.0",
+    "category": "体育竞速",
+    "sub": "拉力赛",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "Codemasters",
+    "publisher": "Codemasters",
+    "sales": 100,
+    "downloads": 260,
+    "rating": 8.6,
+    "reviews": 11000,
+    "price": 198,
+    "isFree": false,
+    "tags": [
+      "拉力",
+      "生涯模式",
+      "自定义赛事",
+      "竞速"
+    ],
+    "summary": "历代拉力作品口碑最稳的一代，覆盖八十余场官方认证赛事与生涯剧本，自定义赛事工具强大，握把操控与回放系统被车迷反复称赞。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 37007,
+    "title": "F1 2020",
+    "titleEn": "F1 2020",
+    "category": "体育竞速",
+    "sub": "赛车模拟",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Codemasters",
+    "publisher": "Codemasters",
+    "sales": 200,
+    "downloads": 500,
+    "rating": 8.8,
+    "reviews": 21000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "一级方程式",
+      "官方授权",
+      "生涯",
+      "车队经营"
+    ],
+    "summary": "官方授权的一级方程式年度作品，含二十支车队与全赛季合同制生涯，赛后的车队经营与技术研发让粉丝既能开车也能当经理。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 37008,
+    "title": "F1 22",
+    "titleEn": "F1 22",
+    "category": "体育竞速",
+    "sub": "赛车模拟",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Codemasters",
+    "publisher": "Codemasters",
+    "sales": 150,
+    "downloads": 420,
+    "rating": 8.7,
+    "reviews": 16000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "一级方程式",
+      "手感升级",
+      "生涯",
+      "竞速"
+    ],
+    "summary": "在物理引擎与操控反馈上全面打磨的一代，弯中出弯推力更可控，加入动态天气与更多经典赛道，方向盘玩家称其为近年最扎实的一作。",
+    "accent": "#f15bb5"
+  },
+  {
+    "id": 37009,
+    "title": "GT 赛车 7",
+    "titleEn": "Gran Turismo 7",
+    "category": "体育竞速",
+    "sub": "竞速模拟",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Polyphony Digital",
+    "publisher": "Sony Interactive Entertainment",
+    "sales": 900,
+    "downloads": 1800,
+    "rating": 8.5,
+    "reviews": 62000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "驾驶模拟",
+      "经典车",
+      "收集养成",
+      "赛事"
+    ],
+    "summary": "四十余年赛车游戏史的集大成者，海量真实名车与还原度极高的赛道构成核心魅力，从学徒赛到 GT 冠军的职业晋级路线清晰耐玩。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 37010,
+    "title": "Wreckfest 竞速传奇",
+    "titleEn": "Wreckfest",
+    "category": "体育竞速",
+    "sub": "碰撞竞速",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "Bugbear Entertainment",
+    "publisher": "THQ Nordic",
+    "sales": 300,
+    "downloads": 640,
+    "rating": 8.4,
+    "reviews": 26000,
+    "price": 198,
+    "isFree": false,
+    "tags": [
+      "撞车",
+      "欢乐向",
+      "多人联机",
+      "载具"
+    ],
+    "summary": "主打撞车与钣金的欢乐竞技场，每场混战后车辆面目全非却不影响操控，节日模式与联机对抗让派对效果拉满，物理反馈夸张但极其上瘾。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": 37011,
+    "title": "全明星竞速 2",
+    "titleEn": "The Crew 2",
+    "category": "体育竞速",
+    "sub": "开放世界竞速",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Ivory Tower",
+    "publisher": "Ubisoft",
+    "sales": 350,
+    "downloads": 720,
+    "rating": 8.0,
+    "reviews": 23000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "开放世界",
+      "越野",
+      "航空",
+      "联机"
+    ],
+    "summary": "从陆地赛道延伸到山路、沙漠与海岸线的开放世界竞速，飞机跳伞与摩托越野加入车队系统，收集与改装深度让四年后的长线运营依旧热闹。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 37012,
+    "title": "索尼克全明星赛车",
+    "titleEn": "Team Sonic Racing",
+    "category": "体育竞速",
+    "sub": "团队竞速",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "Sumo Digital",
+    "publisher": "Sega",
+    "sales": 200,
+    "downloads": 400,
+    "rating": 8.3,
+    "reviews": 15000,
+    "price": 218,
+    "isFree": false,
+    "tags": [
+      "角色竞速",
+      "组队",
+      "道具赛",
+      "情怀"
+    ],
+    "summary": "索尼克角色驾驶同款车的团队竞速，空中冲刺、螺旋机与道具乱斗让赛道节奏多变，三人成组配合的战术乐趣明显强于单纯竞速。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 37013,
+    "title": "NBA 2K20",
+    "titleEn": "NBA 2K20",
+    "category": "体育竞速",
+    "sub": "体育模拟",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "Visual Concepts",
+    "publisher": "2K Sports",
+    "sales": 500,
+    "downloads": 900,
+    "rating": 8.3,
+    "reviews": 19000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "篮球",
+      "经营模式",
+      "线上联赛",
+      "真实手感"
+    ],
+    "summary": "球员名单与球场细节还原度极高的篮球模拟，我的球队经营模式加入自建球馆与赞助商经营，线上王朝与公园模式留住大量玩家。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 37014,
+    "title": "NBA 2K21",
+    "titleEn": "NBA 2K21",
+    "category": "体育竞速",
+    "sub": "体育模拟",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "Visual Concepts",
+    "publisher": "2K",
+    "sales": 350,
+    "downloads": 620,
+    "rating": 7.8,
+    "reviews": 13000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "篮球",
+      "线上模式",
+      "次世代",
+      "生涯"
+    ],
+    "summary": "跨世代版本带来更强的球员动作表现与街机化投篮手感，次世代主机端画质大幅提升，线上服务器体验与养成节奏成为主要争议点。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 37015,
+    "title": "EA Sports FC 24",
+    "titleEn": "EA Sports FC 24",
+    "category": "体育竞速",
+    "sub": "体育模拟",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "EA Vancouver",
+    "publisher": "EA",
+    "sales": 2500,
+    "downloads": 3500,
+    "rating": 8.4,
+    "reviews": 92000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "足球",
+      "授权联赛",
+      "生涯",
+      "球队养成"
+    ],
+    "summary": "更换授权后的足球旗舰，顶级联赛与俱乐部完整授权，全新的球员跑位系统让防守更立体，Ultimate Team 与终极球队模式持续贡献长线收入。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 37016,
+    "title": "FIFA 19",
+    "titleEn": "FIFA 19",
+    "category": "体育竞速",
+    "sub": "体育模拟",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "EA Canada",
+    "publisher": "EA",
+    "sales": 3000,
+    "downloads": 4000,
+    "rating": 8.3,
+    "reviews": 105000,
+    "price": 248,
+    "isFree": false,
+    "tags": [
+      "足球",
+      "世界杯",
+      "终极球队",
+      "生涯"
+    ],
+    "summary": "包含世界杯与欧冠授权的足球系列顶点之作，重做后的防守 AI 与更强的传中手感让比赛更接近电视转播，全球销量一度突破三千万套。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 37017,
+    "title": "实况足球 eFootball",
+    "titleEn": "eFootball",
+    "category": "体育竞速",
+    "sub": "体育模拟",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "Konami",
+    "publisher": "Konami",
+    "sales": 200,
+    "downloads": 3200,
+    "rating": 6.8,
+    "reviews": 32000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "足球",
+      "免费",
+      "画质升级",
+      "服务器"
+    ],
+    "summary": "从买断制转为免费长线运营的足球游戏，重制后的画面与更细的操作设定诚意十足，但上线初期的服务器拥堵与平衡问题引发了部分玩家流失。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 37018,
+    "title": "Madden NFL 24",
+    "titleEn": "Madden NFL 24",
+    "category": "体育竞速",
+    "sub": "体育模拟",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "EA Tiburon",
+    "publisher": "EA",
+    "sales": 700,
+    "downloads": 1200,
+    "rating": 8.0,
+    "reviews": 26000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "美式橄榄球",
+      "授权联赛",
+      "生涯",
+      "阵容编辑"
+    ],
+    "summary": "以 NFL 授权与授权球队为核心的橄榄球模拟，球员跑动路线与传球预判被玩家称为最像电视转播的一年， Franchise 模式仍是长线留存关键。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 37019,
+    "title": "UFC 5",
+    "titleEn": "EA Sports UFC 5",
+    "category": "体育竞速",
+    "sub": "格斗体育",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "EA Canada",
+    "publisher": "EA",
+    "sales": 250,
+    "downloads": 520,
+    "rating": 8.2,
+    "reviews": 12000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "综合格斗",
+      "授权",
+      "真人打击",
+      "生涯"
+    ],
+    "summary": "引入动画式快镜头与更真实的拳腿判定，每名选手拥有专属出拳风格与动画库，冠军之路模式与在线天梯构成完整的格斗循环。",
+    "accent": "#f15bb5"
+  },
+  {
+    "id": 37020,
+    "title": "雪地模拟：货运卡车",
+    "titleEn": "SnowRunner",
+    "category": "体育竞速",
+    "sub": "驾驶模拟",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "Saber Interactive",
+    "publisher": "Saber Interactive",
+    "sales": 300,
+    "downloads": 600,
+    "rating": 8.6,
+    "reviews": 21000,
+    "price": 198,
+    "isFree": false,
+    "tags": [
+      "越野",
+      "重型车辆",
+      "生存驾驶",
+      "泥雪"
+    ],
+    "summary": "把重型卡车开进无人雪原的硬核驾驶模拟，泥浆积雪深浅与货物重量决定每一次能否脱困，慢节奏却极具成就感的旅程被玩家津津乐道。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 37021,
+    "title": "极限骑行",
+    "titleEn": "Riders Republic",
+    "category": "体育竞速",
+    "sub": "极限运动",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "Ubisoft Annecy",
+    "publisher": "Ubisoft",
+    "sales": 150,
+    "downloads": 320,
+    "rating": 8.0,
+    "reviews": 9500,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "山地速降",
+      "极限运动",
+      "联机",
+      "竞速"
+    ],
+    "summary": "山地车速降、越野与自由骑混合的极限运动场，重力翻滚与空中姿态的物理表现夸张有趣，大地图自由骑行与赛事玩法并行不误。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 37022,
+    "title": "极限速降",
+    "titleEn": "Descenders",
+    "category": "体育竞速",
+    "sub": "极限运动",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "RageSquid",
+    "publisher": "No More Robots",
+    "sales": 30,
+    "downloads": 70,
+    "rating": 7.6,
+    "reviews": 3200,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "山地车",
+      "程序生成",
+      "街机",
+      "独立佳作"
+    ],
+    "summary": "程序生成的陡坡山脊上骑着山地车一路向下，空中转体与配速管理构成核心技巧，独立游戏小体量却做出爽快手感与画面风格统一的美术。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 37023,
+    "title": "Alto 的奥德赛",
+    "titleEn": "Alto's Odyssey",
+    "category": "体育竞速",
+    "sub": "跑酷竞速",
+    "year": 2018,
+    "platforms": [
+      "移动",
+      "PC",
+      "主机"
+    ],
+    "developer": "Snowman",
+    "publisher": "Snowman",
+    "sales": 20,
+    "downloads": 140,
+    "rating": 8.8,
+    "reviews": 6000,
+    "price": 30,
+    "isFree": false,
+    "tags": [
+      "无尽跑酷",
+      "冲浪",
+      "禅意",
+      "美术"
+    ],
+    "summary": "在流动如液体般的沙漠与海浪之上操控冲浪板滑行，转体、接墙与随音乐变化的环境构成疗愈的跑酷体验，被视为移动端美术标杆。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": 37024,
+    "title": "沥青 9：传奇",
+    "titleEn": "Asphalt 9: Legends",
+    "category": "体育竞速",
+    "sub": "街机竞速",
+    "year": 2019,
+    "platforms": [
+      "移动"
+    ],
+    "developer": "Gameloft",
+    "publisher": "Gameloft",
+    "sales": 0,
+    "downloads": 9000,
+    "rating": 7.2,
+    "reviews": 42000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "免费",
+      "街机",
+      "氮气加速",
+      "豪车收集"
+    ],
+    "summary": "移动端长线运营的街机竞速标杆，氮气冲刺与漂移连招爽快直接，超跑授权车款与实时多人对战支撑起庞大的车手社区。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 37025,
+    "title": "足球经理 2024",
+    "titleEn": "Football Manager 2024",
+    "category": "体育竞速",
+    "sub": "体育经营",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "移动"
+    ],
+    "developer": "Sports Interactive",
+    "publisher": "Sega",
+    "sales": 300,
+    "downloads": 560,
+    "rating": 8.5,
+    "reviews": 18000,
+    "price": 198,
+    "isFree": false,
+    "tags": [
+      "经理",
+      "战术",
+      "数据库",
+      "策略"
+    ],
+    "summary": "足球经营模拟的教科书式作品，庞大的球员数据库与转会谈判系统支撑极深的策略推演，战术板与球探系统的细节让管理瘾难以自拔。",
+    "accent": "#9b5de5"
+  }
+]

@@ -1,0 +1,116 @@
+{
+  "id": "battle-royale",
+  "name": "大逃杀演化史",
+  "criteria": "以单人收容、逐圈淘汰为核心机制或对后世影响深远的作品，按对品类的定义与推动程度排序。",
+  "desc": "本榜沿大逃杀从生存实验到全民竞技的脉络选出十二款作品。结论是：起点藏在沙盒生存游戏，PUBG 与 Fortnite 定下标准玩法，之后分化出建造、技能与派对线。",
+  "items": [
+    {
+      "title": "我的世界",
+      "titleEn": "Minecraft",
+      "category": "沙盒创造",
+      "sales": 30000,
+      "downloads": 50000,
+      "rating": 9.0,
+      "note": "大逃杀的真正源头，箱子与缩圈机制早于正式品类出现。"
+    },
+    {
+      "title": "H1Z1：大逃杀之王",
+      "titleEn": "H1Z1: King of the Kill",
+      "category": "射击",
+      "sales": 1000,
+      "downloads": 2000,
+      "rating": 6.5,
+      "note": "首款独立大逃杀作品，验证了缩圈生存射击的可行性。"
+    },
+    {
+      "title": "僵尸毁灭工程师",
+      "titleEn": "DayZ",
+      "category": "恐怖生存",
+      "sales": 500,
+      "downloads": 1500,
+      "rating": 8.0,
+      "note": "把生存资源与玩家对抗缝合，为后续大逃杀铺平道路。"
+    },
+    {
+      "title": "绝地求生",
+      "titleEn": "PUBG: Battlegrounds",
+      "category": "射击",
+      "sales": 4000,
+      "downloads": 8000,
+      "rating": 8.0,
+      "note": "首次让百人同图与安全区成为标准，定义了品类形态。"
+    },
+    {
+      "title": "堡垒之夜",
+      "titleEn": "Fortnite",
+      "category": "射击",
+      "sales": 3500,
+      "downloads": 6000,
+      "rating": 8.2,
+      "note": "建造加赛季运营，把大逃杀改造成持续更新的娱乐生态。"
+    },
+    {
+      "title": "荒野行动",
+      "titleEn": "Knives Out",
+      "category": "射击",
+      "sales": 1500,
+      "downloads": 3000,
+      "rating": 7.0,
+      "note": "国产率先吃下大逃杀红利，证明玩法在本土同样成立。"
+    },
+    {
+      "title": "和平精英",
+      "titleEn": "Peacekeeper Elite",
+      "category": "射击",
+      "sales": 5000,
+      "downloads": 12000,
+      "rating": 7.5,
+      "note": "移动端国民级产品，把大逃杀推向了最大规模的玩家群。"
+    },
+    {
+      "title": "Apex英雄",
+      "titleEn": "Apex Legends",
+      "category": "射击",
+      "sales": 800,
+      "downloads": 2500,
+      "rating": 8.5,
+      "note": "角色技能与复活机制，替大逃杀补上了操作与策略深度。"
+    },
+    {
+      "title": "使命召唤：战区",
+      "titleEn": "Call of Duty: Warzone",
+      "category": "射击",
+      "sales": 2000,
+      "downloads": 4000,
+      "rating": 8.0,
+      "note": "用买命与连杀机制重构对抗节奏，主打快节奏射击。"
+    },
+    {
+      "title": "永劫无间",
+      "titleEn": "NARAKA: BLADEPOINT",
+      "category": "动作",
+      "sales": 2000,
+      "downloads": 3500,
+      "rating": 7.8,
+      "note": "近战武侠化的分支，证明大逃杀不必局限于枪械射击。"
+    },
+    {
+      "title": "糖豆人",
+      "titleEn": "Fall Guys",
+      "category": "益智休闲",
+      "sales": 500,
+      "downloads": 1500,
+      "rating": 7.5,
+      "note": "把大逃杀结构做成派对喜剧，开出轻度化下沉路线。"
+    },
+    {
+      "title": "Among Us",
+      "titleEn": "Among Us",
+      "category": "多人竞技",
+      "sales": 600,
+      "downloads": 2000,
+      "rating": 8.0,
+      "note": "以推理与伪装替代枪战，开创社交推理式的大逃杀变体。"
+    }
+  ]
+}

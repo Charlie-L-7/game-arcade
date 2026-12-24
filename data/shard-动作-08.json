@@ -1,0 +1,556 @@
+[
+  {
+    "id": "bloodborne",
+    "title": "血源诅咒",
+    "titleEn": "Bloodborne",
+    "category": "动作",
+    "sub": "类魂",
+    "year": 2015,
+    "platforms": [
+      "PlayStation"
+    ],
+    "developer": "FromSoftware",
+    "publisher": "Sony Interactive Entertainment",
+    "sales": 750,
+    "downloads": 180,
+    "rating": 9.2,
+    "reviews": 42000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "类魂",
+      "哥特",
+      "猎魔"
+    ],
+    "summary": "亚伯罕被困于雅各伯之梦的循环，玩家扮演猎人，以猎人之刃与火铳在维多利亚哥特城邦间猎杀异形，武器切换与血源回复构成核心节奏，场景幽暗压抑，是最残酷的类魂杰作之一。",
+    "accent": "#b23a48"
+  },
+  {
+    "id": "dark-souls-iii",
+    "title": "黑暗之魂3",
+    "titleEn": "Dark Souls III",
+    "category": "动作",
+    "sub": "类魂",
+    "year": 2016,
+    "platforms": [
+      "PlayStation",
+      "Xbox",
+      "PC"
+    ],
+    "developer": "FromSoftware",
+    "publisher": "Bandai Namco Entertainment",
+    "sales": 1000,
+    "downloads": 320,
+    "rating": 9.0,
+    "reviews": 51000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "类魂",
+      "魂系",
+      "火焰"
+    ],
+    "summary": "太阳王朝的灰烬之王奔向传说终末之地，与历代不死之王正面交锋，猎魔者一路踏上终末之城，火焰与寒冰交织的处刑演出、弹反判定与高难度首领战，是魂系列的集大成之作。",
+    "accent": "#e08e0b"
+  },
+  {
+    "id": "sekiro-shadows-die-twice",
+    "title": "只狼：影逝二度",
+    "titleEn": "Sekiro: Shadows Die Twice",
+    "category": "动作",
+    "sub": "类魂",
+    "year": 2019,
+    "platforms": [
+      "PlayStation",
+      "Xbox",
+      "PC"
+    ],
+    "developer": "FromSoftware",
+    "publisher": "Sony Interactive Entertainment",
+    "sales": 1000,
+    "downloads": 300,
+    "rating": 9.5,
+    "reviews": 63000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "类魂",
+      "忍者",
+      "弹反"
+    ],
+    "summary": "孤狼忍者得到断肢狼寄托的力量，在苇名城与月见题的回忆中不断倒下重来，以见切挡刀读出对手破绽，架势条、钩索暗杀与忍义手构成硬核战斗，考验的是耐心与专注。",
+    "accent": "#c1440e"
+  },
+  {
+    "id": "elden-ring",
+    "title": "艾尔登法环",
+    "titleEn": "Elden Ring",
+    "category": "动作",
+    "sub": "开放世界",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "developer": "FromSoftware",
+    "publisher": "Bandai Namco Entertainment",
+    "sales": 3000,
+    "downloads": 800,
+    "rating": 9.4,
+    "reviews": 98000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "开放世界",
+      "类魂",
+      "黑暗奇幻"
+    ],
+    "summary": "褪色者在交界地苏醒，召唤玛利妮娅的半灵，与拉塔恩等半神角逐黄金律法，可在湖之利耶尼亚、盖利德与地下墓地自由探索，物理与魔法祷告流派可自由混搭配装。",
+    "accent": "#c9a227"
+  },
+  {
+    "id": "armored-core-vi",
+    "title": "装甲核心6：焰星焕发",
+    "titleEn": "Armored Core VI: Fires of Rubicon",
+    "category": "动作",
+    "sub": "机甲",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "developer": "FromSoftware",
+    "publisher": "Bandai Namco Entertainment",
+    "sales": 100,
+    "downloads": 120,
+    "rating": 8.6,
+    "reviews": 18000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "机甲",
+      "硬核",
+      "任务"
+    ],
+    "summary": "玩家驾驶历代装甲核心机体，在被称为盖亚斯的三层巨型都市废墟中猎杀目标机体，四足与双足形态切换、脉冲装甲与巨型雷达炮决定交火节奏，硬核机甲对抗与任务目标并重。",
+    "accent": "#f77f00"
+  },
+  {
+    "id": "monster-hunter-world",
+    "title": "怪物猎人：世界",
+    "titleEn": "Monster Hunter: World",
+    "category": "动作",
+    "sub": "狩猎",
+    "year": 2018,
+    "platforms": [
+      "PlayStation",
+      "Xbox",
+      "PC"
+    ],
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "sales": 2200,
+    "downloads": 620,
+    "rating": 9.0,
+    "reviews": 55000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "狩猎",
+      "合作",
+      "刷装备"
+    ],
+    "summary": "受渡船船长之邀前往阿斯特拉俄大陆的猎人，调查怪物失控与瘴气灾害，可捕获培养专属随从伙伴，十四种武器狩猎庞大怪物，自由任务与高难连续任务构成核心玩法循环。",
+    "accent": "#2a9d8f"
+  },
+  {
+    "id": "nioh-2",
+    "title": "仁王2",
+    "titleEn": "Nioh 2",
+    "category": "动作",
+    "sub": "割草",
+    "year": 2021,
+    "platforms": [
+      "PlayStation",
+      "Xbox",
+      "PC"
+    ],
+    "developer": "Team Ninja",
+    "publisher": "Koei Tecmo Games",
+    "sales": 260,
+    "downloads": 90,
+    "rating": 8.6,
+    "reviews": 14000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "割草",
+      "随机词条",
+      "和风"
+    ],
+    "summary": "以忍者藤泽谦一的视角穿行于妖怪横行的日本史，积蓄阴阳之力并挥出处刑技，太刀、薙刀、弓矢等流派连携连斩，量大管饱的动作砍杀与随机词条装备构筑并行推进。",
+    "accent": "#8d99ae"
+  },
+  {
+    "id": "rise-of-the-ronin",
+    "title": "浪人崛起",
+    "titleEn": "Rise of the Ronin",
+    "category": "动作",
+    "sub": "开放世界",
+    "year": 2024,
+    "platforms": [
+      "PlayStation",
+      "PC"
+    ],
+    "developer": "Team Ninja",
+    "publisher": "Koei Tecmo Games",
+    "sales": 100,
+    "downloads": 60,
+    "rating": 8.0,
+    "reviews": 12000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "开放世界",
+      "幕末",
+      "动作"
+    ],
+    "summary": "幕末动乱时期的日本，浪人在江户与京都暗流之间周旋，加入伊势组、楠木组与佐竹组等势力，处刑与极技组合连招加上流派转换，在开放地图追踪据点探索江户町屋。",
+    "accent": "#6d597a"
+  },
+  {
+    "id": "devil-may-cry-5",
+    "title": "鬼泣5",
+    "titleEn": "Devil May Cry 5",
+    "category": "动作",
+    "sub": "连招",
+    "year": 2019,
+    "platforms": [
+      "PlayStation",
+      "Xbox",
+      "PC"
+    ],
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "sales": 400,
+    "downloads": 150,
+    "rating": 9.0,
+    "reviews": 34000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "连招",
+      "快节奏",
+      "华丽"
+    ],
+    "summary": "但丁与维吉尔的宿敌之战在魔都再度展开，高低连段、手游式多武器切换与花式空中连续击破构成炫技核心，配合高规格处决演出与可读性极强的战斗设计，动作招牌名不虚传。",
+    "accent": "#d62828"
+  },
+  {
+    "id": "bayonetta-3",
+    "title": "贝优妮塔3",
+    "titleEn": "Bayonetta 3",
+    "category": "动作",
+    "sub": "连招",
+    "year": 2022,
+    "platforms": [
+      "Nintendo Switch",
+      "PlayStation",
+      "Xbox",
+      "PC"
+    ],
+    "developer": "PlatinumGames",
+    "publisher": "Nintendo",
+    "sales": 300,
+    "downloads": 110,
+    "rating": 8.7,
+    "reviews": 16000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "连招",
+      "女神",
+      "跨平台"
+    ],
+    "summary": "女神贝优妮塔被卷入高等魔界的阴谋，在贝拉与贝优妮塔两种形态间切换，用铳枪、链爪与巨镰打出高速连段，召唤恶魔嘲弄敌人的处刑演出极具风格，跨平台续作口碑上佳。",
+    "accent": "#9d4edd"
+  },
+  {
+    "id": "resident-evil-4-remake",
+    "title": "生化危机4：重制版",
+    "titleEn": "Resident Evil 4 Remake",
+    "category": "动作",
+    "sub": "生存恐怖",
+    "year": 2023,
+    "platforms": [
+      "PlayStation",
+      "Xbox",
+      "PC"
+    ],
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "sales": 1400,
+    "downloads": 400,
+    "rating": 9.1,
+    "reviews": 46000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "恐怖",
+      "射击",
+      "重制"
+    ],
+    "summary": "浣熊市惨案六年后的西班牙村落，特工里昂救下被绑架的少女展开营救，武器手感与格挡系统全面重做，闪避与处刑节奏凌厉，场景谜题与寄生体压迫感并存。",
+    "accent": "#5f0f40"
+  },
+  {
+    "id": "tekken-8",
+    "title": "铁拳8",
+    "titleEn": "Tekken 8",
+    "category": "动作",
+    "sub": "格斗",
+    "year": 2024,
+    "platforms": [
+      "PlayStation",
+      "Xbox",
+      "PC"
+    ],
+    "developer": "Bandai Namco Studios",
+    "publisher": "Bandai Namco Entertainment",
+    "sales": 300,
+    "downloads": 140,
+    "rating": 8.6,
+    "reviews": 19000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "格斗",
+      "电击",
+      "连段"
+    ],
+    "summary": "铁拳十六年后归来，以发热与怒气系统重塑攻防逻辑，浩劫与阿凡提等平行阵营登场，连段表、墙壁破除与低血量反打技巧极深，是硬核格斗的标杆作品。",
+    "accent": "#3a0ca3"
+  },
+  {
+    "id": "street-fighter-6",
+    "title": "街头霸王6",
+    "titleEn": "Street Fighter 6",
+    "category": "动作",
+    "sub": "格斗",
+    "year": 2023,
+    "platforms": [
+      "PlayStation",
+      "Xbox",
+      "PC"
+    ],
+    "developer": "Capcom",
+    "publisher": "Capcom",
+    "sales": 500,
+    "downloads": 200,
+    "rating": 9.0,
+    "reviews": 27000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "格斗",
+      "竞技",
+      "现代画风"
+    ],
+    "summary": "格斗新圣复兴之后，隆与肯再聚于隐藏街寻找失踪的卢卡，现代画风重塑招牌与必杀演出，斗气量表与超必杀连段驱动对局，斗技训练场与跨平台对战一应俱全。",
+    "accent": "#ff5a5f"
+  },
+  {
+    "id": "death-stranding",
+    "title": "死亡搁浅",
+    "titleEn": "Death Stranding",
+    "category": "动作",
+    "sub": "开放世界",
+    "year": 2019,
+    "platforms": [
+      "PlayStation",
+      "PC"
+    ],
+    "developer": "Kojima Productions",
+    "publisher": "Sony Interactive Entertainment",
+    "sales": 400,
+    "downloads": 100,
+    "rating": 8.1,
+    "reviews": 22000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "开放世界",
+      "步行模拟",
+      "科幻"
+    ],
+    "summary": "小岛秀夫以送快递为核心叙事的开放世界作品，玩家扮演跨越美国大地的配送员，负重跋涉、架设梯子与回收旧世界物资，在时雨绵绵的后世里，用一次次连接催生独特情感。",
+    "accent": "#48cae4"
+  },
+  {
+    "id": "persona-5-royal",
+    "title": "女神异闻录5 皇家版",
+    "titleEn": "Persona 5 Royal",
+    "category": "动作",
+    "sub": "回合制",
+    "year": 2021,
+    "platforms": [
+      "PlayStation",
+      "Xbox",
+      "PC"
+    ],
+    "developer": "Atlus",
+    "publisher": "SEGA",
+    "sales": 400,
+    "downloads": 130,
+    "rating": 9.4,
+    "reviews": 39000,
+    "price": 398,
+    "isFree": false,
+    "tags": [
+      "回合制",
+      "女神召唤",
+      "怪盗"
+    ],
+    "summary": "怪盗团潜入东京各大心脏异变体迎战怪影，战斗本质为回合制连携却以节拍化演出演绎，召唤与处刑演出极具风格，皇家版补足大量支线与难度选项。",
+    "accent": "#e4002b"
+  },
+  {
+    "id": "nier-automata",
+    "title": "尼尔：机械纪元",
+    "titleEn": "NieR: Automata",
+    "category": "动作",
+    "sub": "动作角色扮演",
+    "year": 2017,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "developer": "PlatinumGames",
+    "publisher": "Square Enix",
+    "sales": 500,
+    "downloads": 250,
+    "rating": 9.0,
+    "reviews": 41000,
+    "price": 248,
+    "isFree": false,
+    "tags": [
+      "动作角色扮演",
+      "机械",
+      "叙事"
+    ],
+    "summary": "人类文明覆灭后的机械荒原，两名机械战士操纵机体对抗人造人，芯片黑客与大型机械共处的世界残酷而悲怆，多周目真结局揭示惊人真相，战斗手感与剧本双双封神。",
+    "accent": "#b8b8b8"
+  },
+  {
+    "id": "final-fantasy-xvi",
+    "title": "最终幻想16",
+    "titleEn": "Final Fantasy XVI",
+    "category": "动作",
+    "sub": "动作角色扮演",
+    "year": 2023,
+    "platforms": [
+      "PlayStation",
+      "PC"
+    ],
+    "developer": "Square Enix",
+    "publisher": "Square Enix",
+    "sales": 300,
+    "downloads": 150,
+    "rating": 8.6,
+    "reviews": 21000,
+    "price": 458,
+    "isFree": false,
+    "tags": [
+      "动作角色扮演",
+      "召唤兽",
+      "剑斗"
+    ],
+    "summary": "瓦鲁法利亚在水晶与兽之馈赠下走向毁灭，兄弟二人背负王位与诅咒，召唤兽实时变身对决配合连携与处决演出，场景规模宏大，是最终幻想系列最纯粹的剑斗动作作。",
+    "accent": "#7b2d43"
+  },
+  {
+    "id": "zelda-breath-of-the-wild",
+    "title": "塞尔达传说：旷野之息",
+    "titleEn": "The Legend of Zelda: Breath of the Wild",
+    "category": "动作",
+    "sub": "冒险动作",
+    "year": 2017,
+    "platforms": [
+      "Nintendo Switch"
+    ],
+    "developer": "Nintendo EPD",
+    "publisher": "Nintendo",
+    "sales": 2000,
+    "downloads": 700,
+    "rating": 9.4,
+    "reviews": 66000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "开放世界",
+      "解谜",
+      "攀爬"
+    ],
+    "summary": "林克自百年沉睡中苏醒，在海拉鲁大地攀爬、滑翔与探索神庙，磁力、时停等希卡技术带来非线性解谜，物理引擎让四台希卡神庙与烹饪系统充满玩趣，开放世界自由度无可取代。",
+    "accent": "#4caf50"
+  },
+  {
+    "id": "metal-gear-solid-v",
+    "title": "合金装备V：幻痛",
+    "titleEn": "Metal Gear Solid V: The Phantom Pain",
+    "category": "动作",
+    "sub": "潜行",
+    "year": 2015,
+    "platforms": [
+      "PlayStation",
+      "Xbox",
+      "PC"
+    ],
+    "developer": "Kojima Productions",
+    "publisher": "Konami",
+    "sales": 200,
+    "downloads": 60,
+    "rating": 9.4,
+    "reviews": 45000,
+    "price": 218,
+    "isFree": false,
+    "tags": [
+      "潜行",
+      "开放世界",
+      "沙盒"
+    ],
+    "summary": "潜行系统的巅峰之作，蛇在战区边缘地带执行任务，纸箱、草丛与近战处决直观呈现物理互动，武器潜行与噪音管理牵动全局，母基地养成与双重时间线让沙盒结构充满层次。",
+    "accent": "#3d405b"
+  },
+  {
+    "id": "yakuza-ishin",
+    "title": "如龙：极",
+    "titleEn": "Yakuza: Ishin",
+    "category": "动作",
+    "sub": "浪人动作",
+    "year": 2023,
+    "platforms": [
+      "PlayStation",
+      "Xbox",
+      "PC"
+    ],
+    "developer": "Ryu Ga Gotoku Studio",
+    "publisher": "SEGA",
+    "sales": 50,
+    "downloads": 30,
+    "rating": 7.8,
+    "reviews": 6000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "浪人",
+      "剑术",
+      "势力经营"
+    ],
+    "summary": "幕末时期的日本，剑客龙马为追查养父之谜加入势力，在伊势与京都的街头用剑术、枪术与拳套切换迎敌，风格化战斗与招募伙伴、势力经营并行，重制画面让旧作焕发新生。",
+    "accent": "#a4161a"
+  }
+]

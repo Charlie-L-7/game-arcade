@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Game Arcade">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#161B22"/>
+      <stop offset="1" stop-color="#0E1116"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#66C0F4"/>
+      <stop offset="1" stop-color="#F0883E"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1.6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="63" height="63" rx="13.5" fill="none" stroke="#262D3A"/>
+
+  <!-- gamepad body -->
+  <g filter="url(#glow)">
+    <path d="M20 26h24c7.2 0 11.6 5.6 13.2 11.6 1.5 5.8-1.6 10.4-6 10.4-3 0-5-1.6-7.6-4.4H20.4C17.8 47.6 15.8 48 12.8 48c-4.4 0-7.5-4.6-6-10.4C8.4 31.6 12.8 26 20 26z"
+          fill="none" stroke="url(#neon)" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+
+  <!-- d-pad -->
+  <g fill="#66C0F4">
+    <rect x="13" y="31" width="4" height="12" rx="1.4"/>
+    <rect x="9" y="35" width="12" height="4" rx="1.4"/>
+  </g>
+
+  <!-- buttons -->
+  <circle cx="44" cy="33" r="3.2" fill="#F0883E"/>
+  <circle cx="51" cy="39" r="3.2" fill="#66C0F4"/>
+
+  <!-- center slot / diamond spark -->
+  <path d="M32 30l3 3-3 3-3-3z" fill="#8B98A9" opacity="0.85"/>
+</svg>

@@ -1,0 +1,79 @@
+{
+  "developer": "Game Freak",
+  "country": "日本",
+  "founded": 1989,
+  "size": "约 70 人的精简核心团队",
+  "genre": "角色扮演、动作冒险、收集养成",
+  "desc": "Game Freak 是日本东京的独立开发商，1989 年由田尻智创办，前身是同名游戏杂志。工作室至今保持数十人规模，是《宝可梦》系列的核心研发方，以回合制系统为骨架，辅以持续演进的 3D 建模与动作化采集玩法，从掌机像素做到开放世界。",
+  "timeline": [
+    {
+      "year": 1989,
+      "event": "田尻智与森本大辅等人在东京创办同名游戏杂志，后转向游戏开发"
+    },
+    {
+      "year": 1996,
+      "event": "《宝可梦 红·绿》发售，奠定收集与回合制对战的基本框架"
+    },
+    {
+      "year": 2013,
+      "event": "《宝可梦 X·Y》全面 3D 化，加入超级进化与定制服装系统"
+    },
+    {
+      "year": 2020,
+      "event": "《宝可梦 剑·盾》发布，首次引入极巨化与野外区域探索"
+    },
+    {
+      "year": 2022,
+      "event": "《宝可梦 朱·紫》上线，开放世界与独立作业成为系列常态"
+    }
+  ],
+  "signature": [
+    {
+      "title": "宝可梦 朱·紫",
+      "titleEn": "Pokémon Scarlet and Violet",
+      "category": "角色扮演",
+      "sales": 2500,
+      "downloads": 3000,
+      "rating": 8.2,
+      "note": "完全开放世界加四人联机对战，系列技术野心最大的一作"
+    },
+    {
+      "title": "宝可梦 剑·盾",
+      "titleEn": "Pokémon Sword and Shield",
+      "category": "角色扮演",
+      "sales": 2700,
+      "downloads": 4200,
+      "rating": 8.0,
+      "note": "极巨化演出惊艳，但引擎与画质一直被老玩家诟病"
+    },
+    {
+      "title": "宝可梦传说：精灵宝可梦",
+      "titleEn": "Pokémon Legends: Arceus",
+      "category": "动作",
+      "sales": 700,
+      "downloads": 1000,
+      "rating": 8.6,
+      "note": "抛球收服改造传统玩法，开放式调查走出舒适区"
+    },
+    {
+      "title": "宝可梦 太阳·月亮",
+      "titleEn": "Pokémon Sun and Moon",
+      "category": "角色扮演",
+      "sales": 1700,
+      "downloads": 2600,
+      "rating": 7.7,
+      "note": "首部双版本作品，地区任务与 Z 招式的实验之作"
+    },
+    {
+      "title": "宝可梦传说 Z-A",
+      "titleEn": "Pokémon Legends: Z-A",
+      "category": "动作",
+      "sales": 400,
+      "downloads": 900,
+      "rating": 8.5,
+      "note": "以都市传说都市为舞台，把宝可梦与都市怪谈缝在一起"
+    }
+  ],
+  "totalSales": 48000,
+  "notable": "《宝可梦》系列跨越三十余年，从掌机像素走到开放世界，成为全球最长寿的游戏 IP 之一"
+}

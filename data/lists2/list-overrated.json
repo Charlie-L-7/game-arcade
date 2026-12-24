@@ -1,0 +1,116 @@
+{
+  "id": "overrated",
+  "name": "口碑高销量低榜",
+  "criteria": "评分极高但销量与热度长期平平的高分游戏",
+  "desc": "这份榜单看的是那些口碑近乎满分、却始终没能卖出百万销量的作品。它们凭借玩法与设计赢下媒体和核心玩家的掌声，却在大众市场反复遇冷，证明高分并不等于畅销。",
+  "items": [
+    {
+      "title": "空洞骑士",
+      "titleEn": "Hollow Knight",
+      "category": "动作",
+      "sales": 420,
+      "downloads": 480,
+      "rating": 9.4,
+      "note": "美术与关卡公认神作，销量却始终没跑赢同类头部。"
+    },
+    {
+      "title": "星际拓荒",
+      "titleEn": "Outer Wilds",
+      "category": "冒险解谜",
+      "sales": 120,
+      "downloads": 150,
+      "rating": 9.6,
+      "note": "被封为年度最佳，解谜设计满分，长尾销量却偏低。"
+    },
+    {
+      "title": "见证者",
+      "titleEn": "The Witness",
+      "category": "冒险解谜",
+      "sales": 90,
+      "downloads": 110,
+      "rating": 9.1,
+      "note": "解谜密度极高，上手门槛劝退了大量潜在玩家。"
+    },
+    {
+      "title": "传送门2",
+      "titleEn": "Portal 2",
+      "category": "益智休闲",
+      "sales": 260,
+      "downloads": 300,
+      "rating": 9.7,
+      "note": "媒体评分顶格表现，长期被同门续作与免费游戏分流。"
+    },
+    {
+      "title": "死亡细胞",
+      "titleEn": "Dead Cells",
+      "category": "动作",
+      "sales": 260,
+      "downloads": 300,
+      "rating": 9.2,
+      "note": "肉鸽动作标杆，口碑极佳却卖不过同类热门作品。"
+    },
+    {
+      "title": "挺进地牢",
+      "titleEn": "Enter the Gungeon",
+      "category": "射击",
+      "sales": 180,
+      "downloads": 210,
+      "rating": 9.4,
+      "note": "弹幕射击脑洞满分，缺少破圈话题与曝光量。"
+    },
+    {
+      "title": "杀戮尖兵",
+      "titleEn": "Slay the Spire",
+      "category": "卡牌棋牌",
+      "sales": 190,
+      "downloads": 220,
+      "rating": 9.4,
+      "note": "构筑卡牌标杆影响力巨大，实体销量始终不占优。"
+    },
+    {
+      "title": "陷阵之志",
+      "titleEn": "Into the Breach",
+      "category": "策略",
+      "sales": 110,
+      "downloads": 130,
+      "rating": 9.2,
+      "note": "回合策略设计精巧，上线低调销量始终不温不火。"
+    },
+    {
+      "title": "泰拉瑞亚",
+      "titleEn": "Terraria",
+      "category": "沙盒创造",
+      "sales": 380,
+      "downloads": 430,
+      "rating": 9.4,
+      "note": "沙盒标杆长期被我的世界压制，热度不占上风。"
+    },
+    {
+      "title": "缺氧",
+      "titleEn": "Oxygen Not Included",
+      "category": "模拟经营",
+      "sales": 150,
+      "downloads": 180,
+      "rating": 9.0,
+      "note": " 殖民地模拟深度极高，硬核设定限制受众规模。"
+    },
+    {
+      "title": "极乐迪斯科",
+      "titleEn": "Disco Elysium",
+      "category": "角色扮演",
+      "sales": 170,
+      "downloads": 200,
+      "rating": 9.5,
+      "note": "叙事口碑封王，中文发行与曝光不足拖累销量。"
+    },
+    {
+      "title": "光之子",
+      "titleEn": "Child of Light",
+      "category": "独立佳作",
+      "sales": 80,
+      "downloads": 95,
+      "rating": 9.1,
+      "note": "美术风格获赞，发行体量小众定位局限了销量。"
+    }
+  ]
+}

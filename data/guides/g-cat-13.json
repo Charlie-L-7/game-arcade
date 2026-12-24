@@ -1,0 +1,146 @@
+{
+  "kind": "cat",
+  "title": "MMORPG入门路线",
+  "scope": "适合没玩过大型多人在线角色扮演游戏的新手，按周推进约三个月",
+  "desc": "MMORPG 的门槛不在操作而在持续投入。这条路线先带你用轻量作品理解职业与成长，再过渡到有团本与副本的 mainstream 大作，接着体验开放世界与自由经济，最后投入长线赛季型网游。每款都写清推荐理由与开玩前的准备事项。",
+  "stages": [
+    {
+      "stage": "第一阶段 · 第一周",
+      "goal": "理解职业分工与日常循环，建立第一条成长路线",
+      "tips": "选轻量或不删档的老游戏，别一上来进开荒服，先跑通主线与技能循环",
+      "picks": [
+        {
+          "title": "黑色沙漠",
+          "titleEn": "Black Desert Online",
+          "category": "MMORPG",
+          "sales": 900,
+          "downloads": 1800,
+          "rating": 8.5,
+          "note": "自建角色外观与战斗手感扎实，最适合用来摸清MMO基本盘"
+        },
+        {
+          "title": "剑灵",
+          "titleEn": "Blade & Soul",
+          "category": "MMORPG",
+          "sales": 500,
+          "downloads": 1200,
+          "rating": 8.3,
+          "note": "画面与轻功跑酷出色，剧情向引导能帮你慢慢进入多人世界"
+        },
+        {
+          "title": "失落的方舟",
+          "titleEn": "Lost Ark",
+          "category": "MMORPG",
+          "sales": 1500,
+          "downloads": 2600,
+          "rating": 8.6,
+          "note": "横向刷副本节奏紧凑，免费与低价版本多，新手试错成本极低"
+        }
+      ]
+    },
+    {
+      "stage": "第二阶段 · 第二个月",
+      "goal": "接触正规团本与职业循环，学习组队与配合",
+      "tips": "提前看攻略定位自己的角色，固定找一两个公会时间，别指望边玩边学",
+      "picks": [
+        {
+          "title": "最终幻想14",
+          "titleEn": "Final Fantasy XIV",
+          "category": "MMORPG",
+          "sales": 300,
+          "downloads": 900,
+          "rating": 9.0,
+          "note": "剧情演出与副本设计顶级，新手引导细致到不劝退，是理想第二款"
+        },
+        {
+          "title": "激战2",
+          "titleEn": "Guild Wars 2",
+          "category": "MMORPG",
+          "sales": 700,
+          "downloads": 1500,
+          "rating": 8.8,
+          "note": "开放世界小事件密布，节奏轻松又有深度，碎片时间也能推进"
+        },
+        {
+          "title": "魔兽世界",
+          "titleEn": "World of Warcraft",
+          "category": "MMORPG",
+          "sales": 4000,
+          "downloads": 7000,
+          "rating": 8.9,
+          "note": "MMO标杆，团本生态最完整，跟上版本节奏就等于跟上社区"
+        }
+      ]
+    },
+    {
+      "stage": "第三阶段 · 进阶",
+      "goal": "体验开放世界沙盒与自由经济，摆脱固定成长线",
+      "tips": "这类游戏没有主线推着你走，先定一个小目标，死了背包会掉别贪图",
+      "picks": [
+        {
+          "title": "上古卷轴Online",
+          "titleEn": "The Elder Scrolls Online",
+          "category": "MMORPG",
+          "sales": 400,
+          "downloads": 1000,
+          "rating": 8.2,
+          "note": "宏大开放世界加任务叙事，自由度高，是补背景故事的绝佳选择"
+        },
+        {
+          "title": " Albion Online",
+          "titleEn": "Albion Online",
+          "category": "MMORPG",
+          "sales": 300,
+          "downloads": 800,
+          "rating": 8.4,
+          "note": "全玩家经济无NPC商店，死亡真会损失，PvP与贸易都很有嚼头"
+        },
+        {
+          "title": "原神",
+          "titleEn": "Genshin Impact",
+          "category": "MMORPG",
+          "sales": 5000,
+          "downloads": 9000,
+          "rating": 8.5,
+          "note": "低门槛免费国风开放世界，联机与抽卡养成都能当放松方式"
+        }
+      ]
+    },
+    {
+      "stage": "第四阶段 · 长期",
+      "goal": "选定一款长线赛季网游，建立可持续的社交与习惯",
+      "tips": "锁定一个服务器长期玩下去，好友与公会才是MMO真正的留存理由",
+      "picks": [
+        {
+          "title": "魔兽世界：燃烧的远征怀旧服",
+          "titleEn": "World of Warcraft: Burning Crusade Classic",
+          "category": "MMORPG",
+          "sales": 800,
+          "downloads": 1400,
+          "rating": 8.7,
+          "note": "经典怀旧体验完整，老玩家氛围浓厚，适合当作长期养老服"
+        },
+        {
+          "title": "逆水寒",
+          "titleEn": "Justice Online",
+          "category": "MMORPG",
+          "sales": 600,
+          "downloads": 1600,
+          "rating": 8.0,
+          "note": "武侠外观与社交玩法丰富，中文社区热闹，日常轻松不肝"
+        },
+        {
+          "title": "新世界",
+          "titleEn": "New World",
+          "category": "MMORPG",
+          "sales": 900,
+          "downloads": 1400,
+          "rating": 7.6,
+          "note": "高自由建造加重制战斗，仍在更新，适合喜欢慢慢沉淀的玩家"
+        }
+      ]
+    }
+  ],
+  "budget": "首月只买一款试水，一百到两百元足够；MMO普遍年费制加月卡，长期开销建议控制在每月百元内，遇到打折季再入手资料片更划算。",
+  "starter": "第一周从《失落的方舟》起步，它上手快、免费或低价版本多，一周内就能跑完一条职业主线。习惯后再转《最终幻想14》，两者配合刚好覆盖新手前两个月。"
+}

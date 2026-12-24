@@ -1,0 +1,116 @@
+{
+  "id": "early-access",
+  "name": "抢先体验代表作",
+  "criteria": "以抢先体验模式发售、期间靠玩家反馈持续迭代、最终成为销量口碑双丰收的十二款关键案例。",
+  "desc": "本榜看的是哪些游戏靠抢先体验把半成品打磨成经典。结论是：愿意在公开状态下接受批评、持续更新内容并留住早期玩家的团队，往往能拿到超出预期的销量与口碑。",
+  "items": [
+    {
+      "title": "绝地求生",
+      "titleEn": "PUBG: Battlegrounds",
+      "category": "射击",
+      "sales": 7500,
+      "downloads": 20000,
+      "rating": 8.0,
+      "note": "三年测试期反复重做平衡与反外挂，最终靠大逃杀定义时代。"
+    },
+    {
+      "title": "战甲",
+      "titleEn": "Warframe",
+      "category": "多人竞技",
+      "sales": 100,
+      "downloads": 5000,
+      "rating": 8.5,
+      "note": "靠每季新式与武器帧的节奏，把免费游戏做成了长线竞技。"
+    },
+    {
+      "title": "死亡细胞",
+      "titleEn": "Dead Cells",
+      "category": "动作",
+      "sales": 400,
+      "downloads": 1200,
+      "rating": 9.0,
+      "note": "测试期高频更新关卡与武器，手感打磨到成品获多项提名。"
+    },
+    {
+      "title": "哈迪斯",
+      "titleEn": "Hades",
+      "category": "独立佳作",
+      "sales": 150,
+      "downloads": 800,
+      "rating": 9.2,
+      "note": "长期抢先换来大量叙事反馈，续作广受好评的教科书写法。"
+    },
+    {
+      "title": "英灵神殿",
+      "titleEn": "Valheim",
+      "category": "角色扮演",
+      "sales": 400,
+      "downloads": 1500,
+      "rating": 8.7,
+      "note": "抢先阶段即打通开黑联机，社区建议直接写进了版本更新。"
+    },
+    {
+      "title": "博德之门3",
+      "titleEn": "Baldur's Gate 3",
+      "category": "角色扮演",
+      "sales": 1500,
+      "downloads": 3000,
+      "rating": 9.5,
+      "note": "四轮抢先累积反馈，续接龙傲天式角色扮演的高度自由。"
+    },
+    {
+      "title": "杀戮尖塔",
+      "titleEn": "Slay the Spire",
+      "category": "卡牌棋牌",
+      "sales": 400,
+      "downloads": 1200,
+      "rating": 9.3,
+      "note": "短测试期反复调试卡牌数值，开创了构筑式肉鸽模板。"
+    },
+    {
+      "title": "吸血鬼幸存者",
+      "titleEn": "Vampire Survivors",
+      "category": "益智休闲",
+      "sales": 300,
+      "downloads": 900,
+      "rating": 9.0,
+      "note": "抢先期间用低成本玩法原型吸住玩家，后续内容层层加码。"
+    },
+    {
+      "title": "环世界",
+      "titleEn": "RimWorld",
+      "category": "模拟经营",
+      "sales": 200,
+      "downloads": 700,
+      "rating": 9.0,
+      "note": "长年模组与测试迭代，把殖民地模拟做成了叙事机器。"
+    },
+    {
+      "title": "肯布尔太空计划",
+      "titleEn": "Kerbal Space Program",
+      "category": "沙盒创造",
+      "sales": 300,
+      "downloads": 1500,
+      "rating": 9.0,
+      "note": "以真实物理为卖点，从早期版本一路改到入轨可控。"
+    },
+    {
+      "title": "星际公民",
+      "titleEn": "Star Citizen",
+      "category": "MMORPG",
+      "sales": 50,
+      "downloads": 600,
+      "rating": 6.0,
+      "note": "众筹转长期抢先，版本量惊人，也提醒烧钱规模的失控风险。"
+    },
+    {
+      "title": "城市天际线",
+      "titleEn": "Cities: Skylines",
+      "category": "策略",
+      "sales": 300,
+      "downloads": 900,
+      "rating": 8.0,
+      "note": "首发即抢先，靠模组生态与补丁把城市经营推向成熟。"
+    }
+  ]
+}

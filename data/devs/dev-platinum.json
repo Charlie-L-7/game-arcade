@@ -1,0 +1,79 @@
+{
+  "developer": "PlatinumGames",
+  "country": "日本",
+  "founded": 2006,
+  "size": "约250人团队，核心成员多来自卡普空",
+  "genre": "动作",
+  "desc": "白金工作室2006年成立于大阪，由前卡普空《月下边缘》班底与种子公司成员合并而成，以高速连段、多段处刑与高难度战斗闻名。《尼尔：机械纪元》《怪物猎人：世界》《猎天使魔女3》《碧蓝幻想 Relink》让它成为动作品类的技术标杆，并参与《赛博朋克2077》的开发。",
+  "timeline": [
+    {
+      "year": 2006,
+      "event": "在前卡普空成员与种子公司班底基础上，于大阪正式成立白金工作室"
+    },
+    {
+      "year": 2017,
+      "event": "与史克威尔艾尼克斯合作推出《尼尔：机械纪元》，动作系统获全球好评"
+    },
+    {
+      "year": 2018,
+      "event": "参与开发《怪物猎人：世界》，动作手感与狩猎手感获卡普空官方认可"
+    },
+    {
+      "year": 2020,
+      "event": "加入《赛博朋克2077》开发阵容，为开放世界战斗与载具系统提供技术支持"
+    },
+    {
+      "year": 2024,
+      "event": "《碧蓝幻想 Relink》上线，自研高速动作与 JRPG 养成系统再次融合"
+    }
+  ],
+  "signature": [
+    {
+      "title": "尼尔：机械纪元",
+      "titleEn": "NieR: Automata",
+      "category": "动作",
+      "sales": 1000,
+      "downloads": 1100,
+      "rating": 9.4,
+      "note": "高速刀剑与处刑演出重新定义了动作角色扮演"
+    },
+    {
+      "title": "怪物猎人：世界",
+      "titleEn": "Monster Hunter: World",
+      "category": "动作",
+      "sales": 2500,
+      "downloads": 2600,
+      "rating": 9.0,
+      "note": "参与开发狩猎动作设计，让狩猎手感更利落爽快"
+    },
+    {
+      "title": "猎天使魔女3",
+      "titleEn": "Bayonetta 3",
+      "category": "动作",
+      "sales": 150,
+      "downloads": 250,
+      "rating": 8.7,
+      "note": "连段与闪避博弈做到极致，续作口碑略低于前作"
+    },
+    {
+      "title": "碧蓝幻想 Relink",
+      "titleEn": "Granblue Fantasy: Relink",
+      "category": "动作",
+      "sales": 100,
+      "downloads": 150,
+      "rating": 8.7,
+      "note": "高速连段与四人组队配合，跨界合作诚意之作"
+    },
+    {
+      "title": "赛博朋克2077",
+      "titleEn": "Cyberpunk 2077",
+      "category": "角色扮演",
+      "sales": 5000,
+      "downloads": 5200,
+      "rating": 9.0,
+      "note": "白金的战斗与载具手感成为开放世界动作标杆"
+    }
+  ],
+  "totalSales": 8750,
+  "notable": "《尼尔：机械纪元》让它以自研高速动作站进一线厂商行列，并把连段处刑演出推向全球玩家。"
+}

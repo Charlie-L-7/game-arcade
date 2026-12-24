@@ -1,0 +1,64 @@
+{
+  "developer": "Monolith Soft",
+  "country": "日本",
+  "founded": 1999,
+  "size": "约200人规模的中型精品研发团队",
+  "genre": "角色扮演",
+  "desc": "Monolith Soft 于 1999 年从 Square 独立，是日本开放世界角色扮演的代表厂商。团队以《异度神剑》系列闻名，从 Wii 初代到 Switch 上的二代与三代，始终强调超广袤地图探索、角色切换连携战斗与宏大叙事，规模不大却长期专注单机精品。",
+  "timeline": [
+    { "year": 1999, "event": "从 Square 内部分拆独立，落户东京并确立自主研发与自研引擎路线" },
+    { "year": 2007, "event": "《异度神剑》登陆 Wii 主机，以无缝大地图与即时战斗引发全球关注" },
+    { "year": 2017, "event": "《异度神剑2》独占发售，销量表现一举成为系列历史最高纪录" },
+    { "year": 2020, "event": "初代重制《异度神剑 决定版》上线，同时追加全新章节与后续内容" },
+    { "year": 2022, "event": "《异度神剑3》正式发售，六大职业连携战斗系统再度刷榜全球" }
+  ],
+  "signature": [
+    {
+      "title": "异度神剑3",
+      "titleEn": "Xenoblade Chronicles 3",
+      "category": "角色扮演",
+      "sales": 150,
+      "downloads": 320,
+      "rating": 8.5,
+      "note": "六大职业组合的连携战斗，是系列系统野心最完整的一作"
+    },
+    {
+      "title": "异度神剑2",
+      "titleEn": "Xenoblade Chronicles 2",
+      "category": "角色扮演",
+      "sales": 150,
+      "downloads": 380,
+      "rating": 8.6,
+      "note": "开放地图与角色切换机制结合，地图探索体验堪称教科书"
+    },
+    {
+      "title": "异度神剑 决定版",
+      "titleEn": "Xenoblade Chronicles Definitive Edition",
+      "category": "角色扮演",
+      "sales": 80,
+      "downloads": 90,
+      "rating": 8.4,
+      "note": "初代画面全面进化并补上结局，重塑初代市场口碑"
+    },
+    {
+      "title": "异度神剑3 未来重启",
+      "titleEn": "Xenoblade Chronicles 3: Future Redeemed",
+      "category": "角色扮演",
+      "sales": 40,
+      "downloads": 70,
+      "rating": 8.3,
+      "note": "独立前传篇章补完世界观，节奏紧凑值得补课"
+    },
+    {
+      "title": "异度神剑 3D",
+      "titleEn": "Xenoblade Chronicles 3D",
+      "category": "角色扮演",
+      "sales": 15,
+      "downloads": 10,
+      "rating": 8.0,
+      "note": "掌机精简移植版，替初代在移动平台赢得一批新玩家"
+    }
+  ],
+  "totalSales": 435,
+  "notable": "《异度神剑》从初代到三代始终由同一批核心成员打磨，用十年把开放世界 JRPG 做成任天堂平台招牌系列。"
+}

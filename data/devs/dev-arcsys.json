@@ -1,0 +1,79 @@
+{
+  "developer": "Arc System Works",
+  "country": "日本",
+  "founded": 1988,
+  "size": "约 100 人规模的精英研发团队",
+  "genre": "格斗",
+  "desc": "Arc System Works 1988 年成立于横滨，是日本最知名的 2D 格斗厂商，以《罪恶装备》《苍翼》系列立足。公司以画师驱动的华丽角色设计与严谨帧数博弈见长，近年拿下《龙珠斗士Z》等授权作品，并代理《太鼓之达人》系列。",
+  "timeline": [
+    {
+      "year": 1988,
+      "event": "公司于横滨正式成立，专注 2D 格斗与主机软件研发"
+    },
+    {
+      "year": 1998,
+      "event": "《罪恶装备》初代发售，以高速连段与自由防御系统一炮打响"
+    },
+    {
+      "year": 2014,
+      "event": "《罪恶装备 Xrd》推出，符文石养成与立体网状连段确立口碑"
+    },
+    {
+      "year": 2018,
+      "event": "《龙珠斗士Z》全球发售并大卖，公司首次大规模涉足授权改编"
+    },
+    {
+      "year": 2021,
+      "event": "《罪恶装备 Strive》发布，斗技系统重定义系列手感与竞技性"
+    }
+  ],
+  "signature": [
+    {
+      "title": "罪恶装备 尖",
+      "titleEn": "Guilty Gear Strive",
+      "category": "格斗",
+      "sales": 300,
+      "downloads": 450,
+      "rating": 9.3,
+      "note": "斗技取消系统让高速博弈登上新台阶"
+    },
+    {
+      "title": "龙珠斗士Z",
+      "titleEn": "Dragon Ball FighterZ",
+      "category": "格斗",
+      "sales": 900,
+      "downloads": 1800,
+      "rating": 8.8,
+      "note": "援助配合把动漫战斗节奏完整还原"
+    },
+    {
+      "title": "太鼓之达人：节奏祭",
+      "titleEn": "Taiko no Tatsujin: Rhythm Festival",
+      "category": "音舞游戏",
+      "sales": 320,
+      "downloads": 700,
+      "rating": 8.6,
+      "note": "代理发行的太鼓正统续作成为主机爆款"
+    },
+    {
+      "title": "苍翼：交叉标签战斗",
+      "titleEn": "BlazBlue: Cross Tag Battle",
+      "category": "格斗",
+      "sales": 80,
+      "downloads": 120,
+      "rating": 8.6,
+      "note": "跨作品角色集结的全明星格斗盛宴"
+    },
+    {
+      "title": "罪恶装备 Xrd：行为兆号",
+      "titleEn": "Guilty Gear Xrd -SIGN OF RAGE-",
+      "category": "格斗",
+      "sales": 100,
+      "downloads": 250,
+      "rating": 8.5,
+      "note": "符文石与浮空连段重塑系列战斗框架"
+    }
+  ],
+  "totalSales": 2200,
+  "notable": "《罪恶装备 Strive》以斗技取消系统重写 2D 格斗手感，成为近年最成功的硬核格斗作。"
+}

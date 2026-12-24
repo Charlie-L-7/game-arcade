@@ -1,0 +1,116 @@
+{
+  "id": "underrated",
+  "name": "被低估佳作榜",
+  "criteria": "评分口碑近乎满分、销量却明显低于同档同类作品的佳作",
+  "desc": "这份榜单看的是那些被销量低估的精品：评分近乎满分、玩家长线好评，却因题材小众或宣传不足没跑出应有量级。结论是，长尾口碑比首发销量更见作品分量。",
+  "items": [
+    {
+      "title": "哈迪斯",
+      "titleEn": "Hades",
+      "category": "独立佳作",
+      "sales": 500,
+      "downloads": 1200,
+      "rating": 9.0,
+      "note": "美术叙事与肉鸽循环齐备，靠口碑长线翻红成经典。"
+    },
+    {
+      "title": "XCOM 2：敌境",
+      "titleEn": "XCOM 2",
+      "category": "射击",
+      "sales": 200,
+      "downloads": 300,
+      "rating": 8.8,
+      "note": "回合战术射击巅峰，策略深度长期被同类分流忽视。"
+    },
+    {
+      "title": "最终幻想14",
+      "titleEn": "Final Fantasy XIV",
+      "category": "MMORPG",
+      "sales": 320,
+      "downloads": 420,
+      "rating": 9.4,
+      "note": "重制后口碑封神，长期被同类网游的用户规模压制。"
+    },
+    {
+      "title": "邪恶冥刻",
+      "titleEn": "Inscryption",
+      "category": "策略",
+      "sales": 100,
+      "downloads": 200,
+      "rating": 9.0,
+      "note": "卡牌与心理恐怖双线封神，发行体量配不上创意。"
+    },
+    {
+      "title": "幸福工厂",
+      "titleEn": "Satisfactory",
+      "category": "模拟经营",
+      "sales": 300,
+      "downloads": 450,
+      "rating": 9.0,
+      "note": "工厂自动化深度惊艳，核心玩家却远少于同类作品。"
+    },
+    {
+      "title": "画境奇旅",
+      "titleEn": "Gorogoa",
+      "category": "益智休闲",
+      "sales": 92,
+      "downloads": 150,
+      "rating": 9.1,
+      "note": "手绘拼图解谜神作，篇幅短小让销量始终受限。"
+    },
+    {
+      "title": "艾迪芬克的记忆",
+      "titleEn": "What Remains of Edith Finch",
+      "category": "冒险解谜",
+      "sales": 130,
+      "downloads": 300,
+      "rating": 8.9,
+      "note": "叙事解谜公认杰作，小众体验让销量明显偏低。"
+    },
+    {
+      "title": "艾伦·韦克2",
+      "titleEn": "Alan Wake 2",
+      "category": "恐怖生存",
+      "sales": 200,
+      "downloads": 420,
+      "rating": 9.1,
+      "note": "沉浸叙事与心理恐怖双料高分，题材受众天生窄。"
+    },
+    {
+      "title": "师父",
+      "titleEn": "Sifu",
+      "category": "格斗",
+      "sales": 400,
+      "downloads": 680,
+      "rating": 8.8,
+      "note": "硬核格斗设计出彩，难度门槛劝退了大批格斗玩家。"
+    },
+    {
+      "title": "幽港迷城",
+      "titleEn": "Gloomhaven",
+      "category": "卡牌棋牌",
+      "sales": 42,
+      "downloads": 65,
+      "rating": 8.9,
+      "note": "桌游式卡牌标杆，规则复杂使销量难以破圈。"
+    },
+    {
+      "title": "节拍医生",
+      "titleEn": "Rhythm Doctor",
+      "category": "音舞游戏",
+      "sales": 60,
+      "downloads": 150,
+      "rating": 9.1,
+      "note": "音游玩法创新获满分，小众曲库限制了曝光量。"
+    },
+    {
+      "title": "小镇建筑师",
+      "titleEn": "Townscaper",
+      "category": "沙盒创造",
+      "sales": 60,
+      "downloads": 80,
+      "rating": 8.9,
+      "note": "造景沙盒口碑极高，无目标玩法注定小众低量。"
+    }
+  ]
+}

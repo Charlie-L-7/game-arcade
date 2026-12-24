@@ -1,0 +1,617 @@
+[
+  {
+    "id": "ori-and-the-blind-forest",
+    "title": "精灵与森林",
+    "titleEn": "Ori and the Blind Forest",
+    "category": "动作",
+    "sub": "类魂",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Moon Studios",
+    "publisher": "Xbox Game Studios",
+    "sales": 300,
+    "downloads": 420,
+    "rating": 8.9,
+    "reviews": 35000,
+    "price": 138,
+    "isFree": false,
+    "tags": [
+      "横版动作",
+      "类魂",
+      "唯美画面",
+      "生存要素",
+      "合作冒险"
+    ],
+    "summary": "白色小精灵奥里在灾厄侵袭的纳尼树苏醒，靠灵光冲刺与踩踏弹反攻树怪，昼夜轮转的林海随音律变换色调，唯美手绘与硬核动作融合成治愈冒险。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": "crypt-of-the-necrodancer",
+    "title": "墓碑舞者",
+    "titleEn": "Crypt of the NecroDancer",
+    "category": "动作",
+    "sub": "节奏肉鸽",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Brace Yourself Games",
+    "publisher": "Brace Yourself Games",
+    "sales": 100,
+    "downloads": 140,
+    "rating": 8.4,
+    "reviews": 8000,
+    "price": 128,
+    "isFree": false,
+    "tags": [
+      "音乐节奏",
+      "肉鸽随机",
+      "像素风",
+      "地牢探索",
+      "高难度"
+    ],
+    "summary": "NecroDancer 被迫随音乐节奏在随机生成的地牢中跳舞，节拍决定移动与攻击时机，僵尸舞者压阵，数百首曲目与随机房间让每局节奏都不重复。",
+    "accent": "#f72585"
+  },
+  {
+    "id": "invisible-inc",
+    "title": "隐形公司",
+    "titleEn": "Invisible, Inc.",
+    "category": "动作",
+    "sub": "回合潜行",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Klei Entertainment",
+    "publisher": "Klei Entertainment",
+    "sales": 50,
+    "downloads": 70,
+    "rating": 8.3,
+    "reviews": 4000,
+    "price": 158,
+    "isFree": false,
+    "tags": [
+      "回合制",
+      "潜行",
+      "程序生成",
+      "黑客",
+      "战术"
+    ],
+    "summary": "玩家扮演隐身公司雇员潜入层层设防的企业大厦，程序生成的关卡中回合移动、抽烟干扰与技能切换构成组合博弈，情报收集才是真正目标。",
+    "accent": "#4361ee"
+  },
+  {
+    "id": "guacamelee-2",
+    "title": "墨西哥英雄2",
+    "titleEn": "Guacamelee! 2",
+    "category": "动作",
+    "sub": "横版动作",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "DrinkBox Studios",
+    "publisher": "DrinkBox Studios",
+    "sales": 40,
+    "downloads": 60,
+    "rating": 8.4,
+    "reviews": 5000,
+    "price": 98,
+    "isFree": false,
+    "tags": [
+      "横版动作",
+      "墨西哥风情",
+      "连招系统",
+      "本地双人",
+      "变身"
+    ],
+    "summary": "牛头酋长再度出征冥界，平台跳跃、空中连招与骰子变身组成爽快战斗，街头摔跤手与美式摔角巨星轮番登场，双人本地合作同样热闹。",
+    "accent": "#ffb703"
+  },
+  {
+    "id": "steamworld-heist",
+    "title": "蒸汽世界劫掠者",
+    "titleEn": "SteamWorld Heist",
+    "category": "动作",
+    "sub": "回合策略",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Zeal Team",
+    "publisher": "Digerati",
+    "sales": 30,
+    "downloads": 45,
+    "rating": 8.0,
+    "reviews": 3000,
+    "price": 88,
+    "isFree": false,
+    "tags": [
+      "回合制",
+      "蒸汽朋克",
+      "机器人",
+      "战术潜行",
+      "随机地图"
+    ],
+    "summary": "蒸汽朋克机器人小队潜入飞艇盗取宝石，职业分工决定每个角色的行动方式，警报系统限制了可用的时间与噪音，随机生成的舱室让路线规划充满变数。",
+    "accent": "#8ecae6"
+  },
+  {
+    "id": "salt-and-sanctuary",
+    "title": "盐与圣所",
+    "titleEn": "Salt and Sanctuary",
+    "category": "动作",
+    "sub": "类魂",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Ska Studios",
+    "publisher": "Ska Studios",
+    "sales": 50,
+    "downloads": 70,
+    "rating": 8.3,
+    "reviews": 4000,
+    "price": 158,
+    "isFree": false,
+    "tags": [
+      "类魂",
+      "像素风",
+      "分支剧情",
+      "盐之契约",
+      "配装构筑"
+    ],
+    "summary": "盐之契约者踏上讨伐盐王的地狱路线，像素画面搭配沉重音效，武器与护符需要用盐币兑换，分支结局与联机合作让每一次死亡都有意义。",
+    "accent": "#adb5bd"
+  },
+  {
+    "id": "jotun",
+    "title": "约顿",
+    "titleEn": "Jotun: Valhalla Edition",
+    "category": "动作",
+    "sub": "类魂",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Thunder Lotus Games",
+    "publisher": "Thunder Lotus Games",
+    "sales": 60,
+    "downloads": 80,
+    "rating": 8.3,
+    "reviews": 3000,
+    "price": 118,
+    "isFree": false,
+    "tags": [
+      "类魂",
+      "北欧神话",
+      "神力系统",
+      "首领战",
+      "手绘"
+    ],
+    "summary": "北欧女武神托尔失去神力后打入英灵殿讨回力量，神力点数要靠击败首领解锁，闪避判定与小额加血构成硬核手感，手绘场景别具北欧风情。",
+    "accent": "#e9c46a"
+  },
+  {
+    "id": "transformers-devastation",
+    "title": "变形金刚：毁灭",
+    "titleEn": "Transformers: Devastation",
+    "category": "动作",
+    "sub": "清版动作",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "developer": "PlatinumGames",
+    "publisher": "Activision",
+    "sales": 60,
+    "downloads": 80,
+    "rating": 8.4,
+    "reviews": 4000,
+    "price": 198,
+    "isFree": false,
+    "tags": [
+      "清版动作",
+      "变形金刚",
+      "机器人格斗",
+      "连段",
+      "白金工作室"
+    ],
+    "summary": "霸天虎入侵地球，擎天柱与大黄蜂一路迎战，拳表、战斧与滑轨炮等武器随时切换，锁定连段与处决演出干脆利落，流程紧凑毫无冷场。",
+    "accent": "#e63946"
+  },
+  {
+    "id": "mirrors-edge-catalyst",
+    "title": "镜之边缘：催化",
+    "titleEn": "Mirror's Edge Catalyst",
+    "category": "动作",
+    "sub": "跑酷",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "developer": "DICE",
+    "publisher": "Electronic Arts",
+    "sales": 70,
+    "downloads": 90,
+    "rating": 8.5,
+    "reviews": 6000,
+    "price": 248,
+    "isFree": false,
+    "tags": [
+      "跑酷",
+      "第一人称",
+      "跑酷动作",
+      "赛博都市",
+      "自由探索"
+    ],
+    "summary": "自由女神像下长大的跑酷者追查姐姐下落，第一人称视角在玻璃幕墙与脚手架间连续翻腾，城市几乎处处可攀爬，速度感与镜头控制是最大卖点。",
+    "accent": "#06d6a0"
+  },
+  {
+    "id": "super-time-force",
+    "title": "超级时间部队",
+    "titleEn": "Super Time Force",
+    "category": "动作",
+    "sub": "横版动作",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Capybara Games",
+    "publisher": "Capybara Games",
+    "sales": 40,
+    "downloads": 60,
+    "rating": 8.0,
+    "reviews": 3000,
+    "price": 98,
+    "isFree": false,
+    "tags": [
+      "横版动作",
+      "时间倒流",
+      "像素风",
+      "Roguelite",
+      "快节奏"
+    ],
+    "summary": "时间失控的太空特种兵受命修正时间线，倒带机制让失败瞬间立刻重来，随机装备与武器组合搭配，快节奏横版推进中充满黑色幽默。",
+    "accent": "#f3722c"
+  },
+  {
+    "id": "vvvvvv",
+    "title": "VVVVVV",
+    "titleEn": "VVVVVV",
+    "category": "动作",
+    "sub": "平台动作",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Terry Cavanagh",
+    "publisher": "Terry Cavanagh",
+    "sales": 100,
+    "downloads": 140,
+    "rating": 8.1,
+    "reviews": 7000,
+    "price": 98,
+    "isFree": false,
+    "tags": [
+      "平台动作",
+      "极简像素",
+      "重力反转",
+      "硬核",
+      "复古"
+    ],
+    "summary": "绿色小人坠入异世界，几十个关卡靠像素线条与极简音效完成表达，重力翻转让天花板成为道路，附带可自定义难度的硬核挑战模式。",
+    "accent": "#2a9d8f"
+  },
+  {
+    "id": "mages-of-mystralia",
+    "title": "秘法之城",
+    "titleEn": "Mages of Mystralia",
+    "category": "动作",
+    "sub": "动作角色",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Stairway Games",
+    "publisher": "Digerati",
+    "sales": 15,
+    "downloads": 25,
+    "rating": 8.1,
+    "reviews": 1500,
+    "price": 158,
+    "isFree": false,
+    "tags": [
+      "动作角色",
+      "魔法系统",
+      "像素风",
+      "职业分支",
+      "工作室作品"
+    ],
+    "summary": "年轻法师降临魔法之城学习秘术，元素技能可自由组合成连锁效果，等级与装备之外还有声望与专精路线，昼夜变化与小镇传闻构成额外探索层。",
+    "accent": "#b5838d"
+  },
+  {
+    "id": "apotheon",
+    "title": "神佑",
+    "titleEn": "Apotheon",
+    "category": "动作",
+    "sub": "动作角色",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "developer": "Alientrap",
+    "publisher": "Alientrap",
+    "sales": 15,
+    "downloads": 25,
+    "rating": 8.0,
+    "reviews": 2000,
+    "price": 128,
+    "isFree": false,
+    "tags": [
+      "动作角色",
+      "古罗马",
+      "黑白画面",
+      "双结局",
+      "独立佳作"
+    ],
+    "summary": "希腊神话与古罗马传说交织的像素动作角色扮演，战士、法师与盗者各具专属技能与剧情分支，纯黑白画面配手绘音效，沉浸感极为独特。",
+    "accent": "#cdb4db"
+  },
+  {
+    "id": "ultimate-chicken-horse",
+    "title": "终极鸡马",
+    "titleEn": "Ultimate Chicken Horse",
+    "category": "动作",
+    "sub": "战术建造",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Clever Endeavour Games",
+    "publisher": "Clever Endeavour Games",
+    "sales": 40,
+    "downloads": 60,
+    "rating": 8.0,
+    "reviews": 3000,
+    "price": 98,
+    "isFree": false,
+    "tags": [
+      "战术建造",
+      "多人对战",
+      "机关陷阱",
+      "派对",
+      "自建关卡"
+    ],
+    "summary": "两只鸡在竖井中竞速，建造者用木板、弹簧与激光布置赛道阻挡对手，却要先通过自己设计的关卡，层层加码的对抗笑料不断。",
+    "accent": "#f4a261"
+  },
+  {
+    "id": "guns-gore-and-cannoli",
+    "title": "枪火与肉酱",
+    "titleEn": "Guns, Gore & Cannoli",
+    "category": "动作",
+    "sub": "横版射击",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Rogueside",
+    "publisher": "Rogueside",
+    "sales": 15,
+    "downloads": 25,
+    "rating": 8.0,
+    "reviews": 1500,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "横版射击",
+      "僵尸",
+      "像素风",
+      "单文件小游戏",
+      "合作"
+    ],
+    "summary": "手忙脚乱的意大利僵尸清理小队登场，横向卷轴枪战搭配粗犷像素动画，一个关卡一个文件的小体量设计带来惊喜连连的短篇体验。",
+    "accent": "#f94144"
+  },
+  {
+    "id": "broforce",
+    "title": "暴力兄弟",
+    "titleEn": "Broforce",
+    "category": "动作",
+    "sub": "横版动作",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Free Lives",
+    "publisher": "Devolver Digital",
+    "sales": 30,
+    "downloads": 50,
+    "rating": 8.7,
+    "reviews": 4000,
+    "price": 118,
+    "isFree": false,
+    "tags": [
+      "横版动作",
+      "像素风",
+      "随机地图",
+      "暴力喜剧",
+      "多人合作"
+    ],
+    "summary": "四名雇佣兵在虚构国家间暴力远征，场景与角色每次重开都会随机重组，血浆四溅的横版射击把八十年代动作片梗玩到极致。",
+    "accent": "#00b4d8"
+  },
+  {
+    "id": "screencheat",
+    "title": "屏幕欺诈者",
+    "titleEn": "Screencheat",
+    "category": "动作",
+    "sub": "像素射击",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Samurai Punk",
+    "publisher": "Samurai Punk",
+    "sales": 15,
+    "downloads": 30,
+    "rating": 8.4,
+    "reviews": 1200,
+    "price": 58,
+    "isFree": false,
+    "tags": [
+      "像素射击",
+      "roguelike",
+      "弹幕躲避",
+      "现代都市",
+      "复古合成"
+    ],
+    "summary": "手绘像素风暴力模拟，玩家扮演犯罪团伙在都市中小心避开监控视线再开枪得手，随机街区与程序生成任务让每局都有新花样。",
+    "accent": "#fcbf49"
+  },
+  {
+    "id": "layers-of-fear",
+    "title": "恐惧层",
+    "titleEn": "Layers of Fear",
+    "category": "动作",
+    "sub": "恐怖探索",
+    "year": 2016,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "developer": "Bloober Team",
+    "publisher": "Bloober Team",
+    "sales": 150,
+    "downloads": 220,
+    "rating": 8.3,
+    "reviews": 9000,
+    "price": 98,
+    "isFree": false,
+    "tags": [
+      "恐怖",
+      "第一人称",
+      "心理惊悚",
+      "解谜",
+      "叙事"
+    ],
+    "summary": "编剧与女儿被困宅邸，镜头与画面会随恐惧扭曲，线索散落在支离破碎的房间中，手电电量与精神值双重压迫让每一步都令人窒息。",
+    "accent": "#480ca8"
+  },
+  {
+    "id": "streets-of-rogue",
+    "title": "游荡街巷",
+    "titleEn": "Streets of Rogue",
+    "category": "动作",
+    "sub": "肉鸽",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Matt Dabrowski",
+    "publisher": "Matt Dabrowski",
+    "sales": 40,
+    "downloads": 60,
+    "rating": 8.5,
+    "reviews": 3000,
+    "price": 128,
+    "isFree": false,
+    "tags": [
+      "肉鸽",
+      "开放街区",
+      "技能搭配",
+      "城市沙盒",
+      "像素风"
+    ],
+    "summary": "在一座程序生成的城市里自由行动，打工、偷窃与破坏随时切换身份与身份卡，靠技能组合与结伴队友应对不断升级的通缉与帮派冲突。",
+    "accent": "#219ebc"
+  },
+  {
+    "id": "fights-in-tight-spaces",
+    "title": "狭间搏斗",
+    "titleEn": "Fights in Tight Spaces",
+    "category": "动作",
+    "sub": "回合格斗",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Box To Box Games",
+    "publisher": "Box To Box Games",
+    "sales": 25,
+    "downloads": 40,
+    "rating": 8.4,
+    "reviews": 2500,
+    "price": 118,
+    "isFree": false,
+    "tags": [
+      "回合格斗",
+      "回合制",
+      "横版",
+      "小体量",
+      "策略"
+    ],
+    "summary": "两名特工被围在狭窄房间内，格挡、闪避与投技在方寸之间轮转，敌人从门口一波波涌入，招募援兵与道具管理决定最终生死。",
+    "accent": "#ff5c5c"
+  }
+]

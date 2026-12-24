@@ -1,0 +1,144 @@
+{
+  "id": "vr",
+  "name": "VR 平台榜",
+  "desc": "VR 以头显硬件为轴，销量小于主机却更强调沉浸；Meta 独占与跨平台精品二分天下，节奏、恐怖与沙盒社交撑起头部格局。",
+  "totalGames": 15,
+  "totalSales": 3230,
+  "items": [
+    {
+      "title": "半衰期：艾利克斯",
+      "titleEn": "Half-Life: Alyx",
+      "category": "射击",
+      "sales": 320,
+      "downloads": 1200,
+      "rating": 9.6,
+      "note": "Valve 亲自操刀，VR 射击标杆，仍是画质与交互天花板"
+    },
+    {
+      "title": "节奏光剑",
+      "titleEn": "Beat Saber",
+      "category": "音舞游戏",
+      "sales": 520,
+      "downloads": 2400,
+      "rating": 9.4,
+      "note": "Beat Games 出品，砍切节奏乐趣让 VR 不再难上手"
+    },
+    {
+      "title": "剑与魔法",
+      "titleEn": "Blade & Sorcery",
+      "category": "动作",
+      "sales": 260,
+      "downloads": 900,
+      "rating": 9.0,
+      "note": "物理剑斗加沙盒构架，Mod 生态让它在硬核玩家圈长盛不衰"
+    },
+    {
+      "title": "超级热 VR",
+      "titleEn": "SUPERHOT VR",
+      "category": "射击",
+      "sales": 210,
+      "downloads": 800,
+      "rating": 8.8,
+      "note": "把射击拆解成重置解谜，慢节奏的反套路逻辑是其最大卖点"
+    },
+    {
+      "title": "恐鬼症 VR",
+      "titleEn": "Phasmophobia VR",
+      "category": "恐怖生存",
+      "sales": 180,
+      "downloads": 700,
+      "rating": 8.6,
+      "note": "四人语音联机搜鬼，好友开黑让恐怖派对体验迅速成瘾"
+    },
+    {
+      "title": "重力异想世界",
+      "titleEn": "VRChat",
+      "category": "沙盒创造",
+      "sales": 610,
+      "downloads": 3200,
+      "rating": 9.2,
+      "note": "UGC 社交平台鼻祖，化身房间与自定义模型催生海量内容"
+    },
+    {
+      "title": "人口：1",
+      "titleEn": "Population: One",
+      "category": "多人竞技",
+      "sales": 150,
+      "downloads": 560,
+      "rating": 8.4,
+      "note": "VR 大逃杀先驱，跨平台联机让 Quest 与 PC 同场竞技"
+    },
+    {
+      "title": "光遇",
+      "titleEn": "Sky: Children of the Light",
+      "category": "MMORPG",
+      "sales": 280,
+      "downloads": 1500,
+      "rating": 9.0,
+      "note": "手游基因带入 VR 的治愈系 MMO，跨端互通拉高用户黏性"
+    },
+    {
+      "title": "星际迷航：桥乘员",
+      "titleEn": "Star Trek: Bridge Crew",
+      "category": "策略",
+      "sales": 90,
+      "downloads": 300,
+      "rating": 8.5,
+      "note": "飞船分工协作模拟，配音级的台词梗让它反复刷出名场面"
+    },
+    {
+      "title": "卡卡颂 VR",
+      "titleEn": "Carcassonne VR",
+      "category": "卡牌棋牌",
+      "sales": 40,
+      "downloads": 120,
+      "rating": 8.0,
+      "note": "经典桌游电子化，虚拟石块堆叠还原本就摆放与拼分手感"
+    },
+    {
+      "title": "精英危险",
+      "titleEn": "Elite Dangerous",
+      "category": "体育竞速",
+      "sales": 120,
+      "downloads": 380,
+      "rating": 8.7,
+      "note": "太空航行模拟标杆，舱外行走与星际贸易构成沉浸长线体验"
+    },
+    {
+      "title": "武士道之刃 VR",
+      "titleEn": "Bushido Blade VR",
+      "category": "格斗",
+      "sales": 70,
+      "downloads": 260,
+      "rating": 8.2,
+      "note": "卡通化剑斗动作，夸张断肢与处刑反馈构成辨识度来源"
+    },
+    {
+      "title": "莫斯 2",
+      "titleEn": "Moss 2",
+      "category": "冒险解谜",
+      "sales": 190,
+      "downloads": 700,
+      "rating": 9.1,
+      "note": "手作小人 Moss 的第二作，枝节微操与解谜叙事同样出色"
+    },
+    {
+      "title": "风与叶",
+      "titleEn": "Winds & Leaves",
+      "category": "益智休闲",
+      "sales": 130,
+      "downloads": 520,
+      "rating": 8.8,
+      "note": "无目标治愈系作品，风声草木的自然交互成为最大卖点"
+    },
+    {
+      "title": "像素撕裂 1978",
+      "titleEn": "Pixel Ripped 1978",
+      "category": "独立佳作",
+      "sales": 60,
+      "downloads": 210,
+      "rating": 8.9,
+      "note": "复古像素与真实 3D 混搭，小体量打磨出高完成度"
+    }
+  ]
+}

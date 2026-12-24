@@ -1,0 +1,81 @@
+{
+  "region": "中东与北非",
+  "primaryLang": "阿拉伯语",
+  "desc": "中东与北非是全球移动游戏增速最快的区域之一：海湾国家玩家消费力强、偏爱高单价竞技产品，埃及与摩洛哥等则以低价安卓机贡献海量下载量。玩家高度社交化，开黑语音与公会社区极活跃，支付多靠运营商与本地电子钱包代充。",
+  "topPlatforms": [
+    { "name": "Android / Google Play", "share": "占下载量约六成以上，绝对主导地位" },
+    { "name": "iOS", "share": "海湾国家接近四分之一，中东收入最高的付费端" },
+    { "name": "PC（Steam 等）", "share": "下载占比小，但客单价与硬核玩家贡献极高" },
+    { "name": "主机（PlayStation/Xbox）", "share": "约占个位数比例，沙特与阿联酋城市家庭为主" }
+  ],
+  "topGenres": [
+    { "name": "射击", "heat": "大逃杀与军事竞技常年霸榜，沙特与埃及男性用户占绝对主力" },
+    { "name": "策略", "heat": "本地化SLG与城建持续走高，沙特海湾资本大量押注" },
+    { "name": "多人竞技", "heat": "MOBA与类Dota热度极高，开黑组队是核心社交方式" },
+    { "name": "动作", "heat": "跑酷与格斗需求稳定，街机向轻量作品易传播" },
+    { "name": "角色扮演", "heat": "二次元与MMO在海湾年轻男性中稳步扩张" }
+  ],
+  "milestones": [
+    { "year": 2016, "event": "沙特提出2030愿景后设立国家游戏委员会，并大举投资电竞基础设施" },
+    { "year": 2020, "event": "疫情封锁期间区域手游下载量激增，埃及与土耳其成为主要增长引擎" },
+    { "year": 2022, "event": "沙特Savvy Games Group成立，并发收购本土工作室与海外发行商" },
+    { "year": 2024, "event": "首届电竞世界杯在利雅得举行，总奖金规模创下赛事历史纪录" }
+  ],
+  "flagship": [
+    {
+      "title": "绝地求生手游",
+      "titleEn": "PUBG Mobile",
+      "category": "射击",
+      "sales": 30000000,
+      "downloads": 1500000000,
+      "rating": 4.1,
+      "note": "中东下载量最高的射击手游，沙特青年玩家的日常社交主场。"
+    },
+    {
+      "title": "自由火线",
+      "titleEn": "Free Fire",
+      "category": "射击",
+      "sales": 20000000,
+      "downloads": 1000000000,
+      "rating": 4.0,
+      "note": "轻量化大逃杀在埃及与南亚同样走量，中东用户黏性很高。"
+    },
+    {
+      "title": "传说对决",
+      "titleEn": "Mobile Legends: Bang Bang",
+      "category": "多人竞技",
+      "sales": 15000000,
+      "downloads": 700000000,
+      "rating": 4.2,
+      "note": "中东地区最主流的MOBA手游，沙特与阿联酋网吧与校园队伍众多。"
+    },
+    {
+      "title": "原神",
+      "titleEn": "Genshin Impact",
+      "category": "角色扮演",
+      "sales": 5000000,
+      "downloads": 200000000,
+      "rating": 4.3,
+      "note": "海湾地区罕见的现象级长线产品，拉动本地玩家跨文化社群讨论。"
+    },
+    {
+      "title": "部落冲突",
+      "titleEn": "Clash of Clans",
+      "category": "策略",
+      "sales": 10000000,
+      "downloads": 500000000,
+      "rating": 4.4,
+      "note": "长线运营的战争策略手游，靠公会与建盟玩法沉淀大量付费用户。"
+    },
+    {
+      "title": "塔纳比卜",
+      "titleEn": "Tarneeb",
+      "category": "卡牌棋牌",
+      "sales": 2000000,
+      "downloads": 10000000,
+      "rating": 4.1,
+      "note": "埃及与苏丹传统纸牌玩法数字化，本土玩家接受度极高。"
+    }
+  ],
+  "tips": "优先选有阿拉伯语本地化与免费增值的移动产品；主机大作建议等折扣季入手，竞技类按赛季订阅更划算。"
+}

@@ -1,0 +1,146 @@
+{
+  "kind": "cat",
+  "title": "多人竞技入门路线",
+  "scope": "适合没玩过或只玩过单机的多人竞技新手，按周推进约三个月",
+  "desc": "多人竞技的门槛不在手速，而在配合与节奏。这条路线先用派对推理作品降低压力，再进入MOBA与战术射击建立团队意识，接着上手英雄射击与大逃杀，最后锁定一款长线作品，每款都附理由与准备。",
+  "stages": [
+    {
+      "stage": "第一阶段 · 第一周",
+      "goal": "用轻松派对与推理玩法适应联机节奏",
+      "tips": "先玩支持好友开黑的作品，别一个人进陌生房间，输了就再来一局。",
+      "picks": [
+        {
+          "title": "糖豆人：终极淘汰赛",
+          "titleEn": "Fall Guys: Ultimate Knockout",
+          "category": "多人竞技",
+          "sales": 350,
+          "downloads": 2500,
+          "rating": 8.0,
+          "note": "淘汰赛失败也搞笑，输了不憋屈，最适合练心态"
+        },
+        {
+          "title": "Among Us",
+          "titleEn": "Among Us",
+          "category": "多人竞技",
+          "sales": 2100,
+          "downloads": 14000,
+          "rating": 8.2,
+          "note": "纯语音开黑神器，规则简单几局就能融进队伍"
+        },
+        {
+          "title": "荒野乱斗",
+          "titleEn": "Brawl Stars",
+          "category": "多人竞技",
+          "sales": 300,
+          "downloads": 1200,
+          "rating": 8.1,
+          "note": "三分钟一局乱斗闯关，手游玩家的第一站"
+        }
+      ]
+    },
+    {
+      "stage": "第二阶段 · 第二个月",
+      "goal": "进入MOBA与战术射击，学会与队友分工",
+      "tips": "MOBA先玩辅助与坦克位，射击先练急停与报点，固定两三人组队更好磨合。",
+      "picks": [
+        {
+          "title": "王者荣耀",
+          "titleEn": "Honor of Kings",
+          "category": "多人竞技",
+          "sales": 5000,
+          "downloads": 30000,
+          "rating": 8.9,
+          "note": "国民级MOBA，匹配快队友中文，上手最快"
+        },
+        {
+          "title": "无畏契约",
+          "titleEn": "VALORANT",
+          "category": "多人竞技",
+          "sales": 1600,
+          "downloads": 2800,
+          "rating": 8.9,
+          "note": "免费战术射击，枪法与报点并重，练配合首选"
+        },
+        {
+          "title": "光遇",
+          "titleEn": "Sky: Children of the Light",
+          "category": "多人竞技",
+          "sales": 300,
+          "downloads": 8000,
+          "rating": 8.5,
+          "note": "无压力社交陪伴向，靠火种与蜡烛慢慢建圈"
+        }
+      ]
+    },
+    {
+      "stage": "第三阶段 · 进阶",
+      "goal": "挑战英雄射击与大逃杀，吃懂资源与站位",
+      "tips": "别一进游戏就搜点打架，先跟队捡装备看地图，一个英雄练熟再换。",
+      "picks": [
+        {
+          "title": "守望先锋2",
+          "titleEn": "Overwatch 2",
+          "category": "多人竞技",
+          "sales": 300,
+          "downloads": 4000,
+          "rating": 8.0,
+          "note": "英雄技能与团队搭配讲究，配合到位非常上头"
+        },
+        {
+          "title": "Apex英雄",
+          "titleEn": "Apex Legends",
+          "category": "多人竞技",
+          "sales": 2500,
+          "downloads": 4000,
+          "rating": 8.4,
+          "note": "移动与射击节奏偏硬核，长期打磨技术上限高"
+        },
+        {
+          "title": "使命召唤：战区",
+          "titleEn": "Call of Duty: Warzone",
+          "category": "多人竞技",
+          "sales": 2200,
+          "downloads": 3600,
+          "rating": 7.9,
+          "note": "大逃杀基础扎实，免费开黑压枪练枪感"
+        }
+      ]
+    },
+    {
+      "stage": "第四阶段 · 长期",
+      "goal": "锁定一款长线竞技作品，形成固定队伍习惯",
+      "tips": "选一两个愿意长期陪你打的朋友，固定时段开黑，别贪多款同时上手。",
+      "picks": [
+        {
+          "title": "英雄联盟",
+          "titleEn": "League of Legends",
+          "category": "多人竞技",
+          "sales": 9000,
+          "downloads": 15000,
+          "rating": 9.0,
+          "note": "MOBA标杆，电竞生态完整，值得长期钻研"
+        },
+        {
+          "title": "喷射战士3",
+          "titleEn": "Splatoon 3",
+          "category": "多人竞技",
+          "sales": 1200,
+          "downloads": 1600,
+          "rating": 8.5,
+          "note": "涂地打工与竞技双线，风格轻松又讲配合"
+        },
+        {
+          "title": "彩虹六号：围攻",
+          "titleEn": "Rainbow Six Siege",
+          "category": "多人竞技",
+          "sales": 5000,
+          "downloads": 600,
+          "rating": 8.6,
+          "note": "拆弹进攻全靠语音，老玩家社区热情高涨"
+        }
+      ]
+    }
+  ],
+  "budget": "首月只买一到两款试水，两三百元足够；MOBA与多数竞技射击本体免费，预算优先留给手柄与网络设备。",
+  "starter": "第一周从《糖豆人：终极淘汰赛》起步，规则简单输赢轻松，很快就能交到开黑伙伴。"
+}

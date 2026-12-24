@@ -1,0 +1,739 @@
+[
+  {
+    "id": 63001,
+    "title": "怪物猎人Online",
+    "titleEn": "Monster Hunter Online",
+    "category": "MMORPG",
+    "sub": "狩猎动作MMORPG",
+    "year": 2015,
+    "platforms": [
+      "PC"
+    ],
+    "developer": "卡普空",
+    "publisher": "腾讯游戏",
+    "sales": 30,
+    "downloads": 120,
+    "rating": 7.6,
+    "reviews": 18000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "狩猎",
+      "动作",
+      "组队",
+      "大型生物",
+      "刷装备"
+    ],
+    "summary": "腾讯代理的狩猎动作网游，玩家扮演猎人组队讨伐巨型怪物，实时动作与装备养成紧密结合，狩猎手感扎实，是国内狩猎题材MMO的代表作。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 63002,
+    "title": "龙之谷",
+    "titleEn": "Dragon Nest",
+    "category": "MMORPG",
+    "sub": "轻奇幻动作MMORPG",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "移动"
+    ],
+    "developer": "眼龙游戏",
+    "publisher": "盛大游戏",
+    "sales": 60,
+    "downloads": 220,
+    "rating": 7.4,
+    "reviews": 25000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "卡通风",
+      "空战",
+      "职业转职",
+      "副本",
+      "挂机"
+    ],
+    "summary": "以暗黑童话为背景的3D动作网游，卡通角色造型搭配空战与职业转职系统，组队刷副本轻松休闲，适合长时间挂机与玩家社交。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 63003,
+    "title": "御龙在天",
+    "titleEn": "Dragon Oath",
+    "category": "MMORPG",
+    "sub": "国战武侠MMORPG",
+    "year": 2015,
+    "platforms": [
+      "PC"
+    ],
+    "developer": "光宇华夏",
+    "publisher": "腾讯游戏",
+    "sales": 120,
+    "downloads": 450,
+    "rating": 7.2,
+    "reviews": 32000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "国战",
+      "帮派",
+      "三国",
+      "万人战场",
+      "坐骑"
+    ],
+    "summary": "以三国为背景的3D武侠MMO，主打国战与帮派战争，万人同屏战场结合坐骑与装备养成，让玩家感受乱世群雄逐鹿的史诗氛围。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 63004,
+    "title": "魔兽世界：军团再临",
+    "titleEn": "World of Warcraft: Legion",
+    "category": "MMORPG",
+    "sub": "奇幻史诗MMORPG",
+    "year": 2016,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "暴雪娱乐",
+    "publisher": "暴雪娱乐",
+    "sales": 320,
+    "downloads": 600,
+    "rating": 8.4,
+    "reviews": 45000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "史诗装备",
+      "职业天赋",
+      "恶魔猎手",
+      "军团战",
+      "大秘境"
+    ],
+    "summary": "魔兽世界第六部资料片，职业天赋与史诗装备全面升级，破碎要塞与恶魔猎手新职业登场，配合大秘境和军团战维持长线热情。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 63005,
+    "title": "冒险岛M",
+    "titleEn": "MapleStory M",
+    "category": "MMORPG",
+    "sub": "卡通2D MMORPG",
+    "year": 2016,
+    "platforms": [
+      "移动"
+    ],
+    "developer": "韩国Nexon",
+    "publisher": "腾讯游戏",
+    "sales": 25,
+    "downloads": 300,
+    "rating": 7.8,
+    "reviews": 22000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "横版2D",
+      "韩式卡通",
+      "职业成长",
+      "刷怪",
+      "社交"
+    ],
+    "summary": "经典横版2D MMORPG的移动版，职业成长与韩式卡通场景完整保留，随时随地上线刷怪做日常，轻社交与收集玩法轻松易上手。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 63006,
+    "title": "阿尔比恩Online",
+    "titleEn": "Albion Online",
+    "category": "MMORPG",
+    "sub": "沙盒硬核MMORPG",
+    "year": 2017,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "沙盒工作室",
+    "publisher": "沙盒工作室",
+    "sales": 300,
+    "downloads": 900,
+    "rating": 8.3,
+    "reviews": 96000,
+    "price": 258,
+    "isFree": false,
+    "tags": [
+      "沙盒",
+      "自由经济",
+      "死亡惩罚",
+      "领地战争",
+      "采集制造"
+    ],
+    "summary": "无固定职业的沙盒MMO，采集制造与玩家间经济自由流通，死亡惩罚叠加高风险高收益的领地战争，带来硬核而残酷的生存压迫感。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 63007,
+    "title": "最终幻想14：风暴之灵",
+    "titleEn": "Final Fantasy XIV: Stormblood",
+    "category": "MMORPG",
+    "sub": "日式奇幻MMORPG",
+    "year": 2017,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "史克威尔艾尼克斯",
+    "publisher": "史克威尔艾尼克斯",
+    "sales": 350,
+    "downloads": 700,
+    "rating": 9.0,
+    "reviews": 58000,
+    "price": 288,
+    "isFree": false,
+    "tags": [
+      "职业体系",
+      "四人副本",
+      "剧情",
+      "角色扮演",
+      "战场"
+    ],
+    "summary": "FF14第三次大型资料片，职业体系与战斗循环彻底重做，新种族与萨鲁亚女帝国舞台登场，成为系列口碑最稳固的篇章之一。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 63008,
+    "title": "魔兽世界：争霸奥奈拉",
+    "titleEn": "World of Warcraft: Battle for Azeroth",
+    "category": "MMORPG",
+    "sub": "奇幻史诗MMORPG",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "暴雪娱乐",
+    "publisher": "暴雪娱乐",
+    "sales": 380,
+    "downloads": 750,
+    "rating": 8.5,
+    "reviews": 62000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "阵营对抗",
+      "主线开放",
+      "新职业",
+      "军团战",
+      "世界探索"
+    ],
+    "summary": "魔兽世界第八部资料片，聚焦联盟与部落二十年恩怨，全面向玩家开放主城，新职业与军团战再平衡，还原阵营对抗的厚重感。",
+    "accent": "#f15bb5"
+  },
+  {
+    "id": 63009,
+    "title": "最终幻想14：暗影伊甸",
+    "titleEn": "Final Fantasy XIV: Shadowbringers",
+    "category": "MMORPG",
+    "sub": "日式奇幻MMORPG",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "史克威尔艾尼克斯",
+    "publisher": "史克威尔艾尼克斯",
+    "sales": 300,
+    "downloads": 600,
+    "rating": 8.9,
+    "reviews": 52000,
+    "price": 288,
+    "isFree": false,
+    "tags": [
+      "4.0重制",
+      "新种族",
+      "任务演出",
+      "联机",
+      "大型战场"
+    ],
+    "summary": "FF14第四大型资料片，4.0版本重塑等级与职业循环，引入幽影前地战场与新种族，任务编排与场景质量被视为系列巅峰。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 63010,
+    "title": "怪物猎人：世界",
+    "titleEn": "Monster Hunter: World",
+    "category": "MMORPG",
+    "sub": "狩猎动作MMORPG",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "卡普空",
+    "publisher": "卡普空",
+    "sales": 1500,
+    "downloads": 2400,
+    "rating": 9.1,
+    "reviews": 320000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "狩猎",
+      "开放世界",
+      "多人协作",
+      "追踪器",
+      "生态支配"
+    ],
+    "summary": "卡普空开放世界狩猎巅峰之作，追踪器与生态支配系统让狩猎策略丰富，多人协作讨伐巨兽带来强烈临场感，全球销量突破千万级。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": 63011,
+    "title": "魔兽世界：经典版",
+    "titleEn": "World of Warcraft Classic",
+    "category": "MMORPG",
+    "sub": "怀旧奇幻MMORPG",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "暴雪娱乐",
+    "publisher": "暴雪娱乐",
+    "sales": 260,
+    "downloads": 520,
+    "rating": 8.7,
+    "reviews": 41000,
+    "price": 198,
+    "isFree": false,
+    "tags": [
+      "怀旧",
+      "原始数值",
+      "团本",
+      "周年服",
+      "经典副本"
+    ],
+    "summary": "复刻初代魔兽的原味怀旧服，保留原始数值与团本节奏，后续周年服务器与赛季分层持续更新，让老玩家重回卡利姆多。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 63012,
+    "title": "光遇",
+    "titleEn": "Sky: Children of the Light",
+    "category": "MMORPG",
+    "sub": "治愈社交MMORPG",
+    "year": 2020,
+    "platforms": [
+      "移动",
+      "PC",
+      "主机"
+    ],
+    "developer": "陈星汉工作室",
+    "publisher": "陈星汉工作室",
+    "sales": 15,
+    "downloads": 2500,
+    "rating": 8.8,
+    "reviews": 180000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "治愈系",
+      "飞行探索",
+      "联机合作",
+      "无战斗",
+      "先祖记忆"
+    ],
+    "summary": "陈星汉团队的治愈系社交MMO，以光之翼点亮地图，飞行探索与先祖回忆温柔动人，没有战斗压力却靠陌生人的善意带来独特感动。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 63013,
+    "title": "魔兽世界：暗影之地",
+    "titleEn": "World of Warcraft: Shadowlands",
+    "category": "MMORPG",
+    "sub": "奇幻史诗MMORPG",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "暴雪娱乐",
+    "publisher": "暴雪娱乐",
+    "sales": 240,
+    "downloads": 500,
+    "rating": 7.9,
+    "reviews": 38000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "暗影国度",
+      "双阵营",
+      "飞行坐骑",
+      "灵魂成长",
+      "团本"
+    ],
+    "summary": "第九部资料片把战场移到暗影国度，恩护与守誓两大派系对立，飞行坐骑与灵魂式成长重现史诗感，却被诟病节奏偏软。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 63014,
+    "title": "幻塔",
+    "titleEn": "Tower of Fantasy",
+    "category": "MMORPG",
+    "sub": "废土开放世界MMORPG",
+    "year": 2021,
+    "platforms": [
+      "移动",
+      "PC",
+      "主机"
+    ],
+    "developer": "完美世界",
+    "publisher": "完美世界",
+    "sales": 80,
+    "downloads": 1200,
+    "rating": 7.3,
+    "reviews": 46000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "开放世界",
+      "机甲",
+      "捏脸",
+      "废土科幻",
+      "抽卡养成"
+    ],
+    "summary": "完美世界研发的开放世界MMO，融合废土探索、机甲战斗与角色捏塑，轻剧情搭配高自由度组合，上线后凭免费游玩迅速积累海量玩家。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 63015,
+    "title": "永劫无间",
+    "titleEn": "Naraka: Bladepoint",
+    "category": "MMORPG",
+    "sub": "多人竞技武侠MMORPG",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "24工作室",
+    "publisher": "网易游戏",
+    "sales": 900,
+    "downloads": 1800,
+    "rating": 7.9,
+    "reviews": 210000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "多人竞技",
+      "武侠",
+      "吃鸡",
+      "振刀博弈",
+      "国风美术"
+    ],
+    "summary": "24工作室打造的三人竞技武侠作品，武器与振刀博弈带来高强度对抗，开放大地图融合国风美术，成为现象级的多人竞技网游。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 63016,
+    "title": "新世界",
+    "titleEn": "New World",
+    "category": "MMORPG",
+    "sub": "沙盒开放世界MMORPG",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "亚马逊游戏工作室",
+    "publisher": "亚马逊游戏工作室",
+    "sales": 400,
+    "downloads": 800,
+    "rating": 7.6,
+    "reviews": 88000,
+    "price": 198,
+    "isFree": false,
+    "tags": [
+      "建造",
+      "城镇",
+      "开放世界",
+      "PVP",
+      "经济沙盒"
+    ],
+    "summary": "亚马逊开放世界MMO，自由建造与城镇建设驱动玩家自建经济，数十人副本与PVP战场并行，上线初期爆红后平衡调整频繁。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 63017,
+    "title": "失落的方舟",
+    "titleEn": "Lost Ark",
+    "category": "MMORPG",
+    "sub": "刷宝横版MMORPG",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "韩国Smilegate",
+    "publisher": "腾讯游戏",
+    "sales": 700,
+    "downloads": 1500,
+    "rating": 8.2,
+    "reviews": 130000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "刷宝",
+      "混沌副本",
+      "职业流派",
+      "拍卖行",
+      "赛季成长"
+    ],
+    "summary": "Smilegate打造的横版刷宝MMO，四职业体系与混沌副本深度扎实，养成系统叠加拍卖行经济支撑玩家长期投入，国内外同步运营热度不降。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 63018,
+    "title": "暗黑破坏神：不朽",
+    "titleEn": "Diablo Immortal",
+    "category": "MMORPG",
+    "sub": "刷宝动作MMORPG",
+    "year": 2022,
+    "platforms": [
+      "移动",
+      "PC"
+    ],
+    "developer": "暴雪娱乐",
+    "publisher": "暴雪娱乐",
+    "sales": 200,
+    "downloads": 700,
+    "rating": 5.9,
+    "reviews": 62000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "刷宝",
+      "暗黑",
+      "开放世界",
+      "赛季",
+      "氪金争议"
+    ],
+    "summary": "暴雪与网易联手开发的暗黑刷宝手游，保留了经典装备成长与暗黑式开放世界探索，强行手游化设计与氪金深度成为玩家批评焦点。",
+    "accent": "#f15bb5"
+  },
+  {
+    "id": 63019,
+    "title": "火炬之光：无限",
+    "titleEn": "Torchlight: Infinite",
+    "category": "MMORPG",
+    "sub": "赛季刷宝ARPG",
+    "year": 2023,
+    "platforms": [
+      "移动",
+      "PC"
+    ],
+    "developer": "心动网络",
+    "publisher": "心动网络",
+    "sales": 60,
+    "downloads": 400,
+    "rating": 7.5,
+    "reviews": 28000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "刷宝",
+      "赛季制",
+      "随机词条",
+      "暗黑画风",
+      "双端"
+    ],
+    "summary": "心动网络自研的赛季制刷宝动作RPG，无尽模式与赛季随机词条构成策略深度，画面与配乐延续暗黑风格，移动端与PC双端同步运营。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 63020,
+    "title": "暗黑破坏神4",
+    "titleEn": "Diablo IV",
+    "category": "MMORPG",
+    "sub": "刷宝开放世界MMORPG",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "暴雪娱乐",
+    "publisher": "暴雪娱乐",
+    "sales": 1500,
+    "downloads": 2600,
+    "rating": 8.4,
+    "reviews": 260000,
+    "price": 398,
+    "isFree": false,
+    "tags": [
+      "刷宝",
+      "开放世界",
+      "暗黑狂潮",
+      "赛季",
+      "高画质"
+    ],
+    "summary": "暴雪暗黑系列续作，无缝开放庇护之地与赛季制暗黑狂潮是核心玩法，配合定期赛季更新长期保持热度，也面临增值内容收费争议。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": 63021,
+    "title": "燕云十六声",
+    "titleEn": "Where Winds Meet",
+    "category": "MMORPG",
+    "sub": "武侠开放世界MMORPG",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "移动",
+      "主机"
+    ],
+    "developer": "网易游戏",
+    "publisher": "网易游戏",
+    "sales": 200,
+    "downloads": 900,
+    "rating": 8.5,
+    "reviews": 95000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "武侠",
+      "开放世界",
+      "轻功",
+      "动态天气",
+      "剧情"
+    ],
+    "summary": "网易研发的武侠开放世界MMO，宋韵建筑、动态天气与轻功战斗是卖点，剧情分支与NPC密度极高，被视为国产武侠沙盒的高完成度之作。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 63022,
+    "title": "鸣潮",
+    "titleEn": "Wuthering Waves",
+    "category": "MMORPG",
+    "sub": "开放世界动作MMORPG",
+    "year": 2024,
+    "platforms": [
+      "移动",
+      "PC",
+      "主机"
+    ],
+    "developer": "库洛游戏",
+    "publisher": "库洛游戏",
+    "sales": 400,
+    "downloads": 2000,
+    "rating": 8.3,
+    "reviews": 180000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "开放世界",
+      "编队战斗",
+      "末世科幻",
+      "动画演出",
+      "跨端"
+    ],
+    "summary": "库洛游戏打造的开放世界动作MMO，跨区域探索与四人编队战斗并重，末世科幻设定搭配高完成度场景与动画演出，收获全球玩家关注。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 63023,
+    "title": "剑灵2",
+    "titleEn": "Blade & Soul 2",
+    "category": "MMORPG",
+    "sub": "动作武侠MMORPG",
+    "year": 2025,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "韩国NCSOFT",
+    "publisher": "韩国NCSOFT",
+    "sales": 120,
+    "downloads": 400,
+    "rating": 7.6,
+    "reviews": 21000,
+    "price": 128,
+    "isFree": false,
+    "tags": [
+      "武侠",
+      "连招",
+      "身法",
+      "PVP对抗",
+      "捏脸"
+    ],
+    "summary": "NCSOFT经典剑灵的正统续作，重制画面与自研引擎带来战斗手感升级，职业流派与PVP对抗依旧强调连招衔接与身法操作。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 63024,
+    "title": "星痕共鸣",
+    "titleEn": "Star Resonance",
+    "category": "MMORPG",
+    "sub": "开放世界MMORPG",
+    "year": 2025,
+    "platforms": [
+      "移动",
+      "PC",
+      "主机"
+    ],
+    "developer": "腾讯天美",
+    "publisher": "腾讯游戏",
+    "sales": 30,
+    "downloads": 350,
+    "rating": 7.0,
+    "reviews": 15000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "开放世界",
+      "多人共创",
+      "采集制造",
+      "赛季活动",
+      "轻度"
+    ],
+    "summary": "腾讯天美研发的开放世界MMO，以星际设定融合采集制作与多人共创，低门槛建造系统配合赛季活动，吸引大量轻度玩家长期驻留。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 63025,
+    "title": "魔兽世界：午夜",
+    "titleEn": "World of Warcraft: Midnight",
+    "category": "MMORPG",
+    "sub": "奇幻史诗MMORPG",
+    "year": 2026,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "暴雪娱乐",
+    "publisher": "暴雪娱乐",
+    "sales": 350,
+    "downloads": 700,
+    "rating": 8.2,
+    "reviews": 30000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "新资料片",
+      "史诗装备",
+      "暗影之力",
+      "团本",
+      "职业平衡"
+    ],
+    "summary": "魔兽世界第十部资料片，聚焦暗影之力主线并带来新区域与职业平衡调整，配合团本与赛季循环延续二十余年长线运营的招牌内容。",
+    "accent": "#4cc9f0"
+  }
+]

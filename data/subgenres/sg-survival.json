@@ -1,0 +1,63 @@
+{
+  "subgenre": "生存建造",
+  "parentCategory": "沙盒创造",
+  "origin": "2011",
+  "desc": "以采集资源、合成装备和自由建造家园为核心循环的沙盒玩法，玩家从空手开局，在饥渴与怪物压力下把临时营地经营成自动化基地。生存压力提供阶段性驱动力，建造自由度决定长线目标，昼夜与 Boss 战不断改写探索节奏。",
+  "mechanics": [
+    "采集矿石合成工具，装备等级决定能否挑战危险区域",
+    "饥饿口渴持续衰减，进食保暖成为出门前的固定准备",
+    "自由搭建基地，储物熔炉与自动化设施节省重复劳动",
+    "程序生成地形与随机资源点，逼迫玩家向外探索扩张",
+    "Boss 与夜间怪物潮带来阶段性压力，推动升级战备"
+  ],
+  "difficulty": "采集与建造门槛低，但资源管理和战斗节奏会劝退拖延型玩家；后期科技树与 Boss 机制陡增，新手不做功课容易翻车。",
+  "audience": "喜欢慢节奏经营与自动化生产，愿意反复刷材料打磨基地并享受联机分工的玩家。",
+  "representatives": [
+    {
+      "title": "泰拉瑞亚",
+      "titleEn": "Terraria",
+      "category": "沙盒创造",
+      "sales": 3600,
+      "downloads": 5400,
+      "rating": 9.0,
+      "note": "2D 生存建造标杆，随机地形与 Boss 战撑起百小时深度"
+    },
+    {
+      "title": "方舟：生存进化",
+      "titleEn": "ARK: Survival Evolved",
+      "category": "沙盒创造",
+      "sales": 1600,
+      "downloads": 3600,
+      "rating": 7.9,
+      "note": "驯龙建家把生存循环推向部落经营规模"
+    },
+    {
+      "title": "核心守护者",
+      "titleEn": "Core Keeper",
+      "category": "沙盒创造",
+      "sales": 150,
+      "downloads": 400,
+      "rating": 8.6,
+      "note": "地牢挖矿与据点建造双线推进，联机体验更佳"
+    },
+    {
+      "title": "星球工匠",
+      "titleEn": "The Planet Crafter",
+      "category": "沙盒创造",
+      "sales": 80,
+      "downloads": 200,
+      "rating": 8.4,
+      "note": "异星降落开局轻松，科技树清晰适合入门玩家"
+    },
+    {
+      "title": "非生物因子",
+      "titleEn": "Abiotic Factor",
+      "category": "沙盒创造",
+      "sales": 80,
+      "downloads": 110,
+      "rating": 8.2,
+      "note": "外星设施搜刮与高难潜行，把生存压力拉满"
+    }
+  ],
+  "trend": "正从单机开荒转向联机分工与社区模组，更新趋于赛季化事件；程序生成与 AI 生物扩大重玩性，自动化生产深度成为留存核心。"
+}

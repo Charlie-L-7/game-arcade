@@ -1,0 +1,119 @@
+{
+  "id": "bandai",
+  "name": "万代南梦宫",
+  "country": "日本",
+  "desc": "万代南梦宫是日本玩具娱乐集团，2005 年由万代与南梦宫合并而成。公司以《艾尔登法环》《黑暗之魂》等作品奠定全球发行地位，并经营高达模型与街机业务，是主机世代最具号召力的发行商之一。",
+  "totalGames": 12,
+  "totalSales": 5795,
+  "totalDownloads": 10970,
+  "items": [
+    {
+      "title": "艾尔登法环",
+      "titleEn": "Elden Ring",
+      "category": "动作",
+      "sales": 3000,
+      "downloads": 3500,
+      "rating": 9.5,
+      "note": "开放世界与魂系融合，全球爆款并横扫多项年度大奖"
+    },
+    {
+      "title": "艾尔登法环：暗夜君临",
+      "titleEn": "Elden Ring: Shadow of the Erdtree",
+      "category": "角色扮演",
+      "sales": 1300,
+      "downloads": 1700,
+      "rating": 8.8,
+      "note": "大型资料片再创销量纪录，成为系列最热补充包"
+    },
+    {
+      "title": "黑暗之魂：复活",
+      "titleEn": "Dark Souls Remastered",
+      "category": "角色扮演",
+      "sales": 380,
+      "downloads": 520,
+      "rating": 9.0,
+      "note": "重制版口碑极佳，被视为魂系美学的标杆之作"
+    },
+    {
+      "title": "装甲核心6：焰纹",
+      "titleEn": "Armored Core VI: Fires of Rubicon",
+      "category": "动作",
+      "sales": 150,
+      "downloads": 150,
+      "rating": 8.7,
+      "note": "机甲配装与任务评分制获赞，销量达系列历史第二"
+    },
+    {
+      "title": "小小梦魇2",
+      "titleEn": "Little Nightmares II",
+      "category": "恐怖生存",
+      "sales": 300,
+      "downloads": 620,
+      "rating": 8.6,
+      "note": "续作延续怪诞童话气质，全球玩家口碑稳定"
+    },
+    {
+      "title": "铁拳8",
+      "titleEn": "TEKKEN 8",
+      "category": "格斗",
+      "sales": 350,
+      "downloads": 480,
+      "rating": 8.6,
+      "note": "虚幻引擎重制画面升级，系列销量重回巅峰"
+    },
+    {
+      "title": "JOJO的奇妙冒险 全明星战斗R",
+      "titleEn": "JoJo's Bizarre Adventure: All-Star Battle R",
+      "category": "格斗",
+      "sales": 70,
+      "downloads": 90,
+      "rating": 8.6,
+      "note": "群英乱斗式联动作品，角色阵容扩充至二十余位"
+    },
+    {
+      "title": "破晓传说",
+      "titleEn": "Tales of Arise",
+      "category": "角色扮演",
+      "sales": 100,
+      "downloads": 160,
+      "rating": 8.0,
+      "note": "女神异闻录班底操刀，系列二十周年纪念之作"
+    },
+    {
+      "title": "高达GUNDAM幸存者",
+      "titleEn": "Gundam Survivors",
+      "category": "动作",
+      "sales": 60,
+      "downloads": 2100,
+      "rating": 7.8,
+      "note": "免费割草手游全球下载量惊人，是万代手游爆款"
+    },
+    {
+      "title": "数码宝贝卡牌游戏",
+      "titleEn": "Digimon Card Game",
+      "category": "卡牌棋牌",
+      "sales": 25,
+      "downloads": 1500,
+      "rating": 7.9,
+      "note": "实体卡牌全球年销超十亿张，构筑对战长线运营"
+    },
+    {
+      "title": "数码宝贝 生存",
+      "titleEn": "Digimon Survive",
+      "category": "冒险解谜",
+      "sales": 20,
+      "downloads": 90,
+      "rating": 7.6,
+      "note": "真人视觉小说与数码兽养成结合，中规中矩"
+    },
+    {
+      "title": "赛车计划2",
+      "titleEn": "Project CARS 2",
+      "category": "体育竞速",
+      "sales": 40,
+      "downloads": 60,
+      "rating": 7.8,
+      "note": "模拟竞速系列正统续作，销量较初代有所回落"
+    }
+  ]
+}

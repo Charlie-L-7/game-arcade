@@ -1,0 +1,144 @@
+{
+  "id": "epic",
+  "name": "Epic 商店榜",
+  "desc": "Epic 靠独占大作与精品独立游戏立身，白送活动持续制造话题流量；整体销量不及 Steam，玩家更看重跨平台进度同步。",
+  "totalGames": 4200,
+  "totalSales": 9600,
+  "items": [
+    {
+      "title": "堡垒之夜",
+      "titleEn": "Fortnite",
+      "category": "射击",
+      "sales": 3200,
+      "downloads": 5800,
+      "rating": 8.4,
+      "note": "Epic 生态的流量基石，跨平台免费更新长期维持榜首热度"
+    },
+    {
+      "title": "黑神话：悟空",
+      "titleEn": "Black Myth: Wukong",
+      "category": "动作",
+      "sales": 900,
+      "downloads": 1400,
+      "rating": 9.0,
+      "note": "国产 3A 登陆 Epic 即登顶周榜，证明平台吸引力上升"
+    },
+    {
+      "title": "漫威蜘蛛侠2",
+      "titleEn": "Marvel's Spider-Man 2",
+      "category": "动作",
+      "sales": 480,
+      "downloads": 700,
+      "rating": 9.2,
+      "note": "索尼大作同步上架，让 Epic 成为主机级独占的替代通道"
+    },
+    {
+      "title": "绝地潜兵2",
+      "titleEn": "Helldivers 2",
+      "category": "射击",
+      "sales": 620,
+      "downloads": 900,
+      "rating": 8.9,
+      "note": "上线即霸榜的爆款四人合作射击，撑起平台年度流水"
+    },
+    {
+      "title": "幻兽帕鲁",
+      "titleEn": "Palworld",
+      "category": "角色扮演",
+      "sales": 760,
+      "downloads": 1100,
+      "rating": 8.6,
+      "note": "开放世界生存爆款，Epic 版本贡献了大量新增玩家"
+    },
+    {
+      "title": "博德之门3",
+      "titleEn": "Baldur's Gate 3",
+      "category": "角色扮演",
+      "sales": 520,
+      "downloads": 760,
+      "rating": 9.5,
+      "note": "年度口碑佳作，Epic 补足错过 Steam 首发的潜在玩家"
+    },
+    {
+      "title": "命运2",
+      "titleEn": "Destiny 2",
+      "category": "MMORPG",
+      "sales": 350,
+      "downloads": 520,
+      "rating": 8.5,
+      "note": "免费大型网游长线运营，跨平台存档是其留在 Epic 的关键"
+    },
+    {
+      "title": "文明6",
+      "titleEn": "Sid Meier's Civilization VI",
+      "category": "策略",
+      "sales": 430,
+      "downloads": 610,
+      "rating": 9.1,
+      "note": "策略标杆常年霸榜，与官方合作推出大量独占联动内容"
+    },
+    {
+      "title": "双点医院",
+      "titleEn": "Two Point Hospital",
+      "category": "模拟经营",
+      "sales": 240,
+      "downloads": 350,
+      "rating": 8.7,
+      "note": "模拟经营代表作，模组与续作接力维持 Epic 品类口碑"
+    },
+    {
+      "title": "泰拉瑞亚",
+      "titleEn": "Terraria",
+      "category": "沙盒创造",
+      "sales": 280,
+      "downloads": 400,
+      "rating": 8.8,
+      "note": "长销沙盒神作，Epic 版让低价入手的老玩家重归平台"
+    },
+    {
+      "title": "心灵杀手2",
+      "titleEn": "Alan Wake 2",
+      "category": "恐怖生存",
+      "sales": 190,
+      "downloads": 260,
+      "rating": 8.8,
+      "note": "Epic 独占恐怖神作，以高口碑换取长尾销量与话题度"
+    },
+    {
+      "title": "古墓丽影：安魂曲",
+      "titleEn": "Tomb Raider: The Shadow of the Liberator",
+      "category": "冒险解谜",
+      "sales": 160,
+      "downloads": 210,
+      "rating": 8.4,
+      "note": "系列正统续作首周冲上榜首，付费独占策略得到验证"
+    },
+    {
+      "title": "火箭联盟",
+      "titleEn": "Rocket League",
+      "category": "多人竞技",
+      "sales": 210,
+      "downloads": 330,
+      "rating": 9.0,
+      "note": "转免费后成为 Epic 拉新利器，跨平台匹配是最大卖点"
+    },
+    {
+      "title": "糖豆人",
+      "titleEn": "Fall Guys",
+      "category": "益智休闲",
+      "sales": 300,
+      "downloads": 480,
+      "rating": 8.0,
+      "note": "白送活动引爆下载，休闲品类为平台带来大量泛用户"
+    },
+    {
+      "title": "万智牌online",
+      "titleEn": "Magic: The Gathering Arena",
+      "category": "卡牌棋牌",
+      "sales": 120,
+      "downloads": 190,
+      "rating": 7.9,
+      "note": "卡牌竞技代表，跨平台对战让社区始终保持活跃"
+    }
+  ]
+}

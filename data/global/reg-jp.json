@@ -1,0 +1,81 @@
+{
+  "region": "日本",
+  "primaryLang": "日语",
+  "desc": "日本是全球最成熟的主机市场，玩家高度集中于任天堂与索尼双主机生态。主机端偏爱角色扮演、动作与益智类，重视叙事深度；移动端偏好抽卡与音舞等短时玩法。玩家关注版本更新节奏与本地化质量，数字实体并行，二手交易活跃。",
+  "topPlatforms": [
+    { "name": "Nintendo Switch", "share": "约占主机市场一半以上，日本本土独占与第一方作品驱动" },
+    { "name": "移动端（iOS/Android）", "share": "约两成到三成收入规模，抽卡与社交类产品占比高" },
+    { "name": "PlayStation", "share": "约一成多，主打高画质 JRPG 与独占大作的忠实买家" },
+    { "name": "PC / Steam", "share": "约一成，硬盘榜驱动，以独立佳作与硬核动作见长" }
+  ],
+  "topGenres": [
+    { "name": "角色扮演", "heat": "最稳定的高位品类，JRPG 与手游长线养成双轮驱动" },
+    { "name": "动作", "heat": "主机端强势分类，讲究手感、难度与关卡设计" },
+    { "name": "模拟经营", "heat": "生活向与建造模拟持续升温，社交流派热度稳定" },
+    { "name": "体育竞速", "heat": "合家欢与派对属性突出，家庭用户购买主力之一" },
+    { "name": "多人竞技", "heat": "线上对战常态化，Switch 与 Steam 贡献主要活跃度" }
+  ],
+  "milestones": [
+    { "year": 1983, "event": "任天堂 Family Computer 在日本首发，红白机奠定家用主机基本盘" },
+    { "year": 1994, "event": "索尼 PlayStation 在东京首发，光盘时代与 3D 图形产业全面起步" },
+    { "year": 2017, "event": "任天堂 Switch 全球上市销售突破千万台，掌机与主机合流成为主线" },
+    { "year": 2023, "event": "日本游戏市场规模重回全球第一，数字与实体同步高速增长" }
+  ],
+  "flagship": [
+    {
+      "title": "塞尔达传说：旷野之息",
+      "titleEn": "The Legend of Zelda: Breath of the Wild",
+      "category": "角色扮演",
+      "sales": 3200,
+      "downloads": 4500,
+      "rating": 9.6,
+      "note": "开放世界标杆，Switch 世代的销量与口碑双料冠军"
+    },
+    {
+      "title": "艾尔登法环",
+      "titleEn": "Elden Ring",
+      "category": "动作",
+      "sales": 3000,
+      "downloads": 3500,
+      "rating": 9.5,
+      "note": "魂系开放化后的现象级作品，主机与 PC 同步爆发"
+    },
+    {
+      "title": "集合啦！动物森友会",
+      "titleEn": "Animal Crossing: New Horizons",
+      "category": "模拟经营",
+      "sales": 4500,
+      "downloads": 6000,
+      "rating": 9.1,
+      "note": "疫情期的陪伴型爆款，把日常生活变成经营乐趣"
+    },
+    {
+      "title": "马里奥赛车8 豪华版",
+      "titleEn": "Mario Kart 8 Deluxe",
+      "category": "体育竞速",
+      "sales": 3400,
+      "downloads": 5000,
+      "rating": 9.4,
+      "note": "派对与竞技兼备，家庭共玩场景的常青级主力"
+    },
+    {
+      "title": "宝可梦 朱紫",
+      "titleEn": "Pokémon Scarlet and Violet",
+      "category": "角色扮演",
+      "sales": 2500,
+      "downloads": 3000,
+      "rating": 8.2,
+      "note": "开放地图与双伙伴玩法，系列口碑分化的一代"
+    },
+    {
+      "title": "街头霸王6",
+      "titleEn": "Street Fighter 6",
+      "category": "格斗",
+      "sales": 500,
+      "downloads": 620,
+      "rating": 8.5,
+      "note": "格斗品类复兴核心，Rollback 与线上对战成关键卖点"
+    }
+  ],
+  "tips": "日本主机大作首发齐全、本地化完善。新作选日文原声或官方中文版，二手与限定版注意保值。"
+}

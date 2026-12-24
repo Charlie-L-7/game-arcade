@@ -1,0 +1,571 @@
+[
+  {
+    "id": "signs-of-the-sojourner",
+    "title": "旅者之牌",
+    "titleEn": "Signs of the Sojourner",
+    "category": "角色扮演",
+    "sub": "叙事卡牌",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "移动端"
+    ],
+    "developer": "Echodog Games",
+    "publisher": "Chorus Worldwide",
+    "sales": 25,
+    "downloads": 30,
+    "rating": 8.3,
+    "reviews": 2600,
+    "price": 128,
+    "isFree": false,
+    "tags": [
+      "卡牌",
+      "叙事",
+      "精灵寓言"
+    ],
+    "summary": "一款叙事驱动的卡牌RPG，玩家扮演四处流浪的旅人，用会说话的卡牌与各路角色对话，用词组组合去理解心意，卡牌既是语言也是武器，致敬卡牌桌游与精灵寓言。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": "pentiment",
+    "title": "画中世界",
+    "titleEn": "Pentiment",
+    "category": "角色扮演",
+    "sub": "叙事冒险",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Obsidian Entertainment",
+    "publisher": "Xbox Game Studios",
+    "sales": 60,
+    "downloads": 70,
+    "rating": 8.7,
+    "reviews": 3400,
+    "price": 198,
+    "isFree": false,
+    "tags": [
+      "手绘风",
+      "多结局",
+      "宗教题材"
+    ],
+    "summary": "在十六世纪的德国小镇，一桩抛尸案牵动教权、资本与民众的多方角力，玩家以学者、画师与神甫之身穿行于手稿插画般的画面，用调查与对话推动一部关于信仰变迁的群像史诗。",
+    "accent": "#e9c46a"
+  },
+  {
+    "id": "greedfall",
+    "title": "贪婪之地",
+    "titleEn": "GreedFall",
+    "category": "角色扮演",
+    "sub": "类魂开放世界",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "developer": "Spiders",
+    "publisher": "Bigben Interactive",
+    "sales": 80,
+    "downloads": 90,
+    "rating": 8.0,
+    "reviews": 14000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "开放世界",
+      "元素法术",
+      "殖民设定"
+    ],
+    "summary": "殖民星球上的角色扮演RPG，玩家扮演刚抵达新大陆的贵族与流浪者，潜入古神遗迹并与各路势力周旋，元素法术与火器剑术并行，结局由每一片领地的抉择紧密相连。",
+    "accent": "#2a9d8f"
+  },
+  {
+    "id": "pathfinder-kingmaker",
+    "title": "帕斯芬德：王国缔造者",
+    "titleEn": "Pathfinder: Kingmaker",
+    "category": "角色扮演",
+    "sub": "回合制CRPG",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "developer": "Owlcat Games",
+    "publisher": "Paradox Interactive",
+    "sales": 120,
+    "downloads": 130,
+    "rating": 8.0,
+    "reviews": 9000,
+    "price": 198,
+    "isFree": false,
+    "tags": [
+      "队伍养成",
+      "硬核规则",
+      "选择后果"
+    ],
+    "summary": "把《Pathfinder》规则完整搬进单机世界的回合制CRPG，组建二十人队伍远征沃鲁金荒野，从内政、外交到站队神魔全程自主决定，繁复检定与海量分支让重开别开生面。",
+    "accent": "#f4a261"
+  },
+  {
+    "id": "wasteland-3",
+    "title": "废土3",
+    "titleEn": "Wasteland 3",
+    "category": "角色扮演",
+    "sub": "回合制CRPG",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "developer": "inXile Entertainment",
+    "publisher": "Deep Silver",
+    "sales": 70,
+    "downloads": 75,
+    "rating": 7.5,
+    "reviews": 9000,
+    "price": 258,
+    "isFree": false,
+    "tags": [
+      "核冬天",
+      "弹道战斗",
+      "废土幽默"
+    ],
+    "summary": "辐射系列的正统续作，第三废土中你接手一支拾荒者小队在核冬天前穿越科罗拉多，为新兴城镇开辟生路，团队加点与技能树驱动的回合制弹道战斗，脏乱幽默贯穿全程。",
+    "accent": "#8ecae6"
+  },
+  {
+    "id": "banner-saga-3",
+    "title": "战旗传说3",
+    "titleEn": "Banner Saga 3",
+    "category": "角色扮演",
+    "sub": "回合制战棋",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Stoic",
+    "publisher": "Versus Evil",
+    "sales": 18,
+    "downloads": 20,
+    "rating": 8.0,
+    "reviews": 3000,
+    "price": 148,
+    "isFree": false,
+    "tags": [
+      "维京",
+      "手绘美术",
+      "沉重抉择"
+    ],
+    "summary": "维京残部南征的收官之作，手绘维京风格与回合制战棋并行，资源与车队的取舍决定谁能在寒冬中活下来，结局前那段推车跋涉的旅程成为系列最动人的一幕。",
+    "accent": "#d1495b"
+  },
+  {
+    "id": "darkest-dungeon-2",
+    "title": "暗黑地牢2",
+    "titleEn": "Darkest Dungeon II",
+    "category": "角色扮演",
+    "sub": "类魂地牢",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Red Hook Studios",
+    "publisher": "Red Hook Studios",
+    "sales": 45,
+    "downloads": 55,
+    "rating": 8.0,
+    "reviews": 7000,
+    "price": 128,
+    "isFree": false,
+    "tags": [
+      "哥特画风",
+      "随机生成",
+      "心理压力"
+    ],
+    "summary": "红旗船队驶向传说中的东部航路，继承初代阴郁厚重的哥特画风，四名冒险者在随机生成的章节中迎战怪癖敌人，声望、宝藏与性格缺陷的抉择塑造属于队伍的恐怖故事。",
+    "accent": "#6c757d"
+  },
+  {
+    "id": "eiyuden-chronicle-hundred-heroes",
+    "title": "海角百英雄传",
+    "titleEn": "Eiyuden Chronicle: Hundred Heroes",
+    "category": "角色扮演",
+    "sub": "日式JRPG",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Rabbit & Bear Studios",
+    "publisher": "505 Games",
+    "sales": 35,
+    "downloads": 45,
+    "rating": 8.0,
+    "reviews": 4500,
+    "price": 198,
+    "isFree": false,
+    "tags": [
+      "HD-2D",
+      "多线叙事",
+      "兵种克制"
+    ],
+    "summary": "百名英雄集结的多线叙事JRPG，以手绘HD-2D点亮中世纪剑与魔的幻想世界，数十条支线各自成章，兵种克制与连携技能让回合战斗节奏明快而扎实，群像刻画尤其动人。",
+    "accent": "#c9ada7"
+  },
+  {
+    "id": "the-thaumaturge",
+    "title": "神秘术士",
+    "titleEn": "The Thaumaturge",
+    "category": "角色扮演",
+    "sub": "侦探RPG",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "developer": "Fool's Theory",
+    "publisher": "11 bit studios",
+    "sales": 15,
+    "downloads": 18,
+    "rating": 7.5,
+    "reviews": 1200,
+    "price": 218,
+    "isFree": false,
+    "tags": [
+      "黑白红",
+      "超自然",
+      "分支叙事"
+    ],
+    "summary": "身体与灵魂被魔法改写的年轻人在二十世纪华沙逐渐苏醒，随即被卷入超自然社团的阴谋，融合侦探调查、回合制战斗与叙事分支，风格化的黑白红画面极具表现力与压迫感。",
+    "accent": "#e63946"
+  },
+  {
+    "id": "suzerain",
+    "title": "君主",
+    "titleEn": "Suzerain",
+    "category": "角色扮演",
+    "sub": "政治模拟",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "Nintendo Switch"
+    ],
+    "developer": "Torpor Games",
+    "publisher": "Serellan",
+    "sales": 50,
+    "downloads": 60,
+    "rating": 8.5,
+    "reviews": 5500,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "文字选择",
+      "数值治理",
+      "架空政治"
+    ],
+    "summary": "扮演架空小国安东诺瓦的总统，在数年任期里处理经济、族群与外交危机，文字选项与硬核数据面板共同决定国家走向，克制而写实的政治模拟带来罕见的现实重量。",
+    "accent": "#457b9d"
+  },
+  {
+    "id": "roadwarden",
+    "title": "护林员",
+    "titleEn": "Roadwarden",
+    "category": "角色扮演",
+    "sub": "文字RPG",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "Nintendo Switch"
+    ],
+    "developer": "Moral Anxiety Studio",
+    "publisher": "Assemble Entertainment",
+    "sales": 12,
+    "downloads": 15,
+    "rating": 8.0,
+    "reviews": 1300,
+    "price": 98,
+    "isFree": false,
+    "tags": [
+      "纯文字",
+      "手绘插图",
+      "边境设定"
+    ],
+    "summary": "以纯文字与手绘插图构成的叙事RPG，玩家扮演护林员穿越战火中的边境矿镇，一行行句子推演对话、劳作与选择，诗意的段落中藏着关于身份与归属的沉静追问。",
+    "accent": "#a8dadc"
+  },
+  {
+    "id": "dicey-dungeons",
+    "title": "骰子地下城",
+    "titleEn": "Dicey Dungeons",
+    "category": "角色扮演",
+    "sub": "骰子肉鸽",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "移动端"
+    ],
+    "developer": "Terry Cavanagh",
+    "publisher": "Devolver Digital",
+    "sales": 60,
+    "downloads": 70,
+    "rating": 8.0,
+    "reviews": 6000,
+    "price": 128,
+    "isFree": false,
+    "tags": [
+      "骰子",
+      "Roguelike",
+      "幽默画风"
+    ],
+    "summary": "把掷骰子变成角色养成核心的Roguelike RPG，招募的伙伴都由骰子拼成，天赋即掷骰点数，战斗中不断堆叠祝福与诅咒，失败也保留成长，幽默画风与硬核随机并存。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": "astrea-six-sided-oracles",
+    "title": "六面圣女",
+    "titleEn": "Astrea: Six-Sided Oracles",
+    "category": "角色扮演",
+    "sub": "骰子卡牌",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Little Leo Games",
+    "publisher": "Dear Villagers",
+    "sales": 10,
+    "downloads": 14,
+    "rating": 8.0,
+    "reviews": 1400,
+    "price": 98,
+    "isFree": false,
+    "tags": [
+      "骰子博弈",
+      "回合战斗",
+      "地牢探索"
+    ],
+    "summary": "六位以骰子为躯的圣女守护着地下圣所，玩家抽取行动卡配合同色骰子释放神圣骰技，命运与自主之间的骰池博弈贯穿全程，风格化的回合战斗与简洁叙事都极有张力。",
+    "accent": "#b56576"
+  },
+  {
+    "id": "nowhere-prophet",
+    "title": "无地先知",
+    "titleEn": "Nowhere Prophet",
+    "category": "角色扮演",
+    "sub": "回合肉鸽",
+    "year": 2021,
+    "platforms": [
+      "PC"
+    ],
+    "developer": "Martin Kvale",
+    "publisher": "Racing Bandits",
+    "sales": 10,
+    "downloads": 12,
+    "rating": 7.5,
+    "reviews": 1100,
+    "price": 78,
+    "isFree": false,
+    "tags": [
+      "赛博末世",
+      "卡牌构筑",
+      "宗教题材"
+    ],
+    "summary": "信仰被机械取代的赛博世界里，末世先知率领信众在战区之间迁徙，卡牌构筑之外还加入回合制小队战斗与装备改造，浓重的宗教末世气息与硬核系统同样出彩。",
+    "accent": "#5f0f40"
+  },
+  {
+    "id": "inscryption",
+    "title": "邪恶冥刻",
+    "titleEn": "Inscryption",
+    "category": "角色扮演",
+    "sub": "心理卡牌",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "移动端"
+    ],
+    "developer": "Daniel Mullins Games",
+    "publisher": "Devolver Digital",
+    "sales": 250,
+    "downloads": 300,
+    "rating": 9.0,
+    "reviews": 35000,
+    "price": 128,
+    "isFree": false,
+    "tags": [
+      "心理恐怖",
+      "解谜",
+      "元叙事"
+    ],
+    "summary": "桌上的卡牌对决逐渐渗入诡异现实的叙事RPG，你在神秘对局中寻找逃脱的规则，而游戏本身也在暗中审视玩家的每次选择，潜行式音效、心理恐怖与层层嵌套的解谜令人拍案。",
+    "accent": "#e76f51"
+  },
+  {
+    "id": "space-warlord-organ-trading-sim",
+    "title": "星际军阀器官贸易模拟器",
+    "titleEn": "Space Warlord Organ Trading Simulator",
+    "category": "角色扮演",
+    "sub": "模拟经营",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Martin Nerurkar",
+    "publisher": "Whitethorn Games",
+    "sales": 40,
+    "downloads": 50,
+    "rating": 7.5,
+    "reviews": 2500,
+    "price": 78,
+    "isFree": false,
+    "tags": [
+      "器官改造",
+      "黑色幽默",
+      "回合谈单"
+    ],
+    "summary": "在星际贸易中贩卖非法器官的模拟经营游戏，你调配不同物种的器官拼装义体以满足各族顾客需求，随机事件与人格化的器官让每一单买卖都充满荒诞的黑色幽默。",
+    "accent": "#43aa8b"
+  },
+  {
+    "id": "in-other-waters",
+    "title": "异域之水",
+    "titleEn": "In Other Waters",
+    "category": "角色扮演",
+    "sub": "科幻推理",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Ghost Pattern",
+    "publisher": "Fellow Traveller",
+    "sales": 10,
+    "downloads": 12,
+    "rating": 7.5,
+    "reviews": 900,
+    "price": 78,
+    "isFree": false,
+    "tags": [
+      "AI主角",
+      "选项对话",
+      "封闭悬疑"
+    ],
+    "summary": "设定在覆灭未来中的推理RPG，玩家扮演见证一切的智能意识，与厌世警探搭档破解密室之内的悬案，选项驱动的对话树让两位主角的心理在字里行间缓慢展开。",
+    "accent": "#264653"
+  },
+  {
+    "id": "kingdom-two-crowns",
+    "title": "王国：双冠",
+    "titleEn": "Kingdom: Two Crowns",
+    "category": "角色扮演",
+    "sub": "像素策略",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "developer": "Pixel Night / Coatsink",
+    "publisher": "Raw Fury",
+    "sales": 40,
+    "downloads": 50,
+    "rating": 8.0,
+    "reviews": 4500,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "像素极简",
+      "资源管理",
+      "夜袭"
+    ],
+    "summary": "像素极简风格的策略RPG，玩家为微缩王国调派农夫与士兵，抵挡夜袭者的推进并扩张版图，克制到近乎符号化的画风与紧张的资源管理带来独特的中世纪寓言感。",
+    "accent": "#f28482"
+  },
+  {
+    "id": "sable",
+    "title": "沙布",
+    "titleEn": "Sable",
+    "category": "角色扮演",
+    "sub": "开放世界",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "developer": "Shedworks",
+    "publisher": "Raw Fury",
+    "sales": 35,
+    "downloads": 40,
+    "rating": 7.5,
+    "reviews": 3500,
+    "price": 88,
+    "isFree": false,
+    "tags": [
+      "程序生成",
+      "蒸汽朋克",
+      "无言叙事"
+    ],
+    "summary": "以程序生成的沙漠世界为舞台的探索RPG，踩着滑板穿越沙丘与残骸，在齿轮与青铜器般的蒸汽朋克设定中藏有古老文明的谜题，缄默的叙事为玩家留下大量想象空间。",
+    "accent": "#d4a373"
+  },
+  {
+    "id": "fear-and-hunger",
+    "title": "恐惧与饥饿",
+    "titleEn": "Fear & Hunger",
+    "category": "角色扮演",
+    "sub": "黑暗生存",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "Nintendo Switch"
+    ],
+    "developer": "Miro Haverinen",
+    "publisher": "PLAYISM",
+    "sales": 25,
+    "downloads": 30,
+    "rating": 7.5,
+    "reviews": 3000,
+    "price": 118,
+    "isFree": false,
+    "tags": [
+      "极端设定",
+      "多转职",
+      "克苏鲁风"
+    ],
+    "summary": "残酷到不留余地的回合制RPG，玩家从食人族村落的孩童成长为远行的旅人，饥饿、腐败与疯狂伴随每一次转职，极端的美术与叙事风格让它成为小众圈层里的邪典经典。",
+    "accent": "#780000"
+  }
+]

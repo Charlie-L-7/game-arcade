@@ -1,0 +1,198 @@
+{
+  "year": 2015,
+  "headline": "开放世界神作与免费手游同爆，2015年市场两条主线并行",
+  "totalGames": 94,
+  "totalSales": 59672,
+  "topSales": [
+    {
+      "title": "王者荣耀",
+      "titleEn": "Honor of Kings",
+      "category": "多人竞技",
+      "sales": 5000,
+      "downloads": 30000,
+      "rating": 8.9,
+      "note": "MOBA扛鼎之作，养成付费与赛事生态把全民对战推向高峰"
+    },
+    {
+      "title": "巫师3：狂猎",
+      "titleEn": "The Witcher 3: Wild Hunt",
+      "category": "角色扮演",
+      "sales": 5000,
+      "downloads": 8200,
+      "rating": 9.4,
+      "note": "开放世界RPG标杆，昆西雪原的支线密度与叙事几乎无可挑剔"
+    },
+    {
+      "title": "彩虹六号：围攻",
+      "titleEn": "Tom Clancy's Rainbow Six Siege",
+      "category": "射击",
+      "sales": 3600,
+      "downloads": 8000,
+      "rating": 9.0,
+      "note": "战术射击诚意之作，破坏与彩蛋让每局都值得复盘"
+    },
+    {
+      "title": "火箭联盟",
+      "titleEn": "Rocket League",
+      "category": "多人竞技",
+      "sales": 3500,
+      "downloads": 15000,
+      "rating": 9.0,
+      "note": "足球加火箭的荒诞组合，跨平台对战让轻竞技彻底破圈"
+    },
+    {
+      "title": "FIFA 16",
+      "titleEn": "FIFA 16",
+      "category": "体育竞速",
+      "sales": 2600,
+      "downloads": 5000,
+      "rating": 8.3,
+      "note": "年度足球招牌，球员养成与生涯模式成为长线留存抓手"
+    },
+    {
+      "title": "辐射4",
+      "titleEn": "Fallout 4",
+      "category": "角色扮演",
+      "sales": 2500,
+      "downloads": 3600,
+      "rating": 8.7,
+      "note": "废土自由度高，可用语音指挥同伴的细节被反复称赞"
+    },
+    {
+      "title": "消逝的光芒",
+      "titleEn": "Dying Light",
+      "category": "恐怖生存",
+      "sales": 2100,
+      "downloads": 5000,
+      "rating": 8.9,
+      "note": "跑酷与硬核生存的化学反应，昼夜循环压迫感拉满"
+    },
+    {
+      "title": "使命召唤：黑色行动3",
+      "titleEn": "Call of Duty: Black Ops III",
+      "category": "射击",
+      "sales": 1900,
+      "downloads": 2800,
+      "rating": 8.2,
+      "note": "首次引入完整多人僵尸模式，微交易系统拉长消费链条"
+    },
+    {
+      "title": "超级马里奥制造",
+      "titleEn": "Super Mario Maker",
+      "category": "沙盒创造",
+      "sales": 1800,
+      "downloads": 2600,
+      "rating": 8.4,
+      "note": "玩家造关再互评的创意工坊，把马里奥变成众包游戏"
+    },
+    {
+      "title": "拳击俱乐部2",
+      "titleEn": "Punch Club 2",
+      "category": "格斗",
+      "sales": 1500,
+      "downloads": 9000,
+      "rating": 7.0,
+      "note": "像素格斗在手游端意外走红，数值养成撑起长尾流水"
+    }
+  ],
+  "topDownloads": [
+    {
+      "title": "王者荣耀",
+      "titleEn": "Honor of Kings",
+      "category": "多人竞技",
+      "sales": 5000,
+      "downloads": 30000,
+      "rating": 8.9,
+      "note": "免费开黑的国民级入口，下载量直接撑起全民级装机规模"
+    },
+    {
+      "title": "球球大作战",
+      "titleEn": "Battle of Balls",
+      "category": "多人竞技",
+      "sales": 500,
+      "downloads": 20000,
+      "rating": 7.2,
+      "note": "吞噬即变大的io式爽感，休闲玩家也能一键入坑"
+    },
+    {
+      "title": "火箭联盟",
+      "titleEn": "Rocket League",
+      "category": "多人竞技",
+      "sales": 3500,
+      "downloads": 15000,
+      "rating": 9.0,
+      "note": "三分钟一局的完美节奏，硬件堆与技巧党同场竞技"
+    },
+    {
+      "title": "欢乐斗地主",
+      "titleEn": "Happy Dou Dizhu",
+      "category": "卡牌棋牌",
+      "sales": 65,
+      "downloads": 12000,
+      "rating": 7.3,
+      "note": "国民级牌桌入口，小游戏平台把牌局流量推到极致"
+    },
+    {
+      "title": "脑力测试",
+      "titleEn": "Brain Test",
+      "category": "益智休闲",
+      "sales": 300,
+      "downloads": 10000,
+      "rating": 8.0,
+      "note": "脑筋急转弯式陷阱设计，靠反转幽默在社交圈刷屏"
+    },
+    {
+      "title": "拳击俱乐部2",
+      "titleEn": "Punch Club 2",
+      "category": "格斗",
+      "sales": 1500,
+      "downloads": 9000,
+      "rating": 7.0,
+      "note": "像素格斗配无脑养成，碎片时间里的发泄出口"
+    },
+    {
+      "title": "巫师3：狂猎",
+      "titleEn": "The Witcher 3: Wild Hunt",
+      "category": "角色扮演",
+      "sales": 5000,
+      "downloads": 8200,
+      "rating": 9.4,
+      "note": "同为榜单常客，RPG大作靠口碑长线拉动下载"
+    },
+    {
+      "title": "彩虹六号：围攻",
+      "titleEn": "Rainbow Six Siege",
+      "category": "射击",
+      "sales": 3600,
+      "downloads": 8000,
+      "rating": 9.0,
+      "note": "免费周更与赛季运营，把战术射击做成长线运营产品"
+    },
+    {
+      "title": "黎明杀机",
+      "titleEn": "Dead by Daylight",
+      "category": "恐怖生存",
+      "sales": 900,
+      "downloads": 6200,
+      "rating": 8.4,
+      "note": "非对称对抗一四一结合，幸存者与屠夫两派乐趣分明"
+    },
+    {
+      "title": "消逝的光芒",
+      "titleEn": "Dying Light",
+      "category": "恐怖生存",
+      "sales": 2100,
+      "downloads": 5000,
+      "rating": 8.9,
+      "note": "赛季与社区玩法持续续命，打车与跑酷兼任社交广场"
+    }
+  ],
+  "notable": [
+    "巫师3确立开放世界RPG标杆",
+    "免费2.0冲击主机与买断市场",
+    "Emoji乱斗带火轻竞技品类",
+    "独立游戏文艺复兴席卷发行",
+    "MOBA与战术射击成主流支柱",
+    "中国自研网游出海首战告捷"
+  ]
+}

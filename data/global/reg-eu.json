@@ -1,0 +1,33 @@
+{
+  "region": "西欧",
+  "primaryLang": "多语种",
+  "desc": "西欧由英、法、德、西、意及荷比瑞与北欧构成，法规严格、消费理性，主机与PC双轨并行。Steam生态最成熟，德法西意本地化齐备。玩家偏好系统深度与长线内容，促销集中在冬季打折档，订阅与抢先体验模式接受度高。",
+  "topPlatforms": [
+    { "name": "Steam", "share": "PC端绝对主导，约占西欧PC付费量的七成以上" },
+    { "name": "PlayStation 5", "share": "主机端份额领先，约占主机销量四成上下" },
+    { "name": "Xbox Series X|S", "share": "靠订阅制与第一方大作，占主机市场两成左右" },
+    { "name": "Nintendo Switch", "share": "掌机与家用双栖，家庭向与独立作品带动，数千万级装机" }
+  ],
+  "topGenres": [
+    { "name": "动作", "heat": "常年最热品类，动作与开放世界融合吸量能力强" },
+    { "name": "角色扮演", "heat": "投入最重的一类，深度叙事与刷装循环吸金" },
+    { "name": "射击", "heat": "电竞与主机均吃，西欧用户偏好战术与沉浸叙事" },
+    { "name": "模拟经营", "heat": "稳定长线品类，模拟驾驶与经营类复购率高" },
+    { "name": "多人竞技", "heat": "社交属性强，直播带动下热度集中在少数大作" }
+  ],
+  "milestones": [
+    { "year": 2008, "event": "Steam开放跨平台数字发行，西欧PC数字市场彻底告别实体零售" },
+    { "year": 2018, "event": "GDPR全面生效，欧洲数据合规成为全球发行的硬门槛" },
+    { "year": 2022, "event": "欧盟数字市场法案立法通过，平台互操作性被纳入强制要求" },
+    { "year": 2025, "event": "主机与PC回暖叠加大作年，西欧付费订阅用户规模再创新高" }
+  ],
+  "flagship": [
+    { "title": "巫师3：狂猎", "titleEn": "The Witcher 3: Wild Hunt", "category": "角色扮演", "sales": 60000000, "downloads": 60000000, "rating": 9.0, "note": "波兰团队的开放世界标杆，至今仍是西欧长销神话" },
+    { "title": "欧洲卡车模拟2", "titleEn": "Euro Truck Simulator 2", "category": "模拟经营", "sales": 15000000, "downloads": 15000000, "rating": 9.0, "note": "捷克厂商的驾驶经营经典，Mod生态撑起长久热度" },
+    { "title": "极限竞速：地平线5", "titleEn": "Forza Horizon 5", "category": "体育竞速", "sales": 10000000, "downloads": 10000000, "rating": 8.8, "note": "开放世界赛车标杆，西欧玩家最爱的周末消耗品" },
+    { "title": "传送门2", "titleEn": "Portal 2", "category": "益智休闲", "sales": 12000000, "downloads": 12000000, "rating": 9.0, "note": "解谜与叙事结合的教科书，创意工坊让它经久不衰" },
+    { "title": "地铁：离去", "titleEn": "Metro Exodus", "category": "射击", "sales": 5000000, "downloads": 5000000, "rating": 8.0, "note": "4A工作室的末日沉浸叙事，欧美主机玩家口碑扎实" },
+    { "title": "小小梦魇", "titleEn": "Little Nightmares", "category": "冒险解谜", "sales": 3000000, "downloads": 3000000, "rating": 8.0, "note": "瑞典团队的黑暗童话美学，卖座全靠口碑与话题度" }
+  ],
+  "tips": "务必同步德法西语配音字幕，促销卡位圣诞档期，PC先打愿望单，跨平台版本优先。"
+}

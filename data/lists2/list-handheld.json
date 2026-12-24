@@ -1,0 +1,116 @@
+{
+  "id": "handheld",
+  "name": "掌机友好榜",
+  "criteria": "以掌机游玩体验为核心，优先收录操作适配良好、随时可中断、口碑可靠且销量被验证的作品。",
+  "desc": "本榜筛选十二款在掌机上体验出色的作品，涵盖解谜、竞速、派对与生存等类型。结论是：能玩十分钟就满足的轻度节奏最讨喜，重度大作在掌机上则表现明显分化。",
+  "items": [
+    {
+      "title": "塞尔达传说：王国之泪",
+      "titleEn": "The Legend of Zelda: Tears of the Kingdom",
+      "category": "冒险解谜",
+      "sales": 2200,
+      "downloads": 3800,
+      "rating": 9.5,
+      "note": "神庙与攀爬设计扎实，碎片时间也能推进探索目标。"
+    },
+    {
+      "title": "超级马力欧赛车 8 豪华版",
+      "titleEn": "Mario Kart 8 Deluxe",
+      "category": "体育竞速",
+      "sales": 1800,
+      "downloads": 2900,
+      "rating": 9.0,
+      "note": "四键操作极易上手，单局十分钟的竞速节奏最友好。"
+    },
+    {
+      "title": "喷射战士 3",
+      "titleEn": "Splatoon 3",
+      "category": "射击",
+      "sales": 1200,
+      "downloads": 2100,
+      "rating": 8.5,
+      "note": "涂地即战斗的轻射击，快节奏对抗非常适合掌机。"
+    },
+    {
+      "title": "舞力全开 2023 版",
+      "titleEn": "Just Dance 2023 Edition",
+      "category": "音舞游戏",
+      "sales": 500,
+      "downloads": 900,
+      "rating": 8.0,
+      "note": "体感舞蹈让掌机脱离手柄束缚，全家都能立刻上手。"
+    },
+    {
+      "title": "火焰纹章 Engage",
+      "titleEn": "Fire Emblem Engage",
+      "category": "策略",
+      "sales": 150,
+      "downloads": 260,
+      "rating": 8.7,
+      "note": "回合制推进节奏可暂停，久坐不累，剧情与养成扎实。"
+    },
+    {
+      "title": "生化危机 2 重制版",
+      "titleEn": "Resident Evil 2 Remake",
+      "category": "恐怖生存",
+      "sales": 1300,
+      "downloads": 2000,
+      "rating": 9.0,
+      "note": "掌机可玩的高完成度恐怖精品，掌机体验毫不缩水。"
+    },
+    {
+      "title": "动物森友会：篝火之会",
+      "titleEn": "Animal Crossing: New Horizons",
+      "category": "模拟经营",
+      "sales": 4600,
+      "downloads": 5400,
+      "rating": 9.0,
+      "note": "每日上线几分钟的建设节奏，完美贴合掌机碎片化。"
+    },
+    {
+      "title": "我的世界",
+      "titleEn": "Minecraft",
+      "category": "沙盒创造",
+      "sales": 3500,
+      "downloads": 5200,
+      "rating": 9.0,
+      "note": "随时停下随时回来，创造模式是掌机上的长青经典。"
+    },
+    {
+      "title": "哈迪斯",
+      "titleEn": "Hades",
+      "category": "独立佳作",
+      "sales": 80,
+      "downloads": 150,
+      "rating": 9.0,
+      "note": "死亡即刻重开的设计，让掌机短时段游玩也过瘾。"
+    },
+    {
+      "title": "任天堂明星大乱斗 特别版",
+      "titleEn": "Super Smash Bros. Ultimate",
+      "category": "多人竞技",
+      "sales": 3300,
+      "downloads": 4200,
+      "rating": 8.8,
+      "note": "本地多人对战阵容齐全，一台掌机即可开派对。"
+    },
+    {
+      "title": "怪物猎人 崛起",
+      "titleEn": "Monster Hunter Rise",
+      "category": "角色扮演",
+      "sales": 550,
+      "downloads": 850,
+      "rating": 8.8,
+      "note": "随行艾露猫与流转狩猎，掌机上依旧有完整狩猎体验。"
+    },
+    {
+      "title": "超级马力欧 3D 世界 + 狂怒马力欧",
+      "titleEn": "Super Mario 3D World + Bowser's Fury",
+      "category": "动作",
+      "sales": 1500,
+      "downloads": 2300,
+      "rating": 8.7,
+      "note": "关卡短且可随时续关，是掌机平台的动作入门首选。"
+    }
+  ]
+}

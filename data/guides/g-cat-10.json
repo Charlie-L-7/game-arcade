@@ -1,0 +1,146 @@
+{
+  "kind": "cat",
+  "title": "卡牌棋牌入门路线",
+  "scope": "面向零基础玩家，从轻度棋牌到竞技与策略卡牌的四阶段入门指南",
+  "desc": "本路线为新手规划了四周到长期的四阶段路径：第一周用轻量对战熟悉规则，第二个月转向构筑类单机，第三个月接触竞技与重策桌游，长期则深耕肉鸽长线运营。每阶段均配代表作与准备事项。",
+  "stages": [
+    {
+      "stage": "第一阶段：第一周入门",
+      "goal": "掌握出牌与资源管理，完成第一场对战",
+      "tips": "先玩免费与轻度作品，别急着充值，注意记录常见卡组搭配。",
+      "picks": [
+        {
+          "title": "宝可梦卡牌口袋",
+          "titleEn": "Pokémon TCG Pocket",
+          "category": "卡牌棋牌",
+          "sales": 600,
+          "downloads": 2400,
+          "rating": 8.5,
+          "note": "六张卡就能开局，界面清爽，是最友好的集换式卡牌入口。"
+        },
+        {
+          "title": "影之诗",
+          "titleEn": "Shadowverse",
+          "category": "卡牌棋牌",
+          "sales": 800,
+          "downloads": 5200,
+          "rating": 8.5,
+          "note": "回合与费用系统清晰，卡牌皮肤精致，适合建立对战手感。"
+        },
+        {
+          "title": "欢乐斗地主",
+          "titleEn": "Happy Dou Dizhu",
+          "category": "卡牌棋牌",
+          "sales": 150,
+          "downloads": 32000,
+          "rating": 7.8,
+          "note": "零门槛休闲棋牌，随时开一局，用来放松和熟悉牌型思路。"
+        }
+      ]
+    },
+    {
+      "stage": "第二阶段：第二个月构筑",
+      "goal": "学会组牌与构筑路线，独立通关单机卡牌",
+      "tips": "先看通关攻略再尝试，记录每局选择的增益，重开是学习常态。",
+      "picks": [
+        {
+          "title": "怪物列车",
+          "titleEn": "Monster Train",
+          "category": "卡牌棋牌",
+          "sales": 180,
+          "downloads": 520,
+          "rating": 8.7,
+          "note": "楼层攻防节奏明确，卡牌与单位配合清晰，最佳构筑入门作。"
+        },
+        {
+          "title": "杀戮尖塔2",
+          "titleEn": "Slay the Spire 2",
+          "category": "卡牌棋牌",
+          "sales": 200,
+          "downloads": 500,
+          "rating": 8.5,
+          "note": "肉鸽卡牌标杆续作，随机遗物与路线抉择带来长期挑战。"
+        },
+        {
+          "title": "炉石传说：暴怒的营火",
+          "titleEn": "Hearthstone: Battlegrounds",
+          "category": "卡牌棋牌",
+          "sales": 320,
+          "downloads": 1400,
+          "rating": 8.4,
+          "note": "自走棋式自动对战，省去操作压力但极需阵容与经济规划。"
+        }
+      ]
+    },
+    {
+      "stage": "第三阶段：第三个月竞技与重策",
+      "goal": "掌握资源交换与博弈，提升对局胜率",
+      "tips": "准备卡组清单和备牌思路，先打天梯低位试水再打比赛。",
+      "picks": [
+        {
+          "title": "影之诗：世界之外",
+          "titleEn": "Shadowverse: Worlds Beyond",
+          "category": "卡牌棋牌",
+          "sales": 25,
+          "downloads": 3000,
+          "rating": 8.0,
+          "note": "全新职业机制更重策略深度，适合熟悉基础后的进阶延伸。"
+        },
+        {
+          "title": "万智牌：竞技场",
+          "titleEn": "Magic: The Gathering Arena",
+          "category": "卡牌棋牌",
+          "sales": 380,
+          "downloads": 1500,
+          "rating": 8.3,
+          "note": "卡牌鼻祖正统竞技，费用曲线与颜色约束值得新手学习。"
+        },
+        {
+          "title": "沙丘：帝国",
+          "titleEn": "Dune: Imperium",
+          "category": "卡牌棋牌",
+          "sales": 30,
+          "downloads": 80,
+          "rating": 8.6,
+          "note": "桌游与卡牌结合的策略巅峰，隐藏信息和资源取舍极耐品。"
+        }
+      ]
+    },
+    {
+      "stage": "第四阶段：长期深耕",
+      "goal": "建立个人体系，长期循环与高阶对抗",
+      "tips": "关注版本更新与赛事资讯，适度消费，避免被抽卡与轮换裹挟。",
+      "picks": [
+        {
+          "title": "流放之路",
+          "titleEn": "Path of Exile",
+          "category": "卡牌棋牌",
+          "sales": 860,
+          "downloads": 1150,
+          "rating": 9.2,
+          "note": "卡牌与刷宝结合的常青神作，深度足以支撑数年长期研究。"
+        },
+        {
+          "title": "漫威终极逆转",
+          "titleEn": "Marvel Snap",
+          "category": "卡牌棋牌",
+          "sales": 420,
+          "downloads": 1600,
+          "rating": 8.6,
+          "note": "六回合快节奏对战，位置与先后手博弈带来高重玩性。"
+        },
+        {
+          "title": "三国杀",
+          "titleEn": "Sanguosha",
+          "category": "卡牌棋牌",
+          "sales": 420,
+          "downloads": 1300,
+          "rating": 8.1,
+          "note": "身份推理与团队配合兼顾，本地开黑与线上对战都合适。"
+        }
+      ]
+    }
+  ],
+  "budget": "起步优先免费与低价作品，单款百元以内足够入门；竞技类只买基础包，抽取类按月设上限，避免沉没成本拖累体验。",
+  "starter": "第一款推荐《宝可梦卡牌口袋》，规则简单、上手快，六张卡牌即可开练，一周就能体验到对局乐趣。"
+}

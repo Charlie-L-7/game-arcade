@@ -1,0 +1,79 @@
+{
+  "developer": "Atlus",
+  "country": "日本",
+  "founded": 1986,
+  "size": "约四百人规模的研发团队，隶属世嘉集团，内部设有 P-Studio 等多个制作小组",
+  "genre": "角色扮演、冒险解谜、格斗",
+  "desc": "Atlus 前身为 1986 年成立的 Index 公司，是世嘉旗下最擅长日式角色扮演的厂牌。《女神异闻录》确立回合战斗与日程社交双轨结构后，团队以《女神异闻录5》的红黑撞色与反叛叙事风靡全球，又用《暗喻幻想》把舞台政治与幻想美术结合，持续产出高完成度 JRPG。",
+  "timeline": [
+    {
+      "year": 1986,
+      "event": "公司前身 Index 成立，后正式更名 Atlus 转向主机游戏研发"
+    },
+    {
+      "year": 2006,
+      "event": "《女神异闻录》第三部登场，确立回合战斗与日期日程社交的系统框架"
+    },
+    {
+      "year": 2013,
+      "event": "正式并入世嘉集团体系，怪盗团项目随即秘密立项进入开发阶段"
+    },
+    {
+      "year": 2016,
+      "event": "《女神异闻录5》正式发售，红黑视觉与反叛叙事引爆全球玩家"
+    },
+    {
+      "year": 2024,
+      "event": "《暗喻幻想》获多家媒体年度最佳，Atlus 影响力再上台阶"
+    }
+  ],
+  "signature": [
+    {
+      "title": "女神异闻录5",
+      "titleEn": "Persona 5",
+      "category": "角色扮演",
+      "sales": 1000,
+      "downloads": 1400,
+      "rating": 9.5,
+      "note": "怪盗叙事与爵士配乐结合，确立Atlus风格化RPG标杆"
+    },
+    {
+      "title": "女神异闻录5 皇家版",
+      "titleEn": "Persona 5 Royal",
+      "category": "角色扮演",
+      "sales": 500,
+      "downloads": 700,
+      "rating": 9.4,
+      "note": "补完支线与难度选项，被普遍视为系列最佳版本"
+    },
+    {
+      "title": "暗喻幻想",
+      "titleEn": "Metaphor: ReFantazio",
+      "category": "角色扮演",
+      "sales": 200,
+      "downloads": 500,
+      "rating": 9.0,
+      "note": "以舞台政治为骨、幻想美术为皮的高完成度新篇"
+    },
+    {
+      "title": "女神异闻录5 打击者",
+      "titleEn": "Persona 5 Strikers",
+      "category": "格斗",
+      "sales": 30,
+      "downloads": 120,
+      "rating": 7.6,
+      "note": "即时与回合混合战斗的团队乱斗衍生作"
+    },
+    {
+      "title": "奥丁领域",
+      "titleEn": "Odin Sphere",
+      "category": "角色扮演",
+      "sales": 35,
+      "downloads": 90,
+      "rating": 8.6,
+      "note": "手绘水彩绘本世界与流畅连段诚意之作"
+    }
+  ],
+  "totalSales": 1765,
+  "notable": "《女神异闻录5》用红黑撞色、爵士配乐与反叛叙事重塑日式角色扮演，成为 Atlus 走向全球的标志。"
+}

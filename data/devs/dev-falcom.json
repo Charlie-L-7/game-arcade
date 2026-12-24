@@ -1,0 +1,64 @@
+{
+  "developer": "Falcom",
+  "country": "日本",
+  "founded": 1981,
+  "size": "约300人（含子公司）的中型团队",
+  "genre": "角色扮演",
+  "desc": "Falcom（法尔康姆）1981年成立于东京，是日本历史最悠久的游戏公司之一，以《伊苏》《英雄传说》两大系列闻名。公司长期坚持自研自营、不外包也不做移植，靠剧本功力和世界观构建立身，近年在3D演出与多平台发行上持续升级，保留小团队精品路线。",
+  "timeline": [
+    { "year": 1981, "event": "于东京成立法尔康姆会社，最初以电脑软件开发与信息处理服务为主业" },
+    { "year": 1987, "event": "《伊苏》初代登场并横空出世，开创日式动作角色扮演的叙事范式" },
+    { "year": 2004, "event": "《英雄传说：空之轨迹》发售，以国别设定与群像剧结构奠定系列根基" },
+    { "year": 2015, "event": "《冷钢之章》与《东京XANADU》同期发售，确立都市幻想双主线格局" },
+    { "year": 2024, "event": "《伊苏X：北国回忆》登陆全平台并同期推出英文重制版，口碑销量双丰收" }
+  ],
+  "signature": [
+    {
+      "title": "伊苏8：达纳的泪痕",
+      "titleEn": "Ys VIII: Lacrimosa of Dana",
+      "category": "角色扮演",
+      "sales": 100,
+      "downloads": 120,
+      "rating": 9.2,
+      "note": "海岛探险与宿命羁绊并行，被誉为系列人设最饱满的一作"
+    },
+    {
+      "title": "东京|XANADU",
+      "titleEn": "Tokyo Xanadu",
+      "category": "角色扮演",
+      "sales": 100,
+      "downloads": 130,
+      "rating": 8.8,
+      "note": "把高速都市与幻想异境缝合起来的轨迹外传神作"
+    },
+    {
+      "title": "英雄传说：冷钢之章",
+      "titleEn": "Trails of Cold Steel",
+      "category": "角色扮演",
+      "sales": 60,
+      "downloads": 90,
+      "rating": 9.0,
+      "note": "帝国篇叙事厚重，战术战斗与剧情演出双双在线"
+    },
+    {
+      "title": "英雄传说：界之轨迹",
+      "titleEn": "Trails into Daybreak",
+      "category": "角色扮演",
+      "sales": 40,
+      "downloads": 60,
+      "rating": 9.1,
+      "note": "时间轮回加开放区域，老玩家口碑最稳的一作"
+    },
+    {
+      "title": "伊苏X：北国回忆",
+      "titleEn": "Ys X: Northern Memories",
+      "category": "角色扮演",
+      "sales": 30,
+      "downloads": 40,
+      "rating": 8.9,
+      "note": "回到北欧看海冒险原点，美术与演出全面进化"
+    }
+  ],
+  "totalSales": 330,
+  "notable": "坚持四十余年自研自营，以《伊苏》与《英雄传说》两大系列撑起日本RPG长线口碑与稳定盈利。"
+}

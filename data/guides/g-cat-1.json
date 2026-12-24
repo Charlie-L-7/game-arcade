@@ -1,0 +1,146 @@
+{
+  "kind": "cat",
+  "title": "射击入门路线",
+  "scope": "面向没玩过射击游戏的新手，覆盖从入门手感到竞技对抗的完整四阶段路径",
+  "desc": "射击游戏门槛不在枪法而在熟悉度。这条路线用四周时间带你看清节奏差异：先用爽快割草的毁灭战士与孤岛惊魂找回射击本能，再进入使命召唤与生化危机4理解收枪、换弹与走位，最后用CS2和堡垒之夜走向竞技对抗与长线运营。",
+  "stages": [
+    {
+      "stage": "第一周：找回射击手感",
+      "goal": "在低压力场景里建立瞄准、扣扳机与走位的基本手感",
+      "tips": "别急着改灵敏度，先固定一套键位和视角速度，适应一周再谈调整",
+      "picks": [
+        {
+          "title": "毁灭战士：永恒",
+          "titleEn": "DOOM Eternal",
+          "category": "射击",
+          "sales": 400,
+          "downloads": 600,
+          "rating": 8.6,
+          "note": "割草反馈密集，闪避资源机制逼你边打边动，最适合练手感"
+        },
+        {
+          "title": "孤岛惊魂5",
+          "titleEn": "Far Cry 5",
+          "category": "射击",
+          "sales": 2600,
+          "downloads": 6000,
+          "rating": 8.5,
+          "note": "开放世界可随意试枪，卡关了就回头打野兽练枪法"
+        },
+        {
+          "title": "喷射战士",
+          "titleEn": "Splatoon",
+          "category": "射击",
+          "sales": 1300,
+          "downloads": 2000,
+          "rating": 8.8,
+          "note": "用墨水代替子弹，死亡不掉落，零压力练习瞄准习惯"
+        }
+      ]
+    },
+    {
+      "stage": "第二个月：学会战术射击",
+      "goal": "掌握换弹、掩体利用与撤退时机，跨入真正的战术对抗",
+      "tips": "先用战役模式熟悉地图与武器手感，再进多人，别一上来就排位",
+      "picks": [
+        {
+          "title": "使命召唤：现代战争2",
+          "titleEn": "Call of Duty: Modern Warfare II",
+          "category": "射击",
+          "sales": 2800,
+          "downloads": 6400,
+          "rating": 8.2,
+          "note": "教学关卡设计细致，系统性教会你压枪与听声辨位"
+        },
+        {
+          "title": "生化危机4：重制版",
+          "titleEn": "Resident Evil 4 Remake",
+          "category": "射击",
+          "sales": 1400,
+          "downloads": 3200,
+          "rating": 9.2,
+          "note": "越肩视角的生存恐怖，让你明白子弹管理有多重要"
+        },
+        {
+          "title": "彩虹六号：围攻",
+          "titleEn": "Tom Clancy's Rainbow Six Siege",
+          "category": "射击",
+          "sales": 3600,
+          "downloads": 4600,
+          "rating": 8.4,
+          "note": "五人攻守拆弹，把枪法之外的信息与配合提到台前"
+        }
+      ]
+    },
+    {
+      "stage": "进阶：走向竞技与刷宝",
+      "goal": "在高压对抗中打磨反应，也找到愿意长期重复的玩法循环",
+      "tips": "竞技向每天固定一到两小时，录像复盘比多打十局更有用",
+      "picks": [
+        {
+          "title": "CS2",
+          "titleEn": "Counter-Strike 2",
+          "category": "射击",
+          "sales": 2800,
+          "downloads": 6000,
+          "rating": 9.0,
+          "note": "一把枪一个经济，学习曲线陡但成长最扎实的竞技场"
+        },
+        {
+          "title": "堡垒之夜",
+          "titleEn": "Fortnite",
+          "category": "射击",
+          "sales": 3500,
+          "downloads": 9000,
+          "rating": 8.3,
+          "note": "建造加对枪的混合玩法，落地成盒也能边玩边学"
+        },
+        {
+          "title": "战争框架",
+          "titleEn": "Warframe",
+          "category": "射击",
+          "sales": 200,
+          "downloads": 480,
+          "rating": 8.7,
+          "note": "跑酷式机动加刷宝，可长期运营且免费门槛低"
+        }
+      ]
+    },
+    {
+      "stage": "长期：常青与深度收藏",
+      "goal": "沉淀常青射击与高完成度大作，构建自己的长期游戏库",
+      "tips": "关注赛季更新与大型扩展，长期投入前先试玩退款窗口",
+      "picks": [
+        {
+          "title": "使命召唤：现代战争3",
+          "titleEn": "Call of Duty: Modern Warfare III",
+          "category": "射击",
+          "sales": 3200,
+          "downloads": 4500,
+          "rating": 8.6,
+          "note": "战役叙事与多人无缝切换，常青运营的教科书样本"
+        },
+        {
+          "title": "三角洲行动",
+          "titleEn": "Delta Force",
+          "category": "射击",
+          "sales": 300,
+          "downloads": 15000,
+          "rating": 8.0,
+          "note": "免费撤离射击新标杆，装备带出的循环让人欲罢不能"
+        },
+        {
+          "title": "战地6",
+          "titleEn": "Battlefield 6",
+          "category": "射击",
+          "sales": 1800,
+          "downloads": 2800,
+          "rating": 8.3,
+          "note": "大规模团战与载具协同，适合和朋友组队长期玩"
+        }
+      ]
+    }
+  ],
+  "budget": "首月建议只买一款主射击（约200到400元），同类型作品可等打折；免下载区可先玩CS2、堡垒之夜与免费大逃杀验证喜好，再决定是否加购实体版。",
+  "starter": "第一周就从毁灭战士：永恒开始，它没有惩罚与排名，能让新手在一小时内获得纯粹的射击快感，再逐步升级难度。"
+}

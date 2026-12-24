@@ -1,0 +1,24 @@
+{
+  "studio": "Supergiant Games",
+  "country": "美国",
+  "founded": 2009,
+  "genre": "角色扮演",
+  "desc": "Supergiant Games于2009年成立于加州圣何塞，是美国最具代表性的独立游戏工作室之一。团队以高对比手绘美术、宏大配乐与深沉叙事著称，四部作品风格统一又各具特色，其中《Hades》以快节奏动作与角色驱动叙事成为现象级作品。",
+  "milestones": [
+    "2009年Supergiant Games于加州圣何塞成立",
+    "2011年首作《Bastion》发售，斩获多项独立游戏大奖",
+    "2014年《Transistor》发布，高对比美术惊艳业界",
+    "2016年《Pyre》推出，以群体决策玩法尝试叙事创新",
+    "2020年《Hades》正式版发售，全球销量突破百万套",
+    "2025年《Hades II》抢先体验上线，获多项年度提名"
+  ],
+  "signature": [
+    "Bastion",
+    "Transistor",
+    "Pyre",
+    "Hades",
+    "Hades II"
+  ],
+  "totalSales": 5000000,
+  "whyMatters": "它用统一的视觉语言与角色驱动的叙事把独立游戏推向主流，证明十几人的小团队也能靠精品撬动百万级销量。"
+}

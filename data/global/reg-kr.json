@@ -1,0 +1,81 @@
+{
+  "region": "韩国",
+  "primaryLang": "韩语",
+  "desc": "韩国是全球最成熟的手游市场之一，智能手机普及率接近九成，移动端几乎取代了掌机与PC主场。玩家付费意愿强，角色养成与卡牌对战类长线产品最具号召力，Kakao与Naver等本土渠道牢牢掌握发行与支付，榜单竞争激烈。",
+  "topPlatforms": [
+    { "name": "Android / Google Play", "share": "占下载量一半以上，安卓机是绝对主流入口" },
+    { "name": "iOS", "share": "占比约四成，付费榜与营收主力人群集中于此" },
+    { "name": "PC（Steam 等）", "share": "下载占比小，但MMO与端游是核心付费高地" },
+    { "name": "主机（PlayStation / Switch）", "share": "占比约一成，Switch在韩国学生群体中颇受欢迎" }
+  ],
+  "topGenres": [
+    { "name": "角色扮演", "heat": "MMORPG与养成系长线产品称霸，《天堂W》级流水常年霸榜" },
+    { "name": "射击", "heat": "《绝地求生》手游领衔，竞技射击与真人竞技场内容并重" },
+    { "name": "卡牌棋牌", "heat": "本土棋牌与卡牌对战最稳，注册送资源拉新模式普遍" },
+    { "name": "多人竞技", "heat": "MOBA与吃鸡带动组队开黑，赛事观赛习惯极成熟" },
+    { "name": "益智休闲", "heat": "Cookie Run类跑酷与放置休闲走低量高分，交叉引流明显" }
+  ],
+  "milestones": [
+    { "year": 1998, "event": "《天堂》上线并催生网吧文化，奠定韩国MMORPG与PC游戏付费基础" },
+    { "year": 2012, "event": "LCK职业联赛开赛，电竞被纳入国家文化输出核心产业" },
+    { "year": 2020, "event": "《天堂W》手游横空出世，Kakao Games营收跃居全球发行商首位" },
+    { "year": 2023, "event": "韩国游戏出口额约325亿美元创新高，K-游戏IP加速全球化" }
+  ],
+  "flagship": [
+    {
+      "title": "绝地求生手游",
+      "titleEn": "PUBG Mobile",
+      "category": "射击",
+      "sales": 30000000,
+      "downloads": 1500000000,
+      "rating": 4.2,
+      "note": "在韩国长期霸占畅销榜，韩国玩家的大逃杀开黑主场。"
+    },
+    {
+      "title": "失落的方舟",
+      "titleEn": "Lost Ark",
+      "category": "角色扮演",
+      "sales": 4000000,
+      "downloads": 8000000,
+      "rating": 4.4,
+      "note": "韩服由Kakao运营，本地MMO口碑与订阅收入极其稳定。"
+    },
+    {
+      "title": "天堂W",
+      "titleEn": "Lineage W",
+      "category": "角色扮演",
+      "sales": 10000000,
+      "downloads": 20000000,
+      "rating": 4.3,
+      "note": "把端游经典IP搬上手游，韩国市场现象级的长线吸金产品。"
+    },
+    {
+      "title": "英雄联盟",
+      "titleEn": "League of Legends",
+      "category": "多人竞技",
+      "sales": 5000000,
+      "downloads": 15000000,
+      "rating": 4.5,
+      "note": "韩服运营多年，LCK联赛让MOBA热度常年保持国民级。"
+    },
+    {
+      "title": "跑卡丁车",
+      "titleEn": "KartRider",
+      "category": "体育竞速",
+      "sales": 4000000,
+      "downloads": 60000000,
+      "rating": 4.2,
+      "note": "国民级竞速IP，童年记忆让韩国市场对它格外宽容。"
+    },
+    {
+      "title": "火柴人炒饭",
+      "titleEn": "Stove: Cooking Game",
+      "category": "模拟经营",
+      "sales": 3000000,
+      "downloads": 40000000,
+      "rating": 4.1,
+      "note": "Kakao系慢热但长跑型产品，靠社群口碑持续稳定变现。"
+    }
+  ],
+  "tips": "优先选韩语本地化到位、韩区有专属礼包的手游；主机大作可等韩国区特惠或打折季入手更划算。"
+}

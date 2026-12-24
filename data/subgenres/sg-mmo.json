@@ -1,0 +1,63 @@
+{
+  "subgenre": "大型多人在线",
+  "parentCategory": "MMORPG",
+  "origin": "1995",
+  "desc": "以持续在线的持久世界为核心，成千上万玩家共享同一片地图与经济系统。核心体验是长期的成长曲线、社交关系与公会归属感，副本团本、公会战与跨服对抗构成内容骨架，设计要点在于节奏排布、日常循环与长线留存。",
+  "mechanics": [
+    "无缝大地图供玩家自由探索，任务与遭遇随时间动态刷新",
+    "等级与装备双线成长，副本掉落驱动刷装与战力提升",
+    "公会与帮派提供团队副本、攻城战与社交组织",
+    "玩家交易市场开放自由交易，稀缺资源支撑经济循环",
+    "赛季版本更新制衡数值，重置进度并制造新的追赶目标"
+  ],
+  "difficulty": "新手门槛在于系统繁杂、内容量庞大与时间投入。劝退点多因前期升级慢、社交孤立、氪金追赶压力大。",
+  "audience": "适合喜欢长期养成、深度社交与团队协作，能接受日均固定在线时长的玩家。",
+  "representatives": [
+    {
+      "title": "魔兽世界",
+      "titleEn": "World of Warcraft",
+      "category": "MMORPG",
+      "sales": 1500,
+      "downloads": 3200,
+      "rating": 8.8,
+      "note": "MMO品类定义者，资料片节奏与团本文化影响整个行业"
+    },
+    {
+      "title": "最终幻想14：风暴神兵",
+      "titleEn": "Final Fantasy XIV: Stormblood",
+      "category": "MMORPG",
+      "sales": 420,
+      "downloads": 860,
+      "rating": 9.2,
+      "note": "剧情演出与副本设计公认的日式MMO品质标杆"
+    },
+    {
+      "title": "黑色沙漠",
+      "titleEn": "Black Desert",
+      "category": "MMORPG",
+      "sales": 2200,
+      "downloads": 5000,
+      "rating": 8.8,
+      "note": "无重度职业区隔的自定义战斗与攻城战做得扎实"
+    },
+    {
+      "title": "失落的方舟",
+      "titleEn": "Lost Ark",
+      "category": "MMORPG",
+      "sales": 2500,
+      "downloads": 4500,
+      "rating": 8.6,
+      "note": "刷宝动作型MMO爆款，横版手感与赛季追赶兼顾"
+    },
+    {
+      "title": "逆水寒",
+      "titleEn": "Justice of Peace",
+      "category": "MMORPG",
+      "sales": 900,
+      "downloads": 3000,
+      "rating": 8.7,
+      "note": "低门槛动作武侠MMO，自建宅院与动态天气提升沉浸感"
+    }
+  ],
+  "trend": "端游转向赛季制与跨端互通，移动端以轻操作国风与二次元扩大用户盘，订阅制与UGC玩法成为标配方向。"
+}

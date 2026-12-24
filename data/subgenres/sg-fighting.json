@@ -1,0 +1,63 @@
+{
+  "subgenre": "格斗",
+  "parentCategory": "格斗",
+  "origin": "1984",
+  "desc": "格斗用固定招式表与精确帧数构筑一对一的高强度博弈：立回牵制、确反与惩罚、压制与起身，胜负往往在数帧之间翻转。招式表公开可学，角色之间存在相克与对策，深层乐趣来自对局理解与日复一日的练习。",
+  "mechanics": [
+    "招式表公开且互相克制，读招与对策是博弈根基",
+    "帧数决定先手，确反失误是核心收益来源",
+    "连段与起身无敌帧，决定一次失误的损失大小",
+    "角色阵容相性各异，队伍搭配影响对局上限",
+    "天梯与解锁持续供给目标，局外也要反复练操作"
+  ],
+  "difficulty": "按键出招容易上手，读招、连段与对策却是长线功课；新手常在压制与确反中交学费，缺少练习排位胜率极低。",
+  "audience": "偏爱竞技对抗与角色研究的玩家，愿意为段位、对手和连段反复练习。",
+  "representatives": [
+    {
+      "title": "街头霸王6",
+      "titleEn": "Street Fighter 6",
+      "category": "格斗",
+      "sales": 420,
+      "downloads": 600,
+      "rating": 9.2,
+      "note": "驱动式操作手感重做，Battle Hub让街机对战热潮回归"
+    },
+    {
+      "title": "铁拳8",
+      "titleEn": "Tekken 8",
+      "category": "格斗",
+      "sales": 1100,
+      "downloads": 2200,
+      "rating": 9.3,
+      "note": "新引擎重塑角色与场景，防守简化后老玩家回归"
+    },
+    {
+      "title": "真人快打1",
+      "titleEn": "Mortal Kombat 1",
+      "category": "格斗",
+      "sales": 700,
+      "downloads": 900,
+      "rating": 8.4,
+      "note": "回归经典机制并加入Kameo援护，血腥终结风格依旧"
+    },
+    {
+      "title": "拳皇15",
+      "titleEn": "The King of Fighters XV",
+      "category": "格斗",
+      "sales": 480,
+      "downloads": 500,
+      "rating": 8.7,
+      "note": "三人组队与援护系统重塑招牌阵容，赛事观赏性高"
+    },
+    {
+      "title": "罪恶装备 悦而不偈",
+      "titleEn": "Guilty Gear Strive",
+      "category": "格斗",
+      "sales": 250,
+      "downloads": 300,
+      "rating": 9.1,
+      "note": "硬核帧数博弈高峰，演出华丽且连段上限极高"
+    }
+  ],
+  "trend": "Rollback 与跨平台对战成为标配，电竞赛事扩大受众；角色收集与乱斗化设计也在分流轻度玩家。"
+}

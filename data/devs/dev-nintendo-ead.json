@@ -1,0 +1,64 @@
+{
+  "developer": "任天堂 EAD",
+  "country": "日本",
+  "founded": 1990,
+  "size": "数百人规模的第一方内部开发团队，下设多个项目组分布在京都总部与横滨、东京分部",
+  "genre": "动作冒险、平台跳跃、解谜",
+  "desc": "任天堂 EAD 源于宫本茂 1990 年组建的研发组，长期承担任天堂第一方开发中枢，从《超级马里奥64》到《风之杖》确立了清晰指引、玩具手感与大胆关卡设计的范式。重组为 EPD 后，《旷野之息》《王国之泪》把开放世界解谜推向新高度。",
+  "timeline": [
+    { "year": 1990, "event": "任天堂 EAD 正式成立，宫本茂出任负责人，主攻超级任天堂世代作品" },
+    { "year": 1996, "event": "《超级马里奥64》发售，EAD 以 3D 场景与镜头设计奠定业界标杆" },
+    { "year": 2004, "event": "《塞尔达传说：风之杖》推出，EAD 转向本体化风格与电影化叙事" },
+    { "year": 2017, "event": "《旷野之息》与《马里奥赛车8》同期发售，助推 Switch 世代起飞" },
+    { "year": 2023, "event": "《王国之泪》凭借物理构造解谜与空中能力惊艳业界，再获年度大奖" }
+  ],
+  "signature": [
+    {
+      "title": "塞尔达传说：旷野之息",
+      "titleEn": "The Legend of Zelda: Breath of the Wild",
+      "category": "冒险解谜",
+      "sales": 3000,
+      "downloads": 3000,
+      "rating": 9.7,
+      "note": "化学引擎与物理沙盒让开放世界自由度达到前所未有高度"
+    },
+    {
+      "title": "马里奥赛车 8 豪华版",
+      "titleEn": "Mario Kart 8 Deluxe",
+      "category": "体育竞速",
+      "sales": 7000,
+      "downloads": 4600,
+      "rating": 9.3,
+      "note": "赛道反套路设计与漂移手感让它成为 Switch 销量支柱"
+    },
+    {
+      "title": "超级马里奥 奥德赛",
+      "titleEn": "Super Mario Odyssey",
+      "category": "动作",
+      "sales": 5000,
+      "downloads": 2500,
+      "rating": 9.2,
+      "note": "帽子拟态变成机制与场景互动，回归马里奥玩法本源"
+    },
+    {
+      "title": "宝可梦 朱／紫",
+      "titleEn": "Pokémon Scarlet and Violet",
+      "category": "角色扮演",
+      "sales": 2900,
+      "downloads": 2900,
+      "rating": 8.5,
+      "note": "开放世界式探索与自走棋对战引发系列口碑争议"
+    },
+    {
+      "title": "喷射战士 3",
+      "titleEn": "Splatoon 3",
+      "category": "射击",
+      "sales": 1400,
+      "downloads": 1400,
+      "rating": 8.4,
+      "note": "涂地射击对抗乐趣十足，联动与联动活动持续拉新"
+    }
+  ],
+  "totalSales": 23000,
+  "notable": "《旷野之息》以物理化学沙盒重定义开放世界，被广泛视为近十年最具影响力的游戏设计范本。"
+}

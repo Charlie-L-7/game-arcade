@@ -1,0 +1,146 @@
+{
+  "kind": "rookie",
+  "title": "零基础开坑入门指南",
+  "scope": "面向没怎么玩过游戏的新手，用四阶段走通从随手试玩到长期入库的完整开坑路径",
+  "desc": "零基础开坑不必先啃3A大作。这条路线分四阶段：先用经营沙盒找到手感，再靠策略卡牌读懂系统规则，接着用动作叙事练耐力，最后挑一款愿意长期投入的大作。",
+  "stages": [
+    {
+      "stage": "第一阶段：先玩最容易上手的",
+      "goal": "找到最不费脑的入门玩法，让自己愿意每天打开",
+      "tips": "别先看评测挑游戏，同时试三款不同类型，凭手感留下那款",
+      "picks": [
+        {
+          "title": "星露谷物语",
+          "titleEn": "Stardew Valley",
+          "category": "模拟经营",
+          "sales": 4100,
+          "downloads": 5800,
+          "rating": 9.0,
+          "note": "种田钓鱼睡觉节奏自定，不看攻略也能玩得舒心"
+        },
+        {
+          "title": "我的世界",
+          "titleEn": "Minecraft",
+          "category": "沙盒创造",
+          "sales": 3000,
+          "downloads": 9000,
+          "rating": 8.6,
+          "note": "零规则沙盒，随便盖房挖矿就是全部内容，最不挑人"
+        },
+        {
+          "title": "糖豆人",
+          "titleEn": "Fall Guys",
+          "category": "多人竞技",
+          "sales": 1500,
+          "downloads": 3000,
+          "rating": 8.0,
+          "note": "糖果乐园闯关失败很欢乐，纯粹用来体会操作手感"
+        }
+      ]
+    },
+    {
+      "stage": "第二阶段：学会读系统与数值",
+      "goal": "读懂规则和数值，让随便玩变成有章法的思考",
+      "tips": "看不懂机制就查百科或看速通录像，别把卡关当成自己笨",
+      "picks": [
+        {
+          "title": "杀戮尖塔",
+          "titleEn": "Slay the Spire",
+          "category": "策略",
+          "sales": 500,
+          "downloads": 1800,
+          "rating": 9.3,
+          "note": "每回合三选一，规则一目了然，重开一局只要二十分钟"
+        },
+        {
+          "title": "小丑牌",
+          "titleEn": "Balatro",
+          "category": "益智休闲",
+          "sales": 800,
+          "downloads": 1200,
+          "rating": 9.0,
+          "note": "扑克牌算分层层叠加，简单规则里藏着用不完的组合"
+        },
+        {
+          "title": "潜水员戴夫",
+          "titleEn": "Dave the Diver",
+          "category": "益智休闲",
+          "sales": 800,
+          "downloads": 1200,
+          "rating": 9.0,
+          "note": "白天潜水夜里经营，两条轻松循环随时可以停下来"
+        }
+      ]
+    },
+    {
+      "stage": "第三阶段：承受失败与叙事张力",
+      "goal": "挑战动作与叙事难度，学会从一次次失败里进步",
+      "tips": "死亡是教程不是惩罚，打不过就降难度或先去刷装备再来",
+      "picks": [
+        {
+          "title": "哈迪斯",
+          "titleEn": "Hades",
+          "category": "独立佳作",
+          "sales": 500,
+          "downloads": 1200,
+          "rating": 9.0,
+          "note": "每次死亡都能听到新剧情，把反复失败变成叙事奖励"
+        },
+        {
+          "title": "空洞骑士",
+          "titleEn": "Hollow Knight",
+          "category": "独立佳作",
+          "sales": 1500,
+          "downloads": 2600,
+          "rating": 9.0,
+          "note": "地图探索加硬派动作，迷路本身就是入门要练的一课"
+        },
+        {
+          "title": "双人成行",
+          "titleEn": "It Takes Two",
+          "category": "益智休闲",
+          "sales": 1400,
+          "downloads": 2000,
+          "rating": 9.0,
+          "note": "双人合作解谜互相搭把手，比独自硬闯更适合新手"
+        }
+      ]
+    },
+    {
+      "stage": "第四阶段：选定长期投入的大作",
+      "goal": "挑一款愿意玩很久的作品，建立自己的入门库",
+      "tips": "长线游戏按月分配预算，先试玩退款窗口，赛季再决定续费",
+      "picks": [
+        {
+          "title": "艾尔登法环",
+          "titleEn": "Elden Ring",
+          "category": "动作",
+          "sales": 3000,
+          "downloads": 3500,
+          "rating": 9.5,
+          "note": "开放世界动作标杆，前三小时劝退，之后是长线巅峰"
+        },
+        {
+          "title": "泰拉瑞亚",
+          "titleEn": "Terraria",
+          "category": "沙盒创造",
+          "sales": 3600,
+          "downloads": 5400,
+          "rating": 9.0,
+          "note": "二沙盒加硬核boss，能陪你从开坑玩到上百小时"
+        },
+        {
+          "title": "异星工厂",
+          "titleEn": "Factorio",
+          "category": "模拟经营",
+          "sales": 500,
+          "downloads": 1250,
+          "rating": 9.4,
+          "note": "自动化流水线越玩越上头，是最能沉淀耐心的沙盒"
+        }
+      ]
+    }
+  ],
+  "budget": "首月预算三百元内，只买一款主作加一个低价独立作；同类型可等打折，先试玩再下单更稳妥。",
+  "starter": "第一款就买星露谷物语：种田钓鱼睡觉，节奏自己定，不看攻略也玩得下去，最适合零基础开局。"
+}

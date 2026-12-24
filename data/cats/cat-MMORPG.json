@@ -1,0 +1,76 @@
+{
+  "category": "MMORPG",
+  "tagline": "持久世界里的并肩成长与陌生人社交",
+  "intro": "MMORPG 把服务器做成一个持续运转的世界：等级、装备、副本与公会构成日常节奏，陌生人从对立到结盟都靠这套系统推动。它要求玩家长期在线、接受周而复始的养成循环，也用固定团本、战场与势力对抗制造出「人多才有意思」的独特体验。",
+  "traits": [
+    "服务器常驻，角色与世界持续被保存",
+    "组队副本与战场是核心社交场景",
+    "长线养成驱动赛季化与版本迭代",
+    "公会与师徒关系构成稳定社交圈",
+    "付费内容直接影响战力与进度"
+  ],
+  "subgenres": [
+    "奇幻史诗",
+    "日式和风",
+    "武侠与仙侠",
+    "二次元动漫",
+    "现代都市与赛博",
+    "战争与阵营对抗",
+    "开放世界生存",
+    "休闲放置挂机"
+  ],
+  "audience": "喜欢长期陪伴服务器、与固定队伍并肩推进的社交型玩家",
+  "highlights": [
+    {
+      "title": "魔兽世界",
+      "titleEn": "World of Warcraft",
+      "category": "MMORPG",
+      "sales": 2000,
+      "downloads": 8000,
+      "rating": 9.1,
+      "note": "MMORPG的定义者，团队副本与年度赛季至今仍是行业标杆"
+    },
+    {
+      "title": "最终幻想14",
+      "titleEn": "Final Fantasy XIV",
+      "category": "MMORPG",
+      "sales": 500,
+      "downloads": 3000,
+      "rating": 9.0,
+      "note": "剧情文本密度最高的大型MMO，版本叙事被玩家逐句考据"
+    },
+    {
+      "title": "黑色沙漠",
+      "titleEn": "Black Desert Online",
+      "category": "MMORPG",
+      "sales": 400,
+      "downloads": 1500,
+      "rating": 8.4,
+      "note": "自建路由年龄分级引出侧面战斗，硬核玩家口碑极度分化"
+    },
+    {
+      "title": "命运方舟",
+      "titleEn": "Lost Ark",
+      "category": "MMORPG",
+      "sales": 300,
+      "downloads": 2000,
+      "rating": 8.7,
+      "note": "刷宝动作与四人小队节奏完美搭乘，回归玩家增量惊人"
+    },
+    {
+      "title": "激战2",
+      "titleEn": "Guild Wars 2",
+      "category": "MMORPG",
+      "sales": 200,
+      "downloads": 1200,
+      "rating": 8.6,
+      "note": "动态事件取代固定刷副本，让路过的玩家也能参与其中"
+    }
+  ],
+  "milestones": [
+    "1997年《网络创世纪》确立多人角色扮演的服务器框架",
+    "2004年《魔兽世界》上线，把万人同服与团队副本推向大众",
+    "2013年后免费订阅与赛季重置成为标配，跨平台与手游化陆续破圈"
+  ],
+  "trendNote": "赛季回归与免费订阅并行，手游化微端与跨平台正在扩圈年轻用户"
+}

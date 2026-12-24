@@ -1,0 +1,79 @@
+{
+  "developer": "Rare",
+  "country": "英国",
+  "founded": 1985,
+  "size": "约500人团队，2021年后扩充至数百人规模",
+  "genre": "多人竞技、冒险解谜、沙盒创造",
+  "desc": "Rare 1985年成立于英国，街机时代起步，90年代转型任天堂精品路线，《黄金眼007》《班戈熊与吹管笛》成为一代人心智。2002年并入微软后转向多人在线，2018年《盗贼之海》以程序化公海与帆船物理成为长线运营标杆。",
+  "timeline": [
+    {
+      "year": 1985,
+      "event": "Rare在英国正式成立，最初以街机与磁带游戏开发起步"
+    },
+    {
+      "year": 1998,
+      "event": "《黄金眼007》登陆N64，FPS交互与多人对战设计震动业界"
+    },
+    {
+      "year": 2002,
+      "event": "被微软收购并迁往美国，团队在Xbox平台上继续打磨自有IP"
+    },
+    {
+      "year": 2018,
+      "event": "《盗贼之海》正式发售，程序化公海与帆船物理成为长线运营范本"
+    },
+    {
+      "year": 2023,
+      "event": "《班戈熊与吹管笛：螺丝与螺栓》上线，老IP以沙盒建造方式重回市场"
+    }
+  ],
+  "signature": [
+    {
+      "title": "盗贼之海",
+      "titleEn": "Sea of Thieves",
+      "category": "多人竞技",
+      "sales": 2000,
+      "downloads": 2400,
+      "rating": 8.5,
+      "note": "程序化生成的公海与帆船物理让海盗冒险充满变量"
+    },
+    {
+      "title": "战蛙",
+      "titleEn": "Battletoads",
+      "category": "动作",
+      "sales": 25,
+      "downloads": 60,
+      "rating": 7.8,
+      "note": "复古横版清关配上互相拆台的搞笑合作，笑点密集"
+    },
+    {
+      "title": "班戈熊与吹管笛：螺丝与螺栓",
+      "titleEn": "Banjo-Kazooie: Nuts & Bolts",
+      "category": "沙盒创造",
+      "sales": 30,
+      "downloads": 40,
+      "rating": 7.0,
+      "note": "把经典角色改造成零件工坊，创意满分但完成度一般"
+    },
+    {
+      "title": "花园精灵：重植版",
+      "titleEn": "Viva Pinata: Re-Planted",
+      "category": "模拟经营",
+      "sales": 20,
+      "downloads": 25,
+      "rating": 8.0,
+      "note": "重制版让这款2007年的牧场经营经典重获新生"
+    },
+    {
+      "title": "黄金眼007：重装上阵",
+      "titleEn": "GoldenEye 007: Reloaded",
+      "category": "射击",
+      "sales": 15,
+      "downloads": 20,
+      "rating": 6.5,
+      "note": "手游版重现经典地图手感，却受限于移动端操作"
+    }
+  ],
+  "totalSales": 2090,
+  "notable": "《盗贼之海》把海盗冒险做成可持续运营的世界，确立了Rare以技术实验驱动长线服务的路线。"
+}

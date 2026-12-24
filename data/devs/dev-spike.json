@@ -1,0 +1,79 @@
+{
+  "developer": "Spike Chunsoft",
+  "country": "日本",
+  "founded": 1984,
+  "size": "约两百人规模的中型研发团队，隶属 Kadokawa 集团，发行与资金由母公司统一支撑",
+  "genre": "推理冒险、角色扮演、策略战棋与格斗",
+  "desc": "日本厂商2012年由Spike与Chunsoft合并而成，前身是中野光一1984年的推理小组，长期专注法庭推理与回合制角色扮演，凭《逆转裁判》《弹丸论破》把推理做成核心玩法，后与岛秀夫工作室合制《死亡搁浅》，善写多线分支剧本。",
+  "timeline": [
+    {
+      "year": 1984,
+      "event": "中野光一创立 Chunsoft，奠定推理游戏与视觉小说的技术基因"
+    },
+    {
+      "year": 2012,
+      "event": "Spike 与 Chunsoft 合并为新公司，整合旗下推理与机战两大招牌"
+    },
+    {
+      "year": 2016,
+      "event": "《弹丸论破V3》全球发售并获日本游戏大奖，推理叙事引爆话题"
+    },
+    {
+      "year": 2017,
+      "event": "并入 Dwango 集团，《闪乱神乐》系列扩充，转向规模化量产"
+    },
+    {
+      "year": 2019,
+      "event": "成为 Kadokawa 全资子公司，与岛秀夫工作室合制《死亡搁浅》"
+    }
+  ],
+  "signature": [
+    {
+      "title": "弹丸论破V3",
+      "titleEn": "Danganronpa V3: Killing Harmony",
+      "category": "角色扮演",
+      "sales": 80,
+      "downloads": 220,
+      "rating": 8.8,
+      "note": "推理外壳加角色刻画的高峰之作，死亡投票机制至今仍难被超越"
+    },
+    {
+      "title": "死亡搁浅",
+      "titleEn": "Death Stranding",
+      "category": "冒险解谜",
+      "sales": 850,
+      "downloads": 1250,
+      "rating": 8.2,
+      "note": "与小岛秀夫合作，异步连接式交付玩法开创了全新游戏范式"
+    },
+    {
+      "title": "超级机器人大战X",
+      "titleEn": "Super Robot Wars X",
+      "category": "策略",
+      "sales": 40,
+      "downloads": 80,
+      "rating": 8.4,
+      "note": "机体与驾驶员双线养成，系列二十周年阶段的集大成之作"
+    },
+    {
+      "title": "Jump大乱斗",
+      "titleEn": "Jump Force",
+      "category": "格斗",
+      "sales": 60,
+      "downloads": 150,
+      "rating": 7.5,
+      "note": "集结周刊角色跨作品乱斗，规模宏大但平衡与手感争议不小"
+    },
+    {
+      "title": "逆转裁判123：成步堂精选集",
+      "titleEn": "Phoenix Wright: Ace Attorney - Spirit of Justice",
+      "category": "卡牌棋牌",
+      "sales": 42,
+      "downloads": 180,
+      "rating": 8.7,
+      "note": "法庭推理的招牌IP推向全球移动端，玩法循环依旧扎实"
+    }
+  ],
+  "totalSales": 1072,
+  "notable": "把法庭推理做成可玩的核心玩法，并以《死亡搁浅》证明中小团队也能做出现象级作品。"
+}

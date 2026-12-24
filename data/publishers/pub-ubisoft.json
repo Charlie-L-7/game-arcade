@@ -1,0 +1,119 @@
+{
+  "id": "ubisoft",
+  "name": "育碧",
+  "country": "法国",
+  "desc": "育碧1986年创立于法国，以开放世界潜行动作见长。《刺客信条》《孤岛惊魂》《彩虹六号》等长线系列确立了其战术射击标杆地位，是全球头部发行商之一。",
+  "totalGames": 12,
+  "totalSales": 17850,
+  "totalDownloads": 24920,
+  "items": [
+    {
+      "title": "彩虹六号：围攻",
+      "titleEn": "Rainbow Six Siege",
+      "category": "射击",
+      "sales": 5000,
+      "downloads": 0,
+      "rating": 8.6,
+      "note": "育碧最长寿的商业射击招牌，四百万级买断与长线运营并重"
+    },
+    {
+      "title": "刺客信条：起源",
+      "titleEn": "Assassin's Creed Origins",
+      "category": "动作",
+      "sales": 2000,
+      "downloads": 4000,
+      "rating": 8.5,
+      "note": "系列口碑巅峰之作，开放世界与金字塔系统好评如潮"
+    },
+    {
+      "title": "刺客信条：英灵殿",
+      "titleEn": "Assassin's Creed Valhalla",
+      "category": "动作",
+      "sales": 2000,
+      "downloads": 2200,
+      "rating": 7.9,
+      "note": "维京题材拉高销量，也带来系列最大体量的优化争议"
+    },
+    {
+      "title": "孤岛惊魂5",
+      "titleEn": "Far Cry 5",
+      "category": "射击",
+      "sales": 2600,
+      "downloads": 6000,
+      "rating": 8.5,
+      "note": "把宗教小镇舞台推向全球的现象级销量冠军"
+    },
+    {
+      "title": "孤岛惊魂6",
+      "titleEn": "Far Cry 6",
+      "category": "射击",
+      "sales": 1000,
+      "downloads": 1500,
+      "rating": 8.0,
+      "note": "卡斯特罗主题带来政治表达，销量较前作有所回落"
+    },
+    {
+      "title": "全境封锁",
+      "titleEn": "Tom Clancy's The Division",
+      "category": "射击",
+      "sales": 1100,
+      "downloads": 2200,
+      "rating": 7.5,
+      "note": "重启汤姆克兰西IP，射击RPG化掀起运营型热潮"
+    },
+    {
+      "title": "舞力全开",
+      "titleEn": "Just Dance",
+      "category": "音舞游戏",
+      "sales": 1800,
+      "downloads": 4200,
+      "rating": 8.2,
+      "note": "派对舞蹈长青IP，家用机与Switch双端持续走量"
+    },
+    {
+      "title": "荣耀战魂",
+      "titleEn": "For Honor",
+      "category": "格斗",
+      "sales": 1000,
+      "downloads": 2200,
+      "rating": 7.8,
+      "note": "中世纪阵营对抗开创兵种博弈，长线运营已回本"
+    },
+    {
+      "title": "全明星竞速 2",
+      "titleEn": "The Crew 2",
+      "category": "体育竞速",
+      "sales": 350,
+      "downloads": 720,
+      "rating": 8.0,
+      "note": "开放世界竞速回归自由驾驶，线上与实体版双轮畅销"
+    },
+    {
+      "title": "幽灵行动：荒野",
+      "titleEn": "Ghost Recon Wildlands",
+      "category": "多人竞技",
+      "sales": 700,
+      "downloads": 1200,
+      "rating": 7.6,
+      "note": "玻利维亚毒枭战场成为战术射击经典副本玩法模板"
+    },
+    {
+      "title": "新纪元 1800",
+      "titleEn": "Anno 1800",
+      "category": "策略",
+      "sales": 100,
+      "downloads": 200,
+      "rating": 8.3,
+      "note": "蓝字节的工业时代城建经典，策略玩家口碑压舱石"
+    },
+    {
+      "title": "波斯王子：失落的王冠",
+      "titleEn": "Prince of Persia: The Lost Crown",
+      "category": "冒险解谜",
+      "sales": 200,
+      "downloads": 500,
+      "rating": 8.0,
+      "note": "重启三十年前经典IP，roguelite机制获得中等口碑"
+    }
+  ]
+}

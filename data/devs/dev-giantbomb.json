@@ -1,0 +1,79 @@
+{
+  "developer": "Double Fine",
+  "country": "美国",
+  "founded": 2000,
+  "size": "约 30-50 人的小团队精品工作室",
+  "genre": "冒险解谜、角色扮演",
+  "desc": "Double Fine 由 Tim Schafer 于 2000 年创立，以黑色幽默、手绘美术与分支叙事著称。工作室长期以小团队加众筹模式运作，2019 年被微软 Xbox 收购后仍保留独立创作气质，《Psychonauts 2》为其口碑与商业新高。",
+  "timeline": [
+    {
+      "year": 2000,
+      "event": "Tim Schafer 等人离开 LucasArts，在旧金山创立 Double Fine"
+    },
+    {
+      "year": 2012,
+      "event": "《Psychonauts 2》众筹开启，最终筹资超过 340 万美元"
+    },
+    {
+      "year": 2015,
+      "event": "《Double Fine Adventure》剧集式章节上线，延续心理世界设定"
+    },
+    {
+      "year": 2019,
+      "event": "工作室被 Xbox Game Studios 收购，纳入微软第一方版图"
+    },
+    {
+      "year": 2021,
+      "event": "《Psychonauts 2》正式发售，全球销量突破百万份"
+    }
+  ],
+  "signature": [
+    {
+      "title": "Psychonauts 2",
+      "titleEn": "Psychonauts 2",
+      "category": "冒险解谜",
+      "sales": 110,
+      "downloads": 120,
+      "rating": 8.7,
+      "note": "读心平台与关卡设计重新成为招牌，回归后口碑爆棚"
+    },
+    {
+      "title": "星战：侠盗一号",
+      "titleEn": "Star Wars: Rogue One",
+      "category": "动作",
+      "sales": 200,
+      "downloads": 160,
+      "rating": 8.0,
+      "note": "参与动作场景打磨，电影式演出手感扎实"
+    },
+    {
+      "title": "Grim Fandango",
+      "titleEn": "Grim Fandango",
+      "category": "冒险解谜",
+      "sales": 40,
+      "downloads": 40,
+      "rating": 8.6,
+      "note": "经典对话喜剧重制，怀旧玩家口碑极佳"
+    },
+    {
+      "title": "Double Fine Adventure",
+      "titleEn": "Double Fine Adventure",
+      "category": "冒险解谜",
+      "sales": 55,
+      "downloads": 55,
+      "rating": 8.1,
+      "note": "章节式叙事实验，把喜剧节奏玩到极致"
+    },
+    {
+      "title": "Thimbleweed Park",
+      "titleEn": "Thimbleweed Park",
+      "category": "冒险解谜",
+      "sales": 22,
+      "downloads": 22,
+      "rating": 7.8,
+      "note": "像素复古解谜续作，梗多但节奏略显拖沓"
+    }
+  ],
+  "totalSales": 427,
+  "notable": "《Psychonauts 2》在 2019 年被微软收购后推出，靠独特喜剧风格与百万销量证明小团队创意路线依然可行。"
+}

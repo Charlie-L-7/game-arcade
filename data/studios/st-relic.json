@@ -1,0 +1,24 @@
+{
+  "studio": "Relic Entertainment",
+  "country": "加拿大",
+  "founded": 1997,
+  "genre": "策略",
+  "desc": "Relic Entertainment 1997年成立于加拿大温哥华，是即时战略先驱，以科幻设定与3D战场著称。《Homeworld》开创全3D RTS，《凯撒之王》《战争黎明》奠定策略地位，2013年被世嘉收购，2024年关闭。",
+  "milestones": [
+    "1997年在加拿大温哥华成立，锁定全3D即时战略",
+    "1999年《Homeworld》发售，被奉为最佳RTS之一",
+    "2000年《Homeworld 2》问世，掀起3D太空战争",
+    "2006年《战争黎明》问世，成为公司最畅销作品之一",
+    "2013年被日本世嘉收购，同年推出《帝国之怒2》",
+    "2024年因世嘉欧洲业务重组而宣布关闭工作室"
+  ],
+  "signature": [
+    "Homeworld",
+    "Company of Heroes",
+    "Warhammer 40,000: Dawn of War",
+    "Warhammer 40,000: Space Marine",
+    "Company of Heroes 2"
+  ],
+  "totalSales": 10000000,
+  "whyMatters": "Relic 是即时战略品类的定义者之一，其3D星际战争与阵营不对称设计影响了此后二十年的RTS框架。"
+}

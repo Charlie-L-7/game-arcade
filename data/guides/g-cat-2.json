@@ -1,0 +1,146 @@
+{
+  "kind": "cat",
+  "title": "角色扮演入门路线",
+  "scope": "适用于没玩过或只玩过两三款角色扮演游戏的新手，按周推进约三个月",
+  "desc": "角色扮演的门槛不在操作，而在设定量。这条路线先用轻松回合制熟悉成长与对话，第二个月转向有职业与战棋系统的作品，进阶阶段啃分支叙事，长期则投入可长期养成与持续更新的长线产品。",
+  "stages": [
+    {
+      "stage": "第一阶段：第一周",
+      "goal": "熟悉等级成长、职业分工与对话选项这套基本框架",
+      "tips": "别被设定量吓退，先用轻喜剧作品练手，读不懂的名词查一次百科即可。",
+      "picks": [
+        {
+          "title": "八位旅人",
+          "titleEn": "Octopath Traveler",
+          "category": "角色扮演",
+          "sales": 200,
+          "downloads": 280,
+          "rating": 9.0,
+          "note": "八条职业线各走一遍，HD-2D画面让人立刻读懂回合制节奏"
+        },
+        {
+          "title": "魔界战记5",
+          "titleEn": "Disgaea 5",
+          "category": "角色扮演",
+          "sales": 120,
+          "downloads": 300,
+          "rating": 8.0,
+          "note": "吐槽式剧情笑点密集，死亡惩罚轻，最适合当第一份 RPG 饭"
+        },
+        {
+          "title": "逸剑风云决",
+          "titleEn": "Wandering Sword",
+          "category": "角色扮演",
+          "sales": 40,
+          "downloads": 110,
+          "rating": 8.5,
+          "note": "国产武侠像素 RPG，价格低剧情完整，中文玩家无门槛"
+        }
+      ]
+    },
+    {
+      "stage": "第二阶段：第二个月",
+      "goal": "掌握回合布阵、属性克制与队伍搭配的进阶玩法",
+      "tips": "先看一遍队伍定位与职业说明再上手，战棋类建议备一份克制关系表。",
+      "picks": [
+        {
+          "title": "勇者斗恶龙11",
+          "titleEn": "Dragon Quest XI",
+          "category": "角色扮演",
+          "sales": 900,
+          "downloads": 1200,
+          "rating": 8.8,
+          "note": "经典日式回合的教科书，职业转职系统值得反复琢磨"
+        },
+        {
+          "title": "火焰纹章：风花雪月",
+          "titleEn": "Fire Emblem: Three Houses",
+          "category": "角色扮演",
+          "sales": 200,
+          "downloads": 280,
+          "rating": 9.2,
+          "note": "战棋与校园养成并行，三条线差别大，重玩价值极高"
+        },
+        {
+          "title": "天国：拯救",
+          "titleEn": "Kingdom Come: Deliverance",
+          "category": "角色扮演",
+          "sales": 400,
+          "downloads": 550,
+          "rating": 8.6,
+          "note": "中世纪写实 RPG，口语对话与生活细节最有沉浸感"
+        }
+      ]
+    },
+    {
+      "stage": "第三阶段：进阶",
+      "goal": "挑战分支叙事与高自由度系统，玩出属于自己的故事",
+      "tips": "存档务必勤开，重要抉择前截图或查攻略，别让错过支线毁掉体验。",
+      "picks": [
+        {
+          "title": "博德之门3",
+          "titleEn": "Baldur's Gate 3",
+          "category": "角色扮演",
+          "sales": 1500,
+          "downloads": 3000,
+          "rating": 9.4,
+          "note": "对话与回合制即兴结合，队伍每个角色都有完整人生"
+        },
+        {
+          "title": "巫师3：血与酒",
+          "titleEn": "The Witcher 3: Blood and Wine",
+          "category": "角色扮演",
+          "sales": 520,
+          "downloads": 720,
+          "rating": 9.2,
+          "note": "新玩家从狂猎续作入坑也顺，支线质量高到能单独当主线"
+        },
+        {
+          "title": "暗喻幻想",
+          "titleEn": "Metaphor: ReFantazio",
+          "category": "角色扮演",
+          "sales": 200,
+          "downloads": 500,
+          "rating": 9.0,
+          "note": "王权与冒险双线推进，日式回合与幻想设定结合得漂亮"
+        }
+      ]
+    },
+    {
+      "stage": "第四阶段：长期",
+      "goal": "进入高难度长线与持续更新产品，养成长期游玩习惯",
+      "tips": "魂系先做好连续两小时的心理准备，开放世界类留足周目时间再规划。",
+      "picks": [
+        {
+          "title": "艾尔登法环：暗夜君临",
+          "titleEn": "Elden Ring: Shadow of the Erdtree",
+          "category": "角色扮演",
+          "sales": 1300,
+          "downloads": 1700,
+          "rating": 8.8,
+          "note": "魂系难度高峰，攻略查得多但不破坏探索的成就感"
+        },
+        {
+          "title": "原神",
+          "titleEn": "Genshin Impact",
+          "category": "角色扮演",
+          "sales": 900,
+          "downloads": 18000,
+          "rating": 8.8,
+          "note": "免费且长期更新，抽卡与养成节奏适合每天短时上线"
+        },
+        {
+          "title": "深红沙漠",
+          "titleEn": "Crimson Desert",
+          "category": "角色扮演",
+          "sales": 1500,
+          "downloads": 2600,
+          "rating": 8.5,
+          "note": "超大开放世界动作 RPG，2026 年新作，值得提前留档"
+        }
+      ]
+    }
+  ],
+  "budget": "首月只买八位旅人或逸剑风云决试水，两百元足够；上瘾后再补购火纹章、博德之门3等中价作品，促销季常能省三成。",
+  "starter": "第一款推荐八位旅人，职业多、节奏稳、剧情轻，几十小时就能让你明白角色扮演在玩什么。"
+}

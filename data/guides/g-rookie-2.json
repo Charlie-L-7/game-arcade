@@ -1,0 +1,146 @@
+{
+  "kind": "rookie",
+  "title": "一局十分钟入门指南",
+  "scope": "面向忙碌上班族与手残新手的碎片化入门路线，四阶段把游戏切成十分钟一局",
+  "desc": "把游戏切成一局十分钟，是上班族的现实解法。本指南挑出十二款十分钟左右能玩完的作品，分四阶段推进：先用消除解谜热身，再上手肉鸽割草的爽感，然后体验节奏与虚拟现实，最后用竞技卡牌建立长期习惯。",
+  "stages": [
+    {
+      "stage": "第一阶段 · 热身十分钟",
+      "goal": "用零门槛消除与解谜练手，建立十分钟一局的节奏感",
+      "tips": "优先选免费与低价作品，失败没有惩罚，死亡重开也只要两分钟",
+      "picks": [
+        {
+          "title": "合果游戏",
+          "titleEn": "Suika Game",
+          "category": "益智休闲",
+          "sales": 1100,
+          "downloads": 2400,
+          "rating": 8.7,
+          "note": "丢两三分钟一局水果合并，放松解压还练空间感"
+        },
+        {
+          "title": "第8号出口",
+          "titleEn": "The Exit 8",
+          "category": "冒险解谜",
+          "sales": 180,
+          "downloads": 400,
+          "rating": 8.5,
+          "note": "八分钟循环逃生，靠反复观察找出正确路线"
+        },
+        {
+          "title": "羊了个羊",
+          "titleEn": "Sheep a Sheep",
+          "category": "益智休闲",
+          "sales": 30,
+          "downloads": 15000,
+          "rating": 6.5,
+          "note": "免费消除小游戏，难度偏低但需要一点耐心"
+        }
+      ]
+    },
+    {
+      "stage": "第二阶段 · 割草爽感",
+      "goal": "进入肉鸽射击与街机跑轰，找十分钟就兑现的刺激",
+      "tips": "肉鸽单局二三十分钟，先只跑两轮熟悉武器再挑战更高难度",
+      "picks": [
+        {
+          "title": "土豆兄弟",
+          "titleEn": "Brotato",
+          "category": "动作",
+          "sales": 300,
+          "downloads": 800,
+          "rating": 8.6,
+          "note": "二十分钟一局割草，武器搭配成型才够爽快"
+        },
+        {
+          "title": "涡轮超杀",
+          "titleEn": "Turbo Overkill",
+          "category": "射击",
+          "sales": 40,
+          "downloads": 10,
+          "rating": 8.6,
+          "note": "街机跑轰分关推进，每关十分钟左右即可通关"
+        },
+        {
+          "title": "挺进地牢2",
+          "titleEn": "Exit the Gungeon",
+          "category": "动作",
+          "sales": 45,
+          "downloads": 110,
+          "rating": 8.5,
+          "note": "弹幕配合翻滚闪避，难度偏高适合练反应"
+        }
+      ]
+    },
+    {
+      "stage": "第三阶段 · 沉浸与节奏",
+      "goal": "用节奏短关与虚拟现实动作提升单局参与感",
+      "tips": "VR容易眩晕，先站着玩十分钟再坐下长玩，手边备好手柄",
+      "picks": [
+        {
+          "title": "SUPERHOT VR",
+          "titleEn": "SUPERHOT VR",
+          "category": "动作",
+          "sales": 45,
+          "downloads": 90,
+          "rating": 8.5,
+          "note": "徒手拆敌人的VR动作，紧张感全靠真实操作"
+        },
+        {
+          "title": "节奏天国",
+          "titleEn": "Rhythm Heaven",
+          "category": "音舞游戏",
+          "sales": 320,
+          "downloads": 640,
+          "rating": 9.2,
+          "note": "几十个短关考核节奏，判定宽松且笑点密集"
+        },
+        {
+          "title": "短途旅行",
+          "titleEn": "A Short Hike",
+          "category": "独立佳作",
+          "sales": 95,
+          "downloads": 260,
+          "rating": 8.7,
+          "note": "山间散步顺手拍照，十分钟看完一段风景"
+        }
+      ]
+    },
+    {
+      "stage": "第四阶段 · 长期碎片习惯",
+      "goal": "用对战与卡牌把十分钟延续成每天上手的习惯",
+      "tips": "免费作品靠皮肤盈利，先玩两周再决定充值，竞技先打训练场",
+      "picks": [
+        {
+          "title": "宝可梦卡牌口袋",
+          "titleEn": "Pokémon TCG Pocket",
+          "category": "卡牌棋牌",
+          "sales": 600,
+          "downloads": 2400,
+          "rating": 8.5,
+          "note": "每天几局收集卡牌，免费但体力需要等待恢复"
+        },
+        {
+          "title": "皇室战争",
+          "titleEn": "Clash Royale",
+          "category": "卡牌棋牌",
+          "sales": 700,
+          "downloads": 6500,
+          "rating": 8.6,
+          "note": "三分钟一局对战，竞技场段位涨得很快"
+        },
+        {
+          "title": "喷射战士3",
+          "titleEn": "Splatoon 3",
+          "category": "多人竞技",
+          "sales": 1200,
+          "downloads": 1600,
+          "rating": 8.5,
+          "note": "三分钟涂地对战，配合音乐随时能开一局"
+        }
+      ]
+    }
+  ],
+  "budget": "先买两款低价作试水，总预算百元足够；免费游戏玩两周再决定充值，节奏天国等高价作等打折更划算。",
+  "starter": "第一局从《合果游戏》起步，五分钟学会合并、一局两三分钟结束，25元几乎没有试错风险。"
+}

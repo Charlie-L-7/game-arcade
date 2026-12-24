@@ -1,0 +1,602 @@
+[
+ {
+  "id": "valorant-2020",
+  "title": "无畏契约",
+  "titleEn": "VALORANT",
+  "category": "射击",
+  "sub": "战术竞技",
+  "year": 2020,
+  "platforms": [
+   "PC"
+  ],
+  "developer": "拳头游戏",
+  "publisher": "拳头游戏",
+  "sales": 0,
+  "downloads": 6000,
+  "rating": 8.9,
+  "reviews": 800000,
+  "price": null,
+  "isFree": true,
+  "tags": [
+   "特工技能",
+   "战术竞技",
+   "回合制",
+   "电竞赛事",
+   "免费"
+  ],
+  "summary": "以特工技能与精准枪法构成的双重博弈回合制战术射击，防守方靠道具布置掌控节奏，进攻方讲究配合与穿点技巧，稳定服务器与反作弊让它成为疫情期间最火的射击网游之一。",
+  "accent": "#ff4655"
+ },
+ {
+  "id": "call-of-duty-warzone",
+  "title": "使命召唤：战区",
+  "titleEn": "Call of Duty: Warzone",
+  "category": "射击",
+  "sub": "大逃杀",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "PlayStation",
+   "Xbox"
+  ],
+  "developer": "Infinity Ward",
+  "publisher": "动视暴雪",
+  "sales": 0,
+  "downloads": 9500,
+  "rating": 7.9,
+  "reviews": 1100000,
+  "price": null,
+  "isFree": true,
+  "tags": [
+   "免费",
+   "大逃杀",
+   "载具",
+   "自救复活",
+   "小队"
+  ],
+  "summary": "开放大片场地图的免费大逃杀，落地搜刮枪械后还要争夺直升机与装甲载具，被击倒可用自救装置拉起队友，无主之地地图极大，跨平台免费策略让它下载量猛增。",
+  "accent": "#8a8f98"
+ },
+ {
+  "id": "call-of-duty-black-ops-cold-war",
+  "title": "使命召唤：黑色行动：冷战",
+  "titleEn": "Call of Duty: Black Ops Cold War",
+  "category": "射击",
+  "sub": "战役射击",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "PlayStation",
+   "Xbox",
+   "Nintendo Switch"
+  ],
+  "developer": "Treyarch工作室",
+  "publisher": "动视暴雪",
+  "sales": 2500,
+  "downloads": 6000,
+  "rating": 7.9,
+  "reviews": 180000,
+  "price": 398,
+  "isFree": false,
+  "tags": [
+   "冷战",
+   "战役",
+   "僵尸模式",
+   "多人战场",
+   "追踪者"
+  ],
+  "summary": "回到柏林墙倒塌前后的冷战谍战舞台，潜入东德设施、暗杀关键目标并与苏联追踪者周旋，紧凑战役配合冷战情报行动与僵尸模式，疫情期主机销量因此大涨。",
+  "accent": "#4cc9f0"
+ },
+ {
+  "id": "call-of-duty-vanguard",
+  "title": "使命召唤：先锋",
+  "titleEn": "Call of Duty: Vanguard",
+  "category": "射击",
+  "sub": "二战战役",
+  "year": 2021,
+  "platforms": [
+   "PC",
+   "PlayStation",
+   "Xbox",
+   "Nintendo Switch"
+  ],
+  "developer": "Sledgehammer Games",
+  "publisher": "动视暴雪",
+  "sales": 1500,
+  "downloads": 3500,
+  "rating": 7.6,
+  "reviews": 120000,
+  "price": 398,
+  "isFree": false,
+  "tags": [
+   "二战",
+   "战役",
+   "多人对战",
+   "僵尸模式",
+   "大地图"
+  ],
+  "summary": "以二战西线为背景的射击战役，从诺曼底登陆一路打到柏林，护送与据点防守穿插进行，僵尸模式整合多代地图元素，百人战场让疫情年组队销售大涨。",
+  "accent": "#e63946"
+ },
+ {
+  "id": "counter-strike-2",
+  "title": "反恐精英2",
+  "titleEn": "Counter-Strike 2",
+  "category": "射击",
+  "sub": "反恐竞技",
+  "year": 2023,
+  "platforms": [
+   "PC"
+  ],
+  "developer": "Valve",
+  "publisher": "Valve",
+  "sales": 0,
+  "downloads": 8000,
+  "rating": 8.9,
+  "reviews": 500000,
+  "price": null,
+  "isFree": true,
+  "tags": [
+   "免费",
+   "战术竞技",
+   "枪械经济",
+   "排位",
+   "锦标赛"
+  ],
+  "summary": "延续反恐系列的回合制战术竞技，新版烟雾物理与弹道模型让烟墙封路和穿透更可读，枪械经济依旧惩罚失误，免费本体配合武器箱运营，成为全球最大规模电竞射击项目。",
+  "accent": "#f4a261"
+ },
+ {
+  "id": "deep-rock-galactic",
+  "title": "深岩银河",
+  "titleEn": "Deep Rock Galactic",
+  "category": "射击",
+  "sub": "合作采矿",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "PlayStation",
+   "Xbox"
+  ],
+  "developer": "幽灵船工作室",
+  "publisher": "Funday Games",
+  "sales": 400,
+  "downloads": 700,
+  "rating": 8.8,
+  "reviews": 200000,
+  "price": 98,
+  "isFree": false,
+  "tags": [
+   "四人合作",
+   "采矿",
+   "程序生成",
+   "撤离",
+   "虫群"
+  ],
+  "summary": "四名矮人矿工深入程序生成的地下洞穴，一边钻矿一边抵挡虫群，职业分工决定队伍上限，撤离时搬运矿石跑过悬崖，紧张逃生与频繁更新让它成为好友开黑首选。",
+  "accent": "#ffb703"
+ },
+ {
+  "id": "doom-eternal",
+  "title": "毁灭战士：永恒",
+  "titleEn": "DOOM Eternal",
+  "category": "射击",
+  "sub": "快节奏射击",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "PlayStation",
+   "Xbox"
+  ],
+  "developer": "id Software",
+  "publisher": "贝塞斯达",
+  "sales": 400,
+  "downloads": 800,
+  "rating": 8.9,
+  "reviews": 160000,
+  "price": 298,
+  "isFree": false,
+  "tags": [
+   "恶魔",
+   "处决",
+   "资源管理",
+   "快节奏",
+   "血腥"
+  ],
+  "summary": "在地狱与恶魔军之间高强度推进的快节奏射击，击杀敌人可回收弹药与生命，血浆装甲提供残血反打机会，处决动画与金属音效制造强烈反馈，武器切换考验双线战术规划。",
+  "accent": "#e76f51"
+ },
+ {
+  "id": "halo-infinite",
+  "title": "光环：无限",
+  "titleEn": "Halo Infinite",
+  "category": "射击",
+  "sub": "竞技射击",
+  "year": 2021,
+  "platforms": [
+   "PC",
+   "PlayStation",
+   "Xbox"
+  ],
+  "developer": "343工作室",
+  "publisher": "Xbox游戏工作室",
+  "sales": 1800,
+  "downloads": 2900,
+  "rating": 8.0,
+  "reviews": 540000,
+  "price": 268,
+  "isFree": false,
+  "tags": [
+   "士官长",
+   "半开放世界",
+   "护盾",
+   "抢旗",
+   "跨平台"
+  ],
+  "summary": "士官长归来的科幻射击，围绕破碎的环带基地展开，半开放沙地与室内据点拼合出交战空间，等离子步枪与能量护盾依旧经典，抢旗节奏明快，跨平台联机方便凑齐队友。",
+  "accent": "#00b4d8"
+ },
+ {
+  "id": "far-cry-6",
+  "title": "孤岛惊魂6",
+  "titleEn": "Far Cry 6",
+  "category": "射击",
+  "sub": "开放世界",
+  "year": 2021,
+  "platforms": [
+   "PC",
+   "PlayStation",
+   "Xbox",
+   "Nintendo Switch"
+  ],
+  "developer": "育碧蒙特利尔",
+  "publisher": "育碧",
+  "sales": 1000,
+  "downloads": 1500,
+  "rating": 8.0,
+  "reviews": 380000,
+  "price": 268,
+  "isFree": false,
+  "tags": [
+   "开放世界",
+   "革命战争",
+   "动物伙伴",
+   "自制炸药",
+   "武装直升机"
+  ],
+  "summary": "在虚构的加勒比岛国雅拉迪加展开的开放世界动作射击，招募动物伙伴协同作战，用简易爆炸物与直升机打游击据点，滑翔伞与钩爪让机动性拉满，黑色幽默的广播剧别有风味。",
+  "accent": "#06d6a0"
+ },
+ {
+  "id": "back-4-blood",
+  "title": "消逝的光芒4：补充",
+  "titleEn": "Back 4 Blood",
+  "category": "射击",
+  "sub": "合作清房",
+  "year": 2021,
+  "platforms": [
+   "PC",
+   "PlayStation",
+   "Xbox"
+  ],
+  "developer": "Turtle Rock工作室",
+  "publisher": "505游戏",
+  "sales": 300,
+  "downloads": 500,
+  "rating": 7.6,
+  "reviews": 45000,
+  "price": 198,
+  "isFree": false,
+  "tags": [
+   "四人合作",
+   "清房",
+   "丧尸",
+   "随机词条",
+   "肉鸽"
+  ],
+  "summary": "四人小队合作清理丧尸巢穴的射击生存，关卡房间随机抽取并附带增益词条，需要收集感染者遗留的抗生素才能推进，职业配合与临场走位决定能否活着撤离。",
+  "accent": "#9d4edd"
+ },
+ {
+  "id": "serious-sam-4",
+  "title": "严肃的萨姆4",
+  "titleEn": "Serious Sam 4",
+  "category": "射击",
+  "sub": "波次怪群",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "PlayStation",
+   "Xbox"
+  ],
+  "developer": "Croteam工作室",
+  "publisher": "Devolver Interactive",
+  "sales": 40,
+  "downloads": 55,
+  "rating": 8.1,
+  "reviews": 14000,
+  "price": 118,
+  "isFree": false,
+  "tags": [
+   "波次怪群",
+   "四武器",
+   "大型混战",
+   "复古情怀",
+   "独立"
+  ],
+  "summary": "回归系列标志性的怪物海混战，四把武器随时切换连携，巨型异形成群涌来时靠爆破清场的轰炸感是核心乐趣，无尽模式与场景破坏保持硬核内核，复刻画风又添怀旧彩蛋。",
+  "accent": "#ffd166"
+ },
+ {
+  "id": "ghostrunner",
+  "title": "幽灵跑者",
+  "titleEn": "Ghostrunner",
+  "category": "射击",
+  "sub": "赛博跑酷",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "PlayStation",
+   "Xbox"
+  ],
+  "developer": "One More Level工作室",
+  "publisher": "505游戏",
+  "sales": 50,
+  "downloads": 90,
+  "rating": 8.0,
+  "reviews": 35000,
+  "price": 98,
+  "isFree": false,
+  "tags": [
+   "赛博朋克",
+   "跑酷",
+   "刀刃",
+   "闪避弹反",
+   "独立"
+  ],
+  "summary": "在赛博都市高层屋顶高速穿行的跑酷射击，翻滚与闪现躲避子弹，贴近敌人挥刀一击切断供电，一刀断电的节奏干脆利落，混合暗黑砍杀与忍者动作的手感让独立玩家津津乐道。",
+  "accent": "#00f5d4"
+ },
+ {
+  "id": "hitman-3",
+  "title": "杀手3",
+  "titleEn": "Hitman 3",
+  "category": "射击",
+  "sub": "潜行刺杀",
+  "year": 2021,
+  "platforms": [
+   "PC",
+   "PlayStation",
+   "Xbox",
+   "Nintendo Switch"
+  ],
+  "developer": "IO Interactive",
+  "publisher": "史克威尔艾尼克斯",
+  "sales": 200,
+  "downloads": 300,
+  "rating": 8.3,
+  "reviews": 60000,
+  "price": 258,
+  "isFree": false,
+  "tags": [
+   "潜行",
+   "暗杀",
+   "沙盒地图",
+   "重玩价值",
+   "情境线索"
+  ],
+  "summary": "以情境线索与伪装道具为核心的潜行射击，沙盒关卡里可偷窃物品、伪装身份并改变目标行程，枪械只是最后手段，多种解决方案让每一关都值得反复重玩测试。",
+  "accent": "#b388ff"
+ },
+ {
+  "id": "battlefield-2042",
+  "title": "战地2042",
+  "titleEn": "Battlefield 2042",
+  "category": "射击",
+  "sub": "大战场",
+  "year": 2021,
+  "platforms": [
+   "PC",
+   "PlayStation",
+   "Xbox"
+  ],
+  "developer": "DICE",
+  "publisher": "美国艺电",
+  "sales": 700,
+  "downloads": 1000,
+  "rating": 6.7,
+  "reviews": 250000,
+  "price": 298,
+  "isFree": false,
+  "tags": [
+   "百人大战场",
+   "载具",
+   "破门突袭",
+   "动态破坏",
+   "基建模式"
+  ],
+  "summary": "以近未来大灾变为背景的百人同图大战场，基建玩法让工程师搭起掩体与补给站，空降突袭与破门攻楼成为主流战术，动态破坏保留系列血脉，首发平衡一度引发争议。",
+  "accent": "#2a9d8f"
+ },
+ {
+  "id": "outriders",
+  "title": "先遣者",
+  "titleEn": "Outriders",
+  "category": "射击",
+  "sub": "刷宝合作",
+  "year": 2021,
+  "platforms": [
+   "PC",
+   "PlayStation",
+   "Xbox"
+  ],
+  "developer": "People Can Fly",
+  "publisher": "史克威尔艾尼克斯",
+  "sales": 150,
+  "downloads": 250,
+  "rating": 7.0,
+  "reviews": 30000,
+  "price": 198,
+  "isFree": false,
+  "tags": [
+   "刷宝",
+   "四人合作",
+   "科幻",
+   "技能流派",
+   "套装构筑"
+  ],
+  "summary": "穿越殖民星球的四人合作刷宝射击，敌人掉落传说装备与技能词条，三系能力加点与护盾、火焰、毒液等流派可自由混搭，战斗爽快但重复刷取偏长，适合好友组队刷装。",
+  "accent": "#fcbf49"
+ },
+ {
+  "id": "dying-light",
+  "title": "消逝的光芒",
+  "titleEn": "Dying Light",
+  "category": "射击",
+  "sub": "末日生存",
+  "year": 2019,
+  "platforms": [
+   "PC",
+   "PlayStation",
+   "Xbox"
+  ],
+  "developer": "Techland",
+  "publisher": "Techland",
+  "sales": 1500,
+  "downloads": 2000,
+  "rating": 8.0,
+  "reviews": 200000,
+  "price": 268,
+  "isFree": false,
+  "tags": [
+   "丧尸",
+   "跑酷",
+   "昼夜循环",
+   "武器改造",
+   "开放世界"
+  ],
+  "summary": "在哈兰隔离区里白天搜刮夜晚躲尸的开放世界末日射击，滑撬跑酷与钩爪让垂直移动成为日常，夜间丧尸强度陡增考验走位与诱饵，武器可拆解改装，疫情年联机热度翻倍。",
+  "accent": "#43aa8b"
+ },
+ {
+  "id": "resident-evil-village",
+  "title": "生化危机8：村庄",
+  "titleEn": "Resident Evil Village",
+  "category": "射击",
+  "sub": "恐怖生存",
+  "year": 2021,
+  "platforms": [
+   "PC",
+   "PlayStation",
+   "Xbox"
+  ],
+  "developer": "Capcom",
+  "publisher": "Capcom",
+  "sales": 1200,
+  "downloads": 1800,
+  "rating": 8.5,
+  "reviews": 180000,
+  "price": 268,
+  "isFree": false,
+  "tags": [
+   "恐怖",
+   "吸血鬼",
+   "第一人称",
+   "村寨",
+   "枪械与银弹"
+  ],
+  "summary": "以欧洲古堡村寨为舞台的第一人称恐怖生存射击，吸血鬼成群围攻时得靠枪械与银弹压制，谜题与换弹打断追击节奏，剧本式演出与多元武器拿捏得相当成熟。",
+  "accent": "#d00000"
+ },
+ {
+  "id": "roboquest",
+  "title": "机械守护者",
+  "titleEn": "Roboquest",
+  "category": "射击",
+  "sub": "机甲刷宝",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "PlayStation",
+   "Xbox",
+   "Nintendo Switch"
+  ],
+  "developer": "RyseUp Games",
+  "publisher": "RyseUp Games",
+  "sales": 30,
+  "downloads": 60,
+  "rating": 8.0,
+  "reviews": 8000,
+  "price": 78,
+  "isFree": false,
+  "tags": [
+   "机甲",
+   "刷宝",
+   "程序生成",
+   "四人合作",
+   "独立"
+  ],
+  "summary": "驾驶可自定义装甲的机甲在程序生成关卡中扫荡怪物，零件掉落推动机体升级，双人合作与刷宝循环让人欲罢不能，粗糙但硬核的机甲手感与射速反馈让独立玩家反复挑战。",
+  "accent": "#70e000"
+ },
+ {
+  "id": "free-fire-max",
+  "title": "枪林弹雨：终极时刻",
+  "titleEn": "Free Fire MAX",
+  "category": "射击",
+  "sub": "移动大逃杀",
+  "year": 2021,
+  "platforms": [
+   "移动端"
+  ],
+  "developer": "111dots Studio",
+  "publisher": "Garena",
+  "sales": 0,
+  "downloads": 12000,
+  "rating": 7.5,
+  "reviews": 900000,
+  "price": null,
+  "isFree": true,
+  "tags": [
+   "免费",
+   "移动端",
+   "大逃杀",
+   "十人对局",
+   "建造掩体"
+  ],
+  "summary": "十人对局、十分钟一局的移动端免费大逃杀，落地搜刮与快速缩圈让节奏极快，建造掩体系统与载具增添变数，低配机型也能顺畅运行，疫情期间下载量一路飙升。",
+  "accent": "#ff006e"
+ },
+ {
+  "id": "zombie-army-4-dead-war",
+  "title": "僵尸军团4：死亡战争",
+  "titleEn": "Zombie Army 4: Dead War",
+  "category": "射击",
+  "sub": "尸潮歼灭",
+  "year": 2021,
+  "platforms": [
+   "PC",
+   "PlayStation",
+   "Xbox",
+   "Nintendo Switch"
+  ],
+  "developer": "Rebellion",
+  "publisher": "Rebellion",
+  "sales": 20,
+  "downloads": 30,
+  "rating": 8.0,
+  "reviews": 6000,
+  "price": 168,
+  "isFree": false,
+  "tags": [
+   "尸潮",
+   "横版",
+   "合作",
+   "抵抗军",
+   "非对称武器"
+  ],
+  "summary": "横版视角对抗成群纳粹僵尸的射击游戏，兼具奔跑射击与躲掩体两种节奏，能捡起敌军重机枪与火焰喷射器压制尸潮，四人合作守卫据点，弹药短缺的紧张感格外上头。",
+  "accent": "#a0c4ff"
+ }
+]

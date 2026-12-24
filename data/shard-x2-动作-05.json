@@ -1,0 +1,550 @@
+[
+ {
+  "id": "mortal-shell",
+  "title": "致命躯壳",
+  "titleEn": "Mortal Shell",
+  "category": "动作",
+  "sub": "类魂",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "PlayStation",
+   "Xbox"
+  ],
+  "developer": "Sucks At Games",
+  "publisher": "Perfect World",
+  "sales": 150,
+  "downloads": 600,
+  "rating": 8.0,
+  "reviews": 3200,
+  "price": 68,
+  "isFree": false,
+  "tags": [
+   "类魂",
+   "硬核",
+   "装备构筑"
+  ],
+  "summary": "玩家扮演寄居在战争残骸中的灵魂，通过不断更换装备躯壳重塑战斗风格。在阴冷沼泽与破败城堡间探索，以翻滚和蓄力斩击对抗成群敌人，硬核难度考验判断与耐力。",
+  "accent": "#e63946"
+ },
+ {
+  "id": "spelunky-2",
+  "title": "洞穴冒险2",
+  "titleEn": "Spelunky 2",
+  "category": "动作",
+  "sub": "肉鸽",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "Xbox",
+   "Nintendo Switch"
+  ],
+  "developer": "Mossmouth",
+  "publisher": "Mossmouth",
+  "sales": 60,
+  "downloads": 260,
+  "rating": 8.2,
+  "reviews": 2600,
+  "price": 48,
+  "isFree": false,
+  "tags": [
+   "肉鸽",
+   "平台跳跃",
+   "随机生成"
+  ],
+  "summary": "经典Roguelike平台跳跃的续作，每局随机生成的关卡里机关与怪物步步紧逼。用短剑、炸弹、绳索与护符拆解陷阱，拾取宝石变强，挑战更深的层级并与好友同场竞技。",
+  "accent": "#f3722c"
+ },
+ {
+  "id": "streets-of-rogue-2",
+  "title": "街头游荡者2",
+  "titleEn": "Streets of Rogue 2",
+  "category": "动作",
+  "sub": "肉鸽",
+  "year": 2020,
+  "platforms": [
+   "PC"
+  ],
+  "developer": "Matt Dabrowski",
+  "publisher": "Kongregate",
+  "sales": 40,
+  "downloads": 180,
+  "rating": 8.0,
+  "reviews": 1800,
+  "price": 55,
+  "isFree": false,
+  "tags": [
+   "肉鸽",
+   "城市沙盒",
+   "回合制"
+  ],
+  "summary": "延续前作的城市沙盒冒险，玩家带领一队形形色色的角色闯入随机街区，招募同伴、改造载具、贿赂势力，在屋顶与巷道间展开回合与实时结合的混合作战。",
+  "accent": "#9d4edd"
+ },
+ {
+  "id": "little-witch-nobeta",
+  "title": "小魔女诺贝塔",
+  "titleEn": "Little Witch Nobeta",
+  "category": "动作",
+  "sub": "类魂",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "Nintendo Switch"
+  ],
+  "developer": "Gameray Studio",
+  "publisher": "Gameray Studio",
+  "sales": 25,
+  "downloads": 150,
+  "rating": 8.0,
+  "reviews": 1100,
+  "price": 45,
+  "isFree": false,
+  "tags": [
+   "类魂",
+   "横版",
+   "元素切换"
+  ],
+  "summary": "横版类魂动作游戏，戴着尖帽的小魔女手持法杖闯进古堡，用元素切换破解敌人护甲与地形机关。碎片化的场景与隐藏收集，让每一次推塔都像在拼合一幅魔幻拼图。",
+  "accent": "#c77dff"
+ },
+ {
+  "id": "freedom-planet-2",
+  "title": "自由星球2",
+  "titleEn": "Freedom Planet 2",
+  "category": "动作",
+  "sub": "横版动作",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "Nintendo Switch"
+  ],
+  "developer": "GalaxyTrail",
+  "publisher": "GalaxyTrail",
+  "sales": 20,
+  "downloads": 120,
+  "rating": 8.2,
+  "reviews": 1400,
+  "price": 42,
+  "isFree": false,
+  "tags": [
+   "横版动作",
+   "冲刺",
+   "银河战士"
+  ],
+  "summary": "银河战士风格的横版冲刺续作，公主与三位伙伴在多个星球间穿梭。借助冲刺滑铲和空中连击打穿敌人阵线，收集宝石强化能力，伙伴之间的配合决定关卡推进效率。",
+  "accent": "#4cc9f0"
+ },
+ {
+  "id": "unruly-heroes",
+  "title": "不羁英雄",
+  "titleEn": "Unruly Heroes",
+  "category": "动作",
+  "sub": "双人横版",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "PlayStation",
+   "Xbox",
+   "Nintendo Switch"
+  ],
+  "developer": "Game Atelier",
+  "publisher": "Focus Home Interactive",
+  "sales": 30,
+  "downloads": 200,
+  "rating": 8.2,
+  "reviews": 1500,
+  "price": 78,
+  "isFree": false,
+  "tags": [
+   "双人合作",
+   "横版清关",
+   "手绘"
+  ],
+  "summary": "手绘风格的四人横版清关动作，玩家可单人操控或本地双人合作，挑选灵动或强壮的英雄用连招制敌。关卡充满环境陷阱与机关首领，配合空中冲刺化解危机。",
+  "accent": "#ffb703"
+ },
+ {
+  "id": "neversong",
+  "title": "永眠曲",
+  "titleEn": "Neversong",
+  "category": "动作",
+  "sub": "类银河战士",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "Nintendo Switch",
+   "PlayStation"
+  ],
+  "developer": "Grimbart Tales",
+  "publisher": "Digerati",
+  "sales": 15,
+  "downloads": 90,
+  "rating": 8.0,
+  "reviews": 700,
+  "price": 42,
+  "isFree": false,
+  "tags": [
+   "类银河战士",
+   "手绘",
+   "探索"
+  ],
+  "summary": "手绘病态美学的横版探索游戏，少女在梦境与现实的交叠地带穿行。用短刀和锁链对抗扭曲的守卫，收集乐谱与故事碎片，在不断变化的场景里寻找回家的路。",
+  "accent": "#4361ee"
+ },
+ {
+  "id": "raji-an-ancient-epic",
+  "title": "拉吉：远古史诗",
+  "titleEn": "Raji: An Ancient Epic",
+  "category": "动作",
+  "sub": "横版动作",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "PlayStation",
+   "Nintendo Switch"
+  ],
+  "developer": "Nodding Heads Games",
+  "publisher": "Nodding Heads Games",
+  "sales": 40,
+  "downloads": 220,
+  "rating": 8.4,
+  "reviews": 2400,
+  "price": 58,
+  "isFree": false,
+  "tags": [
+   "横版动作",
+   "印度神话",
+   "潜行"
+  ],
+  "summary": "以印度神话为背景的横版动作游戏，少女拉吉挥舞双刃与神灵之力对抗入侵者。潜行与正面强攻并重，沿途招募神灵伙伴，解锁变身形态迎战更凶险的首领。",
+  "accent": "#2a9d8f"
+ },
+ {
+  "id": "hylics-2",
+  "title": "海力克斯2",
+  "titleEn": "Hylics 2",
+  "category": "动作",
+  "sub": "角色扮演",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "Nintendo Switch"
+  ],
+  "developer": "YCJY Games",
+  "publisher": "YCJY Games",
+  "sales": 25,
+  "downloads": 130,
+  "rating": 8.2,
+  "reviews": 900,
+  "price": 45,
+  "isFree": false,
+  "tags": [
+   "超现实",
+   "角色扮演",
+   "拼贴画风"
+  ],
+  "summary": "超现实拼贴画风的第一人称冒险，玩家在荒诞的城镇、战场与梦境中穿行，以拳击、投掷与翻滚应对扭曲生物。柔软又诡异的画面之下，藏着关于记忆与身份的哲思。",
+  "accent": "#b5179e"
+ },
+ {
+  "id": "vigil-the-longest-night",
+  "title": "守夜人：无尽长夜",
+  "titleEn": "Vigil: The Longest Night",
+  "category": "动作",
+  "sub": "回合战术",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "Nintendo Switch"
+  ],
+  "developer": "Timeslice",
+  "publisher": "Timeslice",
+  "sales": 12,
+  "downloads": 70,
+  "rating": 8.0,
+  "reviews": 520,
+  "price": 48,
+  "isFree": false,
+  "tags": [
+   "回合制",
+   "战术",
+   "肉鸽"
+  ],
+  "summary": "回合制战术与肉鸽结合，扮演守夜人穿越灾变小镇，在每回合指挥角色与亡魂小队布阵迎敌。昼夜循环带来不同敌人与地形，消耗资源熬过每一场漫长夜战。",
+  "accent": "#6d597a"
+ },
+ {
+  "id": "watch-dogs-legion",
+  "title": "看门狗：军团",
+  "titleEn": "Watch Dogs: Legion",
+  "category": "动作",
+  "sub": "开放世界",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "PlayStation",
+   "Xbox"
+  ],
+  "developer": "Ubisoft Montreal",
+  "publisher": "Ubisoft",
+  "sales": 1200,
+  "downloads": 2500,
+  "rating": 8.0,
+  "reviews": 12000,
+  "price": 268,
+  "isFree": false,
+  "tags": [
+   "开放世界",
+   "潜行",
+   "黑客"
+  ],
+  "summary": "开放世界潜行动作，伦敦被神秘势力占领，玩家招募普通市民组成黑客军团。用无人机与渗透技能潜入任务据点，扶植同伴接管街区，一步步重建城市秩序。",
+  "accent": "#3a86ff"
+ },
+ {
+  "id": "immortals-fenyx-rising",
+  "title": "渡神纪：芬厄斯崛起",
+  "titleEn": "Immortals Fenyx Rising",
+  "category": "动作",
+  "sub": "开放世界",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "PlayStation",
+   "Xbox",
+   "Nintendo Switch"
+  ],
+  "developer": "Ubisoft Quebec",
+  "publisher": "Ubisoft",
+  "sales": 300,
+  "downloads": 900,
+  "rating": 8.0,
+  "reviews": 7000,
+  "price": 198,
+  "isFree": false,
+  "tags": [
+   "开放世界",
+   "古希腊",
+   "装备附魔"
+  ],
+  "summary": "古希腊神话题材的开放世界动作，年轻的冥界之神芬厄斯手持剑盾与火焰，挑战泰坦暴君的军团。装备可自由搭配与附魔，攀爬、冲刺与空中攻击构成流畅战斗节奏。",
+  "accent": "#ff6b6b"
+ },
+ {
+  "id": "spider-man-miles-morales",
+  "title": "漫威蜘蛛侠：迈尔斯·莫拉莱斯",
+  "titleEn": "Marvel's Spider-Man: Miles Morales",
+  "category": "动作",
+  "sub": "开放世界",
+  "year": 2020,
+  "platforms": [
+   "PlayStation"
+  ],
+  "developer": "Insomniac Games",
+  "publisher": "Sony Interactive Entertainment",
+  "sales": 1400,
+  "downloads": 3000,
+  "rating": 8.6,
+  "reviews": 15000,
+  "price": 298,
+  "isFree": false,
+  "tags": [
+   "开放世界",
+   "跑酷",
+   "超英"
+  ],
+  "summary": "纽约哈莱姆街区的新蜘蛛侠故事，迈尔斯在复仇与传承之间寻找自我。蛛网滑翔穿越高楼天际，忍术与电击融合的战斗连招之外，还有大量支线任务与城市探索。",
+  "accent": "#e63946"
+ },
+ {
+  "id": "resident-evil-3",
+  "title": "生化危机3",
+  "titleEn": "Resident Evil 3",
+  "category": "动作",
+  "sub": "生存恐怖",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "PlayStation",
+   "Xbox"
+  ],
+  "developer": "Capcom",
+  "publisher": "Capcom",
+  "sales": 900,
+  "downloads": 1500,
+  "rating": 8.0,
+  "reviews": 9000,
+  "price": 218,
+  "isFree": false,
+  "tags": [
+   "生存恐怖",
+   "丧尸",
+   "线性关卡"
+  ],
+  "summary": "经典生存恐怖动作的现代重制，玩家操控浣熊市警员在病毒爆发中求生。瞄准射击、格挡闪避与谜题解谜交替推进，卡尔卡索街区的丧尸围攻带来持续压迫感。",
+  "accent": "#8ecae6"
+ },
+ {
+  "id": "darkwood",
+  "title": "黑暗森林",
+  "titleEn": "Darkwood",
+  "category": "动作",
+  "sub": "俯视生存",
+  "year": 2020,
+  "platforms": [
+   "PC"
+  ],
+  "developer": "Acid Wizard Studio",
+  "publisher": "Destructive Creations",
+  "sales": 30,
+  "downloads": 150,
+  "rating": 8.0,
+  "reviews": 1200,
+  "price": 48,
+  "isFree": false,
+  "tags": [
+   "俯视角",
+   "恐怖",
+   "生存"
+  ],
+  "summary": "俯视角的恐怖生存动作，玩家在会随机重组的森林中探索，每个夜晚都要面对逼近的怪物。躲在暗处观察，用枪械与道具抵抗，收集资源支撑起脆弱的庇护所。",
+  "accent": "#6c757d"
+ },
+ {
+  "id": "caves-of-qud",
+  "title": "夸德洞穴",
+  "titleEn": "Caves of Qud",
+  "category": "动作",
+  "sub": "肉鸽",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "Nintendo Switch"
+  ],
+  "developer": "Freehold Games",
+  "publisher": "Freehold Games",
+  "sales": 40,
+  "downloads": 200,
+  "rating": 8.4,
+  "reviews": 1600,
+  "price": 88,
+  "isFree": false,
+  "tags": [
+   "文字冒险",
+   "肉鸽",
+   "法术编程"
+  ],
+  "summary": "以文字与符号构建的Roguelike角色扮演，程序生成的洞穴层层向下，玩家用程序化咒语系统自定义魔法流派。派系信仰与部位装备带来庞大组合空间，更偏智斗而非硬拼。",
+  "accent": "#00b4d8"
+ },
+ {
+  "id": "sword-of-the-necromancer",
+  "title": "巫妖剑",
+  "titleEn": "Sword of the Necromancer",
+  "category": "动作",
+  "sub": "肉鸽",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "Nintendo Switch"
+  ],
+  "developer": "Grimorio of Games",
+  "publisher": "Grimorio of Games",
+  "sales": 20,
+  "downloads": 120,
+  "rating": 8.0,
+  "reviews": 800,
+  "price": 42,
+  "isFree": false,
+  "tags": [
+   "肉鸽",
+   "像素风",
+   "横版动作"
+  ],
+  "summary": "像素风Roguelike动作，巫妖被困在命定的身体中，只能借用被她击败的战士之力。每局重置地图与装备，通过近战、法术与召唤组合流派，向无尽地下城深处推进。",
+  "accent": "#8338ec"
+ },
+ {
+  "id": "necrosmith",
+  "title": "死灵工匠",
+  "titleEn": "Necrosmith",
+  "category": "动作",
+  "sub": "回合肉鸽",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "Nintendo Switch"
+  ],
+  "developer": "Silkworm",
+  "publisher": "Silkworm",
+  "sales": 10,
+  "downloads": 60,
+  "rating": 8.0,
+  "reviews": 400,
+  "price": 45,
+  "isFree": false,
+  "tags": [
+   "回合制",
+   "肉鸽",
+   "亡灵"
+  ],
+  "summary": "回合制Roguelite，玩家组建亡灵工匠小队收集零件与灵魂，把敌人的尸骸改造成随身武器与傀儡。配方与祝福随机组合，让每一局的战术思路都截然不同。",
+  "accent": "#495057"
+ },
+ {
+  "id": "cuisineer",
+  "title": "美食家",
+  "titleEn": "Cuisineer",
+  "category": "动作",
+  "sub": "肉鸽",
+  "year": 2020,
+  "platforms": [
+   "PC",
+   "Nintendo Switch"
+  ],
+  "developer": "Organya",
+  "publisher": "Organya",
+  "sales": 12,
+  "downloads": 80,
+  "rating": 8.0,
+  "reviews": 600,
+  "price": 38,
+  "isFree": false,
+  "tags": [
+   "肉鸽",
+   "烹饪",
+   "像素风"
+  ],
+  "summary": "把烹饪与Roguelike结合的动作游戏，玩家经营深夜食堂，用食材做料理恢复生命。刀工与火候决定菜色效果，顾客口味随章节变化，厨房之外还要随时应付不速之客。",
+  "accent": "#f4a261"
+ },
+ {
+  "id": "dandara",
+  "title": "坦达拉",
+  "titleEn": "Dandara",
+  "category": "动作",
+  "sub": "类银河战士",
+  "year": 2018,
+  "platforms": [
+   "PC",
+   "Nintendo Switch",
+   "PlayStation"
+  ],
+  "developer": "Long Hat House",
+  "publisher": "Humble Games",
+  "sales": 52,
+  "downloads": 190,
+  "rating": 8.0,
+  "reviews": 1600,
+  "price": 52,
+  "isFree": false,
+  "tags": [
+   "类银河战士",
+   "横版动作",
+   "非线性地图"
+  ],
+  "summary": "横版类银河战士动作，勇敢的暗影战士丹达拉在破败王国中攀爬冲刺。切换三种武器形态、翻滚闪避与踩踏连击，面对守关巨人，靠耐力与路线规划取胜。",
+  "accent": "#7209b7"
+ }
+]

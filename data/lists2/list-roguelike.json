@@ -1,0 +1,116 @@
+{
+  "id": "roguelike",
+  "name": "肉鸽刷子类",
+  "criteria": "以随机生成关卡、局内构筑与死亡重开为核心玩法的肉鸽及肉鸽Lite作品",
+  "desc": "聚焦随机刷取、局内构筑与死亡重开驱动的肉鸽类作品。头部由《杀戮尖塔》《吸血鬼幸存者》领衔销量，《哈迪斯》《死亡细胞》则靠叙事与手感拿下最高口碑。",
+  "items": [
+    {
+      "title": "杀戮尖塔",
+      "titleEn": "Slay the Spire",
+      "category": "策略",
+      "sales": 500,
+      "downloads": 1800,
+      "rating": 9.3,
+      "note": "卡牌肉鸽标杆，遗物与路线构筑深度奠定了品类框架"
+    },
+    {
+      "title": "吸血鬼幸存者",
+      "titleEn": "Vampire Survivors",
+      "category": "益智休闲",
+      "sales": 1500,
+      "downloads": 3000,
+      "rating": 9.0,
+      "note": "自动战斗肉鸽爆款，验证了低操作高随机性的可行性"
+    },
+    {
+      "title": "死亡细胞",
+      "titleEn": "Dead Cells",
+      "category": "独立佳作",
+      "sales": 500,
+      "downloads": 900,
+      "rating": 8.9,
+      "note": "动作肉鸽代表，武器词条与关卡重排手感极其扎实"
+    },
+    {
+      "title": "哈迪斯",
+      "titleEn": "Hades",
+      "category": "独立佳作",
+      "sales": 500,
+      "downloads": 1200,
+      "rating": 9.0,
+      "note": "把肉鸽循环与希腊神话叙事融合，口碑与销量双高"
+    },
+    {
+      "title": "死亡循环",
+      "titleEn": "Deathloop",
+      "category": "冒险解谜",
+      "sales": 180,
+      "downloads": 620,
+      "rating": 8.7,
+      "note": "时间循环与肉鸽并行解谜，重置关卡带来独特节奏"
+    },
+    {
+      "title": "挺进地牢",
+      "titleEn": "Enter the Gungeon",
+      "category": "动作",
+      "sales": 300,
+      "downloads": 600,
+      "rating": 8.9,
+      "note": "弹幕躲闪加房间清场，射击肉鸽中的节奏担当"
+    },
+    {
+      "title": "枪火重生",
+      "titleEn": "Gunfire Reborn",
+      "category": "射击",
+      "sales": 900,
+      "downloads": 1600,
+      "rating": 8.5,
+      "note": "多人合作第一人称肉鸽，英雄与武器搭配带来长线体验"
+    },
+    {
+      "title": "元气骑士",
+      "titleEn": "Soul Knight",
+      "category": "射击",
+      "sales": 300,
+      "downloads": 8000,
+      "rating": 8.5,
+      "note": "国产生 Roguelite 头部，地牢刷装与联机都极具黏性"
+    },
+    {
+      "title": "循环英雄",
+      "titleEn": "Loop Hero",
+      "category": "卡牌棋牌",
+      "sales": 150,
+      "downloads": 480,
+      "rating": 8.6,
+      "note": "环形地图层层堆叠，卡牌与地形互动的独特设计"
+    },
+    {
+      "title": "怪物列车",
+      "titleEn": "Monster Train",
+      "category": "卡牌棋牌",
+      "sales": 180,
+      "downloads": 520,
+      "rating": 8.7,
+      "note": "卡牌肉鸽与塔防防守结合，层间构筑思路清晰"
+    },
+    {
+      "title": "咩咩",
+      "titleEn": "Cult of the Lamb",
+      "category": "模拟经营",
+      "sales": 250,
+      "downloads": 350,
+      "rating": 8.7,
+      "note": "肉鸽战斗配上牧场经营，循环结构带来反直觉张力"
+    },
+    {
+      "title": "死亡节拍",
+      "titleEn": "Crypt of the NecroDancer",
+      "category": "音舞游戏",
+      "sales": 220,
+      "downloads": 400,
+      "rating": 8.5,
+      "note": "节奏判定驱动地牢走位，音游与肉鸽的经典融合"
+    }
+  ]
+}

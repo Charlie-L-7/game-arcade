@@ -1,0 +1,146 @@
+{
+  "kind": "rookie",
+  "title": "剧情党入门指南",
+  "scope": "适合重视故事与角色塑造的新手玩家，用四个阶段从叙事轻作一路走到经典长篇",
+  "desc": "剧情党入门不等于上来就啃大段过场。这条路线分四阶段：先用回合制旅人试水叙事节奏，再用对话推理体会分支魅力，接着体验电影化末日剧，最后挑战百小时长篇经典，逐步建立自己的选片眼光。",
+  "stages": [
+    {
+      "stage": "第一阶段：先读会讲故事的轻作",
+      "goal": "用短流程的高密度叙事找到自己的口味",
+      "tips": "别看剧透攻略，通关一次再回头补支线和角色配音",
+      "picks": [
+        {
+          "title": "八方旅人",
+          "titleEn": "Octopath Traveler",
+          "category": "冒险解谜",
+          "sales": 300,
+          "downloads": 600,
+          "rating": 9.0,
+          "note": "八条线各讲一个故事，回合制推进不拖沓适合试水"
+        },
+        {
+          "title": "尼尔：机械纪元",
+          "titleEn": "NieR: Automata",
+          "category": "动作",
+          "sales": 500,
+          "downloads": 250,
+          "rating": 9.0,
+          "note": "多周目才见真结局，几十小时剧情值得慢慢啃"
+        },
+        {
+          "title": "极乐迪斯科",
+          "titleEn": "Disco Elysium",
+          "category": "独立佳作",
+          "sales": 500,
+          "downloads": 1300,
+          "rating": 9.0,
+          "note": "全靠对话推案，每一个选项都在写角色性格"
+        }
+      ]
+    },
+    {
+      "stage": "第二阶段：体验电影化叙事",
+      "goal": "学会读镜头语言与角色动机，看懂演出里的暗线",
+      "tips": "难度别硬调高，留出不被推送打断的时间慢慢看",
+      "picks": [
+        {
+          "title": "最后生还者2",
+          "titleEn": "The Last of Us Part II",
+          "category": "恐怖生存",
+          "sales": 1000,
+          "downloads": 1600,
+          "rating": 9.6,
+          "note": "双线复仇结构，节奏与压迫感在同类里属顶尖"
+        },
+        {
+          "title": "死亡搁浅",
+          "titleEn": "Death Stranding",
+          "category": "动作",
+          "sales": 400,
+          "downloads": 100,
+          "rating": 8.1,
+          "note": "送货串起几十个小故事，慢节奏反而更耐读"
+        },
+        {
+          "title": "巫师3：狂猎",
+          "titleEn": "The Witcher 3: Wild Hunt",
+          "category": "动作",
+          "sales": 5000,
+          "downloads": 6000,
+          "rating": 9.3,
+          "note": "分支任务海量，一次选择就会改写结局走向"
+        }
+      ]
+    },
+    {
+      "stage": "第三阶段：啃下叙事长篇",
+      "goal": "熬过前期铺垫，体会长篇的结构与伏笔",
+      "tips": "长篇不必线性通关，先跟主线再回头补支线结局",
+      "picks": [
+        {
+          "title": "巫师3：狂猎",
+          "titleEn": "The Witcher 3: Wild Hunt",
+          "category": "动作",
+          "sales": 5000,
+          "downloads": 6000,
+          "rating": 9.3,
+          "note": "上百小时内容，多结局真结局是剧情党必玩"
+        },
+        {
+          "title": "八方旅人",
+          "titleEn": "Octopath Traveler",
+          "category": "冒险解谜",
+          "sales": 300,
+          "downloads": 600,
+          "rating": 9.0,
+          "note": "像素与光影并置，八条支线各自完整收尾"
+        },
+        {
+          "title": "极乐迪斯科",
+          "titleEn": "Disco Elysium",
+          "category": "独立佳作",
+          "sales": 500,
+          "downloads": 1300,
+          "rating": 9.0,
+          "note": "人物塑造标杆，二十四项技能都是性格标签"
+        }
+      ]
+    },
+    {
+      "stage": "第四阶段：追求演出与沉浸",
+      "goal": "挑出演出与画面最讲究的大制作常驻库存",
+      "tips": "大作等打折入库，先用试玩确认自己受得了慢节奏",
+      "picks": [
+        {
+          "title": "最后生还者2",
+          "titleEn": "The Last of Us Part II",
+          "category": "恐怖生存",
+          "sales": 1000,
+          "downloads": 1600,
+          "rating": 9.6,
+          "note": "动作捕捉演出顶级，主题与收尾最沉重耐品"
+        },
+        {
+          "title": "死亡搁浅",
+          "titleEn": "Death Stranding",
+          "category": "动作",
+          "sales": 400,
+          "downloads": 100,
+          "rating": 8.1,
+          "note": "小岛秀夫的执念作品，连接全作的母题最动人"
+        },
+        {
+          "title": "尼尔：机械纪元",
+          "titleEn": "NieR: Automata",
+          "category": "动作",
+          "sales": 500,
+          "downloads": 250,
+          "rating": 9.0,
+          "note": "音乐与剧情同构，达成真结局时最是经典"
+        }
+      ]
+    }
+  ],
+  "budget": "剧情大作单价偏高，先买一款试水并等打折入库，续作用二手价补齐，年度预算留给两部真想细读的经典即可。",
+  "starter": "第一款就选《八方旅人》：十余小时能通关，八条人物线各有完整故事，正好试出你爱不爱读文本。"
+}

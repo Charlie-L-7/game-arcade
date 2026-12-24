@@ -1,0 +1,64 @@
+{
+  "developer": "日本Falcom",
+  "country": "日本",
+  "founded": 1981,
+  "size": "约300人规模的独立开发团队，总部设在东京，长期维持小体量精品自研路线",
+  "genre": "角色扮演、动作冒险",
+  "desc": "日本Falcom创立于1981年，是日本最长寿的独立游戏厂商之一，总部设在东京。凭借《伊苏》与《英雄传说》两大系列闻名全球，长于回合制JRPG与高速动作RPG的融合叙事，近年在美术表现与剧本质量上持续升级，始终坚持自研自销的独立路线。",
+  "timeline": [
+    { "year": 1981, "event": "Falcom于1981年在东京成立，最初以电脑游戏批发起家" },
+    { "year": 2016, "event": "《伊苏VIII 阿斯拉提斯的守护者》发售，连携战斗与群岛探索重回一线" },
+    { "year": 2018, "event": "《英雄传说 界之轨迹》推出，冷钢学园篇凭细腻角色塑造与回合制赢口碑" },
+    { "year": 2021, "event": "《Caligula Effect 2》发售，虚拟现实心理实验再度登场" },
+    { "year": 2025, "event": "《英雄传说 the 1st》公开，经典空之轨迹以新引擎完成高清重制" }
+  ],
+  "signature": [
+    {
+      "title": "伊苏VIII 阿斯拉提斯的守护者",
+      "titleEn": "Ys VIII: Lacrimosa of Dana",
+      "category": "动作",
+      "sales": 80,
+      "downloads": 120,
+      "rating": 8.8,
+      "note": "高速连携战斗加开放群岛探索，系列口碑最稳的一作"
+    },
+    {
+      "title": "英雄传说 界之轨迹",
+      "titleEn": "Trails of Cold Steel",
+      "category": "角色扮演",
+      "sales": 25,
+      "downloads": 35,
+      "rating": 8.8,
+      "note": "冷钢学园篇战斗扎实，角色塑造与剧情都具说服力"
+    },
+    {
+      "title": "东京Xanadu eX+",
+      "titleEn": "Tokyo Xanadu eX+",
+      "category": "角色扮演",
+      "sales": 15,
+      "downloads": 25,
+      "rating": 8.0,
+      "note": "东京都市探索加轻小说日常，画面与演出明显回暖"
+    },
+    {
+      "title": "Caligula Effect 2",
+      "titleEn": "The Caligula Effect 2",
+      "category": "独立佳作",
+      "sales": 12,
+      "downloads": 18,
+      "rating": 7.6,
+      "note": "虚拟现实心理设定出彩，但节奏拖沓导致口碑两极"
+    },
+    {
+      "title": "英雄传说 the 1st",
+      "titleEn": "Trails in the Sky the 1st",
+      "category": "角色扮演",
+      "sales": 10,
+      "downloads": 15,
+      "rating": 8.6,
+      "note": "经典空轨高清重生，剧本与演出全面打磨到位"
+    }
+  ],
+  "totalSales": 180,
+  "notable": "《英雄传说 the 1st》让二十年前的空之轨迹高清重生，成为系列长线经营的范本。"
+}

@@ -1,0 +1,198 @@
+{
+  "year": 2023,
+  "headline": "开放世界与角色扮演双神登顶，年度大奖实至名归的一年",
+  "totalGames": 86,
+  "totalSales": 30240,
+  "topSales": [
+    {
+      "title": "使命召唤：现代战争III",
+      "titleEn": "Call of Duty: Modern Warfare III",
+      "category": "射击",
+      "sales": 1600,
+      "downloads": 2800,
+      "rating": 8.0,
+      "note": "战役收官与多人模式微调，年货号召力依旧稳稳占据头把交椅。"
+    },
+    {
+      "title": "博德之门3",
+      "titleEn": "Baldur's Gate 3",
+      "category": "角色扮演",
+      "sales": 1500,
+      "downloads": 1800,
+      "rating": 9.4,
+      "note": "跑团式自由与回合制深度合流，把CRPG拉回年度话题中心。"
+    },
+    {
+      "title": "塞尔达传说：王国之泪",
+      "titleEn": "The Legend of Zelda: Tears of the Kingdom",
+      "category": "动作",
+      "sales": 1400,
+      "downloads": 2200,
+      "rating": 9.5,
+      "note": "究极手与蓝图建造把开放世界自由度推到全新高度。"
+    },
+    {
+      "title": "消逝的光芒2",
+      "titleEn": "Dying Light 2 Stay Human",
+      "category": "恐怖生存",
+      "sales": 1300,
+      "downloads": 2600,
+      "rating": 8.0,
+      "note": "跑酷与夜战依旧带感，首发两极评价却留下明显口碑裂痕。"
+    },
+    {
+      "title": "EA 体育 FC 23",
+      "titleEn": "EA Sports FC 23",
+      "category": "体育竞速",
+      "sales": 1200,
+      "downloads": 1800,
+      "rating": 8.0,
+      "note": "完全授权引擎上线，人物动画与终极球队依旧能打。"
+    },
+    {
+      "title": "蛋仔派对",
+      "titleEn": "Eggy Party",
+      "category": "益智休闲",
+      "sales": 1000,
+      "downloads": 4000,
+      "rating": 7.8,
+      "note": "UGC地图加萌系外观，社交裂变让派对品类稳居移动前列。"
+    },
+    {
+      "title": "霍格沃兹之遗",
+      "titleEn": "Hogwarts Legacy",
+      "category": "角色扮演",
+      "sales": 900,
+      "downloads": 1100,
+      "rating": 9.0,
+      "note": "魔法世界自由度与扎实战斗，IP粉与路人都能玩得尽兴。"
+    },
+    {
+      "title": "星球大战：绝地潜兵2",
+      "titleEn": "Helldivers 2",
+      "category": "多人竞技",
+      "sales": 850,
+      "downloads": 900,
+      "rating": 8.5,
+      "note": "友军伤害与轨道炮齐飞，无限刷装备的狂欢撑满一整年。"
+    },
+    {
+      "title": "漫威蜘蛛侠2",
+      "titleEn": "Marvel's Spider-Man 2",
+      "category": "动作",
+      "sales": 700,
+      "downloads": 900,
+      "rating": 9.0,
+      "note": "双英雄切换与纽约无缝切换，蜘蛛侠粉丝的年度最满足。"
+    },
+    {
+      "title": "街头霸王6",
+      "titleEn": "Street Fighter 6",
+      "category": "格斗",
+      "sales": 650,
+      "downloads": 700,
+      "rating": 8.5,
+      "note": "现代画风重塑系列形象，回合制与线上对战两手抓稳基本盘。"
+    }
+  ],
+  "topDownloads": [
+    {
+      "title": "蛋仔派对",
+      "titleEn": "Eggy Party",
+      "category": "益智休闲",
+      "sales": 1000,
+      "downloads": 4000,
+      "rating": 7.8,
+      "note": "下载量断层领先，玩家自制地图持续制造新的病毒式玩法。"
+    },
+    {
+      "title": "Apex英雄手游",
+      "titleEn": "Apex Legends Mobile",
+      "category": "射击",
+      "sales": 0,
+      "downloads": 8000,
+      "rating": 8.0,
+      "note": "大逃杀经典正式登陆移动端，开黑与操作适配都被打磨到位。"
+    },
+    {
+      "title": "无畏契约手游",
+      "titleEn": "VALORANT Mobile",
+      "category": "射击",
+      "sales": 0,
+      "downloads": 3000,
+      "rating": 8.2,
+      "note": "战术射击头号IP下沉手机端，射击精度与养成线成为胜负手。"
+    },
+    {
+      "title": "王者荣耀",
+      "titleEn": "Honor of Kings",
+      "category": "多人竞技",
+      "sales": 0,
+      "downloads": 3000,
+      "rating": 8.5,
+      "note": "国民级MOBA长线运营依旧稳健，赛事与社交生态保持热度。"
+    },
+    {
+      "title": "崩坏：星穹铁道",
+      "titleEn": "Honkai: Star Rail",
+      "category": "角色扮演",
+      "sales": 0,
+      "downloads": 2500,
+      "rating": 8.4,
+      "note": "回合制叙事与回合打断机制结合，开服即屠榜热度爆棚。"
+    },
+    {
+      "title": "原神",
+      "titleEn": "Genshin Impact",
+      "category": "动作",
+      "sales": 0,
+      "downloads": 2000,
+      "rating": 8.0,
+      "note": "版本内容节奏依旧紧凑，全球下载盘依然是稳定的压舱石。"
+    },
+    {
+      "title": "逆水寒手游",
+      "titleEn": "Justice Mobile",
+      "category": "角色扮演",
+      "sales": 0,
+      "downloads": 2000,
+      "rating": 7.8,
+      "note": "开放武侠MMO押注移动端，画质与社交玩法带动首发热度。"
+    },
+    {
+      "title": "使命召唤：现代战争III",
+      "titleEn": "Call of Duty: Modern Warfare III",
+      "category": "射击",
+      "sales": 1600,
+      "downloads": 2800,
+      "rating": 8.0,
+      "note": "跨平台同步上线叠加免费周末活动，装机量再次推高。"
+    },
+    {
+      "title": "消逝的光芒2",
+      "titleEn": "Dying Light 2 Stay Human",
+      "category": "恐怖生存",
+      "sales": 1300,
+      "downloads": 2600,
+      "rating": 8.0,
+      "note": "首月促销与主机促销叠出高下载，跑酷切片在社交端刷屏。"
+    },
+    {
+      "title": "博德之门3",
+      "titleEn": "Baldur's Gate 3",
+      "category": "角色扮演",
+      "sales": 1500,
+      "downloads": 1800,
+      "rating": 9.4,
+      "note": "玩家实况与模组社区自发传播，口碑与销量同步起飞。"
+    }
+  ],
+  "notable": [
+    "博德之门三横扫年度最佳",
+    "王国之泪重定义开放世界",
+    "绝地潜兵二引爆友军伤害梗",
+    "匹诺曹的谎言引发改编热潮",
+    "暴雪易主微软交易落定",
+    "星穹铁道开启米哈游新周期"
+  ]
+}

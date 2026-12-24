@@ -1,0 +1,146 @@
+{
+  "kind": "plat",
+  "title": "PlayStation平台入门路线",
+  "scope": "面向刚入手PS4/PS5的新手玩家，按主机世代与热度分四阶段推进，约三个月入门",
+  "desc": "按世代与热度分四阶段入门PlayStation：先用动作与角色扮演摸清PS4独占气质，再体验PS5第一方大作，随后补齐移植与合家欢，最后用格斗网游建立长期习惯。",
+  "stages": [
+    {
+      "stage": "第一阶段 · PS4基石",
+      "goal": "摸清PS4独占气质与手柄操作，建立对主机平台的第一印象",
+      "tips": "先把手柄电量与键位调好，独占大作节奏偏慢，别在前二十分钟就放弃",
+      "picks": [
+        {
+          "title": "血源诅咒",
+          "titleEn": "Bloodborne",
+          "category": "动作",
+          "sales": 850,
+          "downloads": 1200,
+          "rating": 9.2,
+          "note": "类魂压轴独占，地图探索与硬核战斗是PS手柄体验的标杆"
+        },
+        {
+          "title": "巫师3：狂猎",
+          "titleEn": "The Witcher 3: Wild Hunt",
+          "category": "角色扮演",
+          "sales": 5000,
+          "downloads": 6000,
+          "rating": 9.3,
+          "note": "开放世界叙事标杆，选择分支丰富，是PS4必玩长线RPG"
+        },
+        {
+          "title": "消逝的光芒",
+          "titleEn": "Dying Light",
+          "category": "恐怖生存",
+          "sales": 2000,
+          "downloads": 3300,
+          "rating": 8.0,
+          "note": "跑酷加夜战生存，动作难度低，适合新手找操控快感"
+        }
+      ]
+    },
+    {
+      "stage": "第二阶段 · PS5第一方",
+      "goal": "体验PS5独占大作，尝到高画质与电影化叙事的甜头",
+      "tips": "第一方游戏普遍有剧透前奏剧情，戴耳机看开场动画收益最大",
+      "picks": [
+        {
+          "title": "战神：诸神黄昏",
+          "titleEn": "God of War Ragnarök",
+          "category": "动作",
+          "sales": 1000,
+          "downloads": 1250,
+          "rating": 9.3,
+          "note": "父子叙事封神续作，手柄震动与斧头手感是PS5招牌"
+        },
+        {
+          "title": "对马岛之魂",
+          "titleEn": "Ghost of Tsushima",
+          "category": "动作",
+          "sales": 400,
+          "downloads": 600,
+          "rating": 8.8,
+          "note": "开放武侠独占，风向引导与风景摄影让人舍不得快进"
+        },
+        {
+          "title": "最后生还者 第二部",
+          "titleEn": "The Last of Us Part II",
+          "category": "冒险解谜",
+          "sales": 1200,
+          "downloads": 1500,
+          "rating": 9.3,
+          "note": "PS剧作最高峰，潜行与群战设计让手柄操作被彻底解放"
+        }
+      ]
+    },
+    {
+      "stage": "第三阶段 · 口碑与合家欢",
+      "goal": "补齐重制移植与轻度合作玩法，扩大可玩的题材范围",
+      "tips": "手柄键位提示别跳过，双人游戏一定约上朋友，独乐不如众乐",
+      "picks": [
+        {
+          "title": "生化危机4：重制版",
+          "titleEn": "Resident Evil 4 Remake",
+          "category": "恐怖生存",
+          "sales": 950,
+          "downloads": 1100,
+          "rating": 9.4,
+          "note": "重制口碑封神，瞄准与格挡手感好，恐怖粉可直接入坑"
+        },
+        {
+          "title": "双人成行",
+          "titleEn": "It Takes Two",
+          "category": "益智休闲",
+          "sales": 320,
+          "downloads": 380,
+          "rating": 9.2,
+          "note": "PS独占合作金招牌，机关设计精妙，是拉朋友入坑的最佳理由"
+        },
+        {
+          "title": "尼尔：机械纪元",
+          "titleEn": "NieR: Automata",
+          "category": "角色扮演",
+          "sales": 450,
+          "downloads": 550,
+          "rating": 9.0,
+          "note": "剧情动作融合的佳作，移植PS5后画质极佳，值得补票"
+        }
+      ]
+    },
+    {
+      "stage": "第四阶段 · 长期与竞技",
+      "goal": "选定一款长线作品，让手柄时间从周末延续到日常",
+      "tips": "格斗先打训练模式练连段，网游先玩到剧情通关再充值更划算",
+      "picks": [
+        {
+          "title": "街头霸王6",
+          "titleEn": "Street Fighter 6",
+          "category": "格斗",
+          "sales": 550,
+          "downloads": 450,
+          "rating": 9.0,
+          "note": "格斗品类复苏核心，线上对战与电竞赛事两手抓"
+        },
+        {
+          "title": "最终幻想14",
+          "titleEn": "Final Fantasy XIV",
+          "category": "MMORPG",
+          "sales": 600,
+          "downloads": 700,
+          "rating": 9.0,
+          "note": "长线运营标杆，资料片与团队玩法能留住老玩家"
+        },
+        {
+          "title": "GT赛车7",
+          "titleEn": "Gran Turismo 7",
+          "category": "体育竞速",
+          "sales": 700,
+          "downloads": 600,
+          "rating": 9.0,
+          "note": "官方授权模拟竞速，配合手柄震动带来独特驾驶感"
+        }
+      ]
+    }
+  ],
+  "budget": "第一笔预算投在第一方独占上，先买一款试水再决定是否扩容硬盘；订阅目录覆盖不了精品大作。",
+  "starter": "第一周从《战神：诸神黄昏》起步，动作反馈清晰、引导完善，三小时就能进入状态。"
+}

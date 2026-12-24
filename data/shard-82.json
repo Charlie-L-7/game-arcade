@@ -1,0 +1,703 @@
+[
+  {
+    "id": 82001,
+    "title": "巫师3：狂猎",
+    "titleEn": "The Witcher 3: Wild Hunt",
+    "category": "动作",
+    "sub": "开放世界角色扮演",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "CD PROJEKT 红牛工作室",
+    "publisher": "华纳兄弟游戏",
+    "sales": 5000,
+    "downloads": 9000,
+    "rating": 9.4,
+    "reviews": 128000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "开放世界",
+      "角色扮演",
+      "剧情向",
+      "剑术"
+    ],
+    "summary": "白狼杰洛特在广袤的维伦希原野上追踪变异生物与狂猎，动态天气与昼夜系统配合派系声望分支，数十小时主线支线与昆伊剑法战斗手感扎实。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 82002,
+    "title": "只狼：影逝二度",
+    "titleEn": "Sekiro: Shadows Die Twice",
+    "category": "动作",
+    "sub": "动作冒险",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "FromSoftware",
+    "publisher": "Activision 动视",
+    "sales": 700,
+    "downloads": 1400,
+    "rating": 9.5,
+    "reviews": 86000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "硬核",
+      "剑斗",
+      "高难度",
+      "和风"
+    ],
+    "summary": "独臂狼在苇名城与月见城讨伐枭，以义手刀弹反、架势条与暗器博弈首领攻防，死亡后复活的循环考验玩家的极限学习能力。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 82003,
+    "title": "黑神话：悟空",
+    "titleEn": "Black Myth: Wukong",
+    "category": "动作",
+    "sub": "动作角色扮演",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "游戏科学",
+    "publisher": "Hero Games 英雄游戏",
+    "sales": 2400,
+    "downloads": 3600,
+    "rating": 9.1,
+    "reviews": 64000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "神话",
+      "国产3A",
+      "类魂",
+      "横版"
+    ],
+    "summary": "以西游记为背景的天命人重走西游路，棍法三式切换、法宝奇术与首领战法相克，描绘出宏大残缺的西游神话世界。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 82004,
+    "title": "鬼泣5",
+    "titleEn": "Devil May Cry 5",
+    "category": "动作",
+    "sub": "割草动作",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Capcom 卡普空",
+    "publisher": "Capcom 卡普空",
+    "sales": 400,
+    "downloads": 800,
+    "rating": 9.0,
+    "reviews": 52000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "恶魔",
+      "连招",
+      "音游",
+      "哥特"
+    ],
+    "summary": "但丁与维杰搭档对抗恶魔，风格评级系统把砍杀连招转化为伤害，分镜演出华丽，是割草动作的巅峰之作。",
+    "accent": "#f15bb5"
+  },
+  {
+    "id": 82005,
+    "title": "战神4",
+    "titleEn": "God of War Ragnarök",
+    "category": "动作",
+    "sub": "动作冒险",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "圣盒工作室",
+    "publisher": "Sony Interactive Entertainment 索尼",
+    "sales": 900,
+    "downloads": 1800,
+    "rating": 9.3,
+    "reviews": 58000,
+    "price": 428,
+    "isFree": false,
+    "tags": [
+      "北欧神话",
+      "父子",
+      "开放世界",
+      "处决"
+    ],
+    "summary": "奎托与阿特柔斯踏上诸神黄昏之旅，利维坦之斧与回旋盾配合处决动画，讲述命运与自由意志的史诗终章。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 82006,
+    "title": "哈迪斯2",
+    "titleEn": "Hades II",
+    "category": "动作",
+    "sub": "Roguelike动作",
+    "year": 2025,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Supergiant Games",
+    "publisher": "Supergiant Games",
+    "sales": 120,
+    "downloads": 300,
+    "rating": 9.2,
+    "reviews": 12000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "肉鸽",
+      "希腊神话",
+      "剧情",
+      "刷宝"
+    ],
+    "summary": "冥界公主墨利诺厄在冥府与泰坦之地反复挑战死亡，每局成长重塑流派构筑，希腊神话群像对话充满幽默与深意。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 82007,
+    "title": "匹诺曹的谎言",
+    "titleEn": "Lies of P",
+    "category": "动作",
+    "sub": "动作角色扮演",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Roundshift Studio",
+    "publisher": "505 Games",
+    "sales": 150,
+    "downloads": 300,
+    "rating": 8.8,
+    "reviews": 14000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "童话",
+      "类魂",
+      "蒸汽朋克",
+      "剧情"
+    ],
+    "summary": "玩家扮演 puppet 木偶在瘟疫笼罩的童话城邦猎杀怪物，义手可切换镰刀、大剑与长枪，机械义体招式藏着致命反制。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 82008,
+    "title": "忍者神龟：破茧",
+    "titleEn": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
+    "category": "动作",
+    "sub": "清版动作",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Tribute Games",
+    "publisher": "Dotemu",
+    "sales": 150,
+    "downloads": 320,
+    "rating": 8.6,
+    "reviews": 6800,
+    "price": 158,
+    "isFree": false,
+    "tags": [
+      "清版",
+      "合作",
+      "复古",
+      "四人"
+    ],
+    "summary": "四只忍者龟与April、斯普林特联手的横版清关游戏，招式表丰富支持四人不掉线连招，怀旧街机味十足。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 82009,
+    "title": "消逝的光芒2",
+    "titleEn": "Dying Light 2 Stay Human",
+    "category": "动作",
+    "sub": "开放世界生存",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Techland 科技兰",
+    "publisher": "Techland 科技兰",
+    "sales": 800,
+    "downloads": 1600,
+    "rating": 7.5,
+    "reviews": 24000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "跑酷",
+      "丧尸",
+      "多人",
+      "昼夜"
+    ],
+    "summary": "夜之城高楼间跑酷接丧尸怪群，滑翔伞与抓钩塑造立体机动，昼夜循环让白天清城与夜间求生节奏分明。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 82010,
+    "title": "镜之边缘：太空漫游",
+    "titleEn": "Mirror's Edge Catalyst",
+    "category": "动作",
+    "sub": "跑酷动作",
+    "year": 2016,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "DICE 艺伎",
+    "publisher": "EA 美艺电",
+    "sales": 100,
+    "downloads": 220,
+    "rating": 8.2,
+    "reviews": 8200,
+    "price": 128,
+    "isFree": false,
+    "tags": [
+      "跑酷",
+      "第一人称",
+      "反乌托邦",
+      "跑酷"
+    ],
+    "summary": "信使在被封锁的镜之城以红色涂装奔行于楼宇之间，无跳跃跑酷与连贯动作让整座城市本身成为游乐场。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": 82011,
+    "title": "消逝的光芒",
+    "titleEn": "Dying Light",
+    "category": "动作",
+    "sub": "开放世界生存",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Techland 科技兰",
+    "publisher": "Techland 科技兰",
+    "sales": 1400,
+    "downloads": 2600,
+    "rating": 8.1,
+    "reviews": 31000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "丧尸",
+      "跑酷",
+      "生存",
+      "开放世界"
+    ],
+    "summary": "哈兰在被感染的哈林市白天搜刮物资夜晚躲藏，跑酷与撬棍近战结合，装备耐久与生存条塑造硬核求生节奏。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 82012,
+    "title": "极限竞速：地平线5",
+    "titleEn": "Forza Horizon 5",
+    "category": "动作",
+    "sub": "赛车竞速",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "Playground Games",
+    "publisher": "Xbox Game Studios",
+    "sales": 1000,
+    "downloads": 2000,
+    "rating": 8.8,
+    "reviews": 27000,
+    "price": 368,
+    "isFree": false,
+    "tags": [
+      "赛车",
+      "开放世界",
+      "拉力",
+      "风景"
+    ],
+    "summary": "在墨西哥风光中驾驭性能车参与拉力与特技赛，数百辆授权车辆可改装，飞尘与特技表演制造拉丁热情。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 82013,
+    "title": "马里奥赛车8 豪华版",
+    "titleEn": "Mario Kart 8 Deluxe",
+    "category": "动作",
+    "sub": "赛车竞速",
+    "year": 2017,
+    "platforms": [
+      "主机",
+      "移动"
+    ],
+    "developer": "任天堂",
+    "publisher": "任天堂",
+    "sales": 1300,
+    "downloads": 2400,
+    "rating": 9.3,
+    "reviews": 21000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "马里奥",
+      "赛车",
+      "多人",
+      "欢乐"
+    ],
+    "summary": "四人对战漂移加速与道具齐飞，赛道遍布蘑菇王国腹地，加上特殊赛道与黄金甲壳虫解锁，是聚会首选。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 82014,
+    "title": "极品飞车：热度",
+    "titleEn": "Need for Speed Heat",
+    "category": "动作",
+    "sub": "赛车竞速",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Ghost Games",
+    "publisher": "EA 美艺电",
+    "sales": 600,
+    "downloads": 1200,
+    "rating": 7.6,
+    "reviews": 15000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "街头赛车",
+      "警匪",
+      "改装",
+      "追捕"
+    ],
+    "summary": "棕榈市街头与警方追逐并行，白天比赛夜晚改装，甩尾与直线加速并重，街头改装文化做得最有味道。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 82015,
+    "title": "战锤40K：星际战士2",
+    "titleEn": "Warhammer 40,000: Space Marine II",
+    "category": "动作",
+    "sub": "射击动作",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Games Workshop 战锤工作室",
+    "publisher": "THQ Nordic",
+    "sales": 200,
+    "downloads": 420,
+    "rating": 8.0,
+    "reviews": 11000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "战锤",
+      "射击",
+      "机甲",
+      "剧情"
+    ],
+    "summary": "星际战士在异星虫族战场上挥动链剑与等离子枪，跳跃冲刺与处决动作让人卸甲，手感直爽但剧情仍显拖沓。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 82016,
+    "title": "泰坦陨落2",
+    "titleEn": "Titanfall 2",
+    "category": "动作",
+    "sub": "FPS射击",
+    "year": 2016,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Respawn Entertainment",
+    "publisher": "EA 美艺电",
+    "sales": 300,
+    "downloads": 600,
+    "rating": 9.0,
+    "reviews": 19000,
+    "price": 228,
+    "isFree": false,
+    "tags": [
+      "科幻",
+      "FPS",
+      "机甲",
+      "跑酷"
+    ],
+    "summary": "边境泰坦驾驶员与士兵协同作战，贴墙奔跑与弹链索的机动性让射击彻底改写，单人战役剧情极具科幻文学气质。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 82017,
+    "title": "DOOM 永恒",
+    "titleEn": "DOOM Eternal",
+    "category": "动作",
+    "sub": "FPS射击",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "id Software",
+    "publisher": "Bethesda 贝塞斯达",
+    "sales": 400,
+    "downloads": 800,
+    "rating": 8.9,
+    "reviews": 16000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "恶魔",
+      "FPS",
+      "射击",
+      "评分"
+    ],
+    "summary": "地狱战士用武器切换与处决补给维持战斗节奏，血肉护甲分层消耗，敌人反击极其凶狠，节奏像猫鼠游戏。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": 82018,
+    "title": "彩虹六号：围攻",
+    "titleEn": "Tom Clancy's Rainbow Six Siege",
+    "category": "动作",
+    "sub": "战术射击",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Ubisoft 育碧蒙特利尔",
+    "publisher": "Ubisoft 育碧",
+    "sales": 2000,
+    "downloads": 4000,
+    "rating": 8.6,
+    "reviews": 38000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "拆弹",
+      "回合",
+      "破坏",
+      "竞技"
+    ],
+    "summary": "攻防双方围绕炸弹与加固掩体博弈，可破坏墙体与道具让攻防路线充满变量，枪械与配件自定义深度极高。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 82019,
+    "title": "光环：无限",
+    "titleEn": "Halo Infinite",
+    "category": "动作",
+    "sub": "FPS射击",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "343 Industries",
+    "publisher": "Xbox Game Studios",
+    "sales": 500,
+    "downloads": 1000,
+    "rating": 8.0,
+    "reviews": 13000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "科幻",
+      "FPS",
+      "外星",
+      "开放世界"
+    ],
+    "summary": "士官长回归在环带破碎的半开放世界作战，能量护盾与机动推进器回归本体，钩爪带来强烈位移与空中缠斗。",
+    "accent": "#f15bb5"
+  },
+  {
+    "id": 82020,
+    "title": "舞力全开2021",
+    "titleEn": "Just Dance 2021",
+    "category": "动作",
+    "sub": "音乐舞蹈",
+    "year": 2020,
+    "platforms": [
+      "主机",
+      "移动"
+    ],
+    "developer": "Ubisoft 育碧巴黎",
+    "publisher": "Ubisoft 育碧",
+    "sales": 180,
+    "downloads": 360,
+    "rating": 7.5,
+    "reviews": 5400,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "舞蹈",
+      "派对",
+      "手柄",
+      "多人"
+    ],
+    "summary": "手机与手柄追踪舞蹈轨迹，上百首流行金曲配上主题化舞蹈场景，是聚会中最容易点燃气氛的合家欢游戏。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 82021,
+    "title": "VRChat",
+    "titleEn": "VRChat",
+    "category": "动作",
+    "sub": "虚拟社交",
+    "year": 2016,
+    "platforms": [
+      "PC",
+      "VR"
+    ],
+    "developer": "VRChat 公司",
+    "publisher": "VRChat 公司",
+    "sales": 5,
+    "downloads": 900,
+    "rating": 8.4,
+    "reviews": 21000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "VR",
+      "沙盒",
+      "社交",
+      "免费"
+    ],
+    "summary": "在虚拟世界里化身 avatars 逛房间、玩小游戏与参与活动，内容创作驱动社区，跨 PC 与 VR 平台的开放沙盒。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 82022,
+    "title": "半条命：艾莉克斯",
+    "titleEn": "Half-Life: Alyx",
+    "category": "动作",
+    "sub": "VR射击",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "VR"
+    ],
+    "developer": "Valve Valve",
+    "publisher": "Valve Valve",
+    "sales": 100,
+    "downloads": 220,
+    "rating": 9.4,
+    "reviews": 12000,
+    "price": 328,
+    "isFree": false,
+    "tags": [
+      "VR",
+      "射击",
+      "沉浸",
+      "科幻"
+    ],
+    "summary": "VR 里的重力手套与物理互动重塑第一人称体验，艾莉克斯摘下头环的瞬间成为游戏史最经典的开场之一。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 82023,
+    "title": "VR战士",
+    "titleEn": "Warrior",
+    "category": "动作",
+    "sub": "VR格斗",
+    "year": 2016,
+    "platforms": [
+      "PC",
+      "VR"
+    ],
+    "developer": "Ready at Dawn",
+    "publisher": "SIE 索尼",
+    "sales": 40,
+    "downloads": 90,
+    "rating": 8.2,
+    "reviews": 3200,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "VR",
+      "格斗",
+      "剑术",
+      "沉浸"
+    ],
+    "summary": "以手部追踪还原双剑交锋的重量感与节奏位移，长剑短刃两套流派切换，是 VR 格斗动作的标杆之作。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 82024,
+    "title": "超级机器人大战X",
+    "titleEn": "Super Robot Wars X",
+    "category": "动作",
+    "sub": "战棋策略",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Banpresto 万代南梦宫",
+    "publisher": "Bandai Namco 万代南梦宫",
+    "sales": 40,
+    "downloads": 80,
+    "rating": 8.4,
+    "reviews": 2400,
+    "price": 398,
+    "isFree": false,
+    "tags": [
+      "机甲",
+      "战棋",
+      "策略",
+      "连携"
+    ],
+    "summary": "跨越多个机器人动画世界的战棋 RPG，真实与机器人驾驶连携、追击与合技演出华丽，是战棋控的经典收藏。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 82025,
+    "title": "侠盗猎车手VI",
+    "titleEn": "Grand Theft Auto VI",
+    "category": "动作",
+    "sub": "开放世界动作",
+    "year": 2026,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Rockstar Games 摇滚明星",
+    "publisher": "Rockstar Games 摇滚明星",
+    "sales": 300,
+    "downloads": 500,
+    "rating": 8.9,
+    "reviews": 12000,
+    "price": 398,
+    "isFree": false,
+    "tags": [
+      "开放世界",
+      "犯罪",
+      "双人",
+      "沙盒"
+    ],
+    "summary": "露西与吉森在莱昂尼达州开启新的犯罪传奇，抢劫与逃亡系统更讲究临场判断，载具追逐与城市沙盒依旧充满张力。",
+    "accent": "#7bd389"
+  }
+]

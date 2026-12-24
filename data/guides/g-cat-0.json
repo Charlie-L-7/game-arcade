@@ -1,0 +1,146 @@
+{
+ "kind": "cat",
+ "title": "动作入门路线",
+ "scope": "面向没玩过动作游戏的新手，覆盖从手感入门到连段、类魂与开放世界的四阶段路径",
+ "desc": "动作游戏的门槛是操作与节奏，不是画面。这条路线先用轻巧作品找回战斗手感，再靠连段与闪避打磨基本功，接着用类魂与狩猎作品练意志，最后进入开放世界长期游玩。",
+ "stages": [
+  {
+   "stage": "第一周：找回战斗手感",
+   "goal": "在低压关卡里熟悉移动、闪避与出招节奏",
+   "tips": "先别看攻略，用最笨的方式多打十小时，手感记忆比技巧总结更重要",
+   "picks": [
+    {
+     "title": "哈迪斯",
+     "titleEn": "Hades",
+     "category": "独立佳作",
+     "sales": 500,
+     "downloads": 1200,
+     "rating": 9.0,
+     "note": "每次失败都有对话反馈，边打边读懂敌人行为模式"
+    },
+    {
+     "title": "茶杯头",
+     "titleEn": "Cuphead",
+     "category": "独立佳作",
+     "sales": 600,
+     "downloads": 800,
+     "rating": 8.6,
+     "note": "弹幕与躲避节奏轻快，压力小，适合零压力入门"
+    },
+    {
+     "title": "忍者神龟：破茧",
+     "titleEn": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
+     "category": "动作",
+     "sales": 150,
+     "downloads": 320,
+     "rating": 8.6,
+     "note": "清版动作节奏明快，剧情搞笑，能坚持把整章打通"
+    }
+   ]
+  },
+  {
+   "stage": "第二个月：学会连段与闪避",
+   "goal": "掌握取消后摇、闪避帧与处决判定等核心操作",
+   "tips": "连段练到肌肉记忆，先固定一套风格路线再换武器，别同时学多套",
+   "picks": [
+    {
+     "title": "鬼泣5",
+     "titleEn": "Devil May Cry 5",
+     "category": "动作",
+     "sales": 500,
+     "downloads": 700,
+     "rating": 9.3,
+     "note": "三种战斗风格切换清晰，最适合用来理解连段与闪避"
+    },
+    {
+     "title": "蔚蓝",
+     "titleEn": "Celeste",
+     "category": "独立佳作",
+     "sales": 700,
+     "downloads": 1400,
+     "rating": 9.0,
+     "note": "八方向闪避一帧不差，是练反应与输入准确度的教具"
+    },
+    {
+     "title": "盐与避难所",
+     "titleEn": "Salt and Sanctuary",
+     "category": "角色扮演",
+     "sales": 60,
+     "downloads": 110,
+     "rating": 8.0,
+     "note": "魂系小型试作，世界观紧凑，适合先试探类魂玩法"
+    }
+   ]
+  },
+  {
+   "stage": "进阶：面对精英与硬核难度",
+   "goal": "在高压对抗里学会读招、弹反与装备取舍",
+   "tips": "卡关先查弱点与招式规律，别只靠无脑重复硬冲，磨刀不误砍柴工",
+   "picks": [
+    {
+     "title": "只狼：影逝二度",
+     "titleEn": "Sekiro: Shadows Die Twice",
+     "category": "角色扮演",
+     "sales": 1000,
+     "downloads": 1500,
+     "rating": 9.5,
+     "note": "弹刀反制是核心命题，把防守变成主动进攻的转折点"
+    },
+    {
+     "title": "怪物猎人：世界",
+     "titleEn": "Monster Hunter: World",
+     "category": "动作",
+     "sales": 2500,
+     "downloads": 2000,
+     "rating": 9.0,
+     "note": "追踪狩猎与装备打磨，养成线拉满，值得长期投入"
+    },
+    {
+     "title": "黑神话：悟空",
+     "titleEn": "Black Myth: Wukong",
+     "category": "动作",
+     "sales": 3000,
+     "downloads": 2000,
+     "rating": 9.0,
+     "note": "棍法与变身组合清晰，中式神话题材也降低了理解门槛"
+    }
+   ]
+  },
+  {
+   "stage": "长期：寻找可常驻的玩法",
+   "goal": "建立属于自己的长期循环与稳定的游戏时间",
+   "tips": "一次只深耕一款，别被折扣塞满库存，留住能持续给反馈的那款",
+   "picks": [
+    {
+     "title": "艾尔登法环",
+     "titleEn": "Elden Ring",
+     "category": "动作",
+     "sales": 3000,
+     "downloads": 3500,
+     "rating": 9.5,
+     "note": "开放世界类魂巅峰，地图与首领共同构成无尽探索动力"
+    },
+    {
+     "title": "荒野大镖客：救赎2",
+     "titleEn": "Red Dead Redemption 2",
+     "category": "动作",
+     "sales": 2800,
+     "downloads": 4200,
+     "rating": 9.3,
+     "note": "枪械手感与叙事演出并重，慢节奏但沉浸感极强"
+    },
+    {
+     "title": "对马岛之魂",
+     "titleEn": "Ghost of Tsushima",
+     "category": "动作",
+     "sales": 400,
+     "downloads": 600,
+     "rating": 8.8,
+     "note": "风光探索与沉浸叙事轻松无痛，适合当常驻放松向"
+    }
+   ]
+  }
+ ],
+ "budget": "建议首月只买一款主作品，控制在两三百元；同类型可等打折或捆绑，先用免费试玩确认口味再掏钱。",
+ "starter": "第一周先从哈迪斯开始，死亡重开快、反馈清楚，一两小时就能学会翻滚与出招节奏。"
+}

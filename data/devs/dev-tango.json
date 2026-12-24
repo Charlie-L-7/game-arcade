@@ -1,0 +1,79 @@
+{
+  "developer": "Tango Gameworks",
+  "country": "日本",
+  "founded": 2010,
+  "size": "约100人团队，核心成员多为卡普空出身的资深开发者",
+  "genre": "恐怖生存、动作冒险、节奏动作",
+  "desc": "Tango Gameworks由神谷英树与三上真司于2010年在京都创立，班底多来自卡普空。以生存恐怖起家，《恶灵附身》系列开创半自动瞄准战斗，后转向《幽灵线：东京》的妖怪题材与《Hi-Fi 狂潮》的节奏动作，是业内少见的技术实验型团队。",
+  "timeline": [
+    {
+      "year": 2010,
+      "event": "神谷英树与三上真司在京都创办工作室，专注原创IP开发"
+    },
+    {
+      "year": 2014,
+      "event": "《恶灵附身》发售，半自动瞄准与精神崩溃恐怖机制引发热议"
+    },
+    {
+      "year": 2017,
+      "event": "《恶灵附身2》与资料片《命运》同年推出，全球销量约百万份"
+    },
+    {
+      "year": 2022,
+      "event": "《幽灵线：东京》登陆PS5与PC，三上真司回归担任制作人"
+    },
+    {
+      "year": 2024,
+      "event": "工作室被Krafton收购并重组为UP Games，核心成员选择留任"
+    }
+  ],
+  "signature": [
+    {
+      "title": "恶灵附身2",
+      "titleEn": "The Evil Within 2",
+      "category": "恐怖生存",
+      "sales": 120,
+      "downloads": 90,
+      "rating": 8.5,
+      "note": "开放区域与自由改造枪械，让生存恐怖多了技术炫技"
+    },
+    {
+      "title": "恶灵附身：命运",
+      "titleEn": "The Evil Within: Fate",
+      "category": "恐怖生存",
+      "sales": 30,
+      "downloads": 20,
+      "rating": 8.0,
+      "note": "资料片重做任务关卡与武器系统，性价比颇高的补充内容"
+    },
+    {
+      "title": "幽灵线：东京",
+      "titleEn": "Ghostwire: Tokyo",
+      "category": "冒险解谜",
+      "sales": 80,
+      "downloads": 70,
+      "rating": 7.2,
+      "note": "现代都市妖怪题材独特，但战斗深度与叙事留有遗憾"
+    },
+    {
+      "title": "Hi-Fi狂潮",
+      "titleEn": "Hi-Fi Rush",
+      "category": "音舞游戏",
+      "sales": 100,
+      "downloads": 90,
+      "rating": 8.7,
+      "note": "把节奏动作与跑酷无缝缝合，微软发行后口碑逆袭"
+    },
+    {
+      "title": "Hi-Fi狂潮：节奏之魂",
+      "titleEn": "Hi-Fi Rush: The Rhythm of Life",
+      "category": "音舞游戏",
+      "sales": 25,
+      "downloads": 20,
+      "rating": 8.0,
+      "note": "补充新关卡与高难度模式，为节奏战斗续上延展内容"
+    }
+  ],
+  "totalSales": 355,
+  "notable": "从神谷英树到三上真司，这支明星班底在Krafton收购后依然保留了技术狂人的创作核心。"
+}

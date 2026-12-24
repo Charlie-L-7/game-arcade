@@ -1,0 +1,79 @@
+{
+  "developer": "Ubisoft",
+  "country": "法国",
+  "founded": 1986,
+  "size": "全球约一万九千名员工，巴黎总部统筹旗下数十家工作室，设有多个发行与在线服务部门",
+  "genre": "动作、射击、冒险解谜、角色扮演",
+  "desc": "育碧1986年在法国创立，以开放世界动作冒险见长。《刺客信条》融合历史跑酷与角色养成，《孤岛惊魂》主打狂野生存，《彩虹六号：围攻》撑起其服务型电竞版图。育碧自研 Anvil 引擎，擅长超大规模开放世界的管线化生产，并靠收购工作室持续扩张。",
+  "timeline": [
+    {
+      "year": 1986,
+      "event": "Guillemot 五兄弟在法国布雷斯特创立育碧，最初以发行游戏起步"
+    },
+    {
+      "year": 2015,
+      "event": "《彩虹六号：围攻》上线发售，育碧正式转向服务型长期运营模式"
+    },
+    {
+      "year": 2017,
+      "event": "《刺客信条：起源》发布，埃及背景重启系列并开启非洲古代篇章"
+    },
+    {
+      "year": 2020,
+      "event": "《刺客信条：英灵殿》推出，维京题材引发全球销量与口碑双高"
+    },
+    {
+      "year": 2024,
+      "event": "《星球大战：亡命之徒》发售，育碧首次尝试把开放世界授权作品推向市场"
+    }
+  ],
+  "signature": [
+    {
+      "title": "彩虹六号：围攻",
+      "titleEn": "Rainbow Six Siege",
+      "category": "射击",
+      "sales": 3500,
+      "downloads": 4000,
+      "rating": 8.8,
+      "note": "反建筑破坏与赛季运营并重，育碧长线服务最成功的招牌"
+    },
+    {
+      "title": "刺客信条：英灵殿",
+      "titleEn": "Assassin's Creed Valhalla",
+      "category": "动作",
+      "sales": 400,
+      "downloads": 500,
+      "rating": 8.5,
+      "note": "维京部族与神话支线齐备，系列口碑最稳的一代"
+    },
+    {
+      "title": "刺客信条：幻景",
+      "titleEn": "Assassin's Creed Mirage",
+      "category": "动作",
+      "sales": 300,
+      "downloads": 400,
+      "rating": 8.2,
+      "note": "回归巴格达初代风格，重剑与绳索手感更扎实"
+    },
+    {
+      "title": "孤岛惊魂6",
+      "titleEn": "Far Cry 6",
+      "category": "射击",
+      "sales": 350,
+      "downloads": 500,
+      "rating": 8.0,
+      "note": "热带革命叙事与武装载具反抗玩法结合得较顺"
+    },
+    {
+      "title": "星球大战：亡命之徒",
+      "titleEn": "Star Wars Outlaws",
+      "category": "动作",
+      "sales": 100,
+      "downloads": 250,
+      "rating": 7.5,
+      "note": "星战开放世界首秀，潜行与跑酷体验尚有打磨空间"
+    }
+  ],
+  "totalSales": 4650,
+  "notable": "《刺客信条：英灵殿》把维京神话与历史探索拧成一体，成为育碧近十年最成功的开放世界代表作。"
+}

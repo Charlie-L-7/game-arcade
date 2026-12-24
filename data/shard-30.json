@@ -1,0 +1,733 @@
+[
+  {
+    "id": 30001,
+    "title": "绝地求生",
+    "titleEn": "PUBG: Battlegrounds",
+    "category": "多人竞技",
+    "sub": "大逃杀",
+    "year": 2017,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "蓝洞工作室",
+    "publisher": "腾讯",
+    "sales": 5000,
+    "downloads": 15000,
+    "rating": 8.4,
+    "reviews": 620000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "大逃杀",
+      "写实",
+      "生存",
+      "组队",
+      "射击"
+    ],
+    "summary": "百人同图荒岛生存射击，落地先搜刮装备再缩圈决胜，载具与空投带来战场变量，真实弹道与高强度对抗让每局都充满变数。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 30002,
+    "title": "和平精英",
+    "titleEn": "Game for Peace",
+    "category": "多人竞技",
+    "sub": "大逃杀",
+    "year": 2018,
+    "platforms": [
+      "移动",
+      "PC"
+    ],
+    "developer": "光子工作室",
+    "publisher": "腾讯",
+    "sales": 3000,
+    "downloads": 30000,
+    "rating": 8.0,
+    "reviews": 1500000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "大逃杀",
+      "移动端",
+      "组队",
+      "赛季",
+      "竞技"
+    ],
+    "summary": "面向国内玩家的战术竞技射击手游，武器搭配与载具路线讲究策略，缩圈节奏紧凑，四人小队开黑是主流玩法。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 30003,
+    "title": "堡垒之夜",
+    "titleEn": "Fortnite",
+    "category": "多人竞技",
+    "sub": "大逃杀",
+    "year": 2017,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "Epic Games",
+    "publisher": "Epic Games",
+    "sales": 1500,
+    "downloads": 9000,
+    "rating": 8.1,
+    "reviews": 750000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "大逃杀",
+      "建造",
+      "卡通",
+      "跨平台",
+      "赛季"
+    ],
+    "summary": "卡通渲染的百人大逃杀，可即时采集材料搭建掩体与高塔，跨平台组队加赛季通行证，跨年联动活动成为文化现象。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 30004,
+    "title": "APEX英雄",
+    "titleEn": "Apex Legends",
+    "category": "多人竞技",
+    "sub": "大逃杀",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "艺伎工作室",
+    "publisher": "艺电",
+    "sales": 800,
+    "downloads": 6000,
+    "rating": 8.4,
+    "reviews": 380000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "大逃杀",
+      "英雄技能",
+      "机动",
+      "三人小队",
+      "免费"
+    ],
+    "summary": "三人小队的英雄大逃杀，每位传奇都有位移与战术技能，滑板与缆索让机动性拉满，赛季更新不断调整武器强度。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 30005,
+    "title": "王者荣耀",
+    "titleEn": "Honor of Kings",
+    "category": "多人竞技",
+    "sub": "MOBA",
+    "year": 2015,
+    "platforms": [
+      "移动",
+      "PC"
+    ],
+    "developer": "天美工作室群",
+    "publisher": "腾讯",
+    "sales": 5000,
+    "downloads": 30000,
+    "rating": 8.9,
+    "reviews": 2200000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "MOBA",
+      "MOBA竞技",
+      "电竞",
+      "团队",
+      "国民级"
+    ],
+    "summary": "国内最热门的五人对抗手游，走位与技能连招决定胜负，防御塔与小龙提供翻盘空间，职业联赛与赛事体系极为完善。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 30006,
+    "title": "风暴英雄",
+    "titleEn": "Heroes of the Storm",
+    "category": "多人竞技",
+    "sub": "MOBA",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "暴雪娱乐",
+    "publisher": "暴雪娱乐",
+    "sales": 500,
+    "downloads": 3000,
+    "rating": 7.9,
+    "reviews": 150000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "MOBA",
+      "团队",
+      "多职业",
+      "炉石彩蛋",
+      "竞技"
+    ],
+    "summary": "暴雪出品的团队乱斗游戏，汇集自家经典角色，等级成长与天赋搭配带来独特支援思路，战场模式提供高强度混战。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 30007,
+    "title": "守望先锋",
+    "titleEn": "Overwatch",
+    "category": "多人竞技",
+    "sub": "英雄射击",
+    "year": 2016,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "暴雪娱乐",
+    "publisher": "暴雪娱乐",
+    "sales": 500,
+    "downloads": 3000,
+    "rating": 8.2,
+    "reviews": 480000,
+    "price": 198,
+    "isFree": false,
+    "tags": [
+      "英雄射击",
+      "团队",
+      "电竞",
+      "角色技能",
+      "快节奏"
+    ],
+    "summary": "六人团队守护目标点或护送载具，数十名英雄各有定位，机动技能与终极大招组合出无数战术，节奏明快适合团队竞技。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 30008,
+    "title": "无畏契约",
+    "titleEn": "VALORANT",
+    "category": "多人竞技",
+    "sub": "英雄射击",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "拳头游戏",
+    "publisher": "腾讯",
+    "sales": 400,
+    "downloads": 4000,
+    "rating": 8.5,
+    "reviews": 410000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "英雄射击",
+      "特工技能",
+      "回合制",
+      "电竞",
+      "战术"
+    ],
+    "summary": "五回合一局的特工射击，独特技能与签名枪械结合真实枪法，超能力与战术道具并重，跨服匹配与新特工持续更新。",
+    "accent": "#f15bb5"
+  },
+  {
+    "id": 30009,
+    "title": "使命召唤：战区",
+    "titleEn": "Call of Duty: Warzone",
+    "category": "多人竞技",
+    "sub": "大逃杀",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "无限工作室",
+    "publisher": "动视暴雪",
+    "sales": 2000,
+    "downloads": 12000,
+    "rating": 8.1,
+    "reviews": 520000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "大逃杀",
+      "免费",
+      "载具",
+      "缩圈",
+      "跨平台"
+    ],
+    "summary": "使命召唤框架下的大逃杀模式，载具与跳伞空投构成核心节奏，缩圈逼战紧凑，免费跨平台开黑拉高了玩家规模。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 30010,
+    "title": "逃离塔科夫",
+    "titleEn": "Escape from Tarkov",
+    "category": "多人竞技",
+    "sub": "撤离射击",
+    "year": 2020,
+    "platforms": [
+      "PC"
+    ],
+    "developer": "战斗实验室",
+    "publisher": "战斗实验室",
+    "sales": 300,
+    "downloads": 900,
+    "rating": 8.0,
+    "reviews": 85000,
+    "price": 108,
+    "isFree": false,
+    "tags": [
+      "撤离射击",
+      "硬核",
+      "写实",
+      "搜刮",
+      "PVPVE"
+    ],
+    "summary": "以撤离为核心的高拟真射击，搜刮物资后必须找到撤离点，装备与耐久损耗带来沉重代价，硬核玩家为此如痴如醉。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": 30011,
+    "title": "彩虹六号：围攻",
+    "titleEn": "Tom Clancy's Rainbow Six Siege",
+    "category": "多人竞技",
+    "sub": "战术射击",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "育碧蒙特利尔",
+    "publisher": "育碧",
+    "sales": 2400,
+    "downloads": 6000,
+    "rating": 8.3,
+    "reviews": 520000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "战术射击",
+      "反恐",
+      "破坏",
+      "围攻",
+      "声控"
+    ],
+    "summary": "攻防两方在室内多层地图对拆，一方布置防守一方强攻，软化墙体改变路线，声效与脚步定位是听音辨位的核心乐趣。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 30012,
+    "title": "彩虹六号：撤离行动",
+    "titleEn": "Rainbow Six Extraction",
+    "category": "多人竞技",
+    "sub": "撤离射击",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "育碧蒙特利尔",
+    "publisher": "育碧",
+    "sales": 200,
+    "downloads": 900,
+    "rating": 7.4,
+    "reviews": 68000,
+    "price": 208,
+    "isFree": false,
+    "tags": [
+      "撤离",
+      "合作",
+      "PVE",
+      "搜刮",
+      "装备"
+    ],
+    "summary": "四人小队潜入高危区域搜集情报与装备，撤离点随机开放，失败即失去全部收益，紧张感拉满的合作撤离体验。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 30013,
+    "title": "幽灵行动：荒野",
+    "titleEn": "Tom Clancy's Ghost Recon Wildlands",
+    "category": "多人竞技",
+    "sub": "战术射击",
+    "year": 2017,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "育碧巴黎",
+    "publisher": "育碧",
+    "sales": 500,
+    "downloads": 1800,
+    "rating": 7.4,
+    "reviews": 120000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "战术射击",
+      "开放世界",
+      "潜行",
+      "无人机",
+      "合作"
+    ],
+    "summary": "玻利维亚腹地的开放式潜入任务，情报标记目标后小队协作突入，武器与无人机辅助制造混乱，也提供佣兵模式联机。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 30014,
+    "title": "街头霸王5",
+    "titleEn": "Street Fighter V",
+    "category": "多人竞技",
+    "sub": "格斗",
+    "year": 2016,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "卡普空",
+    "publisher": "卡普空",
+    "sales": 400,
+    "downloads": 1500,
+    "rating": 8.2,
+    "reviews": 90000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "格斗",
+      "对战",
+      "连段",
+      "电玩",
+      "竞技"
+    ],
+    "summary": "经典格斗系列五代，拳脚连段与必杀技博弈攻防，起手与帧数决定胜负，线上对战与角色季票内容持续扩充。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 30015,
+    "title": "喷射战士2",
+    "titleEn": "Splatoon 2",
+    "category": "多人竞技",
+    "sub": "射击竞技",
+    "year": 2016,
+    "platforms": [
+      "主机",
+      "移动"
+    ],
+    "developer": "任天堂",
+    "publisher": "任天堂",
+    "sales": 500,
+    "downloads": 2000,
+    "rating": 8.8,
+    "reviews": 150000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "射击",
+      "涂色",
+      "竞技",
+      "任天堂",
+      "团队"
+    ],
+    "summary": "用水墨颜料对地对战，八人分成两队争夺涂色面积，喷枪射程与走位形成攻防博弈，武器轮换与规则轮换保持新鲜感。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 30016,
+    "title": "糖豆人：终极淘汰赛",
+    "titleEn": "Fall Guys: Ultimate Knockout",
+    "category": "多人竞技",
+    "sub": "派对闯关",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "Mediatonic",
+    "publisher": "Devolver Digital",
+    "sales": 350,
+    "downloads": 2500,
+    "rating": 8.0,
+    "reviews": 120000,
+    "price": 118,
+    "isFree": false,
+    "tags": [
+      "派对",
+      "闯关",
+      "搞笑",
+      "淘汰赛",
+      "跨平台"
+    ],
+    "summary": "六十名糖豆人闯关争冠，障碍赛与追逐赛轮番上阵，物理碰撞与翻滚失误制造欢乐名场面，跨平台好友联机轻松开黑。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 30017,
+    "title": "第五人格",
+    "titleEn": "Identity V",
+    "category": "多人竞技",
+    "sub": "非对称对抗",
+    "year": 2018,
+    "platforms": [
+      "移动",
+      "PC"
+    ],
+    "developer": "网易互娱",
+    "publisher": "网易",
+    "sales": 1000,
+    "downloads": 20000,
+    "rating": 8.0,
+    "reviews": 700000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "非对称",
+      "恐怖",
+      "逃脱",
+      "追猎",
+      "1v4"
+    ],
+    "summary": "四名求生者对抗一名监管者的非对称博弈，密码机与天赋道具构成逃脱策略，哥特画风与音效营造出独特恐怖氛围。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 30018,
+    "title": "香肠派对",
+    "titleEn": "Sausage Man",
+    "category": "多人竞技",
+    "sub": "大逃杀",
+    "year": 2017,
+    "platforms": [
+      "移动"
+    ],
+    "developer": "上海幻电",
+    "publisher": "上海幻电",
+    "sales": 800,
+    "downloads": 30000,
+    "rating": 7.6,
+    "reviews": 500000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "大逃杀",
+      "移动端",
+      "卡通",
+      "搞笑",
+      "组队"
+    ],
+    "summary": "卡通香肠造型的轻量级大逃杀手游，武器与载具节奏明快，低门槛的落地即战让它在移动端迅速走红。",
+    "accent": "#f15bb5"
+  },
+  {
+    "id": 30019,
+    "title": "荒野行动",
+    "titleEn": "Knives Out",
+    "category": "多人竞技",
+    "sub": "大逃杀",
+    "year": 2017,
+    "platforms": [
+      "移动",
+      "PC"
+    ],
+    "developer": "网易",
+    "publisher": "网易",
+    "sales": 700,
+    "downloads": 10000,
+    "rating": 7.4,
+    "reviews": 380000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "大逃杀",
+      "生存",
+      "载具",
+      "缩圈",
+      "组队"
+    ],
+    "summary": "网易推出的生存竞技手游，荒岛搜刮与毒圈收缩带来压迫感，载具追击与别墅区遭遇战是招牌场景。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 30020,
+    "title": "球球大作战",
+    "titleEn": "Battle of Balls",
+    "category": "多人竞技",
+    "sub": "休闲竞技",
+    "year": 2015,
+    "platforms": [
+      "移动",
+      "PC"
+    ],
+    "developer": "巨人网络",
+    "publisher": "巨人网络",
+    "sales": 500,
+    "downloads": 20000,
+    "rating": 7.2,
+    "reviews": 260000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "休闲",
+      "吞噬",
+      "分裂",
+      "实时对战",
+      "轻度"
+    ],
+    "summary": "吞噬分裂的轻量实时对战手游，体积决定对抗优势，喷射与分身技巧带来操作深度，低门槛让玩家数量极其庞大。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": 30021,
+    "title": "光遇",
+    "titleEn": "Sky: Children of the Light",
+    "category": "多人竞技",
+    "sub": "社交冒险",
+    "year": 2019,
+    "platforms": [
+      "移动",
+      "PC",
+      "主机"
+    ],
+    "developer": "心之工作室",
+    "publisher": "网易",
+    "sales": 300,
+    "downloads": 8000,
+    "rating": 8.5,
+    "reviews": 320000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "社交",
+      "冒险",
+      "治愈",
+      "合作",
+      "手绘"
+    ],
+    "summary": "手绘光影世界中的多人社交冒险，牵手飞行与点亮星盘构成核心合作，季节之裙带来全新地图与社交玩法。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 30022,
+    "title": "极限竞速：地平线4",
+    "titleEn": "Forza Horizon 4",
+    "category": "多人竞技",
+    "sub": "竞速模拟",
+    "year": 2017,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "游乐场工作室",
+    "publisher": "微软",
+    "sales": 400,
+    "downloads": 1500,
+    "rating": 8.5,
+    "reviews": 140000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "竞速",
+      "开放世界",
+      "改装",
+      "英国",
+      "联机"
+    ],
+    "summary": "英国乡间开放的竞速嘉年华，季节更替改变赛道条件，数十辆授权车型可深度改装，联机漂移比拼热闹非凡。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 30023,
+    "title": "马里奥赛车8 豪华版",
+    "titleEn": "Mario Kart 8 Deluxe",
+    "category": "多人竞技",
+    "sub": "竞速模拟",
+    "year": 2017,
+    "platforms": [
+      "主机"
+    ],
+    "developer": "任天堂",
+    "publisher": "任天堂",
+    "sales": 600,
+    "downloads": 2000,
+    "rating": 9.0,
+    "reviews": 160000,
+    "price": 298,
+    "isFree": false,
+    "tags": [
+      "竞速",
+      "任天堂",
+      "道具",
+      "派对",
+      "欢乐"
+    ],
+    "summary": "switch 平台上最欢乐的竞速派对，赛道机关与道具反击让翻盘随时发生，四人分屏或联机都充满欢笑。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 30024,
+    "title": "影之诗",
+    "titleEn": "Shadowverse",
+    "category": "多人竞技",
+    "sub": "卡牌对战",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "移动",
+      "主机"
+    ],
+    "developer": "塞加铭",
+    "publisher": "DeNA",
+    "sales": 300,
+    "downloads": 1500,
+    "rating": 8.2,
+    "reviews": 90000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "卡牌",
+      "策略",
+      "对战",
+      "职业",
+      "日式"
+    ],
+    "summary": "日式职业卡牌对战游戏，费用与手牌博弈层层递进，职业搭配与衍生体系极深，天梯与赛事构筑完整竞技循环。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 30025,
+    "title": "战地1",
+    "titleEn": "Battlefield 1",
+    "category": "多人竞技",
+    "sub": "团队射击",
+    "year": 2016,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "DICE",
+    "publisher": "艺电",
+    "sales": 800,
+    "downloads": 2500,
+    "rating": 8.0,
+    "reviews": 120000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "团队射击",
+      "一战",
+      "载具",
+      "据点",
+      "大型战场"
+    ],
+    "summary": "以一战为背景的大型团队战场，占领据点推进战线，飞机坦克与步兵协同作战，武器与兵种搭配决定团队胜负。",
+    "accent": "#ffd166"
+  }
+]

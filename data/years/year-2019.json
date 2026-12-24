@@ -1,0 +1,198 @@
+{
+  "year": 2019,
+  "headline": "主机神作接连问世，免费手游横扫全球下载榜",
+  "totalGames": 120,
+  "totalSales": 43000,
+  "topSales": [
+    {
+      "title": "使命召唤：现代战争",
+      "titleEn": "Call of Duty: Modern Warfare",
+      "category": "射击",
+      "sales": 3300,
+      "downloads": 7000,
+      "rating": 8.8,
+      "note": "重启现代战争题材，战役模式重拾口碑与销量"
+    },
+    {
+      "title": "Apex英雄",
+      "titleEn": "Apex Legends",
+      "category": "多人竞技",
+      "sales": 2500,
+      "downloads": 18000,
+      "rating": 8.7,
+      "note": "免费英雄射击新标杆，跨平台运营成绩亮眼"
+    },
+    {
+      "title": "FIFA 20",
+      "titleEn": "FIFA 20",
+      "category": "体育竞速",
+      "sales": 2400,
+      "downloads": 4000,
+      "rating": 8.0,
+      "note": "足球年货稳定输出，生涯模式最受好评"
+    },
+    {
+      "title": "节奏光剑",
+      "titleEn": "Beat Saber",
+      "category": "音舞游戏",
+      "sales": 2200,
+      "downloads": 3600,
+      "rating": 9.2,
+      "note": "砍刀切音符的直觉爽感，VR 爆款天花板"
+    },
+    {
+      "title": "无主之地3",
+      "titleEn": "Borderlands 3",
+      "category": "射击",
+      "sales": 2000,
+      "downloads": 3000,
+      "rating": 8.0,
+      "note": "刷宝乐趣依旧，装备搭配深度撑起长尾销量"
+    },
+    {
+      "title": "舞力全开 2020",
+      "titleEn": "Just Dance 2020",
+      "category": "音舞游戏",
+      "sales": 1800,
+      "downloads": 4200,
+      "rating": 8.2,
+      "note": "聚会体感常青树，歌单更新持续带动销量"
+    },
+    {
+      "title": "全面战争：三国",
+      "titleEn": "Total War: Three Kingdoms",
+      "category": "策略",
+      "sales": 1500,
+      "downloads": 2400,
+      "rating": 8.9,
+      "note": "策略与战斗系统融合，演绎三国乱世史诗"
+    },
+    {
+      "title": "真人泰坦11",
+      "titleEn": "Mortal Kombat 11",
+      "category": "格斗",
+      "sales": 1500,
+      "downloads": 3200,
+      "rating": 8.7,
+      "note": "终结技电影化回归，格斗叙事铺满情怀"
+    },
+    {
+      "title": "火星地平线",
+      "titleEn": "Mars Horizon",
+      "category": "模拟经营",
+      "sales": 1500,
+      "downloads": 3000,
+      "rating": 8.2,
+      "note": "殖民地建设与科研并重，年度经营模拟佳作"
+    },
+    {
+      "title": "生化危机2：重制版",
+      "titleEn": "Resident Evil 2 Remake",
+      "category": "恐怖生存",
+      "sales": 1400,
+      "downloads": 4000,
+      "rating": 9.3,
+      "note": "重制教科书，浣熊市回归让恐怖生存封神"
+    }
+  ],
+  "topDownloads": [
+    {
+      "title": "金币大师",
+      "titleEn": "Coin Master",
+      "category": "益智休闲",
+      "sales": 20,
+      "downloads": 26000,
+      "rating": 7.6,
+      "note": "老虎机式社交三消，靠裂变投放稳居榜首"
+    },
+    {
+      "title": "使命召唤手游",
+      "titleEn": "Call of Duty: Mobile",
+      "category": "射击",
+      "sales": 100,
+      "downloads": 20000,
+      "rating": 7.4,
+      "note": "端游 IP 手游化首秀，全球下载量惊人"
+    },
+    {
+      "title": "Apex英雄",
+      "titleEn": "Apex Legends",
+      "category": "多人竞技",
+      "sales": 2500,
+      "downloads": 18000,
+      "rating": 8.7,
+      "note": "免费吃鸡新形态，赛季更新维持下载长红"
+    },
+    {
+      "title": "脑力测试",
+      "titleEn": "Brain Test",
+      "category": "益智休闲",
+      "sales": 18,
+      "downloads": 16000,
+      "rating": 7.5,
+      "note": "套路式脑筋急转弯，靠创意玩法快速破圈"
+    },
+    {
+      "title": "Phigros",
+      "titleEn": "Phigros",
+      "category": "音舞游戏",
+      "sales": 1200,
+      "downloads": 9000,
+      "rating": 8.8,
+      "note": "高难度音游手感硬核，下载量随口碑攀升"
+    },
+    {
+      "title": "消除僵尸",
+      "titleEn": "Toon Blast",
+      "category": "益智休闲",
+      "sales": 26,
+      "downloads": 9000,
+      "rating": 7.4,
+      "note": "消除玩法叠加趣味关卡，欧美市场尤为火热"
+    },
+    {
+      "title": "F1 2019",
+      "titleEn": "F1 2019",
+      "category": "体育竞速",
+      "sales": 200,
+      "downloads": 9000,
+      "rating": 8.1,
+      "note": "官方授权方程式手感扎实，全球车迷通吃"
+    },
+    {
+      "title": "剑与远征",
+      "titleEn": "AFK Arena",
+      "category": "卡牌棋牌",
+      "sales": 150,
+      "downloads": 8000,
+      "rating": 7.8,
+      "note": "挂机卡牌推图节奏轻快，海外发行表现稳健"
+    },
+    {
+      "title": "光遇",
+      "titleEn": "Sky: Children of the Light",
+      "category": "多人竞技",
+      "sales": 300,
+      "downloads": 8000,
+      "rating": 8.5,
+      "note": "唯美社交冒险，用治愈系画面抓住全球玩家"
+    },
+    {
+      "title": " amongst us",
+      "titleEn": "Among Us",
+      "category": "多人竞技",
+      "sales": 120,
+      "downloads": 7000,
+      "rating": 8.0,
+      "note": "太空狼人杀社交梗爆红，直播带火全球下载"
+    }
+  ],
+  "notable": [
+    "《只狼》问鼎多家媒体年度最佳",
+    "《死亡搁浅》直播带火全球话题",
+    "免费手游首次垄断下载榜单前列",
+    "Steam 限时免费策略拉高下载量",
+    "《极乐迪斯科》凭叙事惊艳登场",
+    "显卡涨价与云游戏概念同步发酵"
+  ]
+}

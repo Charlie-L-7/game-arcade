@@ -1,0 +1,543 @@
+[
+  {
+    "id": "pubg-mobile",
+    "title": "绝地求生手游",
+    "titleEn": "PUBG Mobile",
+    "category": "射击",
+    "sub": "大逃杀",
+    "year": 2017,
+    "platforms": [
+      "移动端"
+    ],
+    "developer": "腾讯天美工作室群",
+    "publisher": "腾讯游戏",
+    "sales": 0,
+    "downloads": 50000,
+    "rating": 8.0,
+    "reviews": 12000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "大逃杀",
+      "百人竞技",
+      "生存"
+    ],
+    "summary": "经典百人战术竞技完整移植手机端，四人小队与经典模式保留核心规则。压枪灵敏度可自由调节，陀螺仪辅助瞄准贴近端游手感，机甲载具与都市赛季主题持续更新。",
+    "accent": "#f2a900"
+  },
+  {
+    "id": "game-for-peace",
+    "title": "和平精英",
+    "titleEn": "Game for Peace",
+    "category": "射击",
+    "sub": "战术竞技",
+    "year": 2018,
+    "platforms": [
+      "移动端"
+    ],
+    "developer": "腾讯光子工作室群",
+    "publisher": "腾讯游戏",
+    "sales": 0,
+    "downloads": 30000,
+    "rating": 8.2,
+    "reviews": 15000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "战术竞技",
+      "写实军事",
+      "小队协作"
+    ],
+    "summary": "光子工作室群自研的写实军事风格战术竞技手游，海岛、沙漠与都市地图轮换。载具可变形可撞击，标记系统与自动拾取让小队配合更顺，赛事级回放保障公平。",
+    "accent": "#2a9d8f"
+  },
+  {
+    "id": "free-fire",
+    "title": "免费火",
+    "titleEn": "Free Fire",
+    "category": "射击",
+    "sub": "生存竞技",
+    "year": 2017,
+    "platforms": [
+      "移动端"
+    ],
+    "developer": "111dots Studio",
+    "publisher": "Garena",
+    "sales": 0,
+    "downloads": 80000,
+    "rating": 7.8,
+    "reviews": 20000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "十人对局",
+      "短局",
+      "建造掩体"
+    ],
+    "summary": "Garena 推出的十人短局大逃杀，单局十分钟专为手机设计。缩圈节奏更快，降落点与武器搭配决定生存率，可建造房屋掩体，配合近战与投掷道具，低端机也流畅。",
+    "accent": "#e63946"
+  },
+  {
+    "id": "free-fire-max",
+    "title": "免费火MAX",
+    "titleEn": "Free Fire MAX",
+    "category": "射击",
+    "sub": "竞技生存",
+    "year": 2021,
+    "platforms": [
+      "移动端"
+    ],
+    "developer": "111dots Studio",
+    "publisher": "Garena",
+    "sales": 0,
+    "downloads": 20000,
+    "rating": 7.5,
+    "reviews": 4000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "高清重制",
+      "短局",
+      "武器工坊"
+    ],
+    "summary": "免费火的高清升级版，角色与武器使用重制素材，全新观战回放系统让每场对局可复盘。保留十人短局节奏，加入武器造型工坊、宠物伙伴与高级通行证。",
+    "accent": "#f3722c"
+  },
+  {
+    "id": "call-of-duty-mobile",
+    "title": "使命召唤手游",
+    "titleEn": "Call of Duty: Mobile",
+    "category": "射击",
+    "sub": "移动FPS",
+    "year": 2019,
+    "platforms": [
+      "移动端",
+      "PC"
+    ],
+    "developer": "腾讯天美工作室群、Infinity Ward",
+    "publisher": "Activision",
+    "sales": 0,
+    "downloads": 40000,
+    "rating": 8.4,
+    "reviews": 18000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "动视",
+      "僵尸模式",
+      "多人对战"
+    ],
+    "summary": "腾讯天美与动视合作开发的使命召唤手游，战役、多人对战与僵尸模式内容齐全。多张经典地图复刻，枪械后坐力手感扎实，连杀系统与赛季通行证推动留存。",
+    "accent": "#1d3557"
+  },
+  {
+    "id": "call-of-duty-warzone-mobile",
+    "title": "战区手游",
+    "titleEn": "Call of Duty: Warzone Mobile",
+    "category": "射击",
+    "sub": "大逃杀",
+    "year": 2023,
+    "platforms": [
+      "移动端"
+    ],
+    "developer": "Infinity Ward、动视发行",
+    "publisher": "Activision",
+    "sales": 0,
+    "downloads": 10000,
+    "rating": 7.2,
+    "reviews": 3000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "缩圈",
+      "载具争夺",
+      "跨平台同步"
+    ],
+    "summary": "《战区》大逃杀玩法登陆手机，缩圈、载具与补给箱争夺一应俱全。触屏自适应瞄准与小队标记让操作更直观，进度可与主机端互通，还提供跨平台捆绑内容。",
+    "accent": "#457b9d"
+  },
+  {
+    "id": "critical-ops",
+    "title": "临界行动",
+    "titleEn": "Critical Ops",
+    "category": "射击",
+    "sub": "硬核射击",
+    "year": 2015,
+    "platforms": [
+      "移动端"
+    ],
+    "developer": "Critical Studios",
+    "publisher": "Critical Studios",
+    "sales": 0,
+    "downloads": 3000,
+    "rating": 7.9,
+    "reviews": 1500,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "写实枪感",
+      "无自动瞄准",
+      "排位赛"
+    ],
+    "summary": "以真实枪械为卖点的硬核手机 FPS，音效与后坐力接近端游，爆头判定干脆。取消自动瞄准与自动换弹，爆破、排位与近战刀斗齐备，靠纯粹手感留住硬核玩家。",
+    "accent": "#8d99ae"
+  },
+  {
+    "id": "knives-out",
+    "title": "荒野行动",
+    "titleEn": "Knives Out",
+    "category": "射击",
+    "sub": "生存建造",
+    "year": 2017,
+    "platforms": [
+      "移动端",
+      "PC"
+    ],
+    "developer": "网易",
+    "publisher": "网易游戏",
+    "sales": 0,
+    "downloads": 8000,
+    "rating": 6.8,
+    "reviews": 2000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "生存建造",
+      "昼夜天气",
+      "空投争夺"
+    ],
+    "summary": "网易自研的百人战术竞技手游，把大逃杀与生存建造揉在一起。搜刮物资、改造枪械并搭建掩体，昼夜与天气改变视野，空投争夺与载具竞速构成核心节奏。",
+    "accent": "#6a994e"
+  },
+  {
+    "id": "arena-breakout",
+    "title": "暗区突围",
+    "titleEn": "Arena Breakout",
+    "category": "射击",
+    "sub": "撤离射击",
+    "year": 2023,
+    "platforms": [
+      "移动端",
+      "PC"
+    ],
+    "developer": "腾讯魔游工作室群",
+    "publisher": "腾讯游戏",
+    "sales": 0,
+    "downloads": 3000,
+    "rating": 7.6,
+    "reviews": 2500,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "搜刮撤离",
+      "真实弹道",
+      "装备耐久"
+    ],
+    "summary": "以搜刮撤离为核心的硬核射击手游，强调真实弹道、部位伤势与背包管理。潜入地图搜集物资后必须从指定撤离点离开，装备耐久与局外仓库经济持续博弈。",
+    "accent": "#3a5a40"
+  },
+  {
+    "id": "delta-force",
+    "title": "三角洲行动",
+    "titleEn": "Delta Force",
+    "category": "射击",
+    "sub": "现代战术",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "移动端"
+    ],
+    "developer": "腾讯天美工作室群",
+    "publisher": "腾讯游戏",
+    "sales": 0,
+    "downloads": 15000,
+    "rating": 7.9,
+    "reviews": 8000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "潜入",
+      "撤离",
+      "载具交火"
+    ],
+    "summary": "腾讯天美推出的现代军事战术射击，PC 与移动端同步上线。烽火地带玩法中玩家潜入敌区夺取物资并择机撤离，无伤撤离奖励与载具交火构成高回报战场。",
+    "accent": "#7f4f24"
+  },
+  {
+    "id": "soul-knight",
+    "title": "元气骑士",
+    "titleEn": "Soul Knight",
+    "category": "射击",
+    "sub": "地牢射击",
+    "year": 2017,
+    "platforms": [
+      "移动端"
+    ],
+    "developer": "凉屋游戏",
+    "publisher": "凉屋游戏",
+    "sales": 200,
+    "downloads": 5000,
+    "rating": 8.6,
+    "reviews": 6000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "Roguelike",
+      "随机词条",
+      "弹幕躲避"
+    ],
+    "summary": "凉屋游戏的地牢 Roguelike 射击手游，随机房间、随机词条与密集弹幕带来重玩性。四位角色技能各异，武器与天赋组合庞大，手机与 PC 版同步更新并支持联机。",
+    "accent": "#ffb703"
+  },
+  {
+    "id": "arknights",
+    "title": "明日方舟",
+    "titleEn": "Arknights",
+    "category": "射击",
+    "sub": "塔防射击",
+    "year": 2019,
+    "platforms": [
+      "移动端",
+      "PC"
+    ],
+    "developer": "鹰角网络 Hypergryph",
+    "publisher": "鹰角网络",
+    "sales": 0,
+    "downloads": 10000,
+    "rating": 8.9,
+    "reviews": 12000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "干员养成",
+      "元素克制",
+      "策略部署"
+    ],
+    "summary": "鹰角网络开发的策略塔防射击手游，干员职业与元素构成克制体系。部署干员阻挡敌人推进，手动技能与高台站位决定胜负，剧情刻画末世都市风貌，手机与 PC 互通。",
+    "accent": "#22223b"
+  },
+  {
+    "id": "naraka-bladepoint",
+    "title": "永劫无间",
+    "titleEn": "Naraka: Bladepoint",
+    "category": "射击",
+    "sub": "武侠竞技",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "移动端"
+    ],
+    "developer": "网易 24 Entertainment",
+    "publisher": "网易游戏",
+    "sales": 800,
+    "downloads": 3000,
+    "rating": 7.6,
+    "reviews": 15000,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "武侠",
+      "振刀反打",
+      "开放世界"
+    ],
+    "summary": "网易出品的武侠竞技大逃杀，三十六路英雄在开放江湖中混战。振刀博弈、蓄力与飞索位移把近身对决变成技巧博弈，武器与天赋组合千变万化，后推出移动端。",
+    "accent": "#9d4edd"
+  },
+  {
+    "id": "apex-legends",
+    "title": "Apex英雄",
+    "titleEn": "Apex Legends",
+    "category": "射击",
+    "sub": "英雄射击",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "移动端"
+    ],
+    "developer": "Respawn Entertainment",
+    "publisher": "Electronic Arts",
+    "sales": 2800,
+    "downloads": 0,
+    "rating": 8.3,
+    "reviews": 45000,
+    "price": 98,
+    "isFree": false,
+    "tags": [
+      "英雄技能",
+      "三人小队",
+      "跨平台联机"
+    ],
+    "summary": "Respawn 打造的多人英雄射击，用电影级画质与传奇技能把免费网游推到 3A 观感。除大逃杀还提供竞技与限时模式，PC、主机与移动端全平台同服，进度互通。",
+    "accent": "#d62828"
+  },
+  {
+    "id": "fortnite",
+    "title": "堡垒之夜",
+    "titleEn": "Fortnite",
+    "category": "射击",
+    "sub": "建造竞技",
+    "year": 2017,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "移动端"
+    ],
+    "developer": "Epic Games",
+    "publisher": "Epic Games",
+    "sales": 0,
+    "downloads": 15000,
+    "rating": 8.1,
+    "reviews": 60000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "建造",
+      "风暴圈",
+      "创意模式"
+    ],
+    "summary": "Epic 的跨平台大逃杀与建造游戏，采集材料搭建掩体、争夺资源并熬过风暴圈。创意模式与限时活动不断翻新，联动皮肤持续推出，多端玩家共用同一账号跨端游玩。",
+    "accent": "#7209b7"
+  },
+  {
+    "id": "rainbow-six-siege",
+    "title": "彩虹六号：围攻",
+    "titleEn": "Tom Clancy's Rainbow Six Siege",
+    "category": "射击",
+    "sub": "战术攻坚",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "移动端"
+    ],
+    "developer": "Ubisoft Montreal",
+    "publisher": "育碧",
+    "sales": 4000,
+    "downloads": 0,
+    "rating": 8.7,
+    "reviews": 50000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "攻守",
+      "破坏",
+      "干员技能"
+    ],
+    "summary": "育碧的战术攻坚射击，五对五小队围绕据点攻防、破坏与撤出展开。干员拥有独特装备与爆破能力，战场布满可穿透掩体与摄像头，彩虹六号手游在大陆同步上线。",
+    "accent": "#ffb4a2"
+  },
+  {
+    "id": "overwatch-2",
+    "title": "守望先锋2",
+    "titleEn": "Overwatch 2",
+    "category": "射击",
+    "sub": "团队射击",
+    "year": 2022,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch",
+      "移动端"
+    ],
+    "developer": "暴雪娱乐",
+    "publisher": "暴雪娱乐",
+    "sales": 1500,
+    "downloads": 0,
+    "rating": 8.0,
+    "reviews": 40000,
+    "price": 198,
+    "isFree": false,
+    "tags": [
+      "英雄技能",
+      "推车占点",
+      "终极技能"
+    ],
+    "summary": "暴雪重启的团队英雄射击，5v5 对抗中每名英雄拥有独立技能与终极充能机制。推车、占点与护送等模式轮换，地图加入机动技能与可破坏地形，多端同步运营。",
+    "accent": "#f77f00"
+  },
+  {
+    "id": "pubg-battlegrounds",
+    "title": "绝地求生",
+    "titleEn": "PUBG: Battlegrounds",
+    "category": "射击",
+    "sub": "大逃杀",
+    "year": 2017,
+    "platforms": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "developer": "PUBG Studios",
+    "publisher": "Krafton",
+    "sales": 4500,
+    "downloads": 0,
+    "rating": 8.5,
+    "reviews": 70000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "跳伞",
+      "搜刮",
+      "载具"
+    ],
+    "summary": "战术竞技类型的开创之作，百名玩家跳伞进入大岛搜刮武器，在不断缩小的安全区求生。载具、可拆卸道具与战术背包装备带来真实战场节奏，之后登陆主机平台。",
+    "accent": "#ffb703"
+  },
+  {
+    "id": "world-of-tanks-blitz",
+    "title": "坦克世界：闪击版",
+    "titleEn": "World of Tanks Blitz",
+    "category": "射击",
+    "sub": "坦克射击",
+    "year": 2015,
+    "platforms": [
+      "移动端"
+    ],
+    "developer": "Wargaming",
+    "publisher": "Wargaming",
+    "sales": 0,
+    "downloads": 6000,
+    "rating": 8.0,
+    "reviews": 5000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "装甲弹道",
+      "载具",
+      "组队联赛"
+    ],
+    "summary": "《坦克世界》官方手机版，把十等级弹道与装甲机制搬进掌心。十余张战场地图与上千辆载具可收集研发，实时回放与组队坦克联赛竞技性十足，赛季手册驱动回流。",
+    "accent": "#606c38"
+  },
+  {
+    "id": "shadowgun-warzone",
+    "title": "影之刃：战区",
+    "titleEn": "Shadowgun Warzone",
+    "category": "射击",
+    "sub": "竞技射击",
+    "year": 2019,
+    "platforms": [
+      "移动端"
+    ],
+    "developer": "NimbleBits",
+    "publisher": "NimbleBits",
+    "sales": 0,
+    "downloads": 2000,
+    "rating": 7.4,
+    "reviews": 800,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "英雄技能",
+      "随机装备",
+      "短局对抗"
+    ],
+    "summary": "与《枪火重生》同厂出品的移动端竞技射击，融合 Roguelike 随机装备与多英雄技能，短局淘汰即可重生。关卡布满可破坏掩体与机关陷阱，阵亡后仍能继承部分强化。",
+    "accent": "#4895ef"
+  }
+]

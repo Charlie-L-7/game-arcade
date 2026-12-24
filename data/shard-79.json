@@ -1,0 +1,697 @@
+[
+  {
+    "id": 79001,
+    "title": "黑色沙漠",
+    "titleEn": "Black Desert",
+    "category": "MMORPG",
+    "sub": "开放世界MMO",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "主机",
+      "移动"
+    ],
+    "developer": "Pearl Abyss",
+    "publisher": "Pearl Abyss",
+    "sales": 2200,
+    "downloads": 5000,
+    "rating": 8.8,
+    "reviews": 182000,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "开放世界",
+      "沙盒",
+      "骑乘",
+      "跨平台"
+    ],
+    "summary": "以无接缝大地图与动态战斗闻名的开放世界MMO，攻城战、贸易经济与马匹系统构筑了极强的沉浸感。玩家可自由采集、建造并参与大规模领土战争。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 79002,
+    "title": "上古卷轴Online",
+    "titleEn": "The Elder Scrolls Online",
+    "category": "MMORPG",
+    "sub": "奇幻MMO",
+    "year": 2015,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Bethesda Game Studios",
+    "publisher": "Bethesda",
+    "sales": 1500,
+    "downloads": 2800,
+    "rating": 7.9,
+    "reviews": 95000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "开放世界",
+      "奇幻",
+      "任务",
+      "老牌IP"
+    ],
+    "summary": "在泰姆瑞尔大陆上自由探索的奇幻MMO，四大城邦与九大正派提供丰富支线。装备搭配、公会战与探索手感扎实，是上古卷轴IP的线上化答卷。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 79003,
+    "title": "怪物猎人Online",
+    "titleEn": "Monster Hunter Online",
+    "category": "MMORPG",
+    "sub": "狩猎动作MMO",
+    "year": 2015,
+    "platforms": [
+      "PC"
+    ],
+    "developer": "腾讯游戏魔霸工作室",
+    "publisher": "腾讯游戏",
+    "sales": 60,
+    "downloads": 900,
+    "rating": 7.4,
+    "reviews": 58000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "狩猎",
+      "动作",
+      "组队",
+      "免费"
+    ],
+    "summary": "把狩猎、锻造与猫猫Partner搬上网络的MMO，配合太刀铳枪等武器与四人讨伐任务。大型怪物狩猎节奏依旧硬核，腾讯代理后运营稳健。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 79004,
+    "title": "天堂M",
+    "titleEn": "Lineage M",
+    "category": "MMORPG",
+    "sub": "回合制MMO",
+    "year": 2016,
+    "platforms": [
+      "移动"
+    ],
+    "developer": "NCSoft",
+    "publisher": "NCSoft",
+    "sales": 260,
+    "downloads": 3200,
+    "rating": 7.3,
+    "reviews": 148000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "回合制",
+      "职业",
+      "怀旧",
+      "韩流"
+    ],
+    "summary": "传承天堂端游血脉的移动MMO，三职业六转职搭配血盟与攻城战。挂机式成长与即时战斗并存，是手游端最长寿的韩式RPG之一。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 79005,
+    "title": "天涯明月刀",
+    "titleEn": "Moonlight Blade",
+    "category": "MMORPG",
+    "sub": "武侠MMO",
+    "year": 2016,
+    "platforms": [
+      "PC"
+    ],
+    "developer": "腾讯游戏北极光工作室",
+    "publisher": "腾讯游戏",
+    "sales": 130,
+    "downloads": 420,
+    "rating": 7.8,
+    "reviews": 52000,
+    "price": 68,
+    "isFree": false,
+    "tags": [
+      "武侠",
+      "开放世界",
+      "剧情",
+      "国风"
+    ],
+    "summary": "以真实江湖为背景的武侠MMO，主线剧情与电影化演出备受好评。开放江南大地图、多门派流派与帮派 PvP 构成核心玩法循环。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 79006,
+    "title": "最终幻想14：风暴神兵",
+    "titleEn": "Final Fantasy XIV: Stormblood",
+    "category": "MMORPG",
+    "sub": "日式MMO",
+    "year": 2017,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "史克威尔艾尼克斯",
+    "publisher": "史克威尔艾尼克斯",
+    "sales": 420,
+    "downloads": 860,
+    "rating": 9.2,
+    "reviews": 124000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "日式",
+      "剧情",
+      "职业",
+      "口碑"
+    ],
+    "summary": "FF14 第三资料片，以群岛航海与武僧新职业掀起的风暴震撼玩家。任务叙事、战斗机制与音乐品质均属MMO顶级水平。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 79007,
+    "title": "新天龙八部",
+    "titleEn": "Tian Long Ba Bu",
+    "category": "MMORPG",
+    "sub": "武侠MMO",
+    "year": 2017,
+    "platforms": [
+      "移动"
+    ],
+    "developer": "腾讯游戏",
+    "publisher": "腾讯游戏",
+    "sales": 320,
+    "downloads": 2400,
+    "rating": 6.9,
+    "reviews": 86000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "武侠",
+      "帮派",
+      "国风",
+      "免费"
+    ],
+    "summary": "端游经典天龙八部的手游重制，以帮派战与珍兽养成见长。轻功、招牌技能与野外劫镖构成日常，刀光剑影的江湖感依旧浓烈。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 79008,
+    "title": "失落的方舟",
+    "titleEn": "Lost Ark",
+    "category": "MMORPG",
+    "sub": "刷宝动作MMO",
+    "year": 2018,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Smilegate",
+    "publisher": "Amazon Games",
+    "sales": 2500,
+    "downloads": 4500,
+    "rating": 8.6,
+    "reviews": 205000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "刷装备",
+      "动作",
+      "史诗团本",
+      "爆火"
+    ],
+    "summary": "横向卷轴动作刷宝MMO，职业流派搭配与副本机制极具深度。四大篇章地图、军团长团本与狂野世界让玩家反复挑战更高战力。",
+    "accent": "#f15bb5"
+  },
+  {
+    "id": 79009,
+    "title": "一梦江湖",
+    "titleEn": "Justice Online",
+    "category": "MMORPG",
+    "sub": "武侠MMO",
+    "year": 2018,
+    "platforms": [
+      "移动",
+      "PC"
+    ],
+    "developer": "网易游戏",
+    "publisher": "网易游戏",
+    "sales": 420,
+    "downloads": 1600,
+    "rating": 8.0,
+    "reviews": 74000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "武侠",
+      "捏脸",
+      "剧情",
+      "免费"
+    ],
+    "summary": "网易出品的国风武侠MMO，自由捏脸与写意场景营造江湖氛围。轻功位移、帮派社交与PvP竞技场齐备，画面与美术公认出彩。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 79010,
+    "title": "逆水寒",
+    "titleEn": "Justice of Peace",
+    "category": "MMORPG",
+    "sub": "武侠MMO",
+    "year": 2019,
+    "platforms": [
+      "PC",
+      "移动"
+    ],
+    "developer": "网易游戏",
+    "publisher": "网易游戏",
+    "sales": 900,
+    "downloads": 3000,
+    "rating": 8.7,
+    "reviews": 136000,
+    "price": 98,
+    "isFree": false,
+    "tags": [
+      "武侠",
+      "开放世界",
+      "赛季",
+      "高画质"
+    ],
+    "summary": "以低门槛动作与高自由度著称的武侠MMO，动态天气、载具与自建宅院让江湖生活感十足。副本挑战、帮派联赛与赛季成长持续更新。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": 79011,
+    "title": "剑网3：指尖江湖",
+    "titleEn": "JX3",
+    "category": "MMORPG",
+    "sub": "武侠MMO",
+    "year": 2019,
+    "platforms": [
+      "移动"
+    ],
+    "developer": "西山居",
+    "publisher": "西山居",
+    "sales": 300,
+    "downloads": 1200,
+    "rating": 7.2,
+    "reviews": 46000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "武侠",
+      "轻功",
+      "捏脸",
+      "免费"
+    ],
+    "summary": "剑网3正版授权的移动端作品，主打轻功位移与战斗连招手感。忠于端游门派设定，并加入自建家园与多人社交玩法。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 79012,
+    "title": "魔兽世界：暗影国度",
+    "titleEn": "World of Warcraft: Shadowlands",
+    "category": "MMORPG",
+    "sub": "奇幻MMO",
+    "year": 2020,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "暴雪娱乐",
+    "publisher": "暴雪娱乐",
+    "sales": 2000,
+    "downloads": 3000,
+    "rating": 8.2,
+    "reviews": 212000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "史诗团本",
+      "赛季",
+      "奇幻",
+      "长线运营"
+    ],
+    "summary": "艾泽拉斯远征亡灵国度的主线篇章，盟约与灵魂界带来全新成长线。团本制作依旧顶级，心愿单与赛季通行证维持长线运营。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 79013,
+    "title": "凡人修仙传",
+    "titleEn": "A Record of a Mortal's Journey to Immortality",
+    "category": "MMORPG",
+    "sub": "修仙MMO",
+    "year": 2020,
+    "platforms": [
+      "移动"
+    ],
+    "developer": "完美世界",
+    "publisher": "哔哩哔哩",
+    "sales": 210,
+    "downloads": 950,
+    "rating": 7.6,
+    "reviews": 38000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "修仙",
+      "国风",
+      "卡牌",
+      "免费"
+    ],
+    "summary": "根据凡人修仙传小说改编的修仙MMO，以宗门养成与国风卡牌构筑战斗。境界突破、洞府建设与双修系统贴合原著设定。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 79014,
+    "title": "新世界",
+    "titleEn": "New World",
+    "category": "MMORPG",
+    "sub": "开放世界MMO",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Amazon Games",
+    "publisher": "Amazon Games",
+    "sales": 950,
+    "downloads": 1400,
+    "rating": 7.4,
+    "reviews": 152000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "开放世界",
+      "生存",
+      "建造",
+      "PVP"
+    ],
+    "summary": "亚马逊自研的开放世界MMO，沙盒采集建造与魔法战斗并存。无缝大陆上的领地争夺和战场 PvP 带来了独特的动态冲突体验。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 79015,
+    "title": "幻塔",
+    "titleEn": "Tower of Fantasy",
+    "category": "MMORPG",
+    "sub": "开放世界MMO",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "移动",
+      "主机"
+    ],
+    "developer": "完美世界",
+    "publisher": "完美世界",
+    "sales": 520,
+    "downloads": 3000,
+    "rating": 7.8,
+    "reviews": 94000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "开放世界",
+      "科幻",
+      "抽卡",
+      "二次元"
+    ],
+    "summary": "近未来星球上的开放世界MMO，悬浮滑翔与载具战斗制造爽快机动感。武器幻化、体载具养成与联机副本构成主要玩法。",
+    "accent": "#4cc9f0"
+  },
+  {
+    "id": 79016,
+    "title": "符文之地",
+    "titleEn": "RuneScape",
+    "category": "MMORPG",
+    "sub": "奇幻MMO",
+    "year": 2021,
+    "platforms": [
+      "PC",
+      "移动"
+    ],
+    "developer": "Jagex",
+    "publisher": "Jagex",
+    "sales": 110,
+    "downloads": 820,
+    "rating": 8.2,
+    "reviews": 43000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "奇幻",
+      "放置",
+      "技能",
+      "免费"
+    ],
+    "summary": "运营近二十年的经典奇幻MMO，技能系统与任务链极具耐玩度。开放大世界、首领远征与硬核活动内容让它持续保持热度。",
+    "accent": "#4895ef"
+  },
+  {
+    "id": 79017,
+    "title": "地下城与勇士手游",
+    "titleEn": "Dungeon & Fighter Mobile",
+    "category": "MMORPG",
+    "sub": "横版动作MMO",
+    "year": 2022,
+    "platforms": [
+      "移动"
+    ],
+    "developer": "Neople",
+    "publisher": "腾讯游戏",
+    "sales": 1500,
+    "downloads": 6000,
+    "rating": 7.0,
+    "reviews": 198000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "横版",
+      "刷装备",
+      "团本",
+      "免费"
+    ],
+    "summary": "端游DNF正版手游化，爽快连招与深渊刷装体验完整保留。团本、公会对抗与装备强化构筑长期占据热门榜，首日下载量惊人。",
+    "accent": "#9b5de5"
+  },
+  {
+    "id": 79018,
+    "title": "诛仙世界",
+    "titleEn": "Jade Dynasty",
+    "category": "MMORPG",
+    "sub": "仙侠MMO",
+    "year": 2022,
+    "platforms": [
+      "PC"
+    ],
+    "developer": "完美世界",
+    "publisher": "完美世界",
+    "sales": 220,
+    "downloads": 1200,
+    "rating": 7.3,
+    "reviews": 61000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "仙侠",
+      "开放世界",
+      "御剑",
+      "免费"
+    ],
+    "summary": "诛仙系列全新国风仙侠MMO，御剑飞行、仙府家园与灵兽养成丰富日常体验。开放地图探索与帮派争夺构成主要社交玩法。",
+    "accent": "#f15bb5"
+  },
+  {
+    "id": 79019,
+    "title": "逆水寒手游",
+    "titleEn": "Justice of Peace Mobile",
+    "category": "MMORPG",
+    "sub": "武侠MMO",
+    "year": 2023,
+    "platforms": [
+      "移动",
+      "PC"
+    ],
+    "developer": "网易游戏",
+    "publisher": "网易游戏",
+    "sales": 700,
+    "downloads": 2800,
+    "rating": 8.3,
+    "reviews": 112000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "武侠",
+      "开放世界",
+      "剧情",
+      "免费"
+    ],
+    "summary": "逆水寒端游IP的手游续作，还原主线剧情并加入自走棋与开放江湖。画质与战斗手感延续端游水准，上线即登顶畅销榜。",
+    "accent": "#00d9a3"
+  },
+  {
+    "id": 79020,
+    "title": "魔兽世界：巨龙群岛",
+    "titleEn": "World of Warcraft: Dragonflight",
+    "category": "MMORPG",
+    "sub": "奇幻MMO",
+    "year": 2023,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "暴雪娱乐",
+    "publisher": "暴雪娱乐",
+    "sales": 1500,
+    "downloads": 2200,
+    "rating": 8.5,
+    "reviews": 186000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "史诗团本",
+      "飞行",
+      "赛季",
+      "奇幻"
+    ],
+    "summary": "艾泽拉斯天空之城群岛篇章，化身系统与飞行坐骑重塑了探索体验。四大声望阵营、史诗团本与地下城挑战保持了顶级MMO水准。",
+    "accent": "#ff6b6b"
+  },
+  {
+    "id": 79021,
+    "title": "燕云十六声",
+    "titleEn": "Where Winds Meet",
+    "category": "MMORPG",
+    "sub": "开放世界武侠MMO",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "移动",
+      "主机"
+    ],
+    "developer": "网易游戏",
+    "publisher": "网易游戏",
+    "sales": 320,
+    "downloads": 1800,
+    "rating": 8.4,
+    "reviews": 64000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "开放世界",
+      "武侠",
+      "非遗",
+      "免费"
+    ],
+    "summary": "以宋代中原为舞台的开放世界武侠MMO，NPC 剧情密度与轻功跑酷广受好评。古法武学、探案奇遇与无缝大地图带来沉浸式江湖体验。",
+    "accent": "#ff5c5c"
+  },
+  {
+    "id": 79022,
+    "title": "剑侠世界",
+    "titleEn": "JX World",
+    "category": "MMORPG",
+    "sub": "武侠MMO",
+    "year": 2024,
+    "platforms": [
+      "PC",
+      "移动"
+    ],
+    "developer": "西山居",
+    "publisher": "西山居",
+    "sales": 200,
+    "downloads": 900,
+    "rating": 7.4,
+    "reviews": 41000,
+    "price": null,
+    "isFree": true,
+    "tags": [
+      "武侠",
+      "开放世界",
+      "经脉",
+      "免费"
+    ],
+    "summary": "剑网3团队打造的新一代武侠MMO，主打无锁定战斗与经脉流派搭配。多地图无缝切换与轻功位移构成游玩主轴。",
+    "accent": "#ff9f43"
+  },
+  {
+    "id": 79023,
+    "title": "最终幻想14：黎明之途",
+    "titleEn": "Final Fantasy XIV: Dawntrail",
+    "category": "MMORPG",
+    "sub": "日式MMO",
+    "year": 2025,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "史克威尔艾尼克斯",
+    "publisher": "史克威尔艾尼克斯",
+    "sales": 300,
+    "downloads": 620,
+    "rating": 9.3,
+    "reviews": 92000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "日式",
+      "剧情",
+      "新职业",
+      "口碑"
+    ],
+    "summary": "FF14 最新资料片，以索德维尔与神龙战士开启新的时代篇章。四个新职业与全新试炼战场强化团队协作，剧情口碑依旧封神。",
+    "accent": "#ffd166"
+  },
+  {
+    "id": 79024,
+    "title": "沙丘：觉醒",
+    "titleEn": "Dune: Awakening",
+    "category": "MMORPG",
+    "sub": "开放世界生存MMO",
+    "year": 2025,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "Funcom",
+    "publisher": "Funcom",
+    "sales": 160,
+    "downloads": 520,
+    "rating": 8.0,
+    "reviews": 74000,
+    "price": 268,
+    "isFree": false,
+    "tags": [
+      "生存",
+      "沙盒",
+      "开放世界",
+      "科幻"
+    ],
+    "summary": "以沙丘宇宙为背景的开放世界生存MMO，玩家组建公会共建基地、训练香料军团。沙漠生态、昼夜与沙虫袭击构成独特生存压力。",
+    "accent": "#7bd389"
+  },
+  {
+    "id": 79025,
+    "title": "魔兽世界：午夜",
+    "titleEn": "World of Warcraft: Midnight",
+    "category": "MMORPG",
+    "sub": "奇幻MMO",
+    "year": 2026,
+    "platforms": [
+      "PC",
+      "主机"
+    ],
+    "developer": "暴雪娱乐",
+    "publisher": "暴雪娱乐",
+    "sales": 800,
+    "downloads": 1100,
+    "rating": 8.4,
+    "reviews": 58000,
+    "price": 168,
+    "isFree": false,
+    "tags": [
+      "史诗团本",
+      "赛季",
+      "暗影",
+      "奇幻"
+    ],
+    "summary": "艾泽拉斯暗影线的新篇章，围绕午夜与暗影之力展开。全新地下城、装备系统与赛季内容为老玩家带来一次大规模重制体验。",
+    "accent": "#4cc9f0"
+  }
+]

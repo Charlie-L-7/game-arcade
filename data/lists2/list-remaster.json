@@ -1,0 +1,116 @@
+{
+  "id": "remaster",
+  "name": "重制版价值榜",
+  "criteria": "以重制或复刻版在发售后的实际销量复活幅度与口碑表现，衡量经典作品被重新推向市场的商业与体验价值",
+  "desc": "这份榜单在看借重制或复刻重回市场的老游戏：原作曾销量平平，重制版却靠画面升级与情怀再度卖爆。结论是，成功的重制不是换图，而是把核心体验重做到能打动新玩家。",
+  "items": [
+    {
+      "title": "恶魔城合集",
+      "titleEn": "Castlevania: Anniversary Collection",
+      "category": "动作",
+      "sales": 78,
+      "downloads": 420,
+      "rating": 8.6,
+      "note": "八款初代打包让冷门系列一次翻红，销量与情怀同时兑现。"
+    },
+    {
+      "title": "生化危机 2 重制版",
+      "titleEn": "Resident Evil 2 Remake",
+      "category": "恐怖生存",
+      "sales": 165,
+      "downloads": 980,
+      "rating": 9.2,
+      "note": "重制一举救活系列，登陆卡带后销量再翻数倍。"
+    },
+    {
+      "title": "勇者斗恶龙 3 重制版",
+      "titleEn": "Dragon Quest III HD-2D",
+      "category": "角色扮演",
+      "sales": 122,
+      "downloads": 640,
+      "rating": 9.0,
+      "note": "HD-2D 画风让三十年前经典重获新生，全球狂销。"
+    },
+    {
+      "title": "合金装备 HD 合集",
+      "titleEn": "Metal Gear Solid HD Collection",
+      "category": "动作",
+      "sales": 31,
+      "downloads": 205,
+      "rating": 8.0,
+      "note": "老潜行经典高清化后成为常青，销量长期稳定。"
+    },
+    {
+      "title": "女神异闻录 3 重载",
+      "titleEn": "Persona 3 Reload",
+      "category": "角色扮演",
+      "sales": 145,
+      "downloads": 760,
+      "rating": 9.1,
+      "note": "二十年前经典重绘后销量翻数倍，情怀转化教科书。"
+    },
+    {
+      "title": "怪物猎人：起源",
+      "titleEn": "Monster Hunter Origins",
+      "category": "动作",
+      "sales": 210,
+      "downloads": 1150,
+      "rating": 9.0,
+      "note": "以初代素材重制怪物猎人，销量再创新高。"
+    },
+    {
+      "title": "生化危机 4 重制版",
+      "titleEn": "Resident Evil 4 Remake",
+      "category": "射击",
+      "sales": 240,
+      "downloads": 1320,
+      "rating": 9.3,
+      "note": "重制版全球破千万，重生为系列最畅销之作。"
+    },
+    {
+      "title": "最终幻想 3 像素重制版",
+      "titleEn": "Final Fantasy III Pixel Remaster",
+      "category": "角色扮演",
+      "sales": 26,
+      "downloads": 158,
+      "rating": 8.5,
+      "note": "像素重制让 JRPG 神作重回视野，情怀玩家成主力。"
+    },
+    {
+      "title": "双截龙：重制版",
+      "titleEn": "Double Dragon Revive",
+      "category": "动作",
+      "sales": 9,
+      "downloads": 74,
+      "rating": 5.8,
+      "note": "重制诚意不足销量惨淡，反面教材提醒复刻有风险。"
+    },
+    {
+      "title": "泡泡龙 4 Ever",
+      "titleEn": "Bubble Bobble 4 Ever",
+      "category": "益智休闲",
+      "sales": 11,
+      "downloads": 96,
+      "rating": 6.6,
+      "note": "怀旧像素风留住老玩家，但未拉来大量新用户。"
+    },
+    {
+      "title": "拳皇 2002 无限能量版",
+      "titleEn": "The King of Fighters 2002 Unlimited Match",
+      "category": "格斗",
+      "sales": 38,
+      "downloads": 240,
+      "rating": 8.3,
+      "note": "街机原版高清重制，在格斗社区引发怀旧热潮。"
+    },
+    {
+      "title": "星际火狐 64 3D",
+      "titleEn": "Star Fox 64 3D",
+      "category": "射击",
+      "sales": 17,
+      "downloads": 122,
+      "rating": 7.9,
+      "note": "3D 复刻让经典太空射击焕发第二春，销量稳步回升。"
+    }
+  ]
+}
