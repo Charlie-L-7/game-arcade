@@ -102,6 +102,45 @@
   }
 
   /**
+   * 把十六进制颜色按色相偏移 deg 度，返回新的 hex。
+   * 用于让卡片封面渐变颜色跟随 accent 变化。
+   */
+  function shiftHue(hex, deg) {
+    var m = /^#?([0-9a-f]{6})$/i.exec(hex || '');
+    if (!m) return hex || '#66C0F4';
+    var n = parseInt(m[1], 16);
+    var r = (n >> 16) & 255, g = (n >> 8) & 255, b = n & 255;
+    // RGB -> HSL
+    r /= 255; g /= 255; b /= 255;
+    var max = Math.max(r, g, b), min = Math.min(r, g, b);
+    var h = 0, s = 0, l = (max + min) / 2;
+    if (max !== min) {
+      var d = max - min;
+      s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
+      if (max === r) h = ((g - b) / d + (g < b ? 6 : 0)) / 6;
+      else if (max === g) h = ((b - r) / d + 2) / 6;
+      else h = ((r - g) / d + 4) / 6;
+    }
+    h = (h * 360 + deg) % 360;
+    if (h < 0) h += 360;
+    // HSL -> RGB
+    var c = (1 - Math.abs(2 * l - 1)) * s;
+    var x = c * (1 - Math.abs((h / 60) % 2 - 1));
+    var m2 = l - c / 2;
+    var rr, gg, bb;
+    if (h < 60) { rr = c; gg = x; bb = 0; }
+    else if (h < 120) { rr = x; gg = c; bb = 0; }
+    else if (h < 180) { rr = 0; gg = c; bb = x; }
+    else if (h < 240) { rr = 0; gg = x; bb = c; }
+    else if (h < 300) { rr = x; gg = 0; bb = c; }
+    else { rr = c; gg = 0; bb = x; }
+    r = Math.round((rr + m2) * 255);
+    g = Math.round((gg + m2) * 255);
+    b = Math.round((bb + m2) * 255);
+    return '#' + [r, g, b].map(function (v) { return v.toString(16).padStart(2, '0'); }).join('');
+  }
+
+  /**
    * 「万」量级数值 -> 中文可读字符串。
    * @param {number} v    以「万」为基数的数值
    * @param {string} unit 单位后缀（份 / 次 / 条）
@@ -339,7 +378,7 @@
     if (!dom.categoryCards) return;
     dom.categoryCards.innerHTML = '';
     var cats = getCategories();
-    var palette = ['#ff5c5c', '#ff9f43', '#f7d154', '#7bed9f', '#70a1ff', '#c56cf0', '#ff6b9d', '#54a0ff'];
+    var palette = ['#ff5c5c', '#ff9f43', '#f7d154', '#7bed9f', '#70a1ff', '#c56cf0', '#ff6b9d', '#54a0ff', '#2ecc71', '#e84b8a', '#9b59b6', '#1abc9c', '#e67e22', '#f39c12', '#d35400', '#8e44ad'];
     cats.forEach(function (c, i) {
       var card = el('button', 'cat-card');
       card.type = 'button';
@@ -556,6 +595,13 @@
     card.setAttribute('data-category', g.category || '');
     card.setAttribute('data-year', String(g.year || ''));
     card.style.setProperty('--accent', g.accent || '#66C0F4');
+    // 让封面渐变颜色跟随游戏 accent 变化，形成彩虹效果
+    if (g.accent) {
+      var a = g.accent;
+      // 简单的色相旋转，生成第二个对比色
+      card.style.setProperty('--accent-2', shiftHue(a, 120));
+      card.style.setProperty('--accent-4', shiftHue(a, 240));
+    }
     if (rank >= 1 && rank <= 3) card.classList.add('rank-' + rank);
 
     var cover = el('div', 'card-cover');
