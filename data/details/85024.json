@@ -1,0 +1,89 @@
+{
+ "id": "85024",
+ "title": "战锤40K：战争黎明4",
+ "titleEn": "Warhammer 40,000: Dawn of War IV",
+ "detail_desc": "回归即时战略根源的战锤续作，四大阵营的光明与混沌军队正面对决，微操与宏观并重的经典战场节奏再次重现。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "偏好深度策略与长期养成的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作定价约 ¥168，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Warhammer+40000+Dawn+of+War+IV",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Warhammer%2040000%20Dawn%20of%20War%20IV",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Warhammer%2040000%20Dawn%20of%20War%20IV",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Warhammer+40000+Dawn+of+War+IV+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Warhammer+40000+Dawn+of+War+IV",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/warhammer-40000-dawn-of-war-iv/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Warhammer%2040000%20Dawn%20of%20War%20IV",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Warhammer+40000+Dawn+of+War+IV",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Warhammer%2040000%20Dawn%20of%20War%20IV",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Warhammer+40000+Dawn+of+War+IV+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "battle-of-polytopia",
+   "title": "Polytopia 部落战争",
+   "rating": 8.0
+  },
+  {
+   "id": "85005",
+   "title": "XCOM 2",
+   "rating": 8.4
+  },
+  {
+   "id": "triangle-strategy",
+   "title": "三角战略",
+   "rating": 8.5
+  },
+  {
+   "id": "69005",
+   "title": "光环战争2",
+   "rating": 8.4
+  }
+ ]
+}

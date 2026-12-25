@@ -1,0 +1,89 @@
+{
+ "id": "75019",
+ "title": "海绵宝宝：比基尼之战",
+ "titleEn": "SpongeBob: Battle for Bikini Bottom",
+ "detail_desc": "完整复刻经典动画关卡节奏的平台动作游戏，水母田与蟹堡王等场景一比一还原，海绵宝宝与派大星各有独立技能，双人合作下的互动笑料比单人更密。",
+ "audiences": [
+  "喜欢刺激战斗与操作挑战的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥198，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=SpongeBob+Battle+for+Bikini+Bottom",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=SpongeBob%20Battle%20for%20Bikini%20Bottom",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=SpongeBob%20Battle%20for%20Bikini%20Bottom",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=SpongeBob+Battle+for+Bikini+Bottom+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=SpongeBob+Battle+for+Bikini+Bottom",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/spongebob-battle-for-bikini-bottom/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=SpongeBob%20Battle%20for%20Bikini%20Bottom",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=SpongeBob+Battle+for+Bikini+Bottom",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=SpongeBob%20Battle%20for%20Bikini%20Bottom",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=SpongeBob+Battle+for+Bikini+Bottom+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "99023",
+   "title": "2XKO",
+   "rating": 8.0
+  },
+  {
+   "id": "99004",
+   "title": "ARMS",
+   "rating": 8.0
+  },
+  {
+   "id": "19011",
+   "title": "EA Sports UFC 4",
+   "rating": 8.0
+  },
+  {
+   "id": "59024",
+   "title": "JOJO的奇妙冒险 全明星战斗R",
+   "rating": 8.6
+  }
+ ]
+}

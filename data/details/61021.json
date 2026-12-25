@@ -1,0 +1,90 @@
+{
+ "id": "61021",
+ "title": "堡垒之夜：节庆",
+ "titleEn": "Fortnite Festival",
+ "detail_desc": "以音乐节为主题的大逃杀免费巨作，主打节拍化移动与舞台式演出，蹦迪滑翔的节奏手感成为标志性记忆点，赛季更新持续带来新曲目与联动皮肤。",
+ "audiences": [
+  "音乐游戏爱好者与节奏感强的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Fortnite+Festival",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Fortnite%20Festival",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Fortnite%20Festival",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Fortnite+Festival+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "Steam 搜索下载",
+   "url": "https://store.steampowered.com/search/?term=Fortnite+Festival",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/fortnite-festival/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Fortnite%20Festival",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Fortnite+Festival",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Fortnite%20Festival",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Fortnite+Festival+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "77004",
+   "title": "Arcaea",
+   "rating": 9.0
+  },
+  {
+   "id": "77016",
+   "title": "BPM：每分钟子弹",
+   "rating": 8.2
+  },
+  {
+   "id": "77005",
+   "title": "Cytus",
+   "rating": 8.6
+  },
+  {
+   "id": "23012",
+   "title": "Cytus II",
+   "rating": 8.4
+  }
+ ]
+}

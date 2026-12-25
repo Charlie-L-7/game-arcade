@@ -1,0 +1,110 @@
+{
+ "id": "afk-arena",
+ "title": "剑与远征",
+ "titleEn": "AFK Arena",
+ "detail_desc": "放置类卡牌角色扮演手游，主打轻松挂机与短时长养成，玩家招募英雄并编成队伍推关，跨阵营羁绊与阵营光环深度影响战斗节奏，编年史章节带来长线叙事推进。",
+ "audiences": [
+  "偏好深度策略与长期养成的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=AFK+Arena",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=AFK%20Arena",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=AFK%20Arena",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/AFK+Arena?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=AFK+Arena&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=AFK+Arena+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "Steam 搜索下载",
+   "url": "https://store.steampowered.com/search/?term=AFK+Arena",
+   "type": "download"
+  },
+  {
+   "label": "App Store 下载",
+   "url": "https://www.apple.com/us/search/AFK+Arena?src=globalnav",
+   "type": "download"
+  },
+  {
+   "label": "Google Play 下载",
+   "url": "https://play.google.com/store/search?q=AFK+Arena&c=apps",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/afk-arena/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=AFK%20Arena",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=AFK+Arena",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=AFK%20Arena",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=AFK+Arena+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "undertale",
+   "title": "传说之下",
+   "rating": 9.0
+  },
+  {
+   "id": "clair-obscur-expedition-33-2025",
+   "title": "光与影：33号远征队",
+   "rating": 9.0
+  },
+  {
+   "id": "cris-tales",
+   "title": "克丽丝塔",
+   "rating": 8.6
+  },
+  {
+   "id": "5023",
+   "title": "八方旅人2",
+   "rating": 8.6
+  }
+ ]
+}

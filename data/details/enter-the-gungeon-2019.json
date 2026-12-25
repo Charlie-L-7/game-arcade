@@ -1,0 +1,114 @@
+{
+ "id": "enter-the-gungeon-2019",
+ "title": "挺进地牢",
+ "titleEn": "Enter the Gungeon",
+ "detail_desc": "像素地牢里的弹幕射击肉鸽，随机房间、翻滚取消后摇与卡牌枪械搭配出独特节奏，每局短促却塞满笑点与重开冲动，一口气能打十小时。",
+ "audiences": [
+  "喜欢刺激战斗与操作挑战的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥88，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Enter+the+Gungeon",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Enter%20the%20Gungeon",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Enter%20the%20Gungeon",
+   "type": "store"
+  },
+  {
+   "label": "PlayStation Store",
+   "url": "https://store.playstation.com/zh-hans-hk/search/Enter%20the%20Gungeon",
+   "type": "store"
+  },
+  {
+   "label": "Xbox 商店",
+   "url": "https://www.xbox.com/zh-CN/search?q=Enter%20the%20Gungeon",
+   "type": "store"
+  },
+  {
+   "label": "Nintendo eShop",
+   "url": "https://www.nintendo.com/us/search/?q=Enter%20the%20Gungeon",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Enter+the+Gungeon?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Enter+the+Gungeon&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Enter+the+Gungeon+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Enter+the+Gungeon",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/enter-the-gungeon/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Enter%20the%20Gungeon",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Enter+the+Gungeon",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Enter%20the%20Gungeon",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Enter+the+Gungeon+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "apex-legends-mobile",
+   "title": "Apex英雄手游",
+   "rating": 8.0
+  },
+  {
+   "id": "astro-bot-rescue-mission",
+   "title": "astro Bot救援任务",
+   "rating": 8.4
+  },
+  {
+   "id": "doom-64",
+   "title": "DOOM 64",
+   "rating": 8.2
+  },
+  {
+   "id": "furi",
+   "title": "Furi",
+   "rating": 8.0
+  }
+ ]
+}

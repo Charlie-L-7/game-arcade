@@ -1,0 +1,110 @@
+{
+ "id": "torchlight-infinite",
+ "title": "火炬之光：无限",
+ "titleEn": "Torchlight: Infinite",
+ "detail_desc": "赛季制刷宝ARPG，主打每赛季清空目标与角色Build构筑，无尽回廊等高难模式配合交易行与组队功能，靠新赛季维持长线活跃。",
+ "audiences": [
+  "偏好深度策略与长期养成的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Torchlight+Infinite",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Torchlight%20Infinite",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Torchlight%20Infinite",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Torchlight+Infinite?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Torchlight+Infinite&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Torchlight+Infinite+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "Steam 搜索下载",
+   "url": "https://store.steampowered.com/search/?term=Torchlight+Infinite",
+   "type": "download"
+  },
+  {
+   "label": "App Store 下载",
+   "url": "https://www.apple.com/us/search/Torchlight+Infinite?src=globalnav",
+   "type": "download"
+  },
+  {
+   "label": "Google Play 下载",
+   "url": "https://play.google.com/store/search?q=Torchlight+Infinite&c=apps",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/torchlight-infinite/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Torchlight%20Infinite",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Torchlight+Infinite",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Torchlight%20Infinite",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Torchlight+Infinite+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "undertale",
+   "title": "传说之下",
+   "rating": 9.0
+  },
+  {
+   "id": "clair-obscur-expedition-33-2025",
+   "title": "光与影：33号远征队",
+   "rating": 9.0
+  },
+  {
+   "id": "cris-tales",
+   "title": "克丽丝塔",
+   "rating": 8.6
+  },
+  {
+   "id": "5023",
+   "title": "八方旅人2",
+   "rating": 8.6
+  }
+ ]
+}

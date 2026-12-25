@@ -1,0 +1,99 @@
+{
+ "id": "17018",
+ "title": "死岛2",
+ "titleEn": "Dead Island 2",
+ "detail_desc": "在病毒席卷的洛杉矶城中近身搏杀丧尸，火焰、电击与改造武器带来爽快的击杀反馈，配装与角色技能构筑让清图循环保持新鲜感。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "追求紧张氛围与心理压迫感的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作定价约 ¥268，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Dead+Island+2",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Dead%20Island%202",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Dead%20Island%202",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Dead+Island+2?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Dead+Island+2&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Dead+Island+2+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Dead+Island+2",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/dead-island-2/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Dead%20Island%202",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Dead+Island+2",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Dead%20Island%202",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Dead+Island+2+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "58018",
+   "title": "Alan Wake 2",
+   "rating": 9.1
+  },
+  {
+   "id": "16023",
+   "title": "R.E.P.O.",
+   "rating": 8.0
+  },
+  {
+   "id": "17009",
+   "title": "SIGNALIS",
+   "rating": 8.6
+  },
+  {
+   "id": "16021",
+   "title": "乌鸦乡村",
+   "rating": 8.6
+  }
+ ]
+}

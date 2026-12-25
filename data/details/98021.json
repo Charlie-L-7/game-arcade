@@ -1,0 +1,89 @@
+{
+ "id": "98021",
+ "title": "恐惧聚光灯",
+ "titleEn": "Fear the Spotlight",
+ "detail_desc": "两所学校被神秘力量连接，搜寻线索、躲避巡逻教师的光束以拼出真相。像素与写实混合的画面致敬《斜面》,双人协作是化解谜题的关键。",
+ "audiences": [
+  "追求紧张氛围与心理压迫感的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作定价约 ¥138，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Fear+the+Spotlight",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Fear%20the%20Spotlight",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Fear%20the%20Spotlight",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Fear+the+Spotlight+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Fear+the+Spotlight",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/fear-the-spotlight/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Fear%20the%20Spotlight",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Fear+the+Spotlight",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Fear%20the%20Spotlight",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Fear+the+Spotlight+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "58018",
+   "title": "Alan Wake 2",
+   "rating": 9.1
+  },
+  {
+   "id": "16023",
+   "title": "R.E.P.O.",
+   "rating": 8.0
+  },
+  {
+   "id": "17009",
+   "title": "SIGNALIS",
+   "rating": 8.6
+  },
+  {
+   "id": "16021",
+   "title": "乌鸦乡村",
+   "rating": 8.6
+  }
+ ]
+}

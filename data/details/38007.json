@@ -1,0 +1,99 @@
+{
+ "id": "38007",
+ "title": "合果游戏",
+ "titleEn": "Suika Game",
+ "detail_desc": "把不同大小的水果不断投进狭小容器，靠碰撞堆积并自动合并升级，最终撑爆箱子的瞬间极具爽感。规则一目了然却暗藏摆放空间管理的学问，在直播与短视频中迅速风靡全球。",
+ "audiences": [
+  "喜欢轻松解谜与探索的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥25，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Suika+Game",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Suika%20Game",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Suika%20Game",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Suika+Game?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Suika+Game&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Suika+Game+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Suika+Game",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/suika-game/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Suika%20Game",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Suika+Game",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Suika%20Game",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Suika+Game+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "38003",
+   "title": "Among Us",
+   "rating": 8.2
+  },
+  {
+   "id": "38008",
+   "title": "Baba Is You",
+   "rating": 9.1
+  },
+  {
+   "id": "12021",
+   "title": "goo人2",
+   "rating": 8.6
+  },
+  {
+   "id": "13012",
+   "title": "UFO 50",
+   "rating": 8.7
+  }
+ ]
+}

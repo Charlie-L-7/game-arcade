@@ -1,0 +1,89 @@
+{
+ "id": "47013",
+ "title": "战争艺术：赤潮2",
+ "titleEn": "The Art of War: Red Tides 2",
+ "detail_desc": "系列续作重做战场系统，加入更多兵种编制与指挥机制，战役规模扩大但更强调单位协同与战术穿插，是国产策略游戏中完成度较高的一款。",
+ "audiences": [
+  "偏好深度策略与长期养成的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥78，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=The+Art+of+War+Red+Tides+2",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=The%20Art%20of%20War%20Red%20Tides%202",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=The%20Art%20of%20War%20Red%20Tides%202",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=The+Art+of+War+Red+Tides+2+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=The+Art+of+War+Red+Tides+2",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/the-art-of-war-red-tides-2/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=The%20Art%20of%20War%20Red%20Tides%202",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=The+Art+of+War+Red+Tides+2",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=The%20Art%20of%20War%20Red%20Tides%202",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=The+Art+of+War+Red+Tides+2+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "battle-of-polytopia",
+   "title": "Polytopia 部落战争",
+   "rating": 8.0
+  },
+  {
+   "id": "85005",
+   "title": "XCOM 2",
+   "rating": 8.4
+  },
+  {
+   "id": "triangle-strategy",
+   "title": "三角战略",
+   "rating": 8.5
+  },
+  {
+   "id": "69005",
+   "title": "光环战争2",
+   "rating": 8.4
+  }
+ ]
+}

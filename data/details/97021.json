@@ -1,0 +1,89 @@
+{
+ "id": "97021",
+ "title": "纸上轨迹",
+ "titleEn": "Paper Trail",
+ "detail_desc": "以翻折纸页改变关卡结构的解谜冒险，主角追随着蚂蚁的脚印在折纸世界中穿行，把散落的纸片拼成完整的通路。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "喜欢轻松解谜与探索的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥48，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Paper+Trail",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Paper%20Trail",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Paper%20Trail",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Paper+Trail+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Paper+Trail",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/paper-trail/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Paper%20Trail",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Paper+Trail",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Paper%20Trail",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Paper+Trail+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "73004",
+   "title": "Inside",
+   "rating": 9.0
+  },
+  {
+   "id": "97020",
+   "title": "三伏",
+   "rating": 8.2
+  },
+  {
+   "id": "39004",
+   "title": "不可解花园",
+   "rating": 8.0
+  },
+  {
+   "id": "39010",
+   "title": "东方达西",
+   "rating": 8.0
+  }
+ ]
+}

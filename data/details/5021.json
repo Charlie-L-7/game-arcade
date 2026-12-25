@@ -1,0 +1,110 @@
+{
+ "id": "5021",
+ "title": "赛马娘 Pretty Derby",
+ "titleEn": "Umamusume: Pretty Derby",
+ "detail_desc": "Cygames的赛马娘育成RPG，将真实赛马数据与偶像养成结合，通过训练、赛事与羁绊培养赛马娘，赛事回合制策略与角色剧情带来长期养成体验。",
+ "audiences": [
+  "偏好深度策略与长期养成的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Umamusume+Pretty+Derby",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Umamusume%20Pretty%20Derby",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Umamusume%20Pretty%20Derby",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Umamusume+Pretty+Derby?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Umamusume+Pretty+Derby&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Umamusume+Pretty+Derby+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "Steam 搜索下载",
+   "url": "https://store.steampowered.com/search/?term=Umamusume+Pretty+Derby",
+   "type": "download"
+  },
+  {
+   "label": "App Store 下载",
+   "url": "https://www.apple.com/us/search/Umamusume+Pretty+Derby?src=globalnav",
+   "type": "download"
+  },
+  {
+   "label": "Google Play 下载",
+   "url": "https://play.google.com/store/search?q=Umamusume+Pretty+Derby&c=apps",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/umamusume-pretty-derby/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Umamusume%20Pretty%20Derby",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Umamusume+Pretty+Derby",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Umamusume%20Pretty%20Derby",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Umamusume+Pretty+Derby+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "undertale",
+   "title": "传说之下",
+   "rating": 9.0
+  },
+  {
+   "id": "clair-obscur-expedition-33-2025",
+   "title": "光与影：33号远征队",
+   "rating": 9.0
+  },
+  {
+   "id": "cris-tales",
+   "title": "克丽丝塔",
+   "rating": 8.6
+  },
+  {
+   "id": "5023",
+   "title": "八方旅人2",
+   "rating": 8.6
+  }
+ ]
+}

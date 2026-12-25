@@ -1,0 +1,99 @@
+{
+ "id": "8016",
+ "title": "游戏开发模拟器",
+ "titleEn": "Game Dev Tycoon",
+ "detail_desc": "从车库里的两人团队起步，做外包、招程序、押宝题材，每款作品的口碑与销量都由创意和时机决定，成长感拉满。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "偏好深度策略与长期养成的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥48，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Game+Dev+Tycoon",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Game%20Dev%20Tycoon",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Game%20Dev%20Tycoon",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Game+Dev+Tycoon?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Game+Dev+Tycoon&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Game+Dev+Tycoon+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Game+Dev+Tycoon",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/game-dev-tycoon/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Game%20Dev%20Tycoon",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Game+Dev+Tycoon",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Game%20Dev%20Tycoon",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Game+Dev+Tycoon+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "94017",
+   "title": "Barotrauma",
+   "rating": 8.6
+  },
+  {
+   "id": "94019",
+   "title": "Circus Electrique",
+   "rating": 8.3
+  },
+  {
+   "id": "94008",
+   "title": "City of Gangsters",
+   "rating": 8.5
+  },
+  {
+   "id": "94018",
+   "title": "Empires of the Undergrowth",
+   "rating": 8.6
+  }
+ ]
+}

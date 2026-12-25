@@ -1,0 +1,115 @@
+{
+ "id": "zenless-zone-zero-2024",
+ "title": "绝区零",
+ "titleEn": "Zenless Zone Zero",
+ "detail_desc": "免费都市动作RPG，新潮街头题材下以切人闪避与连招取消打出爽感，委托任务与式舆防卫调查构成玩法循环，角色养成搭配明快节奏的关卡演出辨识度极高。",
+ "audiences": [
+  "偏好深度策略与长期养成的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Zenless+Zone+Zero",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Zenless%20Zone%20Zero",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Zenless%20Zone%20Zero",
+   "type": "store"
+  },
+  {
+   "label": "PlayStation Store",
+   "url": "https://store.playstation.com/zh-hans-hk/search/Zenless%20Zone%20Zero",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Zenless+Zone+Zero?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Zenless+Zone+Zero&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Zenless+Zone+Zero+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "Steam 搜索下载",
+   "url": "https://store.steampowered.com/search/?term=Zenless+Zone+Zero",
+   "type": "download"
+  },
+  {
+   "label": "App Store 下载",
+   "url": "https://www.apple.com/us/search/Zenless+Zone+Zero?src=globalnav",
+   "type": "download"
+  },
+  {
+   "label": "Google Play 下载",
+   "url": "https://play.google.com/store/search?q=Zenless+Zone+Zero&c=apps",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/zenless-zone-zero/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Zenless%20Zone%20Zero",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Zenless+Zone+Zero",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Zenless%20Zone%20Zero",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Zenless+Zone+Zero+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "undertale",
+   "title": "传说之下",
+   "rating": 9.0
+  },
+  {
+   "id": "clair-obscur-expedition-33-2025",
+   "title": "光与影：33号远征队",
+   "rating": 9.0
+  },
+  {
+   "id": "cris-tales",
+   "title": "克丽丝塔",
+   "rating": 8.6
+  },
+  {
+   "id": "5023",
+   "title": "八方旅人2",
+   "rating": 8.6
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "id": "greedfall-ii",
+ "title": "贪婪之岛2",
+ "titleEn": "GreedFall II",
+ "detail_desc": "殖民异世界的中世纪角色扮演，新主角继承债务与声望，在各派势力之间周旋，切换剑盾与火枪近距离作战，并参与动人心魄的大规模海战。",
+ "audiences": [
+  "喜欢刺激战斗与操作挑战的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥268，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=GreedFall+II",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=GreedFall%20II",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=GreedFall%20II",
+   "type": "store"
+  },
+  {
+   "label": "PlayStation Store",
+   "url": "https://store.playstation.com/zh-hans-hk/search/GreedFall%20II",
+   "type": "store"
+  },
+  {
+   "label": "Xbox 商店",
+   "url": "https://www.xbox.com/zh-CN/search?q=GreedFall%20II",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=GreedFall+II+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=GreedFall+II",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/greedfall-ii/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=GreedFall%20II",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=GreedFall+II",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=GreedFall%20II",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=GreedFall+II+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "apex-legends-mobile",
+   "title": "Apex英雄手游",
+   "rating": 8.0
+  },
+  {
+   "id": "astro-bot-rescue-mission",
+   "title": "astro Bot救援任务",
+   "rating": 8.4
+  },
+  {
+   "id": "doom-64",
+   "title": "DOOM 64",
+   "rating": 8.2
+  },
+  {
+   "id": "furi",
+   "title": "Furi",
+   "rating": 8.0
+  }
+ ]
+}

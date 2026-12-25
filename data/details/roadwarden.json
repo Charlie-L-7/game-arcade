@@ -1,0 +1,94 @@
+{
+ "id": "roadwarden",
+ "title": "护林员",
+ "titleEn": "Roadwarden",
+ "detail_desc": "以纯文字与手绘插图构成的叙事RPG，玩家扮演护林员穿越战火中的边境矿镇，一行行句子推演对话、劳作与选择，诗意的段落中藏着关于身份与归属的沉静追问。",
+ "audiences": [
+  "偏好深度策略与长期养成的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥98，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Roadwarden",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Roadwarden",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Roadwarden",
+   "type": "store"
+  },
+  {
+   "label": "Nintendo eShop",
+   "url": "https://www.nintendo.com/us/search/?q=Roadwarden",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Roadwarden+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Roadwarden",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/roadwarden/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Roadwarden",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Roadwarden",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Roadwarden",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Roadwarden+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "undertale",
+   "title": "传说之下",
+   "rating": 9.0
+  },
+  {
+   "id": "clair-obscur-expedition-33-2025",
+   "title": "光与影：33号远征队",
+   "rating": 9.0
+  },
+  {
+   "id": "cris-tales",
+   "title": "克丽丝塔",
+   "rating": 8.6
+  },
+  {
+   "id": "5023",
+   "title": "八方旅人2",
+   "rating": 8.6
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "17012",
+ "title": "失忆症：重生",
+ "titleEn": "Amnesia: Rebirth",
+ "detail_desc": "回到十九世纪法国阿尔卑斯山区，扮演唯一幸存的女医，在邪教仪式与失控村民，狭窄的迷宫式村庄和稀薄弹药让每一次夜行都靠屏息完成。",
+ "audiences": [
+  "追求紧张氛围与心理压迫感的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥268，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Amnesia+Rebirth",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Amnesia%20Rebirth",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Amnesia%20Rebirth",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Amnesia+Rebirth+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Amnesia+Rebirth",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/amnesia-rebirth/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Amnesia%20Rebirth",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Amnesia+Rebirth",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Amnesia%20Rebirth",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Amnesia+Rebirth+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "58018",
+   "title": "Alan Wake 2",
+   "rating": 9.1
+  },
+  {
+   "id": "16023",
+   "title": "R.E.P.O.",
+   "rating": 8.0
+  },
+  {
+   "id": "17009",
+   "title": "SIGNALIS",
+   "rating": 8.6
+  },
+  {
+   "id": "16021",
+   "title": "乌鸦乡村",
+   "rating": 8.6
+  }
+ ]
+}

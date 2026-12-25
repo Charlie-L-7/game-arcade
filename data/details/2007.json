@@ -1,0 +1,91 @@
+{
+ "id": "2007",
+ "title": "反恐精英：全球攻势",
+ "titleEn": "Counter-Strike: Global Offensive",
+ "detail_desc": "Valve 将反恐竞赛拓展为全球战略地图，武器经济与一击必杀机制仍旧纯粹，匹配与反外挂治理持续进化，成为全球最热门且最硬核的竞技射击底座。",
+ "audiences": [
+  "追求高分杰作的核心玩家",
+  "喜欢刺激战斗与操作挑战的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "有一定深度，但值得投入时间学习",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=CounterStrike+Global+Offensive",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=CounterStrike%20Global%20Offensive",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=CounterStrike%20Global%20Offensive",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=CounterStrike+Global+Offensive+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "Steam 搜索下载",
+   "url": "https://store.steampowered.com/search/?term=CounterStrike+Global+Offensive",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/counterstrike-global-offensive/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=CounterStrike%20Global%20Offensive",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=CounterStrike+Global+Offensive",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=CounterStrike%20Global%20Offensive",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=CounterStrike+Global+Offensive+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "91024",
+   "title": "007：初光",
+   "rating": 8.4
+  },
+  {
+   "id": "91022",
+   "title": "ARC Raiders",
+   "rating": 8.0
+  },
+  {
+   "id": "downwell",
+   "title": "Downwell",
+   "rating": 8.4
+  },
+  {
+   "id": "hotline-miami",
+   "title": "Hotline Miami",
+   "rating": 8.5
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "17019",
+ "title": "异形：突袭",
+ "titleEn": "Alien: Rogue Incursion",
+ "detail_desc": "玩家扮演被异形袭击的太空站特工，团队协作关门、铺设陷阱并用火焰喷射器抵抗酸液喷吐，VR 的临场感让 Xenomorph 的突袭彻底夺走安全感。",
+ "audiences": [
+  "追求紧张氛围与心理压迫感的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作定价约 ¥258，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Alien+Rogue+Incursion+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://www.google.com/search?q=Alien+Rogue+Incursion+official+site+game",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/alien-rogue-incursion/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Alien%20Rogue%20Incursion",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Alien+Rogue+Incursion",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Alien%20Rogue%20Incursion",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Alien+Rogue+Incursion+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "58018",
+   "title": "Alan Wake 2",
+   "rating": 9.1
+  },
+  {
+   "id": "16023",
+   "title": "R.E.P.O.",
+   "rating": 8.0
+  },
+  {
+   "id": "17009",
+   "title": "SIGNALIS",
+   "rating": 8.6
+  },
+  {
+   "id": "16021",
+   "title": "乌鸦乡村",
+   "rating": 8.6
+  }
+ ]
+}

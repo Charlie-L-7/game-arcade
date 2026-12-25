@@ -1,0 +1,99 @@
+{
+ "id": "hellblade-senua-sacrifice",
+ "title": "Hellblade：修女莎努亚的献祭",
+ "titleEn": "Hellblade: Senua's Sacrifice",
+ "detail_desc": "扮演凯尔特女战士希努在崩塌的精神幻境中持剑战斗，以神话符文与回响对抗盘旋不去的恶魔低语，在战斗间隙追寻失踪儿子的下落，强烈视听演出带来窒息般的沉浸感。",
+ "audiences": [
+  "喜欢刺激战斗与操作挑战的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥198，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Hellblade+Senuas+Sacrifice",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Hellblade%20Senuas%20Sacrifice",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Hellblade%20Senuas%20Sacrifice",
+   "type": "store"
+  },
+  {
+   "label": "PlayStation Store",
+   "url": "https://store.playstation.com/zh-hans-hk/search/Hellblade%20Senuas%20Sacrifice",
+   "type": "store"
+  },
+  {
+   "label": "Xbox 商店",
+   "url": "https://www.xbox.com/zh-CN/search?q=Hellblade%20Senuas%20Sacrifice",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Hellblade+Senuas+Sacrifice+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Hellblade+Senuas+Sacrifice",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/hellblade-senuas-sacrifice/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Hellblade%20Senuas%20Sacrifice",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Hellblade+Senuas+Sacrifice",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Hellblade%20Senuas%20Sacrifice",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Hellblade+Senuas+Sacrifice+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "apex-legends-mobile",
+   "title": "Apex英雄手游",
+   "rating": 8.0
+  },
+  {
+   "id": "astro-bot-rescue-mission",
+   "title": "astro Bot救援任务",
+   "rating": 8.4
+  },
+  {
+   "id": "doom-64",
+   "title": "DOOM 64",
+   "rating": 8.2
+  },
+  {
+   "id": "furi",
+   "title": "Furi",
+   "rating": 8.0
+  }
+ ]
+}

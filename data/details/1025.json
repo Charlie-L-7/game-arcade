@@ -1,0 +1,89 @@
+{
+ "id": "1025",
+ "title": "街头霸王6",
+ "titleEn": "Street Fighter 6",
+ "detail_desc": "街头霸王6引入现代与经典双模式，Drive系统把资源管理与进攻时机结合，连段确取消却仍有深度，Battle Hub的线上对战与World Tour自定义角色吸引大量新玩家。",
+ "audiences": [
+  "喜欢刺激战斗与操作挑战的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥328，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Street+Fighter+6",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Street%20Fighter%206",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Street%20Fighter%206",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Street+Fighter+6+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Street+Fighter+6",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/street-fighter-6/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Street%20Fighter%206",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Street+Fighter+6",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Street%20Fighter%206",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Street+Fighter+6+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "apex-legends-mobile",
+   "title": "Apex英雄手游",
+   "rating": 8.0
+  },
+  {
+   "id": "astro-bot-rescue-mission",
+   "title": "astro Bot救援任务",
+   "rating": 8.4
+  },
+  {
+   "id": "doom-64",
+   "title": "DOOM 64",
+   "rating": 8.2
+  },
+  {
+   "id": "furi",
+   "title": "Furi",
+   "rating": 8.0
+  }
+ ]
+}

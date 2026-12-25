@@ -1,0 +1,90 @@
+{
+ "id": "30018",
+ "title": "香肠派对",
+ "titleEn": "Sausage Man",
+ "detail_desc": "卡通香肠造型的轻量级大逃杀手游，武器与载具节奏明快，低门槛的落地即战让它在移动端迅速走红。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "喜欢 PVP 对抗与团队协作的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Sausage+Man?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Sausage+Man&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Sausage+Man+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "App Store 下载",
+   "url": "https://www.apple.com/us/search/Sausage+Man?src=globalnav",
+   "type": "download"
+  },
+  {
+   "label": "Google Play 下载",
+   "url": "https://play.google.com/store/search?q=Sausage+Man&c=apps",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/sausage-man/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Sausage%20Man",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Sausage+Man",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Sausage%20Man",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Sausage+Man+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "49004",
+   "title": "Apex英雄",
+   "rating": 8.4
+  },
+  {
+   "id": "65025",
+   "title": "GTA 6",
+   "rating": 8.7
+  },
+  {
+   "id": "49015",
+   "title": "云顶之弈",
+   "rating": 8.6
+  },
+  {
+   "id": "30021",
+   "title": "光遇",
+   "rating": 8.5
+  }
+ ]
+}

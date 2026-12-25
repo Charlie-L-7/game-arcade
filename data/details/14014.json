@@ -1,0 +1,74 @@
+{
+ "id": "14014",
+ "title": "德美奥",
+ "titleEn": "Demeo",
+ "detail_desc": "把桌上战棋搬进头显的混合现实解谜，玩家要俯身观察棋盘、手指抓取卡牌并喊出指令下达，配合队友的判断完成回合，真实桌面与虚拟战场叠在一起。",
+ "audiences": [
+  "喜欢轻松解谜与探索的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作定价约 ¥198，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Demeo+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://www.google.com/search?q=Demeo+official+site+game",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/demeo/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Demeo",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Demeo",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Demeo",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Demeo+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "73004",
+   "title": "Inside",
+   "rating": 9.0
+  },
+  {
+   "id": "97020",
+   "title": "三伏",
+   "rating": 8.2
+  },
+  {
+   "id": "39004",
+   "title": "不可解花园",
+   "rating": 8.0
+  },
+  {
+   "id": "39010",
+   "title": "东方达西",
+   "rating": 8.0
+  }
+ ]
+}

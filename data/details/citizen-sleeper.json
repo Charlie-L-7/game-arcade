@@ -1,0 +1,104 @@
+{
+ "id": "citizen-sleeper",
+ "title": "公民沉睡者",
+ "titleEn": "Citizen Sleeper",
+ "detail_desc": "扮演逃出巨型企业控制的克隆体，在太空站靠掷骰分配技能维生，抛硬币定生死，身份与人际关系构成独特骰子叙事。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "偏好深度策略与长期养成的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥78，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Citizen+Sleeper",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Citizen%20Sleeper",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Citizen%20Sleeper",
+   "type": "store"
+  },
+  {
+   "label": "PlayStation Store",
+   "url": "https://store.playstation.com/zh-hans-hk/search/Citizen%20Sleeper",
+   "type": "store"
+  },
+  {
+   "label": "Xbox 商店",
+   "url": "https://www.xbox.com/zh-CN/search?q=Citizen%20Sleeper",
+   "type": "store"
+  },
+  {
+   "label": "Nintendo eShop",
+   "url": "https://www.nintendo.com/us/search/?q=Citizen%20Sleeper",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Citizen+Sleeper+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Citizen+Sleeper",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/citizen-sleeper/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Citizen%20Sleeper",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Citizen+Sleeper",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Citizen%20Sleeper",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Citizen+Sleeper+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "undertale",
+   "title": "传说之下",
+   "rating": 9.0
+  },
+  {
+   "id": "clair-obscur-expedition-33-2025",
+   "title": "光与影：33号远征队",
+   "rating": 9.0
+  },
+  {
+   "id": "cris-tales",
+   "title": "克丽丝塔",
+   "rating": 8.6
+  },
+  {
+   "id": "5023",
+   "title": "八方旅人2",
+   "rating": 8.6
+  }
+ ]
+}

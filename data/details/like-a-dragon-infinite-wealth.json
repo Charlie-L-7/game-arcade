@@ -1,0 +1,104 @@
+{
+ "id": "like-a-dragon-infinite-wealth",
+ "title": "如龙8",
+ "titleEn": "Like a Dragon: Infinite Wealth",
+ "detail_desc": "从关东冲绳到夏威夷，SEGA 招牌 JRPG 迎来最终章，新职业合流与自由组队延续到系列后续，拳皇小游戏与据点经营让岛屿探索充满生活气息。",
+ "audiences": [
+  "偏好深度策略与长期养成的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥328，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Like+a+Dragon+Infinite+Wealth",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Like%20a%20Dragon%20Infinite%20Wealth",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Like%20a%20Dragon%20Infinite%20Wealth",
+   "type": "store"
+  },
+  {
+   "label": "PlayStation Store",
+   "url": "https://store.playstation.com/zh-hans-hk/search/Like%20a%20Dragon%20Infinite%20Wealth",
+   "type": "store"
+  },
+  {
+   "label": "Xbox 商店",
+   "url": "https://www.xbox.com/zh-CN/search?q=Like%20a%20Dragon%20Infinite%20Wealth",
+   "type": "store"
+  },
+  {
+   "label": "Nintendo eShop",
+   "url": "https://www.nintendo.com/us/search/?q=Like%20a%20Dragon%20Infinite%20Wealth",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Like+a+Dragon+Infinite+Wealth+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Like+a+Dragon+Infinite+Wealth",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/like-a-dragon-infinite-wealth/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Like%20a%20Dragon%20Infinite%20Wealth",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Like+a+Dragon+Infinite+Wealth",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Like%20a%20Dragon%20Infinite%20Wealth",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Like+a+Dragon+Infinite+Wealth+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "undertale",
+   "title": "传说之下",
+   "rating": 9.0
+  },
+  {
+   "id": "clair-obscur-expedition-33-2025",
+   "title": "光与影：33号远征队",
+   "rating": 9.0
+  },
+  {
+   "id": "cris-tales",
+   "title": "克丽丝塔",
+   "rating": 8.6
+  },
+  {
+   "id": "5023",
+   "title": "八方旅人2",
+   "rating": 8.6
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "14007",
+ "title": "我期待你死",
+ "titleEn": "I Expect You To Die",
+ "detail_desc": "戴上头显就化身身陷敌方总部的特工，玩家要在车厢、办公室与密室中翻找道具、破解密码锁，偷偷记下撤离路线，一旦被守卫发现便要从头再来。",
+ "audiences": [
+  "喜欢轻松解谜与探索的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作定价约 ¥168，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=I+Expect+You+To+Die",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=I%20Expect%20You%20To%20Die",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=I%20Expect%20You%20To%20Die",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=I+Expect+You+To+Die+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=I+Expect+You+To+Die",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/i-expect-you-to-die/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=I%20Expect%20You%20To%20Die",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=I+Expect+You+To+Die",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=I%20Expect%20You%20To%20Die",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=I+Expect+You+To+Die+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "73004",
+   "title": "Inside",
+   "rating": 9.0
+  },
+  {
+   "id": "97020",
+   "title": "三伏",
+   "rating": 8.2
+  },
+  {
+   "id": "39004",
+   "title": "不可解花园",
+   "rating": 8.0
+  },
+  {
+   "id": "39010",
+   "title": "东方达西",
+   "rating": 8.0
+  }
+ ]
+}

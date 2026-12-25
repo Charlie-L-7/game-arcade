@@ -1,0 +1,89 @@
+{
+ "id": "9014",
+ "title": "雾锁王国",
+ "titleEn": "Enshrouded",
+ "detail_desc": "穿越毒雾大陆占领前哨基地，锻造装备收服同伴，建造系统与类魂战斗并存，自由度高但装备成长偏慢，兼顾两种乐趣却略显割裂。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "偏好深度策略与长期养成的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥198，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Enshrouded",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Enshrouded",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Enshrouded",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Enshrouded+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Enshrouded",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/enshrouded/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Enshrouded",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Enshrouded",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Enshrouded",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Enshrouded+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "94017",
+   "title": "Barotrauma",
+   "rating": 8.6
+  },
+  {
+   "id": "94019",
+   "title": "Circus Electrique",
+   "rating": 8.3
+  },
+  {
+   "id": "94008",
+   "title": "City of Gangsters",
+   "rating": 8.5
+  },
+  {
+   "id": "94018",
+   "title": "Empires of the Undergrowth",
+   "rating": 8.6
+  }
+ ]
+}

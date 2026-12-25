@@ -1,0 +1,99 @@
+{
+ "id": "18019",
+ "title": "暗影格斗3",
+ "titleEn": "Shadow Fight 3",
+ "detail_desc": "横版卷轴动作闯关，武器与护甲的组合决定连段风格与生存能力。无尽模式与公会体系支撑长线留存，触屏操作经过多轮优化，是移动端最长寿的格斗类作品之一。",
+ "audiences": [
+  "喜欢刺激战斗与操作挑战的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作定价约 ¥68，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Shadow+Fight+3",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Shadow%20Fight%203",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Shadow%20Fight%203",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Shadow+Fight+3?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Shadow+Fight+3&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Shadow+Fight+3+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Shadow+Fight+3",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/shadow-fight-3/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Shadow%20Fight%203",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Shadow+Fight+3",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Shadow%20Fight%203",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Shadow+Fight+3+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "99023",
+   "title": "2XKO",
+   "rating": 8.0
+  },
+  {
+   "id": "99004",
+   "title": "ARMS",
+   "rating": 8.0
+  },
+  {
+   "id": "19011",
+   "title": "EA Sports UFC 4",
+   "rating": 8.0
+  },
+  {
+   "id": "59024",
+   "title": "JOJO的奇妙冒险 全明星战斗R",
+   "rating": 8.6
+  }
+ ]
+}

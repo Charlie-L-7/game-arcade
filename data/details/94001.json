@@ -1,0 +1,89 @@
+{
+ "id": "94001",
+ "title": "安诺 2205",
+ "titleEn": "Anno 2205",
+ "detail_desc": "科幻版城市建造，玩家在轨道环带上规划生产链与居民区，用能源、贸易与外交拓展殖民地，规模与物流效率决定星球工业能否持续运转。",
+ "audiences": [
+  "偏好深度策略与长期养成的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作定价约 ¥268，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Anno+2205",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Anno%202205",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Anno%202205",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Anno+2205+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Anno+2205",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/anno-2205/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Anno%202205",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Anno+2205",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Anno%202205",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Anno+2205+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "94017",
+   "title": "Barotrauma",
+   "rating": 8.6
+  },
+  {
+   "id": "94019",
+   "title": "Circus Electrique",
+   "rating": 8.3
+  },
+  {
+   "id": "94008",
+   "title": "City of Gangsters",
+   "rating": 8.5
+  },
+  {
+   "id": "94018",
+   "title": "Empires of the Undergrowth",
+   "rating": 8.6
+  }
+ ]
+}

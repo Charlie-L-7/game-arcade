@@ -1,0 +1,99 @@
+{
+ "id": "36007",
+ "title": "模拟农场",
+ "titleEn": "Farming Simulator",
+ "detail_desc": "开着拖拉机与联合收割机耕种数十种作物、饲养牲畜并扩建设施，昼夜与季节循环贴近现实，多人同屏合作让农场经营充满烟火气。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "偏好深度策略与长期养成的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥198，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Farming+Simulator",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Farming%20Simulator",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Farming%20Simulator",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Farming+Simulator?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Farming+Simulator&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Farming+Simulator+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Farming+Simulator",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/farming-simulator/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Farming%20Simulator",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Farming+Simulator",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Farming%20Simulator",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Farming+Simulator+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "94017",
+   "title": "Barotrauma",
+   "rating": 8.6
+  },
+  {
+   "id": "94019",
+   "title": "Circus Electrique",
+   "rating": 8.3
+  },
+  {
+   "id": "94008",
+   "title": "City of Gangsters",
+   "rating": 8.5
+  },
+  {
+   "id": "94018",
+   "title": "Empires of the Undergrowth",
+   "rating": 8.6
+  }
+ ]
+}

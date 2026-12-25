@@ -1,0 +1,99 @@
+{
+ "id": "resident-evil-village-shadows-of-rose",
+ "title": "生化危机：村庄 - 罗斯的阴影",
+ "titleEn": "Resident Evil Village: Shadows of Rose",
+ "detail_desc": "《生化危机：村庄》的独立剧情扩展，讲述女记者 Rose 调查一座被诅咒的欧式庄园，与前作主线共享世界观，狼人变身与猎魔人机制在短流程中完整呈现。",
+ "audiences": [
+  "喜欢刺激战斗与操作挑战的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥168，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 商店",
+   "url": "https://store.steampowered.com/app/1196600/",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Resident%20Evil%20Village%20Shadows%20of%20Rose",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Resident%20Evil%20Village%20Shadows%20of%20Rose",
+   "type": "store"
+  },
+  {
+   "label": "PlayStation Store",
+   "url": "https://store.playstation.com/zh-hans-hk/search/Resident%20Evil%20Village%20Shadows%20of%20Rose",
+   "type": "store"
+  },
+  {
+   "label": "Xbox 商店",
+   "url": "https://www.xbox.com/zh-CN/search?q=Resident%20Evil%20Village%20Shadows%20of%20Rose",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Resident+Evil+Village+Shadows+of+Rose+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/app/1196600/",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/resident-evil-village-shadows-of-rose/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Resident%20Evil%20Village%20Shadows%20of%20Rose",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Resident+Evil+Village+Shadows+of+Rose",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Resident%20Evil%20Village%20Shadows%20of%20Rose",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Resident+Evil+Village+Shadows+of+Rose+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "91024",
+   "title": "007：初光",
+   "rating": 8.4
+  },
+  {
+   "id": "91022",
+   "title": "ARC Raiders",
+   "rating": 8.0
+  },
+  {
+   "id": "downwell",
+   "title": "Downwell",
+   "rating": 8.4
+  },
+  {
+   "id": "hotline-miami",
+   "title": "Hotline Miami",
+   "rating": 8.5
+  }
+ ]
+}

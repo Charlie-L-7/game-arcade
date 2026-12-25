@@ -1,0 +1,99 @@
+{
+ "id": "turbo-overkill",
+ "title": "涡轮超杀",
+ "titleEn": "Turbo Overkill",
+ "detail_desc": "复刻八九十年代街机风格的跑轰射击，玩家操纵连环杀手一路狂奔，用霰弹枪、爆裂枪与旋转电锯横扫成群敌人，肌肉感操作与血腥爆破带来纯粹爽感。",
+ "audiences": [
+  "喜欢刺激战斗与操作挑战的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥45，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Turbo+Overkill",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Turbo%20Overkill",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Turbo%20Overkill",
+   "type": "store"
+  },
+  {
+   "label": "Xbox 商店",
+   "url": "https://www.xbox.com/zh-CN/search?q=Turbo%20Overkill",
+   "type": "store"
+  },
+  {
+   "label": "Nintendo eShop",
+   "url": "https://www.nintendo.com/us/search/?q=Turbo%20Overkill",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Turbo+Overkill+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Turbo+Overkill",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/turbo-overkill/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Turbo%20Overkill",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Turbo+Overkill",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Turbo%20Overkill",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Turbo+Overkill+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "91024",
+   "title": "007：初光",
+   "rating": 8.4
+  },
+  {
+   "id": "91022",
+   "title": "ARC Raiders",
+   "rating": 8.0
+  },
+  {
+   "id": "downwell",
+   "title": "Downwell",
+   "rating": 8.4
+  },
+  {
+   "id": "hotline-miami",
+   "title": "Hotline Miami",
+   "rating": 8.5
+  }
+ ]
+}

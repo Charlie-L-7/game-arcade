@@ -1,0 +1,89 @@
+{
+ "id": "3017",
+ "title": "赛博朋克2077：往日之影",
+ "titleEn": "Cyberpunk 2077: Phantom Liberty",
+ "detail_desc": "赛博朋克2077的大型资料片，潜入空降基地争夺黑墙技术，主线继续讲述强尼银手的故事，战斗节奏更爽快，并加入摩托载具与武器深度改装系统。",
+ "audiences": [
+  "喜欢刺激战斗与操作挑战的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥268，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 商店",
+   "url": "https://store.steampowered.com/app/1091500/",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Cyberpunk%202077%20Phantom%20Liberty",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Cyberpunk%202077%20Phantom%20Liberty",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Cyberpunk+2077+Phantom+Liberty+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/app/1091500/",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/cyberpunk-2077-phantom-liberty/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Cyberpunk%202077%20Phantom%20Liberty",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Cyberpunk+2077+Phantom+Liberty",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Cyberpunk%202077%20Phantom%20Liberty",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Cyberpunk+2077+Phantom+Liberty+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "91024",
+   "title": "007：初光",
+   "rating": 8.4
+  },
+  {
+   "id": "91022",
+   "title": "ARC Raiders",
+   "rating": 8.0
+  },
+  {
+   "id": "downwell",
+   "title": "Downwell",
+   "rating": 8.4
+  },
+  {
+   "id": "hotline-miami",
+   "title": "Hotline Miami",
+   "rating": 8.5
+  }
+ ]
+}

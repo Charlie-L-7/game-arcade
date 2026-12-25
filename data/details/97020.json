@@ -1,0 +1,89 @@
+{
+ "id": "97020",
+ "title": "三伏",
+ "titleEn": "The Rewinder: Three Days",
+ "detail_desc": "以上世纪九十年代山城为背景的中式民俗悬疑解谜，玩家扮演调查记者走访旧案，在邪教传闻与线索堆叠中揪出幕后真凶。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "喜欢轻松解谜与探索的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥48，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=The+Rewinder+Three+Days",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=The%20Rewinder%20Three%20Days",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=The%20Rewinder%20Three%20Days",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=The+Rewinder+Three+Days+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=The+Rewinder+Three+Days",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/the-rewinder-three-days/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=The%20Rewinder%20Three%20Days",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=The+Rewinder+Three+Days",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=The%20Rewinder%20Three%20Days",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=The+Rewinder+Three+Days+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "73004",
+   "title": "Inside",
+   "rating": 9.0
+  },
+  {
+   "id": "39004",
+   "title": "不可解花园",
+   "rating": 8.0
+  },
+  {
+   "id": "39010",
+   "title": "东方达西",
+   "rating": 8.0
+  },
+  {
+   "id": "39001",
+   "title": "八方旅人",
+   "rating": 9.0
+  }
+ ]
+}

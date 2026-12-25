@@ -1,0 +1,89 @@
+{
+ "id": "40015",
+ "title": "火炬之光",
+ "titleEn": "Torchlight",
+ "detail_desc": "暗黑破坏神式刷宝体验的动作角色扮演网状作品，赛季制重置与职业build深度让小众玩家长线投入。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "喜欢大型多人在线与社交的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作定价约 ¥68，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Torchlight",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Torchlight",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Torchlight",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Torchlight+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Torchlight",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/torchlight/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Torchlight",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Torchlight",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Torchlight",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Torchlight+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "79009",
+   "title": "一梦江湖",
+   "rating": 8.0
+  },
+  {
+   "id": "26018",
+   "title": "倩女幽魂",
+   "rating": 8.0
+  },
+  {
+   "id": "27016",
+   "title": "冒险岛枫之传说",
+   "rating": 8.2
+  },
+  {
+   "id": "26006",
+   "title": "剑灵",
+   "rating": 8.3
+  }
+ ]
+}

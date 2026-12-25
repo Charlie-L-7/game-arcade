@@ -1,0 +1,110 @@
+{
+ "id": "63022",
+ "title": "鸣潮",
+ "titleEn": "Wuthering Waves",
+ "detail_desc": "库洛游戏打造的开放世界动作MMO，跨区域探索与四人编队战斗并重，末世科幻设定搭配高完成度场景与动画演出，收获全球玩家关注。",
+ "audiences": [
+  "喜欢大型多人在线与社交的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Wuthering+Waves",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Wuthering%20Waves",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Wuthering%20Waves",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Wuthering+Waves?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Wuthering+Waves&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Wuthering+Waves+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "Steam 搜索下载",
+   "url": "https://store.steampowered.com/search/?term=Wuthering+Waves",
+   "type": "download"
+  },
+  {
+   "label": "App Store 下载",
+   "url": "https://www.apple.com/us/search/Wuthering+Waves?src=globalnav",
+   "type": "download"
+  },
+  {
+   "label": "Google Play 下载",
+   "url": "https://play.google.com/store/search?q=Wuthering+Waves&c=apps",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/wuthering-waves/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Wuthering%20Waves",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Wuthering+Waves",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Wuthering%20Waves",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Wuthering+Waves+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "79009",
+   "title": "一梦江湖",
+   "rating": 8.0
+  },
+  {
+   "id": "26018",
+   "title": "倩女幽魂",
+   "rating": 8.0
+  },
+  {
+   "id": "27016",
+   "title": "冒险岛枫之传说",
+   "rating": 8.2
+  },
+  {
+   "id": "26006",
+   "title": "剑灵",
+   "rating": 8.3
+  }
+ ]
+}

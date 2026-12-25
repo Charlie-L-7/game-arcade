@@ -1,0 +1,110 @@
+{
+ "id": "60002",
+ "title": "JJ斗地主",
+ "titleEn": "JJ Dou Dizhu",
+ "detail_desc": "竞技世界主打的斗地主竞技平台，提供经典与癞子等多元玩法，段位体系与线上赛事奖金吸引大量玩家，房间匹配与赛后复盘提升对抗体验。",
+ "audiences": [
+  "喜欢策略卡牌与桌面游戏的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=JJ+Dou+Dizhu",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=JJ%20Dou%20Dizhu",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=JJ%20Dou%20Dizhu",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/JJ+Dou+Dizhu?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=JJ+Dou+Dizhu&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=JJ+Dou+Dizhu+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "Steam 搜索下载",
+   "url": "https://store.steampowered.com/search/?term=JJ+Dou+Dizhu",
+   "type": "download"
+  },
+  {
+   "label": "App Store 下载",
+   "url": "https://www.apple.com/us/search/JJ+Dou+Dizhu?src=globalnav",
+   "type": "download"
+  },
+  {
+   "label": "Google Play 下载",
+   "url": "https://play.google.com/store/search?q=JJ+Dou+Dizhu&c=apps",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/jj-dou-dizhu/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=JJ%20Dou%20Dizhu",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=JJ+Dou+Dizhu",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=JJ%20Dou%20Dizhu",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=JJ+Dou+Dizhu+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "20019",
+   "title": "七大奇迹：对决",
+   "rating": 8.4
+  },
+  {
+   "id": "60008",
+   "title": "万智牌：竞技场",
+   "rating": 8.3
+  },
+  {
+   "id": "44010",
+   "title": "三国杀",
+   "rating": 8.1
+  },
+  {
+   "id": "21015",
+   "title": "卡卡颂",
+   "rating": 8.0
+  }
+ ]
+}

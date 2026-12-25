@@ -1,0 +1,99 @@
+{
+ "id": "78024",
+ "title": "机甲破晓",
+ "titleEn": "Mecha BREAK",
+ "detail_desc": "驾驶可变形机甲进行快节奏多人对战，模块化拼装随时改写机体结构，抽取养成与轻量操作让它在跨端市场快速铺开。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "喜欢自由建造与创造的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作定价约 ¥98，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Mecha+BREAK",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Mecha%20BREAK",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Mecha%20BREAK",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Mecha+BREAK?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Mecha+BREAK&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Mecha+BREAK+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Mecha+BREAK",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/mecha-break/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Mecha%20BREAK",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Mecha+BREAK",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Mecha%20BREAK",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Mecha+BREAK+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "25013",
+   "title": "Empyrion：银河幸存者",
+   "rating": 8.0
+  },
+  {
+   "id": "78025",
+   "title": "Hytale",
+   "rating": 8.6
+  },
+  {
+   "id": "78023",
+   "title": "PEAK",
+   "rating": 8.0
+  },
+  {
+   "id": "25006",
+   "title": "shapez",
+   "rating": 8.6
+  }
+ ]
+}

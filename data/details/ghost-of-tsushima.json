@@ -1,0 +1,94 @@
+{
+ "id": "ghost-of-tsushima",
+ "title": "幽灵线：东京",
+ "titleEn": "Ghost of Tsushima",
+ "detail_desc": "以镰仓为舞台的开放世界动作作品，影以风之呼吸与工具探索岛屿，构图与配乐处处致敬黑泽明，还能切换黑白电影画面。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "喜欢刺激战斗与操作挑战的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥298，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Ghost+of+Tsushima",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Ghost%20of%20Tsushima",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Ghost%20of%20Tsushima",
+   "type": "store"
+  },
+  {
+   "label": "PlayStation Store",
+   "url": "https://store.playstation.com/zh-hans-hk/search/Ghost%20of%20Tsushima",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Ghost+of+Tsushima+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Ghost+of+Tsushima",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/ghost-of-tsushima/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Ghost%20of%20Tsushima",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Ghost+of+Tsushima",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Ghost%20of%20Tsushima",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Ghost+of+Tsushima+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "apex-legends-mobile",
+   "title": "Apex英雄手游",
+   "rating": 8.0
+  },
+  {
+   "id": "astro-bot-rescue-mission",
+   "title": "astro Bot救援任务",
+   "rating": 8.4
+  },
+  {
+   "id": "doom-64",
+   "title": "DOOM 64",
+   "rating": 8.2
+  },
+  {
+   "id": "furi",
+   "title": "Furi",
+   "rating": 8.0
+  }
+ ]
+}

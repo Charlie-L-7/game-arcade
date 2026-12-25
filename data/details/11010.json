@@ -1,0 +1,89 @@
+{
+ "id": "11010",
+ "title": "公路生死",
+ "titleEn": "Road Redemption",
+ "detail_desc": "程序生成大地图上的废土机车生存竞速，玩家驾驶改装摩托车在随机聚落间狂奔接单，用载具对撞解决拦路匪帮，死亡后损失装备重新上路。",
+ "audiences": [
+  "体育迷与竞速爱好者"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥98，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Road+Redemption",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Road%20Redemption",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Road%20Redemption",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Road+Redemption+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Road+Redemption",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/road-redemption/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Road%20Redemption",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Road+Redemption",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Road%20Redemption",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Road+Redemption+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "10009",
+   "title": "Automobilista 2",
+   "rating": 8.0
+  },
+  {
+   "id": "37015",
+   "title": "EA Sports FC 24",
+   "rating": 8.4
+  },
+  {
+   "id": "71001",
+   "title": "F1 2015",
+   "rating": 8.4
+  },
+  {
+   "id": "71004",
+   "title": "F1 2016",
+   "rating": 8.5
+  }
+ ]
+}

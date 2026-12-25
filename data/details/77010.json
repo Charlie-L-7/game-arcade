@@ -1,0 +1,89 @@
+{
+ "id": "77010",
+ "title": "塞尔达传说：执行者之音",
+ "titleEn": "Cadence of Hyrule",
+ "detail_desc": "把塞尔达像素元素塞进节奏 roguelike，砍盾、射箭、换装的节奏动作与冒险模式并行，把海拉鲁的探索感转化成鼓点上的精准操作。",
+ "audiences": [
+  "音乐游戏爱好者与节奏感强的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥168，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Cadence+of+Hyrule",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Cadence%20of%20Hyrule",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Cadence%20of%20Hyrule",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Cadence+of+Hyrule+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Cadence+of+Hyrule",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/cadence-of-hyrule/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Cadence%20of%20Hyrule",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Cadence+of+Hyrule",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Cadence%20of%20Hyrule",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Cadence+of+Hyrule+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "77004",
+   "title": "Arcaea",
+   "rating": 9.0
+  },
+  {
+   "id": "77016",
+   "title": "BPM：每分钟子弹",
+   "rating": 8.2
+  },
+  {
+   "id": "77005",
+   "title": "Cytus",
+   "rating": 8.6
+  },
+  {
+   "id": "23012",
+   "title": "Cytus II",
+   "rating": 8.4
+  }
+ ]
+}

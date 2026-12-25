@@ -1,0 +1,89 @@
+{
+ "id": "18021",
+ "title": "以太之息",
+ "titleEn": "Rivals of Aether",
+ "detail_desc": "横版火焰纹章式的独立格斗作品，回合计数与必杀蓄力构成博弈核心。武器掉落与地形场景影响走向，编辑器支持自制角色，在小众圈层获得极高口碑。",
+ "audiences": [
+  "喜欢刺激战斗与操作挑战的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作定价约 ¥68，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Rivals+of+Aether",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Rivals%20of%20Aether",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Rivals%20of%20Aether",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Rivals+of+Aether+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Rivals+of+Aether",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/rivals-of-aether/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Rivals%20of%20Aether",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Rivals+of+Aether",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Rivals%20of%20Aether",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Rivals+of+Aether+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "99023",
+   "title": "2XKO",
+   "rating": 8.0
+  },
+  {
+   "id": "99004",
+   "title": "ARMS",
+   "rating": 8.0
+  },
+  {
+   "id": "19011",
+   "title": "EA Sports UFC 4",
+   "rating": 8.0
+  },
+  {
+   "id": "59024",
+   "title": "JOJO的奇妙冒险 全明星战斗R",
+   "rating": 8.6
+  }
+ ]
+}

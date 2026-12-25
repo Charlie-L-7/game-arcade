@@ -1,0 +1,85 @@
+{
+ "id": "86017",
+ "title": "集合啦！动物森友会",
+ "titleEn": "Animal Crossing: New Horizons",
+ "detail_desc": "卡通风格生活模拟经营，扩建岛屿、布置家具与设计穿搭，通过日常劳作与邻里互访经营属于自己的小天地。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "追求高分杰作的核心玩家",
+  "偏好深度策略与长期养成的玩家"
+ ],
+ "difficulty": "有一定深度，但值得投入时间学习",
+ "price_info": "本作定价约 ¥298，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Animal+Crossing+New+Horizons?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Animal+Crossing+New+Horizons&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Animal+Crossing+New+Horizons+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://www.apple.com/us/search/Animal+Crossing+New+Horizons?src=globalnav",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/animal-crossing-new-horizons/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Animal%20Crossing%20New%20Horizons",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Animal+Crossing+New+Horizons",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Animal%20Crossing%20New%20Horizons",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Animal+Crossing+New+Horizons+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "94017",
+   "title": "Barotrauma",
+   "rating": 8.6
+  },
+  {
+   "id": "94019",
+   "title": "Circus Electrique",
+   "rating": 8.3
+  },
+  {
+   "id": "94008",
+   "title": "City of Gangsters",
+   "rating": 8.5
+  },
+  {
+   "id": "94018",
+   "title": "Empires of the Undergrowth",
+   "rating": 8.6
+  }
+ ]
+}

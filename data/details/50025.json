@@ -1,0 +1,89 @@
+{
+ "id": "50025",
+ "title": "死亡搁浅3：彼岸",
+ "titleEn": "Death Stranding 3: On the Beach",
+ "detail_desc": "山姆在新地图中跋涉送货，地形跋涉与负重平衡构成独特节奏，跨越沟壑的绳索与滑板维持动作手感，连接各地居民的故事延续系列主题。",
+ "audiences": [
+  "喜欢刺激战斗与操作挑战的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥328，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 商店",
+   "url": "https://store.steampowered.com/app/1190460/",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Death%20Stranding%203%20On%20the%20Beach",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Death%20Stranding%203%20On%20the%20Beach",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Death+Stranding+3+On+the+Beach+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/app/1190460/",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/death-stranding-3-on-the-beach/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Death%20Stranding%203%20On%20the%20Beach",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Death+Stranding+3+On+the+Beach",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Death%20Stranding%203%20On%20the%20Beach",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Death+Stranding+3+On+the+Beach+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "apex-legends-mobile",
+   "title": "Apex英雄手游",
+   "rating": 8.0
+  },
+  {
+   "id": "astro-bot-rescue-mission",
+   "title": "astro Bot救援任务",
+   "rating": 8.4
+  },
+  {
+   "id": "doom-64",
+   "title": "DOOM 64",
+   "rating": 8.2
+  },
+  {
+   "id": "furi",
+   "title": "Furi",
+   "rating": 8.0
+  }
+ ]
+}

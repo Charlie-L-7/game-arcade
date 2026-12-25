@@ -1,0 +1,89 @@
+{
+ "id": "51005",
+ "title": "全境封锁",
+ "titleEn": "Tom Clancy's The Division",
+ "detail_desc": "病毒爆发后的纽约被封锁，幸存特工在曼哈顿街头与流寇火并，第三人称枪战配合天际线跑酷与装备掉落体系带来持续刷取快感。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "喜欢刺激战斗与操作挑战的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作定价约 ¥298，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 商店",
+   "url": "https://store.steampowered.com/app/365590/",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Tom%20Clancys%20The%20Division",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Tom%20Clancys%20The%20Division",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Tom+Clancys+The+Division+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/app/365590/",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/tom-clancys-the-division/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Tom%20Clancys%20The%20Division",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Tom+Clancys+The+Division",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Tom%20Clancys%20The%20Division",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Tom+Clancys+The+Division+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "91024",
+   "title": "007：初光",
+   "rating": 8.4
+  },
+  {
+   "id": "91022",
+   "title": "ARC Raiders",
+   "rating": 8.0
+  },
+  {
+   "id": "downwell",
+   "title": "Downwell",
+   "rating": 8.4
+  },
+  {
+   "id": "hotline-miami",
+   "title": "Hotline Miami",
+   "rating": 8.5
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "97001",
+ "title": "请别碰任何东西",
+ "titleEn": "Please, Don't Touch Anything",
+ "detail_desc": "一款侦探向像素解谜游戏，你是深夜便利店的值班店员，面对形迹可疑的客人只能通过观察与判断做出反应，一步步揭开连环案件背后的真相。",
+ "audiences": [
+  "喜欢轻松解谜与探索的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥48，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Please+Dont+Touch+Anything",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Please%20Dont%20Touch%20Anything",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Please%20Dont%20Touch%20Anything",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Please+Dont+Touch+Anything+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Please+Dont+Touch+Anything",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/please-dont-touch-anything/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Please%20Dont%20Touch%20Anything",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Please+Dont+Touch+Anything",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Please%20Dont%20Touch%20Anything",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Please+Dont+Touch+Anything+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "73004",
+   "title": "Inside",
+   "rating": 9.0
+  },
+  {
+   "id": "97020",
+   "title": "三伏",
+   "rating": 8.2
+  },
+  {
+   "id": "39004",
+   "title": "不可解花园",
+   "rating": 8.0
+  },
+  {
+   "id": "39010",
+   "title": "东方达西",
+   "rating": 8.0
+  }
+ ]
+}

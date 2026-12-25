@@ -1,0 +1,89 @@
+{
+ "id": "11017",
+ "title": "旧地拉力赛",
+ "titleEn": "Old School Rally",
+ "detail_desc": "用老派拉力规则重塑经典体验的独立作品，四驱组与二驱组同场混战，狭窄林道里的试探与超车节奏被还原得相当到位，小体量却相当完整。",
+ "audiences": [
+  "体育迷与竞速爱好者"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥98，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Old+School+Rally",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Old%20School%20Rally",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Old%20School%20Rally",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Old+School+Rally+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Old+School+Rally",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/old-school-rally/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Old%20School%20Rally",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Old+School+Rally",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Old%20School%20Rally",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Old+School+Rally+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "10009",
+   "title": "Automobilista 2",
+   "rating": 8.0
+  },
+  {
+   "id": "37015",
+   "title": "EA Sports FC 24",
+   "rating": 8.4
+  },
+  {
+   "id": "71001",
+   "title": "F1 2015",
+   "rating": 8.4
+  },
+  {
+   "id": "71004",
+   "title": "F1 2016",
+   "rating": 8.5
+  }
+ ]
+}

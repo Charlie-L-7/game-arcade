@@ -1,0 +1,99 @@
+{
+ "id": "35010",
+ "title": "死亡与税收",
+ "titleEn": "Death and Taxes",
+ "detail_desc": "你扮演北欧税务官的继承者，一边执行查税任务一边处理生老病死、债务与亲密关系，人生走向由一连串两难抉择塑造。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "偏好深度策略与长期养成的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥68，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Death+and+Taxes",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Death%20and%20Taxes",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Death%20and%20Taxes",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Death+and+Taxes?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Death+and+Taxes&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Death+and+Taxes+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Death+and+Taxes",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/death-and-taxes/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Death%20and%20Taxes",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Death+and+Taxes",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Death%20and%20Taxes",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Death+and+Taxes+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "battle-of-polytopia",
+   "title": "Polytopia 部落战争",
+   "rating": 8.0
+  },
+  {
+   "id": "85005",
+   "title": "XCOM 2",
+   "rating": 8.4
+  },
+  {
+   "id": "triangle-strategy",
+   "title": "三角战略",
+   "rating": 8.5
+  },
+  {
+   "id": "69005",
+   "title": "光环战争2",
+   "rating": 8.4
+  }
+ ]
+}

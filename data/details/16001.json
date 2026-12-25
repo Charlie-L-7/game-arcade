@@ -1,0 +1,99 @@
+{
+ "id": "16001",
+ "title": "弗兰鲍",
+ "titleEn": "Fran Bow",
+ "detail_desc": "以手绘绘本风格讲述小女孩弗兰在异世界寻找失踪哥哥的故事，玩家靠切换书页改变场景并解谜，柔和画面下藏着细思极恐的家庭秘密与大量可交互细节。",
+ "audiences": [
+  "追求紧张氛围与心理压迫感的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥28，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Fran+Bow",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Fran%20Bow",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Fran%20Bow",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Fran+Bow?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Fran+Bow&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Fran+Bow+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Fran+Bow",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/fran-bow/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Fran%20Bow",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Fran+Bow",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Fran%20Bow",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Fran+Bow+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "58018",
+   "title": "Alan Wake 2",
+   "rating": 9.1
+  },
+  {
+   "id": "16023",
+   "title": "R.E.P.O.",
+   "rating": 8.0
+  },
+  {
+   "id": "17009",
+   "title": "SIGNALIS",
+   "rating": 8.6
+  },
+  {
+   "id": "16021",
+   "title": "乌鸦乡村",
+   "rating": 8.6
+  }
+ ]
+}

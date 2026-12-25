@@ -1,0 +1,110 @@
+{
+ "id": "63002",
+ "title": "龙之谷",
+ "titleEn": "Dragon Nest",
+ "detail_desc": "以暗黑童话为背景的3D动作网游，卡通角色造型搭配空战与职业转职系统，组队刷副本轻松休闲，适合长时间挂机与玩家社交。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "喜欢大型多人在线与社交的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Dragon+Nest",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Dragon%20Nest",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Dragon%20Nest",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Dragon+Nest?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Dragon+Nest&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Dragon+Nest+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "Steam 搜索下载",
+   "url": "https://store.steampowered.com/search/?term=Dragon+Nest",
+   "type": "download"
+  },
+  {
+   "label": "App Store 下载",
+   "url": "https://www.apple.com/us/search/Dragon+Nest?src=globalnav",
+   "type": "download"
+  },
+  {
+   "label": "Google Play 下载",
+   "url": "https://play.google.com/store/search?q=Dragon+Nest&c=apps",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/dragon-nest/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Dragon%20Nest",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Dragon+Nest",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Dragon%20Nest",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Dragon+Nest+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "79009",
+   "title": "一梦江湖",
+   "rating": 8.0
+  },
+  {
+   "id": "26018",
+   "title": "倩女幽魂",
+   "rating": 8.0
+  },
+  {
+   "id": "27016",
+   "title": "冒险岛枫之传说",
+   "rating": 8.2
+  },
+  {
+   "id": "26006",
+   "title": "剑灵",
+   "rating": 8.3
+  }
+ ]
+}

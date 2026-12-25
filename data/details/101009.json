@@ -1,0 +1,84 @@
+{
+ "id": "101009",
+ "title": "舞萌DX",
+ "titleEn": "maimai DX",
+ "detail_desc": "世嘉街机音游的旗舰续作，触摸屏幕完成快滑与长按判定，数百首授权曲目覆盖流行、摇滚与二次元，还能与 maimai DX 互通歌曲，家机版同样保留街机手感。",
+ "audiences": [
+  "音乐游戏爱好者与节奏感强的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥168，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/maimai+DX?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=maimai+DX&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=maimai+DX+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://www.apple.com/us/search/maimai+DX?src=globalnav",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/maimai-dx/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=maimai%20DX",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=maimai+DX",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=maimai%20DX",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=maimai+DX+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "77004",
+   "title": "Arcaea",
+   "rating": 9.0
+  },
+  {
+   "id": "77016",
+   "title": "BPM：每分钟子弹",
+   "rating": 8.2
+  },
+  {
+   "id": "77005",
+   "title": "Cytus",
+   "rating": 8.6
+  },
+  {
+   "id": "23012",
+   "title": "Cytus II",
+   "rating": 8.4
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "46006",
+ "title": "任天堂明星大乱斗 for Nintendo Switch",
+ "titleEn": "Super Smash Bros. for Nintendo Switch",
+ "detail_desc": "Switch平台专属的大乱斗合集，收录历代可操作角色与额外追加角色，掌机与家用机皆可畅玩，作品本身即是Switch最畅销的数字内容之一。",
+ "audiences": [
+  "喜欢刺激战斗与操作挑战的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥328，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Super+Smash+Bros+for+Nintendo+Switch+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://www.google.com/search?q=Super+Smash+Bros+for+Nintendo+Switch+official+site+game",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/super-smash-bros-for-nintendo-switch/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Super%20Smash%20Bros%20for%20Nintendo%20Switch",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Super+Smash+Bros+for+Nintendo+Switch",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Super%20Smash%20Bros%20for%20Nintendo%20Switch",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Super+Smash+Bros+for+Nintendo+Switch+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "99023",
+   "title": "2XKO",
+   "rating": 8.0
+  },
+  {
+   "id": "99004",
+   "title": "ARMS",
+   "rating": 8.0
+  },
+  {
+   "id": "19011",
+   "title": "EA Sports UFC 4",
+   "rating": 8.0
+  },
+  {
+   "id": "59024",
+   "title": "JOJO的奇妙冒险 全明星战斗R",
+   "rating": 8.6
+  }
+ ]
+}

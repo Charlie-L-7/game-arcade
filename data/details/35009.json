@@ -1,0 +1,89 @@
+{
+ "id": "35009",
+ "title": "阿努1800",
+ "titleEn": "Anno 1800",
+ "detail_desc": "19世纪工业与殖民时代的新乌托邦建造，从烟囱工业走向荣耀时代，在庞大岛屿上规划供应链、布局航线与处理移民问题。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "偏好深度策略与长期养成的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥268，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Anno+1800",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Anno%201800",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Anno%201800",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Anno+1800+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Anno+1800",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/anno-1800/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Anno%201800",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Anno+1800",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Anno%201800",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Anno+1800+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "battle-of-polytopia",
+   "title": "Polytopia 部落战争",
+   "rating": 8.0
+  },
+  {
+   "id": "85005",
+   "title": "XCOM 2",
+   "rating": 8.4
+  },
+  {
+   "id": "triangle-strategy",
+   "title": "三角战略",
+   "rating": 8.5
+  },
+  {
+   "id": "69005",
+   "title": "光环战争2",
+   "rating": 8.4
+  }
+ ]
+}

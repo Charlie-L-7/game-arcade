@@ -1,0 +1,104 @@
+{
+ "id": "spongebob-battle-for-bikini-bottom",
+ "title": "海绵宝宝：比基尼海滩之战",
+ "titleEn": "SpongeBob SquarePants: Battle for Bikini Bottom",
+ "detail_desc": "以现代引擎重制2002年经典平台冒险，蟹堡王的伙伴们各具能力与专属关卡，水母田、菠萝屋等场景一比一复刻，主线之外还有大量支线与收集品。",
+ "audiences": [
+  "喜欢刺激战斗与操作挑战的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥148，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=SpongeBob+SquarePants+Battle+for+Bikini+Bottom",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=SpongeBob%20SquarePants%20Battle%20for%20Bikini%20Bottom",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=SpongeBob%20SquarePants%20Battle%20for%20Bikini%20Bottom",
+   "type": "store"
+  },
+  {
+   "label": "PlayStation Store",
+   "url": "https://store.playstation.com/zh-hans-hk/search/SpongeBob%20SquarePants%20Battle%20for%20Bikini%20Bottom",
+   "type": "store"
+  },
+  {
+   "label": "Xbox 商店",
+   "url": "https://www.xbox.com/zh-CN/search?q=SpongeBob%20SquarePants%20Battle%20for%20Bikini%20Bottom",
+   "type": "store"
+  },
+  {
+   "label": "Nintendo eShop",
+   "url": "https://www.nintendo.com/us/search/?q=SpongeBob%20SquarePants%20Battle%20for%20Bikini%20Bottom",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=SpongeBob+SquarePants+Battle+for+Bikini+Bottom+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=SpongeBob+SquarePants+Battle+for+Bikini+Bottom",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/spongebob-squarepants-battle-for-bikini-bottom/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=SpongeBob%20SquarePants%20Battle%20for%20Bikini%20Bottom",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=SpongeBob+SquarePants+Battle+for+Bikini+Bottom",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=SpongeBob%20SquarePants%20Battle%20for%20Bikini%20Bottom",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=SpongeBob+SquarePants+Battle+for+Bikini+Bottom+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "apex-legends-mobile",
+   "title": "Apex英雄手游",
+   "rating": 8.0
+  },
+  {
+   "id": "astro-bot-rescue-mission",
+   "title": "astro Bot救援任务",
+   "rating": 8.4
+  },
+  {
+   "id": "doom-64",
+   "title": "DOOM 64",
+   "rating": 8.2
+  },
+  {
+   "id": "furi",
+   "title": "Furi",
+   "rating": 8.0
+  }
+ ]
+}

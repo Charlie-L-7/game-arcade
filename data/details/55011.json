@@ -1,0 +1,89 @@
+{
+ "id": "55011",
+ "title": "NBA 2K19",
+ "titleEn": "NBA 2K19",
+ "detail_desc": "以MyCareer与MyTEAM为核心的篮球模拟，球员建模与场边镜头高度拟真，徽章系统、街头篮球和王朝模式深度扎实，年度必玩。",
+ "audiences": [
+  "体育迷与竞速爱好者"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥298，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=NBA+2K19",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=NBA%202K19",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=NBA%202K19",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=NBA+2K19+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=NBA+2K19",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/nba-2k19/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=NBA%202K19",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=NBA+2K19",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=NBA%202K19",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=NBA+2K19+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "10009",
+   "title": "Automobilista 2",
+   "rating": 8.0
+  },
+  {
+   "id": "37015",
+   "title": "EA Sports FC 24",
+   "rating": 8.4
+  },
+  {
+   "id": "71001",
+   "title": "F1 2015",
+   "rating": 8.4
+  },
+  {
+   "id": "71004",
+   "title": "F1 2016",
+   "rating": 8.5
+  }
+ ]
+}

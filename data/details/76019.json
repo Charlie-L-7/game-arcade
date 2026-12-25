@@ -1,0 +1,110 @@
+{
+ "id": "76019",
+ "title": "宝可梦卡牌线上版",
+ "titleEn": "Pokémon TCG Live",
+ "detail_desc": "宝可梦官方卡牌对战平台，收集图鉴与对战合二为一，卡牌插画与宝可梦设定联动，规则简化让新玩家也能快速上手竞技场。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "喜欢策略卡牌与桌面游戏的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Pokémon+TCG+Live",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Pokémon%20TCG%20Live",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Pokémon%20TCG%20Live",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Pokémon+TCG+Live?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Pokémon+TCG+Live&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Pokémon+TCG+Live+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "Steam 搜索下载",
+   "url": "https://store.steampowered.com/search/?term=Pokémon+TCG+Live",
+   "type": "download"
+  },
+  {
+   "label": "App Store 下载",
+   "url": "https://www.apple.com/us/search/Pokémon+TCG+Live?src=globalnav",
+   "type": "download"
+  },
+  {
+   "label": "Google Play 下载",
+   "url": "https://play.google.com/store/search?q=Pokémon+TCG+Live&c=apps",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/pokémon-tcg-live/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Pokémon%20TCG%20Live",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Pokémon+TCG+Live",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Pokémon%20TCG%20Live",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Pokémon+TCG+Live+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "20019",
+   "title": "七大奇迹：对决",
+   "rating": 8.4
+  },
+  {
+   "id": "60008",
+   "title": "万智牌：竞技场",
+   "rating": 8.3
+  },
+  {
+   "id": "44010",
+   "title": "三国杀",
+   "rating": 8.1
+  },
+  {
+   "id": "21015",
+   "title": "卡卡颂",
+   "rating": 8.0
+  }
+ ]
+}

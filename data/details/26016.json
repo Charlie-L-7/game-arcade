@@ -1,0 +1,90 @@
+{
+ "id": "26016",
+ "title": "天龙八部手游",
+ "titleEn": "Tian Long Ba Bu Mobile",
+ "detail_desc": "天龙八部手游还原金庸武侠门派与珍兽体系，天山与丐帮套路保留操作深度，帮派副本与珍兽养成构成日常，情怀与养成驱动长期留存。",
+ "audiences": [
+  "喜欢大型多人在线与社交的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Tian+Long+Ba+Bu+Mobile?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Tian+Long+Ba+Bu+Mobile&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Tian+Long+Ba+Bu+Mobile+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "App Store 下载",
+   "url": "https://www.apple.com/us/search/Tian+Long+Ba+Bu+Mobile?src=globalnav",
+   "type": "download"
+  },
+  {
+   "label": "Google Play 下载",
+   "url": "https://play.google.com/store/search?q=Tian+Long+Ba+Bu+Mobile&c=apps",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/tian-long-ba-bu-mobile/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Tian%20Long%20Ba%20Bu%20Mobile",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Tian+Long+Ba+Bu+Mobile",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Tian%20Long%20Ba%20Bu%20Mobile",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Tian+Long+Ba+Bu+Mobile+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "79009",
+   "title": "一梦江湖",
+   "rating": 8.0
+  },
+  {
+   "id": "26018",
+   "title": "倩女幽魂",
+   "rating": 8.0
+  },
+  {
+   "id": "27016",
+   "title": "冒险岛枫之传说",
+   "rating": 8.2
+  },
+  {
+   "id": "26006",
+   "title": "剑灵",
+   "rating": 8.3
+  }
+ ]
+}

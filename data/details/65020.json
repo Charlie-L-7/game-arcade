@@ -1,0 +1,110 @@
+{
+ "id": "65020",
+ "title": "元梦之星",
+ "titleEn": "Party Star",
+ "detail_desc": "主打国风审美的多人派对平台，闯关、竞速与躲避玩法一应俱全。UGC 地图编辑器与家园装扮撑起长线内容，宽松欢乐的氛围让它成为年轻用户的社交聚集地。",
+ "audiences": [
+  "喜欢 PVP 对抗与团队协作的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Party+Star",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Party%20Star",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Party%20Star",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Party+Star?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Party+Star&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Party+Star+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "Steam 搜索下载",
+   "url": "https://store.steampowered.com/search/?term=Party+Star",
+   "type": "download"
+  },
+  {
+   "label": "App Store 下载",
+   "url": "https://www.apple.com/us/search/Party+Star?src=globalnav",
+   "type": "download"
+  },
+  {
+   "label": "Google Play 下载",
+   "url": "https://play.google.com/store/search?q=Party+Star&c=apps",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/party-star/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Party%20Star",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Party+Star",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Party%20Star",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Party+Star+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "49004",
+   "title": "Apex英雄",
+   "rating": 8.4
+  },
+  {
+   "id": "65025",
+   "title": "GTA 6",
+   "rating": 8.7
+  },
+  {
+   "id": "49015",
+   "title": "云顶之弈",
+   "rating": 8.6
+  },
+  {
+   "id": "30021",
+   "title": "光遇",
+   "rating": 8.5
+  }
+ ]
+}

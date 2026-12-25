@@ -1,0 +1,90 @@
+{
+ "id": "79013",
+ "title": "凡人修仙传",
+ "titleEn": "A Record of a Mortal's Journey to Immortality",
+ "detail_desc": "根据凡人修仙传小说改编的修仙MMO，以宗门养成与国风卡牌构筑战斗。境界突破、洞府建设与双修系统贴合原著设定。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "喜欢大型多人在线与社交的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/A+Record+of+a+Mortals+Journey+to+Immortality?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=A+Record+of+a+Mortals+Journey+to+Immortality&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=A+Record+of+a+Mortals+Journey+to+Immortality+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "App Store 下载",
+   "url": "https://www.apple.com/us/search/A+Record+of+a+Mortals+Journey+to+Immortality?src=globalnav",
+   "type": "download"
+  },
+  {
+   "label": "Google Play 下载",
+   "url": "https://play.google.com/store/search?q=A+Record+of+a+Mortals+Journey+to+Immortality&c=apps",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/a-record-of-a-mortals-journey-to-immortality/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=A%20Record%20of%20a%20Mortals%20Journey%20to%20Immortality",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=A+Record+of+a+Mortals+Journey+to+Immortality",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=A%20Record%20of%20a%20Mortals%20Journey%20to%20Immortality",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=A+Record+of+a+Mortals+Journey+to+Immortality+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "79009",
+   "title": "一梦江湖",
+   "rating": 8.0
+  },
+  {
+   "id": "26018",
+   "title": "倩女幽魂",
+   "rating": 8.0
+  },
+  {
+   "id": "27016",
+   "title": "冒险岛枫之传说",
+   "rating": 8.2
+  },
+  {
+   "id": "26006",
+   "title": "剑灵",
+   "rating": 8.3
+  }
+ ]
+}

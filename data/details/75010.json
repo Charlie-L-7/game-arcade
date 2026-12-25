@@ -1,0 +1,90 @@
+{
+ "id": "75010",
+ "title": "龙珠：最强之战",
+ "titleEn": "Dragon Ball Legends",
+ "detail_desc": "正版授权的龙珠即时格斗手游，搓招与气弹判定贴近动画演出，超必杀动画配合变身系统打出高光，集角色、装备与副本养成于一体，跨平台账号数据完全互通。",
+ "audiences": [
+  "喜欢刺激战斗与操作挑战的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Dragon+Ball+Legends?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Dragon+Ball+Legends&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Dragon+Ball+Legends+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "App Store 下载",
+   "url": "https://www.apple.com/us/search/Dragon+Ball+Legends?src=globalnav",
+   "type": "download"
+  },
+  {
+   "label": "Google Play 下载",
+   "url": "https://play.google.com/store/search?q=Dragon+Ball+Legends&c=apps",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/dragon-ball-legends/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Dragon%20Ball%20Legends",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Dragon+Ball+Legends",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Dragon%20Ball%20Legends",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Dragon+Ball+Legends+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "99023",
+   "title": "2XKO",
+   "rating": 8.0
+  },
+  {
+   "id": "99004",
+   "title": "ARMS",
+   "rating": 8.0
+  },
+  {
+   "id": "19011",
+   "title": "EA Sports UFC 4",
+   "rating": 8.0
+  },
+  {
+   "id": "59024",
+   "title": "JOJO的奇妙冒险 全明星战斗R",
+   "rating": 8.6
+  }
+ ]
+}

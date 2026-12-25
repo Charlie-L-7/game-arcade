@@ -1,0 +1,110 @@
+{
+ "id": "60024",
+ "title": "欢乐掼蛋",
+ "titleEn": "Happy Guan Dan",
+ "detail_desc": "微乐游戏出品的掼蛋玩法手游，四人两副牌的对抗讲究配合与记牌，赛事房间与段位竞技并行推进，是江浙地区流行牌桌玩法的线上延伸。",
+ "audiences": [
+  "喜欢策略卡牌与桌面游戏的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Happy+Guan+Dan",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Happy%20Guan%20Dan",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Happy%20Guan%20Dan",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Happy+Guan+Dan?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Happy+Guan+Dan&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Happy+Guan+Dan+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "Steam 搜索下载",
+   "url": "https://store.steampowered.com/search/?term=Happy+Guan+Dan",
+   "type": "download"
+  },
+  {
+   "label": "App Store 下载",
+   "url": "https://www.apple.com/us/search/Happy+Guan+Dan?src=globalnav",
+   "type": "download"
+  },
+  {
+   "label": "Google Play 下载",
+   "url": "https://play.google.com/store/search?q=Happy+Guan+Dan&c=apps",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/happy-guan-dan/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Happy%20Guan%20Dan",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Happy+Guan+Dan",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Happy%20Guan%20Dan",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Happy+Guan+Dan+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "20019",
+   "title": "七大奇迹：对决",
+   "rating": 8.4
+  },
+  {
+   "id": "60008",
+   "title": "万智牌：竞技场",
+   "rating": 8.3
+  },
+  {
+   "id": "44010",
+   "title": "三国杀",
+   "rating": 8.1
+  },
+  {
+   "id": "21015",
+   "title": "卡卡颂",
+   "rating": 8.0
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "id": "20019",
+ "title": "七大奇迹：对决",
+ "titleEn": "7 Wonders Duel",
+ "detail_desc": "《七大奇迹》双人对决版本的数字移植，两张文明进度槽夹击争分，军事与科学路线随时可互相卡位，单局十分钟。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "喜欢策略卡牌与桌面游戏的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥48，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=7+Wonders+Duel",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=7%20Wonders%20Duel",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=7%20Wonders%20Duel",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/7+Wonders+Duel?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=7+Wonders+Duel&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=7+Wonders+Duel+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=7+Wonders+Duel",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/7-wonders-duel/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=7%20Wonders%20Duel",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=7+Wonders+Duel",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=7%20Wonders%20Duel",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=7+Wonders+Duel+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "60008",
+   "title": "万智牌：竞技场",
+   "rating": 8.3
+  },
+  {
+   "id": "44010",
+   "title": "三国杀",
+   "rating": 8.1
+  },
+  {
+   "id": "21015",
+   "title": "卡卡颂",
+   "rating": 8.0
+  },
+  {
+   "id": "21014",
+   "title": "卡斯卡迪亚",
+   "rating": 8.3
+  }
+ ]
+}

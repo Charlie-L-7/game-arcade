@@ -1,0 +1,110 @@
+{
+ "id": "23013",
+ "title": "古树旋律 DEEMO II",
+ "titleEn": "DEEMO II",
+ "detail_desc": "古树旋律正统续作，以黑白童话绘本风叙事包裹高密度钢琴谱面，角色与谜题在曲目间自然推进，同时开放自由模式与谱面挑战，是口碑极佳的免费向音游。",
+ "audiences": [
+  "音乐游戏爱好者与节奏感强的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=DEEMO+II",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=DEEMO%20II",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=DEEMO%20II",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/DEEMO+II?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=DEEMO+II&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=DEEMO+II+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "Steam 搜索下载",
+   "url": "https://store.steampowered.com/search/?term=DEEMO+II",
+   "type": "download"
+  },
+  {
+   "label": "App Store 下载",
+   "url": "https://www.apple.com/us/search/DEEMO+II?src=globalnav",
+   "type": "download"
+  },
+  {
+   "label": "Google Play 下载",
+   "url": "https://play.google.com/store/search?q=DEEMO+II&c=apps",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/deemo-ii/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=DEEMO%20II",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=DEEMO+II",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=DEEMO%20II",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=DEEMO+II+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "77004",
+   "title": "Arcaea",
+   "rating": 9.0
+  },
+  {
+   "id": "77016",
+   "title": "BPM：每分钟子弹",
+   "rating": 8.2
+  },
+  {
+   "id": "77005",
+   "title": "Cytus",
+   "rating": 8.6
+  },
+  {
+   "id": "23012",
+   "title": "Cytus II",
+   "rating": 8.4
+  }
+ ]
+}

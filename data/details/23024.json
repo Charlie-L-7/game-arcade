@@ -1,0 +1,99 @@
+{
+ "id": "23024",
+ "title": "节奏任务",
+ "titleEn": "Rhythm Quest",
+ "detail_desc": "以极简线条与纯色赛道呈现的高速音游，操作逻辑几乎只有点击与长按，却通过速度曲线和密集谱面制造出极高挑战度，作品完成度与性价比被玩家盛赞。",
+ "audiences": [
+  "音乐游戏爱好者与节奏感强的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥45，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Rhythm+Quest",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Rhythm%20Quest",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Rhythm%20Quest",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Rhythm+Quest?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Rhythm+Quest&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Rhythm+Quest+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Rhythm+Quest",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/rhythm-quest/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Rhythm%20Quest",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Rhythm+Quest",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Rhythm%20Quest",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Rhythm+Quest+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "77004",
+   "title": "Arcaea",
+   "rating": 9.0
+  },
+  {
+   "id": "77016",
+   "title": "BPM：每分钟子弹",
+   "rating": 8.2
+  },
+  {
+   "id": "77005",
+   "title": "Cytus",
+   "rating": 8.6
+  },
+  {
+   "id": "23012",
+   "title": "Cytus II",
+   "rating": 8.4
+  }
+ ]
+}

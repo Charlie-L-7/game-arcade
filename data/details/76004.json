@@ -1,0 +1,110 @@
+{
+ "id": "76004",
+ "title": "腾讯象棋",
+ "titleEn": "Chinese Chess",
+ "detail_desc": "国民级中国象棋手游，规则实现完整，支持人机对弈、赛事与残局闯关，可切换棋盘特效与语音，复盘悔棋功能适合新手练习。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "喜欢策略卡牌与桌面游戏的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Chinese+Chess",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Chinese%20Chess",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Chinese%20Chess",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Chinese+Chess?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Chinese+Chess&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Chinese+Chess+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "Steam 搜索下载",
+   "url": "https://store.steampowered.com/search/?term=Chinese+Chess",
+   "type": "download"
+  },
+  {
+   "label": "App Store 下载",
+   "url": "https://www.apple.com/us/search/Chinese+Chess?src=globalnav",
+   "type": "download"
+  },
+  {
+   "label": "Google Play 下载",
+   "url": "https://play.google.com/store/search?q=Chinese+Chess&c=apps",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/chinese-chess/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Chinese%20Chess",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Chinese+Chess",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Chinese%20Chess",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Chinese+Chess+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "20019",
+   "title": "七大奇迹：对决",
+   "rating": 8.4
+  },
+  {
+   "id": "60008",
+   "title": "万智牌：竞技场",
+   "rating": 8.3
+  },
+  {
+   "id": "44010",
+   "title": "三国杀",
+   "rating": 8.1
+  },
+  {
+   "id": "21015",
+   "title": "卡卡颂",
+   "rating": 8.0
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "30020",
+ "title": "球球大作战",
+ "titleEn": "Battle of Balls",
+ "detail_desc": "吞噬分裂的轻量实时对战手游，体积决定对抗优势，喷射与分身技巧带来操作深度，低门槛让玩家数量极其庞大。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "喜欢 PVP 对抗与团队协作的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Battle+of+Balls",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Battle%20of%20Balls",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Battle%20of%20Balls",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Battle+of+Balls?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Battle+of+Balls&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Battle+of+Balls+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "Steam 搜索下载",
+   "url": "https://store.steampowered.com/search/?term=Battle+of+Balls",
+   "type": "download"
+  },
+  {
+   "label": "App Store 下载",
+   "url": "https://www.apple.com/us/search/Battle+of+Balls?src=globalnav",
+   "type": "download"
+  },
+  {
+   "label": "Google Play 下载",
+   "url": "https://play.google.com/store/search?q=Battle+of+Balls&c=apps",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/battle-of-balls/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Battle%20of%20Balls",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Battle+of+Balls",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Battle%20of%20Balls",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Battle+of+Balls+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "49004",
+   "title": "Apex英雄",
+   "rating": 8.4
+  },
+  {
+   "id": "65025",
+   "title": "GTA 6",
+   "rating": 8.7
+  },
+  {
+   "id": "49015",
+   "title": "云顶之弈",
+   "rating": 8.6
+  },
+  {
+   "id": "30021",
+   "title": "光遇",
+   "rating": 8.5
+  }
+ ]
+}

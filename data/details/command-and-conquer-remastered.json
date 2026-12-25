@@ -1,0 +1,89 @@
+{
+ "id": "command-and-conquer-remastered",
+ "title": "命令与征服：重制合集",
+ "titleEn": "Command & Conquer Remastered Collection",
+ "detail_desc": "经典红警与 Tiberium 日光以 4K 重制面貌回归，忠实还原基地建造与单位克制并加入现代画质选项；熟悉的抢矿造兵节奏让老玩家立刻找回当年沙盒联机的快感。",
+ "audiences": [
+  "偏好深度策略与长期养成的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作定价约 ¥128，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Command+Conquer+Remastered+Collection",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Command%20Conquer%20Remastered%20Collection",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Command%20Conquer%20Remastered%20Collection",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Command+Conquer+Remastered+Collection+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Command+Conquer+Remastered+Collection",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/command-conquer-remastered-collection/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Command%20Conquer%20Remastered%20Collection",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Command+Conquer+Remastered+Collection",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Command%20Conquer%20Remastered%20Collection",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Command+Conquer+Remastered+Collection+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "battle-of-polytopia",
+   "title": "Polytopia 部落战争",
+   "rating": 8.0
+  },
+  {
+   "id": "85005",
+   "title": "XCOM 2",
+   "rating": 8.4
+  },
+  {
+   "id": "triangle-strategy",
+   "title": "三角战略",
+   "rating": 8.5
+  },
+  {
+   "id": "69005",
+   "title": "光环战争2",
+   "rating": 8.4
+  }
+ ]
+}

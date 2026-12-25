@@ -1,0 +1,110 @@
+{
+ "id": "60008",
+ "title": "万智牌：竞技场",
+ "titleEn": "Magic: The Gathering Arena",
+ "detail_desc": "暴雪代理运营的万智牌线上平台，完整还原实体卡牌规则与策略深度，卡组构筑与轮转结算体验正宗，天梯竞技、活动赛与收藏系统构成核心循环。",
+ "audiences": [
+  "喜欢策略卡牌与桌面游戏的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Magic+The+Gathering+Arena",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Magic%20The%20Gathering%20Arena",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Magic%20The%20Gathering%20Arena",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Magic+The+Gathering+Arena?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Magic+The+Gathering+Arena&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Magic+The+Gathering+Arena+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "Steam 搜索下载",
+   "url": "https://store.steampowered.com/search/?term=Magic+The+Gathering+Arena",
+   "type": "download"
+  },
+  {
+   "label": "App Store 下载",
+   "url": "https://www.apple.com/us/search/Magic+The+Gathering+Arena?src=globalnav",
+   "type": "download"
+  },
+  {
+   "label": "Google Play 下载",
+   "url": "https://play.google.com/store/search?q=Magic+The+Gathering+Arena&c=apps",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/magic-the-gathering-arena/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Magic%20The%20Gathering%20Arena",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Magic+The+Gathering+Arena",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Magic%20The%20Gathering%20Arena",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Magic+The+Gathering+Arena+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "20019",
+   "title": "七大奇迹：对决",
+   "rating": 8.4
+  },
+  {
+   "id": "44010",
+   "title": "三国杀",
+   "rating": 8.1
+  },
+  {
+   "id": "21015",
+   "title": "卡卡颂",
+   "rating": 8.0
+  },
+  {
+   "id": "21014",
+   "title": "卡斯卡迪亚",
+   "rating": 8.3
+  }
+ ]
+}

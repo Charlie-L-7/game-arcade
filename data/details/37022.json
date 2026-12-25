@@ -1,0 +1,99 @@
+{
+ "id": "37022",
+ "title": "极限速降",
+ "titleEn": "Descenders",
+ "detail_desc": "程序生成的陡坡山脊上骑着山地车一路向下，空中转体与配速管理构成核心技巧，独立游戏小体量却做出爽快手感与画面风格统一的美术。",
+ "audiences": [
+  "体育迷与竞速爱好者"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作定价约 ¥68，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Descenders",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Descenders",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Descenders",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Descenders?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Descenders&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Descenders+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Descenders",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/descenders/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Descenders",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Descenders",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Descenders",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Descenders+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "10009",
+   "title": "Automobilista 2",
+   "rating": 8.0
+  },
+  {
+   "id": "37015",
+   "title": "EA Sports FC 24",
+   "rating": 8.4
+  },
+  {
+   "id": "71001",
+   "title": "F1 2015",
+   "rating": 8.4
+  },
+  {
+   "id": "71004",
+   "title": "F1 2016",
+   "rating": 8.5
+  }
+ ]
+}

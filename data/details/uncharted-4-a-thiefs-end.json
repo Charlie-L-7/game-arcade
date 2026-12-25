@@ -1,0 +1,95 @@
+{
+ "id": "uncharted-4-a-thiefs-end",
+ "title": "神秘海域4：盗贼遗产",
+ "titleEn": "Uncharted 4: A Thief's End",
+ "detail_desc": "冒险家内森·德雷克深入失落遗迹，攀爬、射击与解谜三位一体。合作模式支持全程双人同乐，剧本演出、摄影与过场品质维持系列最高水准。",
+ "audiences": [
+  "追求高分杰作的核心玩家",
+  "喜欢刺激战斗与操作挑战的玩家"
+ ],
+ "difficulty": "有一定深度，但值得投入时间学习",
+ "price_info": "本作定价约 ¥298，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Uncharted+4+A+Thiefs+End",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Uncharted%204%20A%20Thiefs%20End",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Uncharted%204%20A%20Thiefs%20End",
+   "type": "store"
+  },
+  {
+   "label": "PlayStation Store",
+   "url": "https://store.playstation.com/zh-hans-hk/search/Uncharted%204%20A%20Thiefs%20End",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Uncharted+4+A+Thiefs+End+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Uncharted+4+A+Thiefs+End",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/uncharted-4-a-thiefs-end/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Uncharted%204%20A%20Thiefs%20End",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Uncharted+4+A+Thiefs+End",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Uncharted%204%20A%20Thiefs%20End",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Uncharted+4+A+Thiefs+End+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "91024",
+   "title": "007：初光",
+   "rating": 8.4
+  },
+  {
+   "id": "91022",
+   "title": "ARC Raiders",
+   "rating": 8.0
+  },
+  {
+   "id": "downwell",
+   "title": "Downwell",
+   "rating": 8.4
+  },
+  {
+   "id": "hotline-miami",
+   "title": "Hotline Miami",
+   "rating": 8.5
+  }
+ ]
+}

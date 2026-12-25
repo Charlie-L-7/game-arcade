@@ -1,0 +1,110 @@
+{
+ "id": "38019",
+ "title": "方块爆破",
+ "titleEn": "Block Blast!",
+ "detail_desc": "把随机形状的方块塞进棋盘空位，填满整行整列即可消除并释放新空间。没有倒计时也没有体力限制，纯靠空间判断与当下决心制造分数爆发的爽快感。",
+ "audiences": [
+  "喜欢轻松解谜与探索的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Block+Blast",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Block%20Blast",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Block%20Blast",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Block+Blast?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Block+Blast&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Block+Blast+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "Steam 搜索下载",
+   "url": "https://store.steampowered.com/search/?term=Block+Blast",
+   "type": "download"
+  },
+  {
+   "label": "App Store 下载",
+   "url": "https://www.apple.com/us/search/Block+Blast?src=globalnav",
+   "type": "download"
+  },
+  {
+   "label": "Google Play 下载",
+   "url": "https://play.google.com/store/search?q=Block+Blast&c=apps",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/block-blast/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Block%20Blast",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Block+Blast",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Block%20Blast",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Block+Blast+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "38003",
+   "title": "Among Us",
+   "rating": 8.2
+  },
+  {
+   "id": "38008",
+   "title": "Baba Is You",
+   "rating": 9.1
+  },
+  {
+   "id": "12021",
+   "title": "goo人2",
+   "rating": 8.6
+  },
+  {
+   "id": "13012",
+   "title": "UFO 50",
+   "rating": 8.7
+  }
+ ]
+}

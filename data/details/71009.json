@@ -1,0 +1,89 @@
+{
+ "id": "71009",
+ "title": "神力科莎：终极版",
+ "titleEn": "Assetto Corsa Competizione",
+ "detail_desc": "以真实GT3赛事规则为蓝本的高拟真模拟器，轮胎损耗、刹车温度与差速器设定都可深度调校，适合配上千元方向盘的硬核车迷逐帧练习圈速。",
+ "audiences": [
+  "体育迷与竞速爱好者"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥168，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Assetto+Corsa+Competizione",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Assetto%20Corsa%20Competizione",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Assetto%20Corsa%20Competizione",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Assetto+Corsa+Competizione+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Assetto+Corsa+Competizione",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/assetto-corsa-competizione/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Assetto%20Corsa%20Competizione",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Assetto+Corsa+Competizione",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Assetto%20Corsa%20Competizione",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Assetto+Corsa+Competizione+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "10009",
+   "title": "Automobilista 2",
+   "rating": 8.0
+  },
+  {
+   "id": "37015",
+   "title": "EA Sports FC 24",
+   "rating": 8.4
+  },
+  {
+   "id": "71001",
+   "title": "F1 2015",
+   "rating": 8.4
+  },
+  {
+   "id": "71004",
+   "title": "F1 2016",
+   "rating": 8.5
+  }
+ ]
+}

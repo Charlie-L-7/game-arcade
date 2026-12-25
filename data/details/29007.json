@@ -1,0 +1,89 @@
+{
+ "id": "29007",
+ "title": "漫漫长夜",
+ "titleEn": "The Long Dark",
+ "detail_desc": "末日北境的第一人称硬核生存，烧柴取暖、生火烹饪、熬过暴风雪，寒冷与饥饿的双重压迫造就游戏史上最具压迫感的生存体验。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "追求独特创意与艺术表达的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥168，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=The+Long+Dark",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=The%20Long%20Dark",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=The%20Long%20Dark",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=The+Long+Dark+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=The+Long+Dark",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/the-long-dark/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=The%20Long%20Dark",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=The+Long+Dark",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=The%20Long%20Dark",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=The+Long+Dark+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "64003",
+   "title": "ICEY",
+   "rating": 8.5
+  },
+  {
+   "id": "64022",
+   "title": "一千次抵抗",
+   "rating": 8.6
+  },
+  {
+   "id": "64021",
+   "title": "九日",
+   "rating": 8.8
+  },
+  {
+   "id": "64011",
+   "title": "佩格林",
+   "rating": 8.6
+  }
+ ]
+}

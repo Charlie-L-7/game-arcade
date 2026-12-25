@@ -1,0 +1,99 @@
+{
+ "id": "trails-of-cold-steel-3-2019",
+ "title": "英雄传说：碧之轨迹III",
+ "titleEn": "The Legend of Heroes: Trails of Cold Steel III",
+ "detail_desc": "Falcom英雄传说系列的正统续作，帝国与共和国的路线分歧贯穿全篇，高速连携战斗爽快利落，文本量极大，适合喜欢人物羁绊与政治叙事的老玩家慢慢品味。",
+ "audiences": [
+  "偏好深度策略与长期养成的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥168，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=The+Legend+of+Heroes+Trails+of+Cold+Steel+III",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=The%20Legend%20of%20Heroes%20Trails%20of%20Cold%20Steel%20III",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=The%20Legend%20of%20Heroes%20Trails%20of%20Cold%20Steel%20III",
+   "type": "store"
+  },
+  {
+   "label": "PlayStation Store",
+   "url": "https://store.playstation.com/zh-hans-hk/search/The%20Legend%20of%20Heroes%20Trails%20of%20Cold%20Steel%20III",
+   "type": "store"
+  },
+  {
+   "label": "Nintendo eShop",
+   "url": "https://www.nintendo.com/us/search/?q=The%20Legend%20of%20Heroes%20Trails%20of%20Cold%20Steel%20III",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=The+Legend+of+Heroes+Trails+of+Cold+Steel+III+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=The+Legend+of+Heroes+Trails+of+Cold+Steel+III",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/the-legend-of-heroes-trails-of-cold-steel-iii/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=The%20Legend%20of%20Heroes%20Trails%20of%20Cold%20Steel%20III",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=The+Legend+of+Heroes+Trails+of+Cold+Steel+III",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=The%20Legend%20of%20Heroes%20Trails%20of%20Cold%20Steel%20III",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=The+Legend+of+Heroes+Trails+of+Cold+Steel+III+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "undertale",
+   "title": "传说之下",
+   "rating": 9.0
+  },
+  {
+   "id": "clair-obscur-expedition-33-2025",
+   "title": "光与影：33号远征队",
+   "rating": 9.0
+  },
+  {
+   "id": "cris-tales",
+   "title": "克丽丝塔",
+   "rating": 8.6
+  },
+  {
+   "id": "5023",
+   "title": "八方旅人2",
+   "rating": 8.6
+  }
+ ]
+}

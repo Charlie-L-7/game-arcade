@@ -1,0 +1,90 @@
+{
+ "id": "65021",
+ "title": "漫威争锋",
+ "titleEn": "Marvel Rivals",
+ "detail_desc": "漫威角色组队对射的免费英雄射击，熟悉的技能与熟悉的地图熟悉感拉满。团队增益与连携技能形成清晰的配合路线，上线即获大量玩家，成为新一代热门竞技作品。",
+ "audiences": [
+  "喜欢 PVP 对抗与团队协作的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Marvel+Rivals",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Marvel%20Rivals",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Marvel%20Rivals",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Marvel+Rivals+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "Steam 搜索下载",
+   "url": "https://store.steampowered.com/search/?term=Marvel+Rivals",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/marvel-rivals/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Marvel%20Rivals",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Marvel+Rivals",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Marvel%20Rivals",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Marvel+Rivals+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "49004",
+   "title": "Apex英雄",
+   "rating": 8.4
+  },
+  {
+   "id": "65025",
+   "title": "GTA 6",
+   "rating": 8.7
+  },
+  {
+   "id": "49015",
+   "title": "云顶之弈",
+   "rating": 8.6
+  },
+  {
+   "id": "30021",
+   "title": "光遇",
+   "rating": 8.5
+  }
+ ]
+}

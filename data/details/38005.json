@@ -1,0 +1,90 @@
+{
+ "id": "38005",
+ "title": "金币大师",
+ "titleEn": "Coin Master",
+ "detail_desc": "经营一座 spins 旋转的金币村庄，靠合并同等级骰子与卡牌驱动的扭蛋机赚取金币，再升级村庄建筑解锁新地图。轻度的三消加放置养成，节奏随时可停，全球下载量长期居高不下。",
+ "audiences": [
+  "喜欢轻松解谜与探索的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Coin+Master?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Coin+Master&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Coin+Master+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "App Store 下载",
+   "url": "https://www.apple.com/us/search/Coin+Master?src=globalnav",
+   "type": "download"
+  },
+  {
+   "label": "Google Play 下载",
+   "url": "https://play.google.com/store/search?q=Coin+Master&c=apps",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/coin-master/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Coin%20Master",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Coin+Master",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Coin%20Master",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Coin+Master+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "38003",
+   "title": "Among Us",
+   "rating": 8.2
+  },
+  {
+   "id": "38008",
+   "title": "Baba Is You",
+   "rating": 9.1
+  },
+  {
+   "id": "12021",
+   "title": "goo人2",
+   "rating": 8.6
+  },
+  {
+   "id": "13012",
+   "title": "UFO 50",
+   "rating": 8.7
+  }
+ ]
+}

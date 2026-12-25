@@ -1,0 +1,89 @@
+{
+ "id": "64013",
+ "title": "武士零时",
+ "titleEn": "Katana ZERO",
+ "detail_desc": "像素风高速动作闯关，主角以刀剑与枪械组合破局，闪避取消与处决系统带来硬核手感，赌博屋与短篇叙事撑起完整作品弧光。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "追求独特创意与艺术表达的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥68，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Katana+ZERO",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Katana%20ZERO",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Katana%20ZERO",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Katana+ZERO+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Katana+ZERO",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/katana-zero/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Katana%20ZERO",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Katana+ZERO",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Katana%20ZERO",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Katana+ZERO+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "64003",
+   "title": "ICEY",
+   "rating": 8.5
+  },
+  {
+   "id": "64022",
+   "title": "一千次抵抗",
+   "rating": 8.6
+  },
+  {
+   "id": "64021",
+   "title": "九日",
+   "rating": 8.8
+  },
+  {
+   "id": "64011",
+   "title": "佩格林",
+   "rating": 8.6
+  }
+ ]
+}

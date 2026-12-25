@@ -1,0 +1,89 @@
+{
+ "id": "25019",
+ "title": "星球拓荒",
+ "titleEn": "Astroneer",
+ "detail_desc": "无大气星球上的太空探索沙盒，玩家徒步穿越地表、搭建基地并驾驶载具，低多边形画面配合 Ambient 音乐别有风味。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "喜欢自由建造与创造的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥138，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Astroneer",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Astroneer",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Astroneer",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Astroneer+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Astroneer",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/astroneer/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Astroneer",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Astroneer",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Astroneer",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Astroneer+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "25013",
+   "title": "Empyrion：银河幸存者",
+   "rating": 8.0
+  },
+  {
+   "id": "78025",
+   "title": "Hytale",
+   "rating": 8.6
+  },
+  {
+   "id": "78023",
+   "title": "PEAK",
+   "rating": 8.0
+  },
+  {
+   "id": "25006",
+   "title": "shapez",
+   "rating": 8.6
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "id": "24011",
+ "title": "方舟：生存进化",
+ "titleEn": "ARK: Survival Evolved",
+ "detail_desc": "开放世界生存进化作品，玩家从裸体开始驯龙造屋、组建部落并扩张领地，庞大生物的等级与繁殖机制带来风险，每座基地都建立在驯化计划之上。",
+ "audiences": [
+  "喜欢自由建造与创造的玩家"
+ ],
+ "difficulty": "较为亲民，适合大多数玩家",
+ "price_info": "本作定价约 ¥268，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=ARK+Survival+Evolved",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=ARK%20Survival%20Evolved",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=ARK%20Survival%20Evolved",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=ARK+Survival+Evolved+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=ARK+Survival+Evolved",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/ark-survival-evolved/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=ARK%20Survival%20Evolved",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=ARK+Survival+Evolved",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=ARK%20Survival%20Evolved",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=ARK+Survival+Evolved+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "25013",
+   "title": "Empyrion：银河幸存者",
+   "rating": 8.0
+  },
+  {
+   "id": "78025",
+   "title": "Hytale",
+   "rating": 8.6
+  },
+  {
+   "id": "78023",
+   "title": "PEAK",
+   "rating": 8.0
+  },
+  {
+   "id": "25006",
+   "title": "shapez",
+   "rating": 8.6
+  }
+ ]
+}

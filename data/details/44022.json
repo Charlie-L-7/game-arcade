@@ -1,0 +1,99 @@
+{
+ "id": "44022",
+ "title": "饿殍：明末千里行",
+ "titleEn": "The Hungry Lamb: Traveling in the Late Ming Dynasty",
+ "detail_desc": "明末乱世中的视觉小说，以日记与书信串联四位女性的命运，战争阴影下的离乱与守望极具文学感染力。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "喜欢策略卡牌与桌面游戏的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥48，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=The+Hungry+Lamb+Traveling+in+the+Late+Ming+Dynasty",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=The%20Hungry%20Lamb%20Traveling%20in%20the%20Late%20Ming%20Dynasty",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=The%20Hungry%20Lamb%20Traveling%20in%20the%20Late%20Ming%20Dynasty",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/The+Hungry+Lamb+Traveling+in+the+Late+Ming+Dynasty?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=The+Hungry+Lamb+Traveling+in+the+Late+Ming+Dynasty&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=The+Hungry+Lamb+Traveling+in+the+Late+Ming+Dynasty+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=The+Hungry+Lamb+Traveling+in+the+Late+Ming+Dynasty",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/the-hungry-lamb-traveling-in-the-late-ming-dynasty/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=The%20Hungry%20Lamb%20Traveling%20in%20the%20Late%20Ming%20Dynasty",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=The+Hungry+Lamb+Traveling+in+the+Late+Ming+Dynasty",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=The%20Hungry%20Lamb%20Traveling%20in%20the%20Late%20Ming%20Dynasty",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=The+Hungry+Lamb+Traveling+in+the+Late+Ming+Dynasty+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "20019",
+   "title": "七大奇迹：对决",
+   "rating": 8.4
+  },
+  {
+   "id": "60008",
+   "title": "万智牌：竞技场",
+   "rating": 8.3
+  },
+  {
+   "id": "44010",
+   "title": "三国杀",
+   "rating": 8.1
+  },
+  {
+   "id": "21015",
+   "title": "卡卡颂",
+   "rating": 8.0
+  }
+ ]
+}

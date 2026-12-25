@@ -1,0 +1,99 @@
+{
+ "id": "80007",
+ "title": "林中之夜",
+ "titleEn": "Night in the Woods",
+ "detail_desc": "大学辍学的猫回到故乡小镇探访朋友，却发现熟悉的人似乎都变了。跳动的对话、拼贴式线索与失真的梦境交织，讲述成长与归属之间的微妙失落。",
+ "audiences": [
+  "追求独特创意与艺术表达的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥48，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Night+in+the+Woods",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Night%20in%20the%20Woods",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Night%20in%20the%20Woods",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Night+in+the+Woods?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Night+in+the+Woods&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Night+in+the+Woods+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Night+in+the+Woods",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/night-in-the-woods/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Night%20in%20the%20Woods",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Night+in+the+Woods",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Night%20in%20the%20Woods",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Night+in+the+Woods+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "64003",
+   "title": "ICEY",
+   "rating": 8.5
+  },
+  {
+   "id": "64022",
+   "title": "一千次抵抗",
+   "rating": 8.6
+  },
+  {
+   "id": "64021",
+   "title": "九日",
+   "rating": 8.8
+  },
+  {
+   "id": "64011",
+   "title": "佩格林",
+   "rating": 8.6
+  }
+ ]
+}

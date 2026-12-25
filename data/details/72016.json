@@ -1,0 +1,90 @@
+{
+ "id": "72016",
+ "title": "羊了个羊",
+ "titleEn": "Sheep a Sheep",
+ "detail_desc": "把三消与卡牌堆叠塞进一屏的微信小游戏，通关设计极难引发海量分享与付费道具争议，也带火一批同类跟风产品。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "喜欢轻松解谜与探索的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "可能较为小众或硬核，建议先了解再入手",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Sheep+a+Sheep?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Sheep+a+Sheep&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Sheep+a+Sheep+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "App Store 下载",
+   "url": "https://www.apple.com/us/search/Sheep+a+Sheep?src=globalnav",
+   "type": "download"
+  },
+  {
+   "label": "Google Play 下载",
+   "url": "https://play.google.com/store/search?q=Sheep+a+Sheep&c=apps",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/sheep-a-sheep/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Sheep%20a%20Sheep",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Sheep+a+Sheep",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Sheep%20a%20Sheep",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Sheep+a+Sheep+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "38003",
+   "title": "Among Us",
+   "rating": 8.2
+  },
+  {
+   "id": "38008",
+   "title": "Baba Is You",
+   "rating": 9.1
+  },
+  {
+   "id": "12021",
+   "title": "goo人2",
+   "rating": 8.6
+  },
+  {
+   "id": "13012",
+   "title": "UFO 50",
+   "rating": 8.7
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "88004",
+ "title": "迷你地铁",
+ "titleEn": "Mini Metro",
+ "detail_desc": "玩家规划地铁线路与换乘节点，把密密麻麻的乘客送往对应车站，在简洁地图上不断扩线扩容，享受调度带来的秩序快感。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "喜欢轻松解谜与探索的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Mini+Metro",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Mini%20Metro",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Mini%20Metro",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Mini+Metro?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Mini+Metro&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Mini+Metro+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "Steam 搜索下载",
+   "url": "https://store.steampowered.com/search/?term=Mini+Metro",
+   "type": "download"
+  },
+  {
+   "label": "App Store 下载",
+   "url": "https://www.apple.com/us/search/Mini+Metro?src=globalnav",
+   "type": "download"
+  },
+  {
+   "label": "Google Play 下载",
+   "url": "https://play.google.com/store/search?q=Mini+Metro&c=apps",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/mini-metro/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Mini%20Metro",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Mini+Metro",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Mini%20Metro",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Mini+Metro+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "38003",
+   "title": "Among Us",
+   "rating": 8.2
+  },
+  {
+   "id": "38008",
+   "title": "Baba Is You",
+   "rating": 9.1
+  },
+  {
+   "id": "12021",
+   "title": "goo人2",
+   "rating": 8.6
+  },
+  {
+   "id": "13012",
+   "title": "UFO 50",
+   "rating": 8.7
+  }
+ ]
+}

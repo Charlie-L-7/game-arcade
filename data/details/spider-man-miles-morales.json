@@ -1,0 +1,79 @@
+{
+ "id": "spider-man-miles-morales",
+ "title": "漫威蜘蛛侠：迈尔斯·莫拉莱斯",
+ "titleEn": "Marvel's Spider-Man: Miles Morales",
+ "detail_desc": "纽约哈莱姆街区的新蜘蛛侠故事，迈尔斯在复仇与传承之间寻找自我。蛛网滑翔穿越高楼天际，忍术与电击融合的战斗连招之外，还有大量支线任务与城市探索。",
+ "audiences": [
+  "喜欢刺激战斗与操作挑战的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥298，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "PlayStation Store",
+   "url": "https://store.playstation.com/zh-hans-hk/search/Marvels%20SpiderMan%20Miles%20Morales",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Marvels+SpiderMan+Miles+Morales+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.playstation.com/zh-hans-hk/search/Marvels%20SpiderMan%20Miles%20Morales",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/marvels-spiderman-miles-morales/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Marvels%20SpiderMan%20Miles%20Morales",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Marvels+SpiderMan+Miles+Morales",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Marvels%20SpiderMan%20Miles%20Morales",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Marvels+SpiderMan+Miles+Morales+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "apex-legends-mobile",
+   "title": "Apex英雄手游",
+   "rating": 8.0
+  },
+  {
+   "id": "astro-bot-rescue-mission",
+   "title": "astro Bot救援任务",
+   "rating": 8.4
+  },
+  {
+   "id": "doom-64",
+   "title": "DOOM 64",
+   "rating": 8.2
+  },
+  {
+   "id": "furi",
+   "title": "Furi",
+   "rating": 8.0
+  }
+ ]
+}

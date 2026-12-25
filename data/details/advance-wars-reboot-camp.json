@@ -1,0 +1,79 @@
+{
+ "id": "advance-wars-reboot-camp",
+ "title": "高级战争1+2 复刻版",
+ "titleEn": "Advance Wars 1+2 Re-Boot Camp",
+ "detail_desc": "两代经典战棋作品的高清重制合集，海陆空多兵种克制与地形防御依旧硬核；补入新难度与动画表现，支持本地双人对战让老玩家重温熟悉的指挥乐趣。",
+ "audiences": [
+  "偏好深度策略与长期养成的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥328，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Nintendo eShop",
+   "url": "https://www.nintendo.com/us/search/?q=Advance%20Wars%2012%20ReBoot%20Camp",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Advance+Wars+12+ReBoot+Camp+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://www.nintendo.com/us/search/?q=Advance%20Wars%2012%20ReBoot%20Camp",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/advance-wars-12-reboot-camp/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Advance%20Wars%2012%20ReBoot%20Camp",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Advance+Wars+12+ReBoot+Camp",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Advance%20Wars%2012%20ReBoot%20Camp",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Advance+Wars+12+ReBoot+Camp+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "battle-of-polytopia",
+   "title": "Polytopia 部落战争",
+   "rating": 8.0
+  },
+  {
+   "id": "85005",
+   "title": "XCOM 2",
+   "rating": 8.4
+  },
+  {
+   "id": "triangle-strategy",
+   "title": "三角战略",
+   "rating": 8.5
+  },
+  {
+   "id": "69005",
+   "title": "光环战争2",
+   "rating": 8.4
+  }
+ ]
+}

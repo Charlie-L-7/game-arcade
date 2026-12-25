@@ -1,0 +1,110 @@
+{
+ "id": "30002",
+ "title": "和平精英",
+ "titleEn": "Game for Peace",
+ "detail_desc": "面向国内玩家的战术竞技射击手游，武器搭配与载具路线讲究策略，缩圈节奏紧凑，四人小队开黑是主流玩法。 本作在玩法设计上注重玩家体验，核心循环紧凑，上手门槛适中。",
+ "audiences": [
+  "喜欢 PVP 对抗与团队协作的玩家",
+  "想零成本体验的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作免费，可直接下载体验（可能含内购）",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Game+for+Peace",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Game%20for%20Peace",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Game%20for%20Peace",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Game+for+Peace?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Game+for+Peace&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Game+for+Peace+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "Steam 搜索下载",
+   "url": "https://store.steampowered.com/search/?term=Game+for+Peace",
+   "type": "download"
+  },
+  {
+   "label": "App Store 下载",
+   "url": "https://www.apple.com/us/search/Game+for+Peace?src=globalnav",
+   "type": "download"
+  },
+  {
+   "label": "Google Play 下载",
+   "url": "https://play.google.com/store/search?q=Game+for+Peace&c=apps",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/game-for-peace/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Game%20for%20Peace",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Game+for+Peace",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Game%20for%20Peace",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Game+for+Peace+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "49004",
+   "title": "Apex英雄",
+   "rating": 8.4
+  },
+  {
+   "id": "65025",
+   "title": "GTA 6",
+   "rating": 8.7
+  },
+  {
+   "id": "49015",
+   "title": "云顶之弈",
+   "rating": 8.6
+  },
+  {
+   "id": "30021",
+   "title": "光遇",
+   "rating": 8.5
+  }
+ ]
+}

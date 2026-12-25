@@ -225,8 +225,9 @@
       'searchInput', 'searchBtn', 'themeToggle', 'sortSelect', 'yearSelect',
       'platformSelect', 'rangeSelect', 'resetFilters', 'activeFilters',
       'gridTitle', 'gameGrid', 'emptyState', 'topSalesList', 'topDownloadsList',
-      'gameModal', 'modalClose', 'modalCover', 'modalTitle', 'modalMeta',
-      'modalStats', 'modalSummary', 'modalTags', 'siteFooter'
+      'gameModal', 'modalClose', 'modalCover', 'modalTitle', 'modalTitleEn', 'modalMeta',
+      'modalStats', 'modalSummary', 'modalTags', 'modalDetail', 'modalBuy', 'modalDownload',
+      'modalReview', 'modalSimilar', 'modalShare', 'shareUrl', 'shareCopy', 'siteFooter'
     ];
     ids.forEach(function (id) {
       dom[id] = $(id);
@@ -699,7 +700,7 @@
     return null;
   }
 
-  function openModal(id) {
+  function openModal(id, skipHash) {
     var g = findGame(id);
     if (!g) return;
     modalGame = g;
@@ -713,6 +714,7 @@
       dom.modalTitle.textContent = g.title || '';
       dom.modalTitle.classList.add('modal-title');
     }
+    if (dom.modalTitleEn) dom.modalTitleEn.textContent = g.titleEn || '';
     if (dom.modalMeta) {
       dom.modalMeta.innerHTML = '';
       var meta = [
@@ -755,15 +757,170 @@
       });
     }
 
+    renderDetailSections(g);
+    renderShareUrl(g);
+
     if (dom.gameModal) dom.gameModal.hidden = false;
     document.body.style.overflow = 'hidden';
     if (dom.modalClose) dom.modalClose.focus();
+
+    if (!skipHash) {
+      var h = '#game/' + encodeURIComponent(String(g.id));
+      if (global.location.hash !== h) global.location.hash = h;
+    }
+  }
+
+  /* ------------------------------------------------------------------ *
+   * 9.5 详情区块（data/details/<id>.json 驱动）
+   * ------------------------------------------------------------------ */
+
+  var detailCache = {};
+
+  function loadDetail(id, cb) {
+    if (detailCache[id]) { cb(detailCache[id]); return; }
+    var url = 'data/details/' + encodeURIComponent(String(id)) + '.json';
+    var xhr = new XMLHttpRequest();
+    xhr.open('GET', url, true);
+    xhr.onreadystatechange = function () {
+      if (xhr.readyState !== 4) return;
+      if (xhr.status === 200) {
+        try {
+          var d = JSON.parse(xhr.responseText);
+          detailCache[id] = d;
+          cb(d);
+          return;
+        } catch (e) { /* fall through */ }
+      }
+      cb(null);
+    };
+    xhr.send();
+  }
+
+  function renderDetailSections(g) {
+    var dEl = dom.modalDetail, bEl = dom.modalBuy, dlEl = dom.modalDownload,
+        rEl = dom.modalReview, sEl = dom.modalSimilar;
+    if (dEl) dEl.innerHTML = '';
+    if (bEl) bEl.innerHTML = '';
+    if (dlEl) dlEl.innerHTML = '';
+    if (rEl) rEl.innerHTML = '';
+    if (sEl) sEl.innerHTML = '';
+
+    loadDetail(g.id, function (d) {
+      if (!modalGame || String(modalGame.id) !== String(g.id)) return;
+      if (!d) {
+        if (dEl) dEl.appendChild(el('p', 'modal-detail-empty', '暂无更多详情资料'));
+        return;
+      }
+
+      /* 详细介绍 */
+      if (dEl) {
+        dEl.innerHTML = '';
+        var desc = el('p', 'modal-detail-desc', d.detail_desc || '');
+        dEl.appendChild(desc);
+        if (isArray(d.audiences) && d.audiences.length) {
+          var aud = el('div', 'modal-audiences');
+          aud.appendChild(el('span', 'modal-audiences-label', '适合人群：'));
+          d.audiences.forEach(function (a) {
+            aud.appendChild(el('span', 'aud-tag', a));
+          });
+          dEl.appendChild(aud);
+        }
+        if (d.difficulty) {
+          var dif = el('p', 'modal-difficulty', '上手难度：' + d.difficulty);
+          dEl.appendChild(dif);
+        }
+        if (d.price_info) {
+          var pi = el('p', 'modal-price-info', d.price_info);
+          dEl.appendChild(pi);
+        }
+      }
+
+      /* 购买渠道 */
+      if (bEl && isArray(d.buy_links) && d.buy_links.length) {
+        bEl.innerHTML = '';
+        bEl.appendChild(el('h3', 'modal-sec-title', '🛒 购买渠道'));
+        var ul = el('div', 'link-grid');
+        d.buy_links.forEach(function (l) {
+          var a = el('a', 'link-btn link-' + (l.type || 'store'), l.label || '链接');
+          a.href = l.url;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          ul.appendChild(a);
+        });
+        bEl.appendChild(ul);
+      }
+
+      /* 下载渠道 */
+      if (dlEl && isArray(d.download_links) && d.download_links.length) {
+        dlEl.innerHTML = '';
+        dlEl.appendChild(el('h3', 'modal-sec-title', '⬇ 下载方式'));
+        var ul2 = el('div', 'link-grid');
+        d.download_links.forEach(function (l) {
+          var a = el('a', 'link-btn link-' + (l.type || 'download'), l.label || '下载');
+          a.href = l.url;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          ul2.appendChild(a);
+        });
+        dlEl.appendChild(ul2);
+      }
+
+      /* 评测/资料链接 */
+      if (rEl && isArray(d.review_links) && d.review_links.length) {
+        rEl.innerHTML = '';
+        rEl.appendChild(el('h3', 'modal-sec-title', '📖 评测与资料'));
+        var ul3 = el('div', 'link-grid link-grid-review');
+        d.review_links.forEach(function (l) {
+          var a = el('a', 'link-btn link-' + (l.type || 'review'), l.label || '资料');
+          a.href = l.url;
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+          ul3.appendChild(a);
+        });
+        rEl.appendChild(ul3);
+      }
+
+      /* 相似游戏 */
+      if (sEl && isArray(d.similar) && d.similar.length) {
+        sEl.innerHTML = '';
+        sEl.appendChild(el('h3', 'modal-sec-title', '⭐ 相似推荐'));
+        var simWrap = el('div', 'similar-grid');
+        d.similar.forEach(function (s) {
+          var sg = findGame(s.id);
+          var card = el('button', 'similar-card');
+          if (sg && sg.accent) card.style.setProperty('--accent', sg.accent);
+          var t = el('span', 'similar-title', s.title || '');
+          var r = el('span', 'similar-rating', '★ ' + (s.rating || '-'));
+          card.appendChild(t);
+          card.appendChild(r);
+          card.setAttribute('data-id', String(s.id));
+          card.addEventListener('click', function () { openModal(s.id); });
+          simWrap.appendChild(card);
+        });
+        sEl.appendChild(simWrap);
+      }
+    });
+  }
+
+  function renderShareUrl(g) {
+    if (!dom.shareUrl) return;
+    var base = global.location.origin + global.location.pathname;
+    var h = '#game/' + encodeURIComponent(String(g.id));
+    dom.shareUrl.value = base + h;
+    if (dom.modalShare) dom.modalShare.hidden = false;
   }
 
   function closeModal() {
     if (dom.gameModal) dom.gameModal.hidden = true;
     document.body.style.overflow = '';
     modalGame = null;
+    var h = global.location.hash || '';
+    if (h.indexOf('#game/') === 0) {
+      var newHash = state.category !== ALL
+        ? '#cat/' + encodeURIComponent(state.category)
+        : '#top';
+      if (global.location.hash !== newHash) global.location.hash = newHash;
+    }
   }
 
   /* ------------------------------------------------------------------ *
@@ -796,6 +953,24 @@
   function handleHash() {
     var raw = global.location.hash || '';
     state.route = raw;
+
+    /* #game/<id> —— 游戏详情直达链接 */
+    if (raw.indexOf('#game/') === 0) {
+      var gid = raw.slice(6);
+      try { gid = decodeURIComponent(gid); } catch (e) { /* keep raw */ }
+      var g = findGame(gid);
+      if (g) {
+        if (modalGame && String(modalGame.id) === String(g.id) && dom.gameModal && !dom.gameModal.hidden) {
+          /* 已在显示同一款，跳过 */
+        } else {
+          openModal(g.id, true);
+        }
+        updateNavActive();
+        return;
+      }
+      /* 找不到游戏则回退到分类路由 */
+    }
+
     var cat = null;
     if (raw.indexOf('#cat/') === 0) {
       try {
@@ -803,6 +978,13 @@
       } catch (e) {
         cat = raw.slice(5);
       }
+    }
+
+    /* 路由切走时关闭弹窗 */
+    if (modalGame && raw.indexOf('#game/') !== 0) {
+      if (dom.gameModal) dom.gameModal.hidden = true;
+      document.body.style.overflow = '';
+      modalGame = null;
     }
 
     if (cat) {
@@ -1034,6 +1216,28 @@
         if (dom.gameModal && !dom.gameModal.hidden) closeModal();
       }
     });
+
+    // 复制详情页链接
+    if (dom.shareCopy && dom.shareUrl) {
+      dom.shareCopy.addEventListener('click', function () {
+        var url = dom.shareUrl.value;
+        var done = function () {
+          dom.shareCopy.textContent = '已复制 ✓';
+          setTimeout(function () { dom.shareCopy.textContent = '复制链接'; }, 1500);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(done, function () {
+            dom.shareUrl.select();
+            document.execCommand('copy');
+            done();
+          });
+        } else {
+          dom.shareUrl.select();
+          document.execCommand('copy');
+          done();
+        }
+      });
+    }
 
     global.addEventListener('hashchange', handleHash);
   }

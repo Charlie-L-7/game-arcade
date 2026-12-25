@@ -1,0 +1,99 @@
+{
+ "id": "41021",
+ "title": "洞穴探险2",
+ "titleEn": "Spelunky 2",
+ "detail_desc": "继续深入危险的洞穴捡拾宝物、躲避陷阱并与怪物周旋，砖块可被炸出通路。关卡布局暗藏捷径与宝物图，速通与硬核路线都经得起反复钻研。",
+ "audiences": [
+  "追求独特创意与艺术表达的玩家"
+ ],
+ "difficulty": "上手容易，精通需要时间",
+ "price_info": "本作定价约 ¥68，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Spelunky+2",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Spelunky%202",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Spelunky%202",
+   "type": "store"
+  },
+  {
+   "label": "App Store",
+   "url": "https://www.apple.com/us/search/Spelunky+2?src=globalnav",
+   "type": "store"
+  },
+  {
+   "label": "Google Play",
+   "url": "https://play.google.com/store/search?q=Spelunky+2&c=apps",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Spelunky+2+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Spelunky+2",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/spelunky-2/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Spelunky%202",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Spelunky+2",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Spelunky%202",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Spelunky+2+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "64003",
+   "title": "ICEY",
+   "rating": 8.5
+  },
+  {
+   "id": "64022",
+   "title": "一千次抵抗",
+   "rating": 8.6
+  },
+  {
+   "id": "64021",
+   "title": "九日",
+   "rating": 8.8
+  },
+  {
+   "id": "64011",
+   "title": "佩格林",
+   "rating": 8.6
+  }
+ ]
+}

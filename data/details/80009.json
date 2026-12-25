@@ -1,0 +1,90 @@
+{
+ "id": "80009",
+ "title": "深海迷航",
+ "titleEn": "Subnautica",
+ "detail_desc": "孤身坠落外星球海域，靠采集、建造与制作装备在深海生存。生物群系的幽暗恐惧、未知巨兽的压迫感与自由探索的辽阔，让海底成为最迷人的地方。",
+ "audiences": [
+  "追求高分杰作的核心玩家",
+  "追求独特创意与艺术表达的玩家"
+ ],
+ "difficulty": "有一定深度，但值得投入时间学习",
+ "price_info": "本作定价约 ¥98，各平台定价可能略有差异",
+ "buy_links": [
+  {
+   "label": "Steam 搜索",
+   "url": "https://store.steampowered.com/search/?term=Subnautica",
+   "type": "store"
+  },
+  {
+   "label": "Epic 商店",
+   "url": "https://store.epicgames.com/zh-CN/browse?q=Subnautica",
+   "type": "store"
+  },
+  {
+   "label": "GOG 商店",
+   "url": "https://www.gog.com/en/search?q=Subnautica",
+   "type": "store"
+  },
+  {
+   "label": "官方网站",
+   "url": "https://www.google.com/search?q=Subnautica+official+site+game",
+   "type": "official"
+  }
+ ],
+ "download_links": [
+  {
+   "label": "购买后下载",
+   "url": "https://store.steampowered.com/search/?term=Subnautica",
+   "type": "download"
+  }
+ ],
+ "review_links": [
+  {
+   "label": "Metacritic 评分",
+   "url": "https://www.metacritic.com/search/subnautica/",
+   "type": "review"
+  },
+  {
+   "label": "IGN 评测",
+   "url": "https://www.ign.com/search?q=Subnautica",
+   "type": "review"
+  },
+  {
+   "label": "Wikipedia 资料",
+   "url": "https://en.wikipedia.org/wiki/Special:Search?search=Subnautica",
+   "type": "info"
+  },
+  {
+   "label": "游戏时长参考",
+   "url": "https://howlongtobeat.com/?q=Subnautica",
+   "type": "info"
+  },
+  {
+   "label": "游戏视频",
+   "url": "https://www.youtube.com/results?search_query=Subnautica+gameplay",
+   "type": "video"
+  }
+ ],
+ "similar": [
+  {
+   "id": "64003",
+   "title": "ICEY",
+   "rating": 8.5
+  },
+  {
+   "id": "64022",
+   "title": "一千次抵抗",
+   "rating": 8.6
+  },
+  {
+   "id": "64021",
+   "title": "九日",
+   "rating": 8.8
+  },
+  {
+   "id": "64011",
+   "title": "佩格林",
+   "rating": 8.6
+  }
+ ]
+}
