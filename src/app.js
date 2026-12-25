@@ -412,6 +412,7 @@
 
   function renderControls() {
     var sortOptions = [
+      { value: 'relevance', label: '相关度优先' },
       { value: 'sales-desc', label: '销量降序' },
       { value: 'downloads-desc', label: '下载量降序' },
       { value: 'rating-desc', label: '评分降序' },
@@ -452,14 +453,227 @@
    * 4. 筛选 / 排序
    * ------------------------------------------------------------------ */
 
+  /* 搜索用缓存：拼音索引 + 分词 + 倒排，构建一次复用 */
+  var searchIndex = null;
+  var FIELD_W = { title: 8, titleEn: 8, alias: 8, tags: 5, sub: 4, category: 3, developer: 2, publisher: 2, summary: 1, platforms: 1 };
+
+  function normSearchText(s) {
+    return String(s || '').toLowerCase().replace(/[\s\-_·:：,，.。!！?？'"'']/g, '');
+  }
+
+  function buildSearchIndex() {
+    if (searchIndex) return searchIndex;
+    var pinyin = {};
+    var tokens = {};   // token -> {id -> weight}
+    var docs = {};     // id -> {fields:{f:[tokens]}, boost}
+    var all = [];
+
+    GAMES.forEach(function (g) {
+      if (!g || g.id === undefined || g.id === null) return;
+      var id = String(g.id);
+      var doc = { fields: {}, boost: 1 };
+      var fields = {
+        title: g.title || '',
+        titleEn: g.titleEn || '',
+        alias: g.alias || '',
+        tags: isArray(g.tags) ? g.tags.join(' ') : '',
+        sub: g.sub || '',
+        category: g.category || '',
+        developer: g.developer || '',
+        publisher: g.publisher || '',
+        summary: g.summary || '',
+        platforms: isArray(g.platforms) ? g.platforms.join(' ') : ''
+      };
+      if (typeof g.rating === 'number' && g.rating >= 9) doc.boost = 1.15;
+      else if (typeof g.rating === 'number' && g.rating >= 8) doc.boost = 1.08;
+      if (typeof g.sales === 'number' && g.sales >= 1000) doc.boost *= 1.05;
+
+      Object.keys(FIELD_W).forEach(function (f) {
+        var raw = normSearchText(fields[f]);
+        if (!raw) return;
+        var toks = [];
+        /* 中文滑动 bigram（连续2字窗口），兼顾单字命中 */
+        if (/[\u4e00-\u9fff]/.test(raw)) {
+          for (var i = 0; i < raw.length; i++) {
+            toks.push(raw.charAt(i));
+            if (i + 1 < raw.length && /[\u4e00-\u9fff]/.test(raw.charAt(i)) && /[\u4e00-\u9fff]/.test(raw.charAt(i + 1))) {
+              toks.push(raw.substr(i, 2));
+            }
+          }
+        } else {
+          raw.split(/\s+/).forEach(function (w) { if (w) toks.push(w); });
+        }
+        /* 连续片段也作为 token，保证整串命中权重更高 */
+        toks.push(raw);
+        doc.fields[f] = toks;
+        toks.forEach(function (t) {
+          if (!tokens[t]) tokens[t] = {};
+          tokens[t][id] = (tokens[t][id] || 0) + FIELD_W[f];
+        });
+      });
+      docs[id] = doc;
+      all.push(id);
+    });
+    searchIndex = { pinyin: pinyin, tokens: tokens, docs: docs, all: all };
+    return searchIndex;
+  }
+
+  /**
+   * 分词：
+   *  - 双引号包裹整段视为短语（单引号是标题常见字符，不作界定符）
+   *  - 中文：滑动 bigram + 单字
+   *  - 英文/数字：按空白切，支持前缀 *（如 eld*）
+   *  - 词首带 ! 表示排除词（用 ! 而不用 -，避免与连字符标题歧义）
+   */
+  function analyzeQuery(q) {
+    var out = [];
+    var s = String(q || '').trim();
+    if (!s) return out;
+    /* 双引号短语 */
+    var phrases = [];
+    s = s.replace(/"([^"]*)"/g, function (m, a) {
+      var p = (a || '').trim();
+      if (p) phrases.push(normSearchText(p));
+      return ' ';
+    });
+    phrases.forEach(function (p) { if (p) out.push({ term: p, phrase: true, neg: false }); });
+
+    s.split(/\s+/).forEach(function (w) {
+      if (!w) return;
+      var neg = false;
+      if (w.charAt(0) === '!' && w.length > 1) { neg = true; w = w.slice(1); }
+      else if (w.charAt(0) === '-' && w.length > 1 && /[\u4e00-\u9fff]/.test(w.charAt(1))) { neg = true; w = w.slice(1); }
+      var norm = normSearchText(w);
+      if (!norm) return;
+      if (/[\u4e00-\u9fff]/.test(norm)) {
+        var parts = [];
+        for (var i = 0; i < norm.length; i++) {
+          parts.push(norm.charAt(i));
+          if (i + 1 < norm.length && /[\u4e00-\u9fff]/.test(norm.charAt(i)) && /[\u4e00-\u9fff]/.test(norm.charAt(i + 1))) {
+            parts.push(norm.substr(i, 2));
+          }
+        }
+        parts.forEach(function (t) { out.push({ term: t, neg: neg }); });
+        out.push({ term: norm, phrase: true, neg: neg });
+      } else {
+        out.push({ term: norm, prefix: w.charAt(w.length - 1) === '*', neg: neg });
+      }
+    });
+    return out;
+  }
+
+  function matchQueryScored(g, q) {
+    var idx = buildSearchIndex();
+    var id = String(g.id);
+    var doc = idx.docs[id];
+    if (!doc) return 0;
+    var clauses = analyzeQuery(q);
+    if (!clauses.length) return 1;
+
+    var score = 0;
+    for (var c = 0; c < clauses.length; c++) {
+      var cl = clauses[c];
+      var cScore = 0;
+      if (cl.phrase) {
+        /* 短语：优先整串 token 精确命中（权重×3），否则退化为子串命中 */
+        var found = false;
+        Object.keys(FIELD_W).forEach(function (f) {
+          var toks = doc.fields[f];
+          if (!toks) return;
+          for (var i = 0; i < toks.length; i++) {
+            if (toks[i] === cl.term) { found = true; cScore = Math.max(cScore, FIELD_W[f] * 3); return; }
+          }
+        });
+        if (!found) {
+          Object.keys(doc.fields).forEach(function (f) {
+            var toks = doc.fields[f];
+            for (var i = 0; i < toks.length; i++) {
+              if (toks[i].length > cl.term.length && toks[i].indexOf(cl.term) !== -1) {
+                cScore = Math.max(cScore, FIELD_W[f]);
+                return;
+              }
+            }
+          });
+        }
+      } else {
+        var t = cl.term.replace(/\*$/, '');
+        /* 精确 token */
+        var hit = idx.tokens[t];
+        if (hit && hit[id]) cScore += hit[id] * 2;
+        /* 前缀匹配（如 eld*） */
+        if (cl.prefix && t) {
+          Object.keys(idx.tokens).forEach(function (tok) {
+            if (tok.length > t.length && tok.indexOf(t) === 0 && idx.tokens[tok][id]) {
+              cScore += idx.tokens[tok][id];
+            }
+          });
+        }
+        /* 连续包含（子串） */
+        if (!cScore && t) {
+          Object.keys(doc.fields).forEach(function (f) {
+            var toks = doc.fields[f];
+            for (var i = 0; i < toks.length; i++) {
+              if (toks[i].length > 1 && toks[i].indexOf(t) !== -1) { cScore += FIELD_W[f]; break; }
+            }
+          });
+        }
+      }
+      if (cl.neg) {
+        if (cScore > 0) return 0;   /* 排除词命中 -> 整个排除 */
+      } else {
+        score += cScore;
+        if (cScore === 0) return 0; /* AND 语义：任一必查词未命中即过滤 */
+      }
+    }
+    return score > 0 ? score * doc.boost : 0;
+  }
+
+  /** 兼容旧调用：布尔版（>0 即匹配） */
   function matchQuery(g, q) {
     if (!q) return true;
-    var hay = [
-      g.title, g.titleEn, g.developer, g.publisher, g.sub, g.category,
-      isArray(g.tags) ? g.tags.join(' ') : '',
-      isArray(g.platforms) ? g.platforms.join(' ') : ''
-    ].join(' ').toLowerCase();
-    return hay.indexOf(q.toLowerCase()) !== -1;
+    return matchQueryScored(g, q) > 0;
+  }
+
+  /** 搜索「自动补全」候选：返回 {id, title, titleEn, match}，按权重排序 */
+  function searchSuggest(q, limit) {
+    var idx = buildSearchIndex();
+    var clauses = analyzeQuery(q).filter(function (c) { return !c.neg; });
+    /* 有长词时忽略单字子句，避免候选被单字污染 */
+    var hasLong = clauses.some(function (c) { return c.term.length >= 2; });
+    if (hasLong) clauses = clauses.filter(function (c) { return c.term.length >= 2 || c.phrase; });
+    if (!clauses.length) return [];
+    var agg = {};  // id -> score
+    clauses.forEach(function (cl) {
+      var t = cl.term.replace(/\*$/, '');
+      if (!t) return;
+      var entries = [];   // [token, weightMul]
+      if (cl.prefix) {
+        Object.keys(idx.tokens).forEach(function (tok) {
+          if (tok.length > t.length && tok.indexOf(t) === 0) entries.push([tok, 2]);
+        });
+      } else if (idx.tokens[t]) {
+        entries.push([t, 3]);
+      } else if (t.length >= 2) {
+        /* 无精确 token：扫描包含该词的 token（子串建议，权重较低） */
+        Object.keys(idx.tokens).forEach(function (tok) {
+          if (tok.length > t.length && tok.indexOf(t) !== -1) entries.push([tok, 1]);
+        });
+      }
+      entries.forEach(function (en) {
+        var hit = idx.tokens[en[0]];
+        if (!hit) return;
+        Object.keys(hit).forEach(function (id) {
+          agg[id] = (agg[id] || 0) + hit[id] * en[1] * (cl.phrase ? 3 : 1);
+        });
+      });
+    });
+    var out = Object.keys(agg).map(function (id) {
+      var g = findGame(id);
+      if (!g) return null;
+      return { id: id, title: g.title, titleEn: g.titleEn, score: agg[id], rating: g.rating };
+    }).filter(Boolean);
+    out.sort(function (a, b) { return b.score - a.score; });
+    return out.slice(0, limit || 8);
   }
 
   function matchYear(g) {
@@ -489,6 +703,12 @@
       if (!matchQuery(g, state.q)) return false;
       return true;
     });
+    /* 有关键词时支持按相关度排序 */
+    if (state.q && state.sort === 'relevance') {
+      return out.sort(function (a, b) {
+        return matchQueryScored(b, state.q) - matchQueryScored(a, state.q);
+      });
+    }
     return sortGames(out, state.sort);
   }
 
@@ -1127,6 +1347,33 @@
     updateNavActive();
   }
 
+  /** 统一搜索入口：设关键词，搜索时自动切「相关度优先」，清空则还原 */
+  function setQuery(q) {
+    var prev = state.q;
+    state.q = q || '';
+    if (state.q && !prev) {
+      /* 从空 -> 有词：若当前是默认销量排序，切到相关度 */
+      if (state.sort === 'sales-desc') state.sort = 'relevance';
+    } else if (!state.q && prev) {
+      /* 清空搜索：还原默认排序 */
+      if (state.sort === 'relevance') state.sort = 'sales-desc';
+    }
+    syncControls();
+    render();
+  }
+
+  /* 供扩展模块调用的搜索接口 */
+  global.GameArcadeSearch = {
+    setQuery: setQuery,
+    getQuery: function () { return state.q || ''; },
+    suggest: searchSuggest,
+    score: function (id, q) {
+      var g = findGame(id);
+      return g ? matchQueryScored(g, q) : 0;
+    },
+    isSearching: function () { return !!state.q; }
+  };
+
   /* ------------------------------------------------------------------ *
    * 13. 事件绑定
    * ------------------------------------------------------------------ */
@@ -1134,22 +1381,21 @@
   function bindEvents() {
     if (dom.searchInput) {
       var onSearch = debounce(function () {
-        state.q = (dom.searchInput.value || '').trim();
-        render();
+        setQuery((dom.searchInput.value || '').trim());
       }, SEARCH_DEBOUNCE);
       dom.searchInput.addEventListener('input', onSearch);
       dom.searchInput.addEventListener('keydown', function (e) {
         if (e.key === 'Enter') {
           e.preventDefault();
-          state.q = (dom.searchInput.value || '').trim();
-          render();
+          setQuery((dom.searchInput.value || '').trim());
+        } else if (e.key === 'Escape') {
+          if (document.activeElement === dom.searchInput) dom.searchInput.blur();
         }
       });
     }
     if (dom.searchBtn) {
       dom.searchBtn.addEventListener('click', function () {
-        state.q = dom.searchInput ? (dom.searchInput.value || '').trim() : '';
-        render();
+        setQuery(dom.searchInput ? (dom.searchInput.value || '').trim() : '');
       });
     }
     if (dom.sortSelect) {

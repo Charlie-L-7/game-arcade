@@ -19,6 +19,24 @@ open http://localhost:8080
 - 字段契约见 [build/merge2.py](build/merge2.py) 顶部注释，18 个必需字段。
 - 每条记录含：id / title / titleEn / category / sub / year / platforms / developer / publisher / sales / downloads / rating / reviews / price / isFree / tags / summary / accent。
 
+
+## 搜索语法（智能搜索）
+
+搜索框支持以下语法，所有关键词自动 AND（同时满足）：
+
+| 语法 | 说明 | 示例 |
+| --- | --- | --- |
+| 普通词 | 中文 / 英文 / 数字，自动子串与分词匹配 | `艾尔登` / `elden` |
+| 空格多词 | 同时满足（AND） | `elden ring` |
+| `"短语"` | 整串精确匹配（顺序敏感） | `"elden ring"` |
+| `前缀*` | 前缀匹配 | `eld*` |
+| `!词` | 排除包含该词的结果 | `动作 !elden` |
+
+- 搜索范围：标题 / 原名 / 标签 / 子分类 / 开发商 / 发行商 / 简介 / 平台。
+- 结果默认按**相关度优先**（标题命中 > 标签 > 简介），可在排序框切换。
+- 输入时给出实时建议（↑↓ 选择、Enter 补全）；无结果时给出「你是不是想找」候选。
+- 搜索时结果中的命中词会以高亮标出。
+
 ## 目录结构
 
 ```
